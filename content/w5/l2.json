@@ -1,0 +1,1272 @@
+{
+  "id": "w5-l2",
+  "title": "Số thứ tự và âm /θ/ cuối từ",
+  "goal": "Hết bài này, bạn nói được các số thứ tự từ first đến tenth, đọc được âm /θ/ ở cuối fourth, fifth, sixth, và nghe ra four với fourth.",
+  "speakers": {
+    "doc": {
+      "name": "",
+      "voice": "af_heart"
+    },
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "minh": {
+      "name": "Minh",
+      "voice": "am_michael"
+    }
+  },
+  "listenNote": "Một đoạn hội thoại ngắn nghe ba lượt, mười số thứ tự và năm cặp từ",
+  "audio": {
+    "d1": {
+      "text": "What's the date today?",
+      "voice": "am_michael",
+      "contour": "fall"
+    },
+    "d2": {
+      "text": "It's the fifth.",
+      "voice": "af_heart"
+    },
+    "d3": {
+      "text": "The fifth or the sixth?",
+      "voice": "am_michael"
+    },
+    "d4": {
+      "text": "The fifth. My birthday is on the sixth!",
+      "voice": "af_heart"
+    },
+    "first": {
+      "text": "first",
+      "voice": "af_bella",
+      "ipa": "fˈɜːst."
+    },
+    "first__2": {
+      "text": "first",
+      "voice": "af_sarah",
+      "ipa": "fˈɜːst."
+    },
+    "first__3": {
+      "text": "first",
+      "voice": "am_adam",
+      "ipa": "fˈɜːst."
+    },
+    "first__4": {
+      "text": "first",
+      "voice": "af_heart",
+      "ipa": "fˈɜːst."
+    },
+    "second": {
+      "text": "second",
+      "voice": "af_bella",
+      "ipa": "sˈɛkənd."
+    },
+    "second__2": {
+      "text": "second",
+      "voice": "af_sarah",
+      "ipa": "sˈɛkənd."
+    },
+    "second__3": {
+      "text": "second",
+      "voice": "am_adam",
+      "ipa": "sˈɛkənd."
+    },
+    "second__4": {
+      "text": "second",
+      "voice": "af_heart",
+      "ipa": "sˈɛkənd."
+    },
+    "third": {
+      "text": "third",
+      "voice": "af_bella",
+      "ipa": "θˈɜːd."
+    },
+    "third__2": {
+      "text": "third",
+      "voice": "am_michael",
+      "ipa": "θˈɜːd."
+    },
+    "third__3": {
+      "text": "third",
+      "voice": "af_sarah",
+      "ipa": "θˈɜːd."
+    },
+    "third__4": {
+      "text": "third",
+      "voice": "af_heart",
+      "ipa": "θˈɜːd."
+    },
+    "fourth": {
+      "text": "fourth",
+      "voice": "af_sarah",
+      "ipa": "fˈɔːɹθ."
+    },
+    "fourth__2": {
+      "text": "fourth",
+      "voice": "am_michael",
+      "ipa": "fˈɔːɹθ."
+    },
+    "fourth__3": {
+      "text": "fourth",
+      "voice": "af_heart",
+      "ipa": "fˈɔːɹθ.",
+      "cut": true
+    },
+    "fifth": {
+      "text": "fifth",
+      "voice": "af_bella",
+      "ipa": "fˈɪfθ."
+    },
+    "fifth__2": {
+      "text": "fifth",
+      "voice": "am_adam",
+      "ipa": "fˈɪfθ."
+    },
+    "fifth__3": {
+      "text": "fifth",
+      "voice": "am_michael",
+      "ipa": "fˈɪfθ.",
+      "cut": true
+    },
+    "fifth__4": {
+      "text": "fifth",
+      "voice": "af_heart",
+      "ipa": "fˈɪfθ.",
+      "cut": true
+    },
+    "sixth": {
+      "text": "sixth",
+      "voice": "af_bella",
+      "ipa": "sˈɪksθ."
+    },
+    "seventh": {
+      "text": "seventh",
+      "voice": "af_bella",
+      "ipa": "sˈɛvənθ."
+    },
+    "seventh__2": {
+      "text": "seventh",
+      "voice": "af_sarah",
+      "ipa": "sˈɛvənθ."
+    },
+    "seventh__3": {
+      "text": "seventh",
+      "voice": "am_adam",
+      "ipa": "sˈɛvənθ."
+    },
+    "seventh__4": {
+      "text": "seventh",
+      "voice": "af_heart",
+      "ipa": "sˈɛvənθ."
+    },
+    "eighth": {
+      "text": "eighth",
+      "voice": "am_fenrir",
+      "ipa": "ˈeɪtθ."
+    },
+    "eighth__2": {
+      "text": "eighth",
+      "voice": "am_michael",
+      "ipa": "ˈeɪtθ.",
+      "cut": true
+    },
+    "eighth__3": {
+      "text": "eighth",
+      "voice": "af_heart",
+      "ipa": "ˈeɪtθ.",
+      "cut": true
+    },
+    "ninth": {
+      "text": "ninth",
+      "voice": "af_sarah",
+      "ipa": "nˈaɪnθ."
+    },
+    "ninth__2": {
+      "text": "ninth",
+      "voice": "am_michael",
+      "ipa": "nˈaɪnθ."
+    },
+    "ninth__3": {
+      "text": "ninth",
+      "voice": "af_heart",
+      "ipa": "nˈaɪnθ."
+    },
+    "tenth": {
+      "text": "tenth",
+      "voice": "af_bella",
+      "ipa": "tˈɛnθ."
+    },
+    "tenth__2": {
+      "text": "tenth",
+      "voice": "af_sarah",
+      "ipa": "tˈɛnθ."
+    },
+    "four": {
+      "text": "four",
+      "voice": "af_bella",
+      "ipa": "fˈɔːɹ."
+    },
+    "p_four": {
+      "text": "four, fourth, four, fourth.",
+      "voice": "af_bella",
+      "spell": [
+        "fˈɔːɹ.",
+        "fˈɔːɹθ.",
+        "fˈɔːɹ.",
+        "fˈɔːɹθ."
+      ],
+      "gap": 0.45
+    },
+    "six": {
+      "text": "six",
+      "voice": "af_bella",
+      "ipa": "sˈɪks."
+    },
+    "p_six": {
+      "text": "six, sixth, six, sixth.",
+      "voice": "af_bella",
+      "spell": [
+        "sˈɪks.",
+        "sˈɪksθ.",
+        "sˈɪks.",
+        "sˈɪksθ."
+      ],
+      "gap": 0.45
+    },
+    "seven": {
+      "text": "seven",
+      "voice": "af_bella",
+      "ipa": "sˈɛvən."
+    },
+    "p_seven": {
+      "text": "seven, seventh, seven, seventh.",
+      "voice": "af_bella",
+      "spell": [
+        "sˈɛvən.",
+        "sˈɛvənθ.",
+        "sˈɛvən.",
+        "sˈɛvənθ."
+      ],
+      "gap": 0.45
+    },
+    "nine": {
+      "text": "nine",
+      "voice": "af_bella",
+      "ipa": "nˈaɪn."
+    },
+    "p_nine": {
+      "text": "nine, ninth, nine, ninth.",
+      "voice": "af_bella",
+      "spell": [
+        "nˈaɪn.",
+        "nˈaɪnθ.",
+        "nˈaɪn.",
+        "nˈaɪnθ."
+      ],
+      "gap": 0.45
+    },
+    "ten": {
+      "text": "ten",
+      "voice": "af_bella",
+      "ipa": "tˈɛn."
+    },
+    "p_ten": {
+      "text": "ten, tenth, ten, tenth.",
+      "voice": "af_bella",
+      "spell": [
+        "tˈɛn.",
+        "tˈɛnθ.",
+        "tˈɛn.",
+        "tˈɛnθ."
+      ],
+      "gap": 0.45
+    },
+    "month": {
+      "text": "month",
+      "voice": "af_sarah",
+      "ipa": "mˈʌnθ."
+    },
+    "months": {
+      "text": "months",
+      "voice": "af_bella",
+      "ipa": "mˈʌnθs."
+    },
+    "the_fifth": {
+      "text": "the fifth",
+      "voice": "af_heart"
+    },
+    "on_the_sixth": {
+      "text": "on the sixth",
+      "voice": "af_heart"
+    },
+    "late": {
+      "text": "late",
+      "voice": "af_bella",
+      "ipa": "lˈeɪt."
+    },
+    "late__2": {
+      "text": "late",
+      "voice": "am_michael",
+      "ipa": "lˈeɪt."
+    },
+    "late__3": {
+      "text": "late",
+      "voice": "af_sarah",
+      "ipa": "lˈeɪt."
+    },
+    "late__4": {
+      "text": "late",
+      "voice": "am_adam",
+      "ipa": "lˈeɪt."
+    },
+    "have": {
+      "text": "have",
+      "voice": "af_bella",
+      "ipa": "hˈæv."
+    },
+    "have__2": {
+      "text": "have",
+      "voice": "am_michael",
+      "ipa": "hˈæv."
+    },
+    "have__3": {
+      "text": "have",
+      "voice": "af_sarah",
+      "ipa": "hˈæv."
+    },
+    "have__4": {
+      "text": "have",
+      "voice": "am_adam",
+      "ipa": "hˈæv."
+    },
+    "thirteen": {
+      "text": "thirteen",
+      "voice": "af_bella",
+      "ipa": "θˌɜːtˈiːn."
+    },
+    "thirteen__2": {
+      "text": "thirteen",
+      "voice": "am_michael",
+      "ipa": "θˌɜːtˈiːn."
+    },
+    "thirteen__3": {
+      "text": "thirteen",
+      "voice": "af_sarah",
+      "ipa": "θˌɜːtˈiːn."
+    },
+    "thirteen__4": {
+      "text": "thirteen",
+      "voice": "am_adam",
+      "ipa": "θˌɜːtˈiːn."
+    },
+    "see": {
+      "text": "see",
+      "voice": "af_bella",
+      "ipa": "sˈiː."
+    },
+    "see__2": {
+      "text": "see",
+      "voice": "am_michael",
+      "ipa": "sˈiː."
+    },
+    "see__3": {
+      "text": "see",
+      "voice": "af_sarah",
+      "ipa": "sˈiː."
+    },
+    "see__4": {
+      "text": "see",
+      "voice": "am_adam",
+      "ipa": "sˈiː."
+    },
+    "m_a": {
+      "text": "first, second, third.",
+      "voice": "af_heart"
+    },
+    "m_b": {
+      "text": "fourth, fifth, sixth, seventh.",
+      "voice": "af_bella",
+      "spell": [
+        "fˈɔːɹθ.",
+        "fˈɪfθ.",
+        "sˈɪksθ.",
+        "sˈɛvənθ."
+      ],
+      "gap": 0.35
+    },
+    "m_c": {
+      "text": "eighth, ninth, tenth.",
+      "voice": "am_fenrir",
+      "spell": [
+        "ˈeɪtθ.",
+        "nˈaɪnθ.",
+        "tˈɛnθ."
+      ],
+      "gap": 0.35
+    },
+    "m_fifth": {
+      "text": "It's the fifth.",
+      "voice": "af_heart"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Mùng năm hay mùng sáu",
+          "body": [
+            "Minh hỏi Lan hôm nay ngày mấy. Bạn nghe đoạn hội thoại ba lượt, rồi nghe mười số thứ tự và năm cặp từ.",
+            "Ở phần các cặp từ, bạn bấm Nghe cả đoạn để nghe từng cặp đọc theo thứ tự A, B, A, B."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Hôm nay ngày mấy, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "d1",
+              "chunks": [
+                {
+                  "en": "What's",
+                  "vi": "là gì"
+                },
+                {
+                  "en": "the date",
+                  "vi": "ngày tháng"
+                },
+                {
+                  "en": "today?",
+                  "vi": "hôm nay?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "chunks": [
+                {
+                  "en": "It's",
+                  "vi": "hôm nay là"
+                },
+                {
+                  "en": "the fifth.",
+                  "vi": "ngày mùng năm."
+                }
+              ]
+            },
+            {
+              "speaker": "minh",
+              "audio": "d3",
+              "chunks": [
+                {
+                  "en": "The fifth",
+                  "vi": "mùng năm"
+                },
+                {
+                  "en": "or",
+                  "vi": "hay"
+                },
+                {
+                  "en": "the sixth?",
+                  "vi": "mùng sáu?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "chunks": [
+                {
+                  "en": "The fifth.",
+                  "vi": "mùng năm."
+                },
+                {
+                  "en": "My birthday",
+                  "vi": "sinh nhật tôi"
+                },
+                {
+                  "en": "is on the sixth!",
+                  "vi": "là vào mùng sáu!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Hôm nay ngày mấy, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "d1",
+              "vi": "Hôm nay ngày mấy?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "vi": "Hôm nay mùng năm."
+            },
+            {
+              "speaker": "minh",
+              "audio": "d3",
+              "vi": "Mùng năm hay mùng sáu?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "vi": "Mùng năm. Sinh nhật tôi là mùng sáu!"
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Hôm nay ngày mấy, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "d1"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2"
+            },
+            {
+              "speaker": "minh",
+              "audio": "d3"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4"
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Mười số thứ tự đầu tiên",
+          "layout": "list",
+          "lines": [
+            {
+              "speaker": "doc",
+              "audio": "first",
+              "chunks": [
+                {
+                  "en": "first",
+                  "vi": "1st · thứ nhất · /fɜːrst/",
+                  "audio": "first"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "second",
+              "chunks": [
+                {
+                  "en": "second",
+                  "vi": "2nd · thứ hai · /ˈsɛkənd/",
+                  "audio": "second"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "third",
+              "chunks": [
+                {
+                  "en": "third",
+                  "vi": "3rd · thứ ba · /θɜːrd/",
+                  "audio": "third"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "fourth",
+              "chunks": [
+                {
+                  "en": "fourth",
+                  "vi": "4th · thứ tư · /fɔːrθ/",
+                  "audio": "fourth"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "fifth",
+              "chunks": [
+                {
+                  "en": "fifth",
+                  "vi": "5th · thứ năm · /fɪfθ/",
+                  "audio": "fifth"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "sixth",
+              "chunks": [
+                {
+                  "en": "sixth",
+                  "vi": "6th · thứ sáu · /sɪksθ/",
+                  "audio": "sixth"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "seventh",
+              "chunks": [
+                {
+                  "en": "seventh",
+                  "vi": "7th · thứ bảy · /ˈsɛvənθ/",
+                  "audio": "seventh"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "eighth",
+              "chunks": [
+                {
+                  "en": "eighth",
+                  "vi": "8th · thứ tám · /eɪtθ/",
+                  "audio": "eighth"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "ninth",
+              "chunks": [
+                {
+                  "en": "ninth",
+                  "vi": "9th · thứ chín · /naɪnθ/",
+                  "audio": "ninth"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "tenth",
+              "chunks": [
+                {
+                  "en": "tenth",
+                  "vi": "10th · thứ mười · /tɛnθ/",
+                  "audio": "tenth"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Số đếm và số thứ tự",
+          "layout": "pairs",
+          "lines": [
+            {
+              "speaker": "doc",
+              "audio": "p_four",
+              "chunks": [
+                {
+                  "en": "four",
+                  "vi": "4",
+                  "audio": "four"
+                },
+                {
+                  "en": "fourth",
+                  "vi": "4th",
+                  "audio": "fourth"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_six",
+              "chunks": [
+                {
+                  "en": "six",
+                  "vi": "6",
+                  "audio": "six"
+                },
+                {
+                  "en": "sixth",
+                  "vi": "6th",
+                  "audio": "sixth"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_seven",
+              "chunks": [
+                {
+                  "en": "seven",
+                  "vi": "7",
+                  "audio": "seven"
+                },
+                {
+                  "en": "seventh",
+                  "vi": "7th",
+                  "audio": "seventh"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_nine",
+              "chunks": [
+                {
+                  "en": "nine",
+                  "vi": "9",
+                  "audio": "nine"
+                },
+                {
+                  "en": "ninth",
+                  "vi": "9th",
+                  "audio": "ninth"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_ten",
+              "chunks": [
+                {
+                  "en": "ten",
+                  "vi": "10",
+                  "audio": "ten"
+                },
+                {
+                  "en": "tenth",
+                  "vi": "10th",
+                  "audio": "tenth"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoc",
+      "title": "Học",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Số thứ tự để làm gì",
+          "body": [
+            "Số đếm cho biết có bao nhiêu: one, two, three. Số thứ tự cho biết đứng thứ mấy: {{first}}, {{second}}, {{third}}.",
+            "Tiếng Anh dùng số thứ tự để nói ngày trong tháng, tầng nhà, và lần thứ mấy. Vì vậy bạn cần chúng ngay khi nói ngày sinh."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Ba số đầu có dạng riêng",
+          "body": [
+            "Ba số thứ tự đầu tiên không giống số đếm: one thành {{first}}, two thành {{second}}, three thành {{third}}.",
+            "Khi viết bằng chữ số, người ta thêm hai chữ cái cuối của từ: 1st, 2nd, 3rd."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Từ thứ tư trở đi: thêm th",
+          "body": [
+            "Từ số bốn trở đi, bạn thêm th vào số đếm: {{fourth}}, {{sixth}}, {{seventh}}, {{tenth}}. Viết bằng chữ số là 4th, 6th, 7th, 10th.",
+            "Ba từ đổi chữ viết một chút: five thành {{fifth}}, eight thành {{eighth}}, nine thành {{ninth}}."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Âm /θ/ ở cuối từ",
+          "body": [
+            "th ở cuối các từ này là âm /θ/ bạn đã gặp trong three và thank you ở tuần 1. Bạn đặt đầu lưỡi giữa hai hàm răng rồi thổi hơi ra, không rung.",
+            "Người Việt hay bỏ âm này, hoặc đổi nó thành /t/. Khi đó fourth nghe thành four hoặc fort, và người nghe không biết bạn nói số đếm hay số thứ tự: {{p_four}} {{p_ten}}"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Khi /θ/ đứng sau một phụ âm khác",
+          "body": [
+            "Trong {{fifth}} và {{sixth}}, /θ/ đứng ngay sau /f/ và /ks/. Bạn đọc chậm từng âm rồi nối lại, không chen nguyên âm vào giữa.",
+            "{{month}} kết thúc bằng /nθ/. Dạng số nhiều {{months}} có thêm /s/, và người bản ngữ cũng thường đọc lướt /θ/ trong từ này."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "the và on",
+          "body": [
+            "Khi chỉ nói ngày, không kèm tháng, bạn thêm the: {{the_fifth|ngày mùng năm}}.",
+            "Trước một ngày cụ thể, bạn dùng on: {{on_the_sixth|vào mùng sáu}}."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luyen",
+      "title": "Luyện",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Ôn tai, rồi tới số đếm và số thứ tự",
+          "body": [
+            "Bốn câu đầu ôn lại các cặp của những tuần trước. Sau đó là các cặp của bài này.",
+            "Mỗi lần mở một câu, bạn nghe một giọng đọc khác nhau."
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "late",
+          "layout": "row",
+          "options": [
+            {
+              "text": "late",
+              "correct": true
+            },
+            {
+              "text": "let"
+            }
+          ],
+          "explain": "late có âm /eɪ/: dài, và miệng khép dần lại.",
+          "review": [
+            "w4-l2/late"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "have",
+          "layout": "row",
+          "options": [
+            {
+              "text": "half"
+            },
+            {
+              "text": "have",
+              "correct": true
+            }
+          ],
+          "explain": "have kết thúc bằng /v/: có rung.",
+          "review": [
+            "w3-l4/half"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một số rồi chọn số bạn vừa nghe.",
+          "audio": "thirteen",
+          "layout": "row",
+          "options": [
+            {
+              "text": "13",
+              "correct": true
+            },
+            {
+              "text": "30"
+            }
+          ],
+          "explain": "thirteen là 13: có âm /n/ ở cuối và đuôi dài.",
+          "review": [
+            "w3-l2/13-30"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "see",
+          "layout": "row",
+          "options": [
+            {
+              "text": "see",
+              "correct": true
+            },
+            {
+              "text": "she"
+            }
+          ],
+          "explain": "see bắt đầu bằng /s/.",
+          "review": [
+            "w2-l4/she"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "fourth",
+          "layout": "row",
+          "options": [
+            {
+              "text": "four"
+            },
+            {
+              "text": "fourth",
+              "correct": true
+            }
+          ],
+          "explain": "fourth có âm /θ/ ở cuối, nên là số thứ tự.",
+          "review": [
+            "w5-l2/4th"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "four",
+          "layout": "row",
+          "options": [
+            {
+              "text": "four",
+              "correct": true
+            },
+            {
+              "text": "fourth"
+            }
+          ],
+          "explain": "four không có /θ/ ở cuối, nên là số đếm.",
+          "review": [
+            "w5-l2/4th"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "sixth",
+          "layout": "row",
+          "options": [
+            {
+              "text": "six"
+            },
+            {
+              "text": "sixth",
+              "correct": true
+            }
+          ],
+          "explain": "sixth có âm /θ/ ở cuối, nên là số thứ tự.",
+          "review": [
+            "w5-l2/6th"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "ten",
+          "layout": "row",
+          "options": [
+            {
+              "text": "ten",
+              "correct": true
+            },
+            {
+              "text": "tenth"
+            }
+          ],
+          "explain": "ten không có /θ/ ở cuối, nên là số đếm.",
+          "review": [
+            "w5-l2/10th"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "ninth",
+          "layout": "row",
+          "options": [
+            {
+              "text": "nine"
+            },
+            {
+              "text": "ninth",
+              "correct": true
+            }
+          ],
+          "explain": "ninth có âm /θ/ ở cuối, nên là số thứ tự.",
+          "review": [
+            "w5-l2/9th"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "seventh",
+          "layout": "row",
+          "options": [
+            {
+              "text": "seven"
+            },
+            {
+              "text": "seventh",
+              "correct": true
+            }
+          ],
+          "explain": "seventh có âm /θ/ ở cuối, nên là số thứ tự.",
+          "review": [
+            "w5-l2/7th"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một số thứ tự rồi chọn cách viết bằng chữ số.",
+          "audio": "third",
+          "layout": "row",
+          "options": [
+            {
+              "text": "1st"
+            },
+            {
+              "text": "3rd",
+              "correct": true
+            },
+            {
+              "text": "5th"
+            }
+          ],
+          "explain": "third là 3rd, thứ ba.",
+          "review": [
+            "w5-l2/3rd"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một số thứ tự rồi chọn cách viết bằng chữ số.",
+          "audio": "second",
+          "layout": "row",
+          "options": [
+            {
+              "text": "2nd",
+              "correct": true
+            },
+            {
+              "text": "7th"
+            },
+            {
+              "text": "6th"
+            }
+          ],
+          "explain": "second là 2nd, thứ hai.",
+          "review": [
+            "w5-l2/2nd"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "5th đọc thế nào?",
+          "layout": "row",
+          "options": [
+            {
+              "text": "fiveth"
+            },
+            {
+              "text": "fifth",
+              "correct": true
+            },
+            {
+              "text": "five"
+            }
+          ],
+          "explain": "five đổi thành fifth: chữ v thành f, rồi thêm th.",
+          "review": [
+            "w5-l2/5th"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Bạn đọc từng nhóm theo mẫu, thu âm lại, rồi nghe bản thu. Mỗi nhóm có một điểm cần chú ý khi nghe lại."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "a",
+          "prompt": "Đọc ba số thứ tự đầu tiên.",
+          "model": "m_a",
+          "say": "first, second, third",
+          "focus": "Nghe xem cuối first có /st/, và cuối second, third có /d/ không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "b",
+          "prompt": "Đọc bốn số thứ tự tiếp theo.",
+          "model": "m_b",
+          "say": "fourth, fifth, sixth, seventh",
+          "focus": "Nghe xem cuối mỗi từ có tiếng gió của /θ/ không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "c",
+          "prompt": "Đọc ba số thứ tự cuối.",
+          "model": "m_c",
+          "say": "eighth, ninth, tenth",
+          "focus": "Nghe xem cuối mỗi từ có /θ/, hay bạn đã đọc thành eight, nine, ten.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "fifth",
+          "prompt": "Nói rằng hôm nay là mùng năm.",
+          "model": "m_fifth",
+          "say": "It's the fifth.",
+          "focus": "Nghe xem fifth có đủ /f/ rồi /θ/ ở cuối không."
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe một số thứ tự rồi gõ lại bằng chữ.",
+          "audio": "first",
+          "answer": "first",
+          "review": [
+            "w5-l2/1st"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe một số thứ tự rồi gõ lại bằng chữ.",
+          "audio": "third",
+          "answer": "third",
+          "review": [
+            "w5-l2/3rd"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe một số thứ tự rồi gõ lại bằng chữ.",
+          "audio": "fifth",
+          "answer": "fifth",
+          "review": [
+            "w5-l2/5th"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "m_fifth",
+          "answer": "It's the fifth.",
+          "review": [
+            "w5-l2/the-fifth"
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "1st",
+      "en": "first",
+      "vi": "1st, thứ nhất /fɜːrst/",
+      "audio": "first"
+    },
+    {
+      "id": "2nd",
+      "en": "second",
+      "vi": "2nd, thứ hai /ˈsɛkənd/",
+      "audio": "second"
+    },
+    {
+      "id": "3rd",
+      "en": "third",
+      "vi": "3rd, thứ ba /θɜːrd/",
+      "audio": "third"
+    },
+    {
+      "id": "4th",
+      "en": "fourth",
+      "vi": "4th, thứ tư /fɔːrθ/",
+      "audio": "fourth"
+    },
+    {
+      "id": "5th",
+      "en": "fifth",
+      "vi": "5th, thứ năm /fɪfθ/",
+      "audio": "fifth"
+    },
+    {
+      "id": "6th",
+      "en": "sixth",
+      "vi": "6th, thứ sáu /sɪksθ/",
+      "audio": "sixth"
+    },
+    {
+      "id": "7th",
+      "en": "seventh",
+      "vi": "7th, thứ bảy /ˈsɛvənθ/",
+      "audio": "seventh"
+    },
+    {
+      "id": "8th",
+      "en": "eighth",
+      "vi": "8th, thứ tám /eɪtθ/",
+      "audio": "eighth"
+    },
+    {
+      "id": "9th",
+      "en": "ninth",
+      "vi": "9th, thứ chín /naɪnθ/",
+      "audio": "ninth"
+    },
+    {
+      "id": "10th",
+      "en": "tenth",
+      "vi": "10th, thứ mười /tɛnθ/",
+      "audio": "tenth"
+    },
+    {
+      "id": "the-fifth",
+      "en": "It's the fifth.",
+      "vi": "Hôm nay mùng năm.",
+      "audio": "m_fifth"
+    },
+    {
+      "id": "on-the-sixth",
+      "en": "on the sixth",
+      "vi": "vào mùng sáu",
+      "audio": "on_the_sixth"
+    },
+    {
+      "id": "whats-the-date",
+      "en": "What's the date today?",
+      "vi": "Hôm nay ngày mấy?",
+      "audio": "d1"
+    }
+  ],
+  "canDo": [
+    "Nói các số thứ tự từ first đến tenth.",
+    "Đọc âm /θ/ ở cuối fourth, fifth, sixth, month.",
+    "Nghe ra four với fourth, ten với tenth."
+  ],
+  "realTask": "Hôm nay, bạn đếm một dãy vật theo thứ tự bằng tiếng Anh, như các bậc cầu thang hay các tầng nhà: first, second, third. Bạn giữ đầu lưỡi giữa hai hàm răng ở cuối fourth, fifth, sixth."
+}

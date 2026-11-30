@@ -42,10 +42,21 @@ WORDNUM = {w: str(i) for i, w in enumerate(_ONES)}
 WORDNUM.update({w: str(n) for w, n in _TENS.items()})
 WORDNUM.update({f"{t}-{o}": str(n + i) for t, n in _TENS.items() for i, o in enumerate(_ONES[1:10], start=1)})
 WORDNUM.update({"oh": "0", "o": "0", "hundred": "00"})
+# Số thứ tự: third, 3rd và 3 được coi như nhau, vì Whisper viết ngày tháng theo nhiều kiểu.
+_ORD = "first second third fourth fifth sixth seventh eighth ninth tenth eleventh twelfth thirteenth fourteenth fifteenth sixteenth seventeenth eighteenth nineteenth".split()
+WORDNUM.update({w: str(i) for i, w in enumerate(_ORD, start=1)})
+WORDNUM.update({"twentieth": "20", "thirtieth": "30"})
+WORDNUM.update({f"{t}-{o}": str(n + i) for t, n in _TENS.items() for i, o in enumerate(_ORD[:9], start=1)})
 
 def numkey(s):
     s = s.lower().replace("’", "'").replace("%", " percent ")
+    s = re.sub(r"(\d)(st|nd|rd|th)\b", r"\1", s)
+    s = re.sub(r"(\d)[.,:/](\d)", r"\1 \2", s)
     toks = re.findall(r"[a-z']+(?:-[a-z]+)?|\d+", s)
+    for i, t in enumerate(toks):  # two thousand five thành 2005
+        if t == "thousand":
+            nxt = WORDNUM.get(toks[i + 1], toks[i + 1]) if i + 1 < len(toks) else ""
+            toks[i] = {1: "00", 2: "0"}.get(len(nxt), "000") if nxt.isdigit() else "000"
     toks = [WORDNUM.get(t, t) for t in toks if t not in ("dollars", "dollar", "cents", "cent")]
     toks = [t for i, t in enumerate(toks) if not (t == "and" and 0 < i < len(toks) - 1 and toks[i - 1].isdigit() and toks[i + 1].isdigit())]
     out = []

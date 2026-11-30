@@ -6,6 +6,46 @@
   ],
   "extra": []
  },
+ "April|ˈeɪpɹəl": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": [
+   [
+    "am_michael",
+    "word"
+   ],
+   [
+    "am_adam",
+    "word"
+   ],
+   [
+    "af_heart",
+    "word"
+   ]
+  ]
+ },
+ "August|ˈɔːɡəst": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": [
+   [
+    "am_michael",
+    "word"
+   ],
+   [
+    "af_sarah",
+    "word"
+   ],
+   [
+    "am_adam",
+    "word"
+   ]
+  ]
+ },
  "A|ˈeɪ": {
   "main": [
    "af_bella",
@@ -26,6 +66,26 @@
    "word"
   ],
   "extra": []
+ },
+ "December|dᵻsˈɛmbɚ": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": [
+   [
+    "am_michael",
+    "word"
+   ],
+   [
+    "af_sarah",
+    "word"
+   ],
+   [
+    "am_adam",
+    "word"
+   ]
+  ]
  },
  "D|dˈiː": {
   "main": [
@@ -54,6 +114,26 @@
    "word"
   ],
   "extra": []
+ },
+ "February|fˈɛbɹuːˌɛɹi": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": [
+   [
+    "am_michael",
+    "word"
+   ],
+   [
+    "af_sarah",
+    "word"
+   ],
+   [
+    "am_adam",
+    "word"
+   ]
+  ]
  },
  "Friday|fɹˈaɪdeɪ": {
   "main": [
@@ -97,6 +177,46 @@
   ],
   "extra": []
  },
+ "January|dʒˈænjuːˌɛɹi": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": [
+   [
+    "am_michael",
+    "word"
+   ],
+   [
+    "am_adam",
+    "word"
+   ],
+   [
+    "af_heart",
+    "word"
+   ]
+  ]
+ },
+ "July|dʒuːlˈaɪ": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": [
+   [
+    "am_michael",
+    "word"
+   ],
+   [
+    "af_sarah",
+    "word"
+   ],
+   [
+    "am_adam",
+    "word"
+   ]
+  ]
+ },
  "June|dʒˈuːn": {
   "main": [
    "af_bella",
@@ -125,6 +245,46 @@
   ],
   "extra": []
  },
+ "March|mˈɑːɹtʃ": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": [
+   [
+    "am_michael",
+    "word"
+   ],
+   [
+    "af_sarah",
+    "word"
+   ],
+   [
+    "am_adam",
+    "word"
+   ]
+  ]
+ },
+ "May|mˈeɪ": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": [
+   [
+    "am_michael",
+    "word"
+   ],
+   [
+    "af_sarah",
+    "word"
+   ],
+   [
+    "am_adam",
+    "word"
+   ]
+  ]
+ },
  "Monday|mˈʌndeɪ": {
   "main": [
    "af_bella",
@@ -146,12 +306,52 @@
   ],
   "extra": []
  },
+ "November|noʊvˈɛmbɚ": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": [
+   [
+    "am_michael",
+    "word"
+   ],
+   [
+    "am_adam",
+    "word"
+   ],
+   [
+    "af_heart",
+    "word"
+   ]
+  ]
+ },
  "N|ˈɛn": {
   "main": [
    "af_bella",
    "word"
   ],
   "extra": []
+ },
+ "October|ɑːktˈoʊbɚ": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": [
+   [
+    "am_michael",
+    "word"
+   ],
+   [
+    "am_adam",
+    "word"
+   ],
+   [
+    "af_heart",
+    "word"
+   ]
+  ]
  },
  "Office|ˈɑːfɪs": {
   "main": [
@@ -201,6 +401,26 @@
    "word"
   ],
   "extra": []
+ },
+ "September|sɛptˈɛmbɚ": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": [
+   [
+    "am_michael",
+    "word"
+   ],
+   [
+    "af_sarah",
+    "word"
+   ],
+   [
+    "am_adam",
+    "word"
+   ]
+  ]
  },
  "Sunday|sˈʌndeɪ": {
   "main": [
@@ -424,6 +644,20 @@
   ],
   "extra": []
  },
+ "birthday|bˈɜːθdeɪ": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": []
+ },
+ "birth|bˈɜːθ": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": []
+ },
  "book|bˈʊk": {
   "main": [
    "af_bella",
@@ -576,6 +810,13 @@
   ],
   "extra": []
  },
+ "date|dˈeɪt": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": []
+ },
  "day|dˈeɪ": {
   "main": [
    "af_bella",
@@ -631,6 +872,22 @@
    ]
   ]
  },
+ "eighth|ˈeɪtθ": {
+  "main": [
+   "am_fenrir",
+   "word"
+  ],
+  "extra": [
+   [
+    "am_michael",
+    "please"
+   ],
+   [
+    "af_heart",
+    "please"
+   ]
+  ]
+ },
  "eighty|ˈeɪɾi": {
   "main": [
    "af_bella",
@@ -658,6 +915,13 @@
   ],
   "extra": []
  },
+ "eleventh|ᵻlˈɛvənθ": {
+  "main": [
+   "af_sarah",
+   "word"
+  ],
+  "extra": []
+ },
  "eleven|ᵻlˈɛvən": {
   "main": [
    "af_bella",
@@ -679,6 +943,13 @@
   ],
   "extra": []
  },
+ "fifteenth|fˌɪftˈiːnθ": {
+  "main": [
+   "af_sarah",
+   "word"
+  ],
+  "extra": []
+ },
  "fifteen|fˌɪftˈiːn": {
   "main": [
    "af_bella",
@@ -696,6 +967,26 @@
    [
     "am_adam",
     "word"
+   ]
+  ]
+ },
+ "fifth|fˈɪfθ": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": [
+   [
+    "am_adam",
+    "word"
+   ],
+   [
+    "am_michael",
+    "please"
+   ],
+   [
+    "af_heart",
+    "please"
    ]
   ]
  },
@@ -725,6 +1016,26 @@
    "word"
   ],
   "extra": []
+ },
+ "first|fˈɜːst": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": [
+   [
+    "af_sarah",
+    "word"
+   ],
+   [
+    "am_adam",
+    "word"
+   ],
+   [
+    "af_heart",
+    "word"
+   ]
+  ]
  },
  "fish|fˈɪʃ": {
   "main": [
@@ -784,6 +1095,22 @@
    [
     "am_adam",
     "word"
+   ]
+  ]
+ },
+ "fourth|fˈɔːɹθ": {
+  "main": [
+   "af_sarah",
+   "word"
+  ],
+  "extra": [
+   [
+    "am_michael",
+    "word"
+   ],
+   [
+    "af_heart",
+    "please"
    ]
   ]
  },
@@ -1049,6 +1376,20 @@
   ],
   "extra": []
  },
+ "months|mˈʌnθs": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": []
+ },
+ "month|mˈʌnθ": {
+  "main": [
+   "af_sarah",
+   "word"
+  ],
+  "extra": []
+ },
  "mother|mˈʌðɚ": {
   "main": [
    "af_bella",
@@ -1123,6 +1464,22 @@
    "word"
   ],
   "extra": []
+ },
+ "ninth|nˈaɪnθ": {
+  "main": [
+   "af_sarah",
+   "word"
+  ],
+  "extra": [
+   [
+    "am_michael",
+    "word"
+   ],
+   [
+    "af_heart",
+    "word"
+   ]
+  ]
  },
  "noon|nˈuːn": {
   "main": [
@@ -1345,6 +1702,26 @@
   ],
   "extra": []
  },
+ "second|sˈɛkənd": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": [
+   [
+    "af_sarah",
+    "word"
+   ],
+   [
+    "am_adam",
+    "word"
+   ],
+   [
+    "af_heart",
+    "word"
+   ]
+  ]
+ },
  "see|sˈiː": {
   "main": [
    "af_bella",
@@ -1388,6 +1765,26 @@
    ],
    [
     "am_adam",
+    "word"
+   ]
+  ]
+ },
+ "seventh|sˈɛvənθ": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": [
+   [
+    "af_sarah",
+    "word"
+   ],
+   [
+    "am_adam",
+    "word"
+   ],
+   [
+    "af_heart",
     "word"
    ]
   ]
@@ -1526,6 +1923,13 @@
    ]
   ]
  },
+ "sixth|sˈɪksθ": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": []
+ },
  "sixty|sˈɪksti": {
   "main": [
    "af_bella",
@@ -1594,6 +1998,18 @@
   ],
   "extra": []
  },
+ "tenth|tˈɛnθ": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": [
+   [
+    "af_sarah",
+    "word"
+   ]
+  ]
+ },
  "ten|tˈɛn": {
   "main": [
    "af_bella",
@@ -1635,6 +2051,46 @@
   ],
   "extra": []
  },
+ "third|θˈɜːd": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": [
+   [
+    "am_michael",
+    "word"
+   ],
+   [
+    "af_sarah",
+    "word"
+   ],
+   [
+    "af_heart",
+    "word"
+   ]
+  ]
+ },
+ "thirteenth|θˌɜːtˈiːnθ": {
+  "main": [
+   "af_heart",
+   "word"
+  ],
+  "extra": [
+   [
+    "am_adam",
+    "word"
+   ],
+   [
+    "am_fenrir",
+    "word"
+   ],
+   [
+    "am_michael",
+    "please"
+   ]
+  ]
+ },
  "thirteen|θˌɜːtˈiːn": {
   "main": [
    "af_bella",
@@ -1654,6 +2110,13 @@
     "word"
    ]
   ]
+ },
+ "thirtieth|θˈɜːɾiəθ": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": []
  },
  "thirty|θˈɜːɾi": {
   "main": [
@@ -1710,7 +2173,21 @@
   ],
   "extra": []
  },
+ "twelfth|twˈɛlfθ": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": []
+ },
  "twelve|twˈɛlv": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": []
+ },
+ "twentieth|twˈɛntiəθ": {
   "main": [
    "af_bella",
    "word"
@@ -1841,6 +2318,13 @@
   "extra": []
  },
  "work|wˈɜːɹk": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": []
+ },
+ "year|jˈɪɹ": {
   "main": [
    "af_bella",
    "word"

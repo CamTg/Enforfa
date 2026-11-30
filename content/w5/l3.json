@@ -1,0 +1,885 @@
+{
+  "id": "w5-l3",
+  "title": "Ngày và tháng",
+  "goal": "Hết bài này, bạn nói được một ngày bất kỳ trong năm, như May third hay October twenty-first, và nghe ra ngày hẹn người khác nói.",
+  "speakers": {
+    "doc": {
+      "name": "",
+      "voice": "af_heart"
+    },
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "staff": {
+      "name": "Nhân viên",
+      "voice": "af_jessica"
+    }
+  },
+  "listenNote": "Một đoạn hội thoại ngắn nghe ba lượt, và mười số thứ tự từ 11th đến 31st",
+  "audio": {
+    "d1": {
+      "text": "Sorry, what's the date today?",
+      "voice": "af_heart",
+      "contour": "fall"
+    },
+    "d2": {
+      "text": "It's May third.",
+      "voice": "af_jessica",
+      "ipa": "ɪts mˈeɪ θˈɜːd"
+    },
+    "d3": {
+      "text": "May third. Thank you.",
+      "voice": "af_heart"
+    },
+    "d4": {
+      "text": "Your next appointment is on May twenty-first.",
+      "voice": "af_jessica",
+      "ipa": "jʊɹ nˈɛkst ɐpˈɔɪntmənt ɪz ˌɔn mˈeɪ twˈɛntifˈɜːst"
+    },
+    "d5": {
+      "text": "May twenty-first. OK.",
+      "voice": "af_heart"
+    },
+    "o11": {
+      "text": "eleventh",
+      "voice": "af_sarah",
+      "ipa": "ᵻlˈɛvənθ."
+    },
+    "o12": {
+      "text": "twelfth",
+      "voice": "af_bella",
+      "ipa": "twˈɛlfθ."
+    },
+    "o13": {
+      "text": "thirteenth",
+      "voice": "af_heart",
+      "ipa": "θˌɜːtˈiːnθ."
+    },
+    "o15": {
+      "text": "fifteenth",
+      "voice": "af_sarah",
+      "ipa": "fˌɪftˈiːnθ."
+    },
+    "o20": {
+      "text": "twentieth",
+      "voice": "af_bella",
+      "ipa": "twˈɛntiəθ."
+    },
+    "o21": {
+      "text": "twenty-first",
+      "voice": "af_bella"
+    },
+    "o22": {
+      "text": "twenty-second",
+      "voice": "af_bella"
+    },
+    "o23": {
+      "text": "twenty-third",
+      "voice": "af_bella"
+    },
+    "o30": {
+      "text": "thirtieth",
+      "voice": "af_bella",
+      "ipa": "θˈɜːɾiəθ."
+    },
+    "o31": {
+      "text": "thirty-first",
+      "voice": "af_bella"
+    },
+    "d5_3": {
+      "text": "May third",
+      "voice": "af_heart"
+    },
+    "d7_4": {
+      "text": "July fourth",
+      "voice": "af_heart"
+    },
+    "d10_31": {
+      "text": "October thirty-first",
+      "voice": "af_heart"
+    },
+    "whats_date": {
+      "text": "What's the date today?",
+      "voice": "af_heart",
+      "contour": "fall"
+    },
+    "on_may_21": {
+      "text": "on May twenty-first",
+      "voice": "af_heart"
+    },
+    "in_may": {
+      "text": "in May",
+      "voice": "af_heart"
+    },
+    "s5_13": {
+      "text": "It's on May thirteenth.",
+      "voice": "af_jessica",
+      "ipa": "ɪts ˌɔn mˈeɪ θˌɜːtˈiːnθ"
+    },
+    "s5_30": {
+      "text": "It's on May thirtieth.",
+      "voice": "af_jessica",
+      "ipa": "ɪts ˌɔn mˈeɪ θˈɜːɾiəθ"
+    },
+    "s6_2": {
+      "text": "It's on June second.",
+      "voice": "af_jessica",
+      "ipa": "ɪts ˌɔn dʒˈuːn sˈɛkənd"
+    },
+    "s8_22": {
+      "text": "It's on August twenty-second.",
+      "voice": "af_jessica",
+      "ipa": "ɪts ˌɔn ˈɔːɡəst twˈɛntisˈɛkənd"
+    },
+    "s3_12": {
+      "text": "It's on March twelfth.",
+      "voice": "af_jessica",
+      "ipa": "ɪts ˌɔn mˈɑːɹtʃ twˈɛlfθ"
+    },
+    "s11_15": {
+      "text": "It's on November fifteenth.",
+      "voice": "af_jessica",
+      "ipa": "ɪts ˌɔn noʊvˈɛmbɚ fˌɪftˈiːnθ"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Lan đặt lịch hẹn",
+          "body": [
+            "Ở quầy tiếp đón, Lan hỏi ngày hôm nay để điền mẫu đơn, rồi nghe ngày hẹn lần tới. Bạn nghe đoạn hội thoại ba lượt, rồi nghe mười số thứ tự từ 11th đến 31st."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Ngày hẹn, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "lan",
+              "audio": "d1",
+              "chunks": [
+                {
+                  "en": "Sorry,",
+                  "vi": "xin lỗi,"
+                },
+                {
+                  "en": "what's",
+                  "vi": "là gì"
+                },
+                {
+                  "en": "the date",
+                  "vi": "ngày tháng"
+                },
+                {
+                  "en": "today?",
+                  "vi": "hôm nay?"
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "d2",
+              "chunks": [
+                {
+                  "en": "It's",
+                  "vi": "hôm nay là"
+                },
+                {
+                  "en": "May third.",
+                  "vi": "mùng ba tháng Năm."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d3",
+              "chunks": [
+                {
+                  "en": "May third.",
+                  "vi": "mùng ba tháng Năm."
+                },
+                {
+                  "en": "Thank you.",
+                  "vi": "cảm ơn chị."
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "d4",
+              "chunks": [
+                {
+                  "en": "Your next appointment",
+                  "vi": "lần hẹn tới của chị"
+                },
+                {
+                  "en": "is",
+                  "vi": "là"
+                },
+                {
+                  "en": "on May twenty-first.",
+                  "vi": "vào ngày hai mươi mốt tháng Năm."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d5",
+              "chunks": [
+                {
+                  "en": "May twenty-first.",
+                  "vi": "hai mươi mốt tháng Năm."
+                },
+                {
+                  "en": "OK.",
+                  "vi": "vâng."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Ngày hẹn, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "lan",
+              "audio": "d1",
+              "vi": "Xin lỗi, hôm nay ngày mấy ạ?"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d2",
+              "vi": "Hôm nay mùng ba tháng Năm."
+            },
+            {
+              "speaker": "lan",
+              "audio": "d3",
+              "vi": "Mùng ba tháng Năm. Cảm ơn chị."
+            },
+            {
+              "speaker": "staff",
+              "audio": "d4",
+              "vi": "Lần hẹn tới của chị là ngày hai mươi mốt tháng Năm."
+            },
+            {
+              "speaker": "lan",
+              "audio": "d5",
+              "vi": "Hai mươi mốt tháng Năm. Vâng."
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Ngày hẹn, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "lan",
+              "audio": "d1"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d2"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d3"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d4"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d5"
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Từ 11th đến 31st",
+          "layout": "grid",
+          "lines": [
+            {
+              "speaker": "doc",
+              "audio": "o11",
+              "chunks": [
+                {
+                  "en": "eleventh",
+                  "vi": "11th",
+                  "audio": "o11"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "o12",
+              "chunks": [
+                {
+                  "en": "twelfth",
+                  "vi": "12th",
+                  "audio": "o12"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "o13",
+              "chunks": [
+                {
+                  "en": "thirteenth",
+                  "vi": "13th",
+                  "audio": "o13"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "o15",
+              "chunks": [
+                {
+                  "en": "fifteenth",
+                  "vi": "15th",
+                  "audio": "o15"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "o20",
+              "chunks": [
+                {
+                  "en": "twentieth",
+                  "vi": "20th",
+                  "audio": "o20"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "o21",
+              "chunks": [
+                {
+                  "en": "twenty-first",
+                  "vi": "21st",
+                  "audio": "o21"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "o22",
+              "chunks": [
+                {
+                  "en": "twenty-second",
+                  "vi": "22nd",
+                  "audio": "o22"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "o23",
+              "chunks": [
+                {
+                  "en": "twenty-third",
+                  "vi": "23rd",
+                  "audio": "o23"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "o30",
+              "chunks": [
+                {
+                  "en": "thirtieth",
+                  "vi": "30th",
+                  "audio": "o30"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "o31",
+              "chunks": [
+                {
+                  "en": "thirty-first",
+                  "vi": "31st",
+                  "audio": "o31"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoc",
+      "title": "Học",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Tháng trước, ngày sau",
+          "body": [
+            "Người Mỹ nói tháng trước rồi tới ngày, và ngày là một số thứ tự: {{d5_3|mùng ba tháng Năm}}.",
+            "Đây là thứ tự ngược với tiếng Việt, nên lúc đầu bạn cần nghĩ một chút. Trên giấy, người ta viết May 3 hoặc May 3rd, và đọc cả hai là May third."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Từ 11th đến 19th",
+          "body": [
+            "Các số này thêm th vào số đếm: {{o11}}, {{o13}}, {{o15}}. Số 12 đổi chữ viết: twelve thành {{o12}}.",
+            "Viết bằng chữ số, cả nhóm này đều dùng th: 11th, 12th, 13th."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "20th, 30th và các số ghép",
+          "body": [
+            "Hai số tròn chục đổi y thành ie rồi thêm th: {{o20}}, {{o30}}. Chúng có thêm một âm tiết so với twenty, thirty.",
+            "Với số ghép, chỉ phần cuối đổi thành số thứ tự: {{o21}}, {{o22}}, {{o23}}, {{o31}}. Viết bằng chữ số là 21st, 22nd, 23rd, 31st."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Cặp dễ lẫn: thirteenth và thirtieth",
+          "body": [
+            "Cặp teen và ty của tuần 3 trở lại ở đây: {{o13}} là ngày 13, {{o30}} là ngày 30.",
+            "Khi chưa chắc, bạn hỏi lại bằng số đếm, như đã làm với giá tiền và giờ: One three or three zero?"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "What's the date today?",
+          "body": [
+            "{{whats_date|Hôm nay ngày mấy?}} hỏi ngày và tháng. Câu trả lời mở bằng It's: {{d2|Hôm nay mùng ba tháng Năm.}}",
+            "Bạn đừng lẫn với What time is it?, là câu hỏi giờ."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "on và ngày, in và tháng",
+          "body": [
+            "Trước một ngày cụ thể, bạn dùng on: {{on_may_21|vào ngày hai mươi mốt tháng Năm}}. Trước riêng tên tháng, bạn dùng in: {{in_may|vào tháng Năm}}.",
+            "Tuần này bạn học hai cụm ấy như hai mẫu có sẵn: on May twenty-first, in May."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luyen",
+      "title": "Luyện",
+      "steps": [
+        {
+          "type": "choose",
+          "prompt": "Nghe ngày hẹn rồi chọn ngày đúng.",
+          "tags": true,
+          "audio": "s5_13",
+          "layout": "row",
+          "options": [
+            {
+              "text": "May 13",
+              "correct": true
+            },
+            {
+              "text": "May 30"
+            },
+            {
+              "text": "May 3"
+            }
+          ],
+          "explain": "May thirteenth: thirteenth có /n/ trước /θ/ và nhấn ở teen.",
+          "review": [
+            "w5-l3/13th",
+            "w3-l2/13-30"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe ngày hẹn rồi chọn ngày đúng.",
+          "tags": true,
+          "audio": "s5_30",
+          "layout": "row",
+          "options": [
+            {
+              "text": "May 13"
+            },
+            {
+              "text": "May 30",
+              "correct": true
+            },
+            {
+              "text": "May 3"
+            }
+          ],
+          "explain": "May thirtieth: thirtieth nhấn ở âm tiết đầu và không có /n/.",
+          "review": [
+            "w5-l3/30th",
+            "w3-l2/13-30"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe ngày hẹn rồi chọn ngày đúng.",
+          "tags": true,
+          "audio": "s6_2",
+          "layout": "row",
+          "options": [
+            {
+              "text": "July 2"
+            },
+            {
+              "text": "June 2",
+              "correct": true
+            },
+            {
+              "text": "June 22"
+            }
+          ],
+          "explain": "June second: mùng hai tháng Sáu.",
+          "review": [
+            "w5-l2/2nd",
+            "w5-l1/6"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe ngày hẹn rồi chọn ngày đúng.",
+          "tags": true,
+          "audio": "s8_22",
+          "layout": "row",
+          "options": [
+            {
+              "text": "August 22",
+              "correct": true
+            },
+            {
+              "text": "August 2"
+            },
+            {
+              "text": "April 22"
+            }
+          ],
+          "explain": "August twenty-second: ngày hai mươi hai tháng Tám.",
+          "review": [
+            "w5-l3/21st",
+            "w5-l1/8"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe ngày hẹn rồi chọn ngày đúng.",
+          "tags": true,
+          "audio": "s3_12",
+          "layout": "row",
+          "options": [
+            {
+              "text": "May 12"
+            },
+            {
+              "text": "March 20"
+            },
+            {
+              "text": "March 12",
+              "correct": true
+            }
+          ],
+          "explain": "March twelfth: ngày mười hai tháng Ba.",
+          "review": [
+            "w5-l3/12th",
+            "w5-l1/3"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Ngày này đọc thế nào?",
+          "tag": "July 4",
+          "options": [
+            {
+              "text": "July fourth",
+              "correct": true
+            },
+            {
+              "text": "July four"
+            },
+            {
+              "text": "fourth July"
+            }
+          ],
+          "explain": "Tháng đọc trước, và ngày là số thứ tự: July fourth.",
+          "review": [
+            "w5-l3/may-third",
+            "w5-l2/4th"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Ngày này đọc thế nào?",
+          "tag": "Oct 31",
+          "options": [
+            {
+              "text": "October thirty-one"
+            },
+            {
+              "text": "October thirty-first",
+              "correct": true
+            },
+            {
+              "text": "October thirtieth-first"
+            }
+          ],
+          "explain": "Với số ghép, chỉ phần cuối đổi thành số thứ tự: thirty-first.",
+          "review": [
+            "w5-l3/31st"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Chọn in hay on: My birthday is ___ May.",
+          "layout": "row",
+          "options": [
+            {
+              "text": "in",
+              "correct": true
+            },
+            {
+              "text": "on"
+            }
+          ],
+          "explain": "Trước riêng tên tháng thì dùng in.",
+          "review": [
+            "w5-l1/in-may"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Chọn in hay on: My appointment is ___ May 21st.",
+          "layout": "row",
+          "options": [
+            {
+              "text": "in"
+            },
+            {
+              "text": "on",
+              "correct": true
+            }
+          ],
+          "explain": "Trước một ngày cụ thể thì dùng on.",
+          "review": [
+            "w5-l3/on-may-21"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu hỏi rồi chọn câu đáp hợp với câu ấy.",
+          "audio": "whats_date",
+          "options": [
+            {
+              "text": "It's seven thirty."
+            },
+            {
+              "text": "It's May third.",
+              "correct": true
+            },
+            {
+              "text": "It's in my bag."
+            }
+          ],
+          "explain": "What's the date today? hỏi ngày và tháng.",
+          "review": [
+            "w5-l2/whats-the-date",
+            "w5-l3/may-third"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Bạn nghe câu mẫu, thu âm câu của mình, rồi nghe lại và so với mẫu."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "d1",
+          "prompt": "Bạn nhìn ngày trên nhãn rồi đọc thành tiếng, tháng trước, ngày sau.",
+          "tag": "May 3",
+          "model": "d5_3",
+          "say": "May third",
+          "focus": "Nghe xem cuối third có âm /d/ không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "d2",
+          "prompt": "Bạn nhìn ngày trên nhãn rồi đọc thành tiếng, tháng trước, ngày sau.",
+          "tag": "July 4",
+          "model": "d7_4",
+          "say": "July fourth",
+          "focus": "Nghe xem July có nhấn ở âm tiết thứ hai, và cuối fourth có /θ/ không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "d3",
+          "prompt": "Bạn nhìn ngày trên nhãn rồi đọc thành tiếng, tháng trước, ngày sau.",
+          "tag": "Oct 31",
+          "model": "d10_31",
+          "say": "October thirty-first",
+          "focus": "Nghe xem cuối first có đủ /st/ không."
+        },
+        {
+          "type": "speak",
+          "id": "echo",
+          "prompt": "Nhân viên nói ngày hẹn. Bạn nhắc lại ngày ấy để kiểm tra.",
+          "ask": "d4",
+          "model": "d5",
+          "say": "May twenty-first. OK.",
+          "focus": "Nghe xem bạn có nhắc lại đủ cả tháng lẫn ngày không."
+        },
+        {
+          "type": "speak",
+          "id": "today",
+          "prompt": "Nói ngày hôm nay, mở đầu bằng It's.",
+          "ask": "whats_date",
+          "model": "d2",
+          "say": "It's [tháng] [ngày].",
+          "focus": "Nghe xem bạn có nói tháng trước, ngày sau, và ngày là số thứ tự không.",
+          "check": false
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe ngày hẹn rồi gõ lại bằng chữ số, tháng trước, ngày sau.",
+          "audio": "s5_30",
+          "answer": "5/30",
+          "note": "Bạn gõ 5/3 hay 05/03 đều được.",
+          "review": [
+            "w5-l3/30th"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe ngày hẹn rồi gõ lại bằng chữ số, tháng trước, ngày sau.",
+          "audio": "s8_22",
+          "answer": "8/22",
+          "note": "Bạn gõ 5/3 hay 05/03 đều được.",
+          "review": [
+            "w5-l3/21st"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe ngày hẹn rồi gõ lại bằng chữ số, tháng trước, ngày sau.",
+          "audio": "s11_15",
+          "answer": "11/15",
+          "note": "Bạn gõ 5/3 hay 05/03 đều được.",
+          "review": [
+            "w5-l1/11"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "whats_date",
+          "answer": "What's the date today?",
+          "review": [
+            "w5-l2/whats-the-date"
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "may-third",
+      "en": "May third",
+      "vi": "mùng ba tháng Năm (viết: May 3 hoặc May 3rd)",
+      "audio": "d5_3"
+    },
+    {
+      "id": "on-may-21",
+      "en": "on May twenty-first",
+      "vi": "vào ngày hai mươi mốt tháng Năm",
+      "audio": "on_may_21"
+    },
+    {
+      "id": "11th",
+      "en": "eleventh",
+      "vi": "11th",
+      "audio": "o11"
+    },
+    {
+      "id": "12th",
+      "en": "twelfth",
+      "vi": "12th",
+      "audio": "o12"
+    },
+    {
+      "id": "13th",
+      "en": "thirteenth",
+      "vi": "13th",
+      "audio": "o13"
+    },
+    {
+      "id": "20th",
+      "en": "twentieth",
+      "vi": "20th",
+      "audio": "o20"
+    },
+    {
+      "id": "21st",
+      "en": "twenty-first",
+      "vi": "21st",
+      "audio": "o21"
+    },
+    {
+      "id": "30th",
+      "en": "thirtieth",
+      "vi": "30th",
+      "audio": "o30"
+    },
+    {
+      "id": "31st",
+      "en": "thirty-first",
+      "vi": "31st",
+      "audio": "o31"
+    },
+    {
+      "id": "next-appointment",
+      "en": "Your next appointment is on May twenty-first.",
+      "vi": "Lần hẹn tới của bạn là ngày hai mươi mốt tháng Năm.",
+      "audio": "d4"
+    }
+  ],
+  "canDo": [
+    "Nói một ngày theo cách tháng trước, ngày sau: May third.",
+    "Nói các số thứ tự từ eleventh đến thirty-first.",
+    "Nghe ra ngày hẹn trong câu It's on…"
+  ],
+  "realTask": "Hôm nay, bạn nói to ngày hôm nay bằng tiếng Anh, với It's… Sau đó bạn nói thêm ba ngày quan trọng với mình, như sinh nhật của người thân, theo cách tháng trước, ngày sau."
+}

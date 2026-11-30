@@ -36,6 +36,8 @@ HOMO={"e":["e","ee"],"b":["b","be","bee"],"c":["c","see","sea"],"d":["d","dee"],
 from so import words as _num
 HOMO.update({_num(n):[_num(n),str(n)] for n in range(11,100)})
 HOMO.update({"sale":["sale","sail"],"cents":["cents","sense"],"tax":["tax","tacks"],"cash":["cash","cache"],"of":["of","uv"],"bill":["bill"],"wife":["wife"],"o'clock":["oclock","aclock"]})
+from so import ordinal as _ord, nth as _nth
+HOMO.update({_ord(n):[_ord(n),_nth(n)] for n in range(1,32)})
 def ok(w,h):
     h=re.sub(r"[^a-z0-9]","",h.lower()); w=re.sub(r"[^a-z0-9]","",w.lower()); return h in HOMO.get(w,[w])
 
@@ -85,7 +87,11 @@ for p in sorted(glob.glob(f'{ROOT}/content/*/*.json')):
         elif spec.get('spell'):
             seqs.append((d.get('id','ipa'),id,spec))
 out={"words":{}, "pieces":{}}
+_path = os.path.join(HERE, "giong.json")
+_old = json.load(open(_path)) if os.path.exists(_path) else {}
 for (text,ipa),w in words.items():
+    # ONLY_NEW=1: chỉ chọn giọng cho từ chưa có trong giong.json (nhanh hơn nhiều khi soạn tuần mới)
+    if os.environ.get("ONLY_NEW") and f"{text}|{ipa}" in _old and (not w["vary"] or _old[f"{text}|{ipa}"]["extra"]): continue
     r=choose(text,ipa,w["first"],w["vary"]); out["words"][f"{text}|{ipa}"]={**r,"uses":w["uses"]}
     print(('  ' if r["ok"] else '!!'),text,ipa,r["main"],r["extra"],'' if r["ok"] else r["tried"],flush=True)
 path = os.path.join(HERE, "giong.json")

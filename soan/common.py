@@ -12,6 +12,7 @@ SPEAKERS = {
     "minh": {"name": "Minh", "voice": MINH},
     "staff": {"name": "Nhân viên", "voice": STAFF},
     "boss": {"name": "Quản lý", "voice": BOSS},
+    "dispatcher": {"name": "Tổng đài 911", "voice": BOSS},
 }
 VOICE_OF = {k: v["voice"] for k, v in SPEAKERS.items()}
 
@@ -143,6 +144,19 @@ class Lesson:
             self.audio[id].update(voice=voice, spell=[ia + ".", ib + ".", ia + ".", ib + "."])
         return id
 
+    def seq(self, id, words, voice="af_bella", gap=0.35):
+        """Một dãy từ đọc rời từng từ rồi nối lại, cho câu mẫu của bài phát âm.
+
+        Từ nào chon_giong.py đã chọn cách cắt riêng cho giọng này thì dùng cách ấy.
+        """
+        parts = []
+        for w in words:
+            ipa = IPA[w.lower()]
+            v, m = (SELECT.get(f"{w}|{ipa}") or {"main": [voice, "word"]})["main"]
+            parts.append(ipa + "." if (m == "word" or v != voice) else {"ipa": ipa, "word": w.lower(), "cut": m})
+        self.audio[id] = {"text": ", ".join(words) + ".", "voice": voice, "spell": parts, "gap": gap}
+        return id
+
     # ---- phần và bước ----
     def part(self, id, title, steps):
         self.parts.append({"id": id, "title": title, "steps": [s for s in steps if s]})
@@ -262,6 +276,10 @@ def number(audio, answer, prompt="Nghe rồi gõ lại bằng chữ số.", revi
 def clock(audio, answer, prompt="Nghe rồi gõ lại giờ bằng chữ số.", review=None, vary=False, note="Bạn gõ 7:30 hay 730 đều được."):
     """Nghe một giờ rồi gõ bằng chữ số. answer viết như 7:30."""
     return number(audio, answer, prompt=prompt, review=review, vary=vary, note=note)
+
+def datenum(audio, answer, prompt="Nghe một ngày rồi gõ lại bằng chữ số, tháng trước, ngày sau.", review=None, note="Bạn gõ 5/3 hay 05/03 đều được."):
+    """Nghe một ngày rồi gõ theo kiểu Mỹ, tháng/ngày hoặc tháng/ngày/năm. answer viết như 5/3 hay 05/03/1990."""
+    return number(audio, answer, prompt=prompt, review=review, note=note)
 
 def quick(id, context, items, seconds=4):
     """Đáp nhanh. items: (câu hỏi, câu trả lời mẫu, chữ của câu trả lời, [thẻ ôn], [ghi chú về câu hỏi])."""

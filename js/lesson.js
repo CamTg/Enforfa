@@ -779,7 +779,7 @@ export function renderLesson(root, lesson, { onExit: exitLesson, next: nextLesso
         autocomplete: "off",
         autocorrect: "off",
         autocapitalize: step.mode === "letters" ? "characters" : step.mode === "field" ? "words" : step.mode === "number" ? "off" : "sentences",
-        inputmode: step.mode === "number" ? (step.answer.includes(":") ? "numeric" : "decimal") : null,
+        inputmode: step.mode === "number" ? (/[:\/-]/.test(step.answer) ? "text" : "decimal") : null,
         spellcheck: "false",
         enterkeyhint: "done",
         "aria-label": step.label || (step.mode === "number" ? "Số bạn gõ" : "Câu bạn gõ"),
@@ -847,9 +847,10 @@ export function renderLesson(root, lesson, { onExit: exitLesson, next: nextLesso
         }
         if (step.mode === "number") {
           // Một con số hay một giá tiền gõ bằng chữ số: 12.50, $12.50 và 12,50 đều được.
-          // Giờ như 7:30 thì chỉ so các chữ số, nên 7:30, 7.30 và 730 đều được.
+          // Giờ như 7:30 và số điện thoại như 713-555-0142 thì chỉ so các chữ số, nên 7:30, 7.30 và 730 đều được.
+          // Ngày tháng như 05/03/1990: so từng phần, nên 5/3/1990 cũng được.
           const num = (t) =>
-            step.answer.includes(":") ? t.replace(/\D/g, "").replace(/^0+/, "") : Number.parseFloat(t.replace(",", ".").replace(/[^0-9.]/g, ""));
+            step.answer.includes("/") ? (t.match(/\d+/g) || []).map(Number).join("/") : /[:-]/.test(step.answer) ? t.replace(/\D/g, "").replace(/^0+/, "") : Number.parseFloat(t.replace(",", ".").replace(/[^0-9.]/g, ""));
           if (num(typed) === num(step.answer)) return right();
           wrong(step);
           feedback.className = "feedback is-wrong";

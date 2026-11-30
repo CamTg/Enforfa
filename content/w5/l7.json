@@ -1,0 +1,843 @@
+{
+  "id": "w5-l7",
+  "title": "Ôn tuần và thử ngoài đời",
+  "goal": "Bài này không thêm khuôn câu mới. Bạn ôn cả tuần qua một lần đặt lịch hẹn, làm một bài kiểm tra nhỏ, rồi tự đánh giá và đặt mục tiêu cho tuần sau.",
+  "speakers": {
+    "doc": {
+      "name": "",
+      "voice": "af_heart"
+    },
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "staff": {
+      "name": "Nhân viên",
+      "voice": "af_jessica"
+    },
+    "minh": {
+      "name": "Minh",
+      "voice": "am_michael"
+    }
+  },
+  "listenNote": "Một đoạn hội thoại ở phòng khám nghe ba lượt, và một bài kiểm tra nhỏ mười câu",
+  "audio": {
+    "r1": {
+      "text": "Hi. What's your date of birth?",
+      "voice": "af_jessica",
+      "contour": "fall"
+    },
+    "r2": {
+      "text": "May third, nineteen ninety.",
+      "voice": "af_heart"
+    },
+    "r3": {
+      "text": "Thank you. Your appointment is on June twelfth.",
+      "voice": "af_jessica",
+      "ipa": "θˈæŋk juː. jʊɹ ɐpˈɔɪntmənt ɪz ˌɔn dʒˈuːn twˈɛlfθ"
+    },
+    "r4": {
+      "text": "June twelfth. What time?",
+      "voice": "af_heart"
+    },
+    "r5": {
+      "text": "At two thirty p.m.",
+      "voice": "af_jessica",
+      "ipa": "æt tˈuː θˈɜːɾi pˌiː ˈɛm"
+    },
+    "r6": {
+      "text": "June twelfth, at two thirty. Thank you.",
+      "voice": "af_heart"
+    },
+    "r7": {
+      "text": "You're welcome. Have a nice day!",
+      "voice": "af_jessica",
+      "ipa": "jʊɹ wˈɛlkəm. hæv ə nˈaɪs dˈeɪ"
+    },
+    "r8": {
+      "text": "Thanks. You, too.",
+      "voice": "af_heart"
+    },
+    "july": {
+      "text": "July",
+      "voice": "af_bella",
+      "ipa": "dʒuːlˈaɪ."
+    },
+    "july__2": {
+      "text": "July",
+      "voice": "am_michael",
+      "ipa": "dʒuːlˈaɪ."
+    },
+    "july__3": {
+      "text": "July",
+      "voice": "af_sarah",
+      "ipa": "dʒuːlˈaɪ."
+    },
+    "july__4": {
+      "text": "July",
+      "voice": "am_adam",
+      "ipa": "dʒuːlˈaɪ."
+    },
+    "sixth": {
+      "text": "sixth",
+      "voice": "af_bella",
+      "ipa": "sˈɪksθ."
+    },
+    "o13": {
+      "text": "thirteenth",
+      "voice": "af_heart",
+      "ipa": "θˌɜːtˈiːnθ."
+    },
+    "o13__2": {
+      "text": "thirteenth",
+      "voice": "am_adam",
+      "ipa": "θˌɜːtˈiːnθ."
+    },
+    "o13__3": {
+      "text": "thirteenth",
+      "voice": "am_fenrir",
+      "ipa": "θˌɜːtˈiːnθ."
+    },
+    "o13__4": {
+      "text": "thirteenth",
+      "voice": "am_michael",
+      "ipa": "θˌɜːtˈiːnθ.",
+      "cut": true
+    },
+    "y1919": {
+      "text": "nineteen nineteen",
+      "voice": "af_bella",
+      "ipa": "nˈaɪntiːn nˌaɪntˈiːn."
+    },
+    "y2008": {
+      "text": "two thousand eight",
+      "voice": "am_michael"
+    },
+    "q_birthday": {
+      "text": "When is your birthday?",
+      "voice": "am_michael",
+      "contour": "fall"
+    },
+    "q_date": {
+      "text": "What's the date today?",
+      "voice": "am_michael",
+      "contour": "fall"
+    },
+    "appt": {
+      "text": "Your appointment is on August twenty-third.",
+      "voice": "af_jessica",
+      "ipa": "jʊɹ ɐpˈɔɪntmənt ɪz ˌɔn ˈɔːɡəst twˈɛntiθˈɜːd"
+    },
+    "dob2": {
+      "text": "October second, nineteen eighty-eight.",
+      "voice": "am_michael"
+    },
+    "m_dob": {
+      "text": "May third, nineteen ninety.",
+      "voice": "af_heart"
+    },
+    "m_echo": {
+      "text": "June twelfth, at two thirty. Thank you.",
+      "voice": "af_heart"
+    },
+    "q_time": {
+      "text": "What time is your appointment?",
+      "voice": "am_michael",
+      "contour": "fall"
+    },
+    "a_time": {
+      "text": "It's at two thirty.",
+      "voice": "af_heart"
+    },
+    "q_appt": {
+      "text": "When is your appointment?",
+      "voice": "am_michael",
+      "contour": "fall"
+    },
+    "a_appt": {
+      "text": "It's on June twelfth.",
+      "voice": "af_heart"
+    },
+    "a_birthday": {
+      "text": "It's on May third.",
+      "voice": "af_heart"
+    },
+    "q_ride": {
+      "text": "Do you need a ride?",
+      "voice": "am_michael",
+      "contour": "rise"
+    },
+    "m_again": {
+      "text": "Sorry? Can you say that again?",
+      "voice": "af_heart",
+      "contour": "rise"
+    },
+    "what_time": {
+      "text": "What time?",
+      "voice": "af_heart",
+      "contour": "fall"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Một lịch hẹn",
+          "body": [
+            "Bài này ôn lại cả tuần qua một lần đặt lịch hẹn ở phòng khám. Lan nói ngày sinh, rồi nghe ngày và giờ hẹn. Bạn nghe đoạn hội thoại ba lượt như mọi bài."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Đặt lịch hẹn, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "r1",
+              "chunks": [
+                {
+                  "en": "Hi.",
+                  "vi": "chào chị."
+                },
+                {
+                  "en": "What's",
+                  "vi": "là gì"
+                },
+                {
+                  "en": "your date of birth?",
+                  "vi": "ngày sinh của chị?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "r2",
+              "chunks": [
+                {
+                  "en": "May third,",
+                  "vi": "mùng ba tháng Năm,"
+                },
+                {
+                  "en": "nineteen ninety.",
+                  "vi": "năm 1990."
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "r3",
+              "chunks": [
+                {
+                  "en": "Thank you.",
+                  "vi": "cảm ơn chị."
+                },
+                {
+                  "en": "Your appointment",
+                  "vi": "lịch hẹn của chị"
+                },
+                {
+                  "en": "is",
+                  "vi": "là"
+                },
+                {
+                  "en": "on June twelfth.",
+                  "vi": "vào ngày mười hai tháng Sáu."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "r4",
+              "chunks": [
+                {
+                  "en": "June twelfth.",
+                  "vi": "mười hai tháng Sáu."
+                },
+                {
+                  "en": "What time?",
+                  "vi": "mấy giờ ạ?"
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "r5",
+              "chunks": [
+                {
+                  "en": "At two thirty",
+                  "vi": "lúc hai giờ ba mươi"
+                },
+                {
+                  "en": "p.m.",
+                  "vi": "chiều."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "r6",
+              "chunks": [
+                {
+                  "en": "June twelfth,",
+                  "vi": "mười hai tháng Sáu,"
+                },
+                {
+                  "en": "at two thirty.",
+                  "vi": "lúc hai giờ ba mươi."
+                },
+                {
+                  "en": "Thank you.",
+                  "vi": "cảm ơn chị."
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "r7",
+              "chunks": [
+                {
+                  "en": "You're welcome.",
+                  "vi": "không có gì."
+                },
+                {
+                  "en": "Have",
+                  "vi": "chúc chị có"
+                },
+                {
+                  "en": "a nice day!",
+                  "vi": "một ngày tốt lành!"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "r8",
+              "chunks": [
+                {
+                  "en": "Thanks.",
+                  "vi": "cảm ơn."
+                },
+                {
+                  "en": "You, too.",
+                  "vi": "chị cũng vậy nhé."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Đặt lịch hẹn, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "r1",
+              "vi": "Chào chị. Ngày sinh của chị là gì?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r2",
+              "vi": "Mùng ba tháng Năm, năm 1990."
+            },
+            {
+              "speaker": "staff",
+              "audio": "r3",
+              "vi": "Cảm ơn chị. Lịch hẹn của chị là ngày mười hai tháng Sáu."
+            },
+            {
+              "speaker": "lan",
+              "audio": "r4",
+              "vi": "Mười hai tháng Sáu. Mấy giờ ạ?"
+            },
+            {
+              "speaker": "staff",
+              "audio": "r5",
+              "vi": "Lúc hai giờ ba mươi chiều."
+            },
+            {
+              "speaker": "lan",
+              "audio": "r6",
+              "vi": "Mười hai tháng Sáu, lúc hai giờ ba mươi. Cảm ơn chị."
+            },
+            {
+              "speaker": "staff",
+              "audio": "r7",
+              "vi": "Không có gì. Chúc chị một ngày tốt lành!"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r8",
+              "vi": "Cảm ơn. Chị cũng vậy nhé."
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Đặt lịch hẹn, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "r1"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r2"
+            },
+            {
+              "speaker": "staff",
+              "audio": "r3"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r4"
+            },
+            {
+              "speaker": "staff",
+              "audio": "r5"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r6"
+            },
+            {
+              "speaker": "staff",
+              "audio": "r7"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "onlai",
+      "title": "Ôn lại",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Kiểm tra nhỏ",
+          "body": [
+            "Phần này có mười câu, ôn lại bài 1 đến bài 6. App không chấm điểm. Câu nào bạn chọn sai, thẻ từ liên quan được đưa lên đầu lịch ôn để bạn gặp lại sớm."
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe tên một tháng. Đó là tháng mấy?",
+          "audio": "july",
+          "layout": "row",
+          "options": [
+            {
+              "text": "6"
+            },
+            {
+              "text": "7",
+              "correct": true
+            },
+            {
+              "text": "1"
+            }
+          ],
+          "explain": "July là tháng Bảy. June là tháng Sáu.",
+          "review": [
+            "w5-l1/7"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "sixth",
+          "layout": "row",
+          "options": [
+            {
+              "text": "six"
+            },
+            {
+              "text": "sixth",
+              "correct": true
+            }
+          ],
+          "explain": "sixth có âm /θ/ ở cuối, nên là số thứ tự.",
+          "review": [
+            "w5-l2/6th"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một số thứ tự rồi chọn cách viết bằng chữ số.",
+          "audio": "o13",
+          "layout": "row",
+          "options": [
+            {
+              "text": "13th",
+              "correct": true
+            },
+            {
+              "text": "30th"
+            }
+          ],
+          "explain": "thirteenth: nhấn ở teen và có /n/ trước /θ/.",
+          "review": [
+            "w5-l3/13th",
+            "w5-l3/30th"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một năm rồi chọn năm đúng.",
+          "audio": "y1919",
+          "layout": "row",
+          "options": [
+            {
+              "text": "1990"
+            },
+            {
+              "text": "1919",
+              "correct": true
+            }
+          ],
+          "explain": "nineteen nineteen: nửa sau có /n/ ở cuối và đuôi dài.",
+          "review": [
+            "w5-l4/1990"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một năm rồi chọn năm đúng.",
+          "audio": "y2008",
+          "layout": "row",
+          "options": [
+            {
+              "text": "2008",
+              "correct": true
+            },
+            {
+              "text": "2018"
+            },
+            {
+              "text": "2080"
+            }
+          ],
+          "explain": "two thousand eight: 2008.",
+          "review": [
+            "w5-l4/2005"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu hỏi rồi chọn câu đáp hợp với câu ấy.",
+          "audio": "q_date",
+          "options": [
+            {
+              "text": "It's seven thirty."
+            },
+            {
+              "text": "It's in May."
+            },
+            {
+              "text": "It's May third.",
+              "correct": true
+            }
+          ],
+          "explain": "What's the date today? hỏi ngày và tháng của hôm nay.",
+          "review": [
+            "w5-l2/whats-the-date"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Chọn in hay on: My appointment is ___ June 12th.",
+          "layout": "row",
+          "options": [
+            {
+              "text": "in"
+            },
+            {
+              "text": "on",
+              "correct": true
+            }
+          ],
+          "explain": "Trước một ngày cụ thể thì dùng on.",
+          "review": [
+            "w5-l3/on-may-21"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe ngày hẹn rồi chọn ngày đúng.",
+          "tags": true,
+          "audio": "appt",
+          "layout": "row",
+          "options": [
+            {
+              "text": "August 3"
+            },
+            {
+              "text": "August 23",
+              "correct": true
+            },
+            {
+              "text": "April 23"
+            }
+          ],
+          "explain": "August twenty-third: ngày 23 tháng 8.",
+          "review": [
+            "w5-l3/21st",
+            "w5-l1/8"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Một mẫu đơn ở Mỹ ghi ngày này. Đó là ngày nào?",
+          "tag": "04/06/2025",
+          "options": [
+            {
+              "text": "Ngày 4 tháng 6"
+            },
+            {
+              "text": "Ngày 6 tháng 4",
+              "correct": true
+            }
+          ],
+          "explain": "Tháng đứng trước: 04 là April, 06 là ngày mùng sáu.",
+          "review": [
+            "w5-l6/mmddyyyy"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe một ngày sinh rồi gõ lại theo kiểu MM/DD/YYYY.",
+          "audio": "dob2",
+          "answer": "10/02/1988",
+          "note": "Bạn gõ 10/2/1988 hay 10/02/1988 đều được.",
+          "review": [
+            "w5-l5/a-dob",
+            "w5-l6/mmddyyyy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Bạn đóng vai Lan ở quầy tiếp đón, nhưng nói ngày sinh thật của mình ở câu đầu."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "dob",
+          "prompt": "Nhân viên hỏi ngày sinh của bạn. Bạn trả lời: tháng, ngày, năm.",
+          "ask": "r1",
+          "model": "m_dob",
+          "say": "[tháng] [ngày], [năm sinh của bạn]",
+          "focus": "Nghe xem bạn có nói liền một hơi, đủ ba phần không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "echo",
+          "prompt": "Nhân viên nói giờ hẹn. Bạn nhắc lại cả ngày lẫn giờ rồi cảm ơn.",
+          "ask": "r5",
+          "model": "m_echo",
+          "say": "June twelfth, at two thirty. Thank you.",
+          "focus": "Nghe xem cuối twelfth có /θ/ không, và thirty có đuôi ngắn không."
+        },
+        {
+          "type": "quick",
+          "id": "call",
+          "prompt": "Đáp nhanh",
+          "context": [
+            "Bây giờ bạn tập đáp ngay, trong vai Lan: sinh ngày 3 tháng 5, có hẹn ngày 12 tháng 6 lúc 2:30. Minh gọi điện và hỏi theo thứ tự bất kỳ.",
+            "Có một câu bạn chưa học. Gặp câu không hiểu, bạn nói Sorry? Can you say that again?"
+          ],
+          "seconds": 4,
+          "items": [
+            {
+              "ask": "q_appt",
+              "model": "a_appt",
+              "say": "It's on June twelfth.",
+              "review": [
+                "w5-l3/on-may-21"
+              ]
+            },
+            {
+              "ask": "q_time",
+              "model": "a_time",
+              "say": "It's at two thirty.",
+              "review": [
+                "w4-l1/at-745"
+              ]
+            },
+            {
+              "ask": "q_birthday",
+              "model": "a_birthday",
+              "say": "It's on May third.",
+              "review": [
+                "w5-l5/on-may-third"
+              ]
+            },
+            {
+              "ask": "q_ride",
+              "model": "m_again",
+              "say": "Sorry? Can you say that again?",
+              "review": [
+                "w2-l6/say-again"
+              ],
+              "askVi": "Câu này nghĩa là \"Bạn có cần tôi chở đi không?\" Bạn chưa học câu này, nên hỏi lại là cách đáp đúng."
+            }
+          ]
+        },
+        {
+          "type": "compare",
+          "prompt": "So với giữa tuần",
+          "first": "w5-l5/dob",
+          "latest": "w5-l7/dob",
+          "firstLabel": "Bản thu ở bài 5: ngày sinh của bạn",
+          "latestLabel": "Bản thu hôm nay",
+          "body": [
+            "Bạn nghe bản thu ngày sinh ở bài 5, rồi nghe bản vừa thu. Để ý xem hôm nay bạn nói có nhanh và liền hơn không."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "cloze",
+          "id": "appt",
+          "prompt": "Nghe lại đoạn hội thoại rồi gõ những chữ còn trống.",
+          "review": [
+            "w5-l5/q-dob",
+            "w5-l3/on-may-21"
+          ],
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "r1",
+              "text": "Hi. What's your [[1:date]] of [[2:birth]]?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r2",
+              "text": "[[1:May]] third, nineteen [[2:ninety]]."
+            },
+            {
+              "speaker": "staff",
+              "audio": "r3",
+              "text": "Thank you. Your appointment is [[2:on]] [[1:June]] twelfth."
+            },
+            {
+              "speaker": "lan",
+              "audio": "r4",
+              "text": "June [[2:twelfth]]. What [[1:time]]?"
+            },
+            {
+              "speaker": "staff",
+              "audio": "r5",
+              "text": "[[2:At]] two [[1:thirty]] p.m."
+            },
+            {
+              "speaker": "lan",
+              "audio": "r6",
+              "text": "June twelfth, at [[1:two]] thirty. Thank you."
+            },
+            {
+              "speaker": "staff",
+              "audio": "r7",
+              "text": "You're [[2:welcome]]. Have a nice [[1:day]]!"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r8",
+              "text": "Thanks. You, [[2:too]]."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tongket",
+      "title": "Tổng kết",
+      "steps": [
+        {
+          "type": "checklist",
+          "id": "week5",
+          "prompt": "Bạn đánh dấu những việc đã làm được",
+          "note": "Không ai chấm phần này. Việc nào chưa đánh dấu được, bạn ôn lại bài có việc ấy.",
+          "items": [
+            "Tôi nói được tên mười hai tháng.",
+            "Tôi nói được một ngày theo cách tháng trước, ngày sau.",
+            "Tôi đọc được năm sinh của mình.",
+            "Tôi trả lời được câu What's your date of birth? mà không phải nghĩ.",
+            "Tôi điền được ô ngày sinh theo kiểu MM/DD/YYYY.",
+            "Tôi đọc được âm /θ/ ở cuối fourth, fifth, sixth."
+          ]
+        },
+        {
+          "type": "goal",
+          "key": "w5",
+          "week": 5,
+          "showGoal": "w4",
+          "prompt": "Mục tiêu tuần sau",
+          "body": [
+            "Bạn chọn một việc muốn làm được bằng tiếng Anh trong tuần tới, rồi gõ vào ô dưới đây.",
+            "Tuần sau học về địa chỉ nhà, và cách gọi cấp cứu bằng vài câu ngắn."
+          ],
+          "label": "Mục tiêu và giờ học của bạn cho tuần sau",
+          "placeholder": "Ví dụ: nói được địa chỉ nhà mình khi được hỏi; học lúc 8 giờ tối ở bàn ăn"
+        },
+        {
+          "type": "text",
+          "title": "Nghe thêm",
+          "body": [
+            "Nếu còn thời gian, bạn xem hai bài của VOA Learning English. Bài 18 có các số thứ tự, bài 19 có tên các tháng: [Lesson 18: She Always Does That](https://learningenglish.voanews.com/a/lets-learn-english-lesson-18-she-always-does-that/3357748.html), [Lesson 19: When Do I Start?](https://learningenglish.voanews.com/a/lets-learn-english-lesson-19-when-do-you-start/3357760.html)",
+            "Hai bài ấy dùng nhiều câu bạn chưa học. Bạn chỉ cần nghe ra tên tháng và các số thứ tự. Liên kết mở trang của VOA và cần có mạng."
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "appointment-on",
+      "en": "Your appointment is on June twelfth.",
+      "vi": "Lịch hẹn của bạn là ngày mười hai tháng Sáu.",
+      "audio": "r3"
+    },
+    {
+      "id": "what-time-q",
+      "en": "What time?",
+      "vi": "Mấy giờ ạ?",
+      "audio": "what_time"
+    },
+    {
+      "id": "when-appointment",
+      "en": "When is your appointment?",
+      "vi": "Lịch hẹn của bạn là khi nào?",
+      "audio": "q_appt"
+    }
+  ],
+  "canDo": [
+    "Nói ngày sinh của mình không cần nghĩ.",
+    "Nghe và nhắc lại được một ngày hẹn có cả ngày lẫn giờ.",
+    "Biết những phần nào của tuần 5 còn cần ôn."
+  ],
+  "realTask": "Tuần này, bạn chọn một trong hai việc. Một là trả lời câu What's your date of birth? bằng tiếng Anh ở hiệu thuốc, phòng khám hay trên điện thoại. Hai là khi được hẹn một ngày, bạn nhắc lại cả ngày lẫn giờ để kiểm tra, rồi ghi vào lịch theo kiểu Mỹ."
+}
