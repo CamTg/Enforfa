@@ -24,7 +24,7 @@ SELECT = json.load(open(os.path.join(HERE, "giong.json")))
 # Phiên âm của những câu có tên Lan, Minh, Nguyen, để máy đọc tên theo cách đã chọn ở tuần 1.
 TEN_PATH = os.path.join(HERE, "ten.json")
 TEN = json.load(open(TEN_PATH))
-NAME = re.compile(r"\b(Lan|Nguyen|Minh)\b")
+NAME = re.compile(r"\b(Lan|Nguyen|Minh|Nam|Mai|Huy)\b")
 
 
 def name_ipa(text):
@@ -36,7 +36,7 @@ def name_ipa(text):
             raise SystemExit(f"Câu {text!r} có tên riêng mà chưa có trong soan/ten.json. Cài kokoro-onnx rồi chạy lại.")
         models = os.environ.get("ENFORFA_MODELS", os.path.expanduser("~/tts/models"))
         k = Kokoro(os.path.join(models, "kokoro-v1.0.onnx"), os.path.join(models, "voices-v1.0.bin"))
-        spoken = NAME.sub(lambda m: {"Lan": "Lahn", "Nguyen": "Win", "Minh": "Min"}[m.group()], text)
+        spoken = NAME.sub(lambda m: {"Lan": "Lahn", "Nguyen": "Win", "Minh": "Min", "Nam": "Nahm", "Mai": "My", "Huy": "Hwee"}[m.group()], text)
         TEN[text] = k.tokenizer.phonemize(spoken, "en-us").replace("wˈɪn", "ŋwˈɪn")
         with open(TEN_PATH, "w") as f:
             json.dump(TEN, f, ensure_ascii=False, indent=1); f.write("\n")

@@ -789,6 +789,13 @@
    ]
   ]
  },
+ "city|sˈɪɾi": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": []
+ },
  "closed|klˈoʊzd": {
   "main": [
    "af_bella",
@@ -802,6 +809,26 @@
    "word"
   ],
   "extra": []
+ },
+ "cool|kˈuːl": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": [
+   [
+    "am_michael",
+    "word"
+   ],
+   [
+    "af_sarah",
+    "word"
+   ],
+   [
+    "am_adam",
+    "word"
+   ]
+  ]
  },
  "cup|kˈʌp": {
   "main": [
@@ -1599,6 +1626,26 @@
   ],
   "extra": []
  },
+ "pill|pˈɪl": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": [
+   [
+    "am_michael",
+    "word"
+   ],
+   [
+    "af_sarah",
+    "word"
+   ],
+   [
+    "am_adam",
+    "word"
+   ]
+  ]
+ },
  "please|plˈiːz": {
   "main": [
    "af_bella",
@@ -1957,12 +2004,148 @@
   ],
   "extra": []
  },
+ "speak|spˈiːk": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": [
+   [
+    "af_sarah",
+    "word"
+   ],
+   [
+    "am_adam",
+    "word"
+   ],
+   [
+    "af_heart",
+    "word"
+   ]
+  ]
+ },
+ "spell|spˈɛl": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": [
+   [
+    "am_michael",
+    "word"
+   ],
+   [
+    "af_sarah",
+    "word"
+   ],
+   [
+    "am_adam",
+    "word"
+   ]
+  ]
+ },
+ "spill|spˈɪl": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": [
+   [
+    "am_michael",
+    "word"
+   ],
+   [
+    "af_sarah",
+    "word"
+   ],
+   [
+    "am_adam",
+    "word"
+   ]
+  ]
+ },
+ "state|stˈeɪt": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": [
+   [
+    "af_heart",
+    "word"
+   ],
+   [
+    "am_fenrir",
+    "word"
+   ]
+  ]
+ },
+ "stay|stˈeɪ": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": [
+   [
+    "am_michael",
+    "word"
+   ],
+   [
+    "af_sarah",
+    "word"
+   ],
+   [
+    "am_adam",
+    "word"
+   ]
+  ]
+ },
  "stop|stˈɑːp": {
   "main": [
    "af_bella",
    "word"
   ],
   "extra": []
+ },
+ "store|stˈɔːɹ": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": [
+   [
+    "am_michael",
+    "word"
+   ],
+   [
+    "af_sarah",
+    "word"
+   ],
+   [
+    "am_adam",
+    "word"
+   ]
+  ]
+ },
+ "street|stɹˈiːt": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": [
+   [
+    "am_michael",
+    "word"
+   ],
+   [
+    "af_sarah",
+    "word"
+   ],
+   [
+    "am_adam",
+    "word"
+   ]
+  ]
  },
  "taste|tˈeɪst": {
   "main": [
@@ -2153,6 +2336,33 @@
   "extra": []
  },
  "today|tədˈeɪ": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": []
+ },
+ "top|tˈɑːp": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": [
+   [
+    "am_michael",
+    "word"
+   ],
+   [
+    "af_sarah",
+    "word"
+   ],
+   [
+    "af_heart",
+    "word"
+   ]
+  ]
+ },
+ "tore|tˈɔːɹ": {
   "main": [
    "af_bella",
    "word"

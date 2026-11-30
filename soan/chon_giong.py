@@ -35,7 +35,7 @@ HOMO={"e":["e","ee"],"b":["b","be","bee"],"c":["c","see","sea"],"d":["d","dee"],
 "see":["see","sea","c"],"your":["your","you're","yore"],"bye":["bye","by","buy"],"hi":["hi","high"],"too":["too","to","two","2"],"june":["june"],"check":["check","cheque"],"feel":["feel"],"seat":["seat"],"meet":["meet","meat"],"right":["right","write"],"son":["son","sun"],"where":["where","wear"],"there":["there","their"],"day":["day"],"call":["call"],"boy":["boy"],"father":["father"],"ok":["ok","okay"]}
 from so import words as _num
 HOMO.update({_num(n):[_num(n),str(n)] for n in range(11,100)})
-HOMO.update({"sale":["sale","sail"],"cents":["cents","sense"],"tax":["tax","tacks"],"cash":["cash","cache"],"of":["of","uv"],"bill":["bill"],"wife":["wife"],"o'clock":["oclock","aclock"]})
+HOMO.update({"sale":["sale","sail"],"cents":["cents","sense"],"tax":["tax","tacks"],"cash":["cash","cache"],"of":["of","uv"],"bill":["bill"],"wife":["wife"],"tore":["tore","tor"],"son":["son","sun"],"there":["there","their"],"no":["no","know"],"night":["night","knight"],"not":["not","knot"],"dare":["dare"],"they":["they"],"o'clock":["oclock","aclock"]})
 from so import ordinal as _ord, nth as _nth
 HOMO.update({_ord(n):[_ord(n),_nth(n)] for n in range(1,32)})
 def ok(w,h):

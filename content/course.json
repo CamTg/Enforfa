@@ -220,6 +220,50 @@
       "stage": 1,
       "number": 5,
       "goal": "Hết tuần 5, bạn nói được tên mười hai tháng và một ngày bất kỳ trong năm, đọc được năm, trả lời được câu hỏi về ngày sinh, và điền được ô ngày sinh theo kiểu Mỹ."
+    },
+    {
+      "id": "w6",
+      "title": "Tuần 6: Địa chỉ và gọi cấp cứu",
+      "lessons": [
+        {
+          "id": "w6-l1",
+          "title": "Địa chỉ của bạn",
+          "file": "content/w6/l1.json"
+        },
+        {
+          "id": "w6-l2",
+          "title": "Hai, ba phụ âm đầu từ",
+          "file": "content/w6/l2.json"
+        },
+        {
+          "id": "w6-l3",
+          "title": "Thành phố, bang và ZIP code",
+          "file": "content/w6/l3.json"
+        },
+        {
+          "id": "w6-l4",
+          "title": "Ngắt đúng nhóm khi đọc số",
+          "file": "content/w6/l4.json"
+        },
+        {
+          "id": "w6-l5",
+          "title": "Gọi cấp cứu 911",
+          "file": "content/w6/l5.json"
+        },
+        {
+          "id": "w6-l6",
+          "title": "Địa chỉ trên phong bì và mẫu đơn",
+          "file": "content/w6/l6.json"
+        },
+        {
+          "id": "w6-l7",
+          "title": "Ôn tuần và thử ngoài đời",
+          "file": "content/w6/l7.json"
+        }
+      ],
+      "stage": 1,
+      "number": 6,
+      "goal": "Hết tuần 6, bạn nói và viết được trọn địa chỉ nhà mình, đọc số điện thoại và địa chỉ thành từng nhóm cho người khác ghi, và biết ba điều cần nói khi gọi 911."
     }
   ],
   "totalWeeks": 50,
