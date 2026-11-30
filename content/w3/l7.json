@@ -1,0 +1,894 @@
+{
+  "id": "w3-l7",
+  "title": "Ôn tuần và thử ngoài đời",
+  "goal": "Bài này thêm ba câu mới quanh những gì bạn đã học. Bạn ôn cả tuần qua một lần đi mua ô, làm một bài kiểm tra nhỏ, rồi tự đánh giá và đặt mục tiêu cho tuần sau.",
+  "speakers": {
+    "doc": {
+      "name": "",
+      "voice": "af_heart"
+    },
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "minh": {
+      "name": "Minh",
+      "voice": "am_michael"
+    },
+    "staff": {
+      "name": "Nhân viên",
+      "voice": "af_jessica"
+    }
+  },
+  "listenNote": "Một đoạn hội thoại ở cửa hàng nghe ba lượt, và một bài kiểm tra nhỏ mười câu",
+  "audio": {
+    "r1": {
+      "text": "Nice umbrella! Is it half off?",
+      "voice": "am_michael",
+      "contour": "rise"
+    },
+    "r2": {
+      "text": "Yes, it is. It's fifteen dollars.",
+      "voice": "af_heart"
+    },
+    "r3": {
+      "text": "Hi. Your total is sixteen twenty-four.",
+      "voice": "af_jessica"
+    },
+    "r4": {
+      "text": "Sorry? Sixteen or sixty?",
+      "voice": "af_heart",
+      "ipa": "sˈɑːɹi? sˌɪkstˈiːn ɔːɹ sˈɪksti?"
+    },
+    "r5": {
+      "text": "Sixteen. Sixteen twenty-four. Fifteen dollars, plus tax.",
+      "voice": "af_jessica",
+      "ipa": "sˌɪkstˈiːn. sˈɪkstiːn twˈɛntifˈɔːɹ. fˈɪftiːn dˈɑːlɚz, plˈʌs tˈæks."
+    },
+    "r6": {
+      "text": "OK. Here's twenty.",
+      "voice": "af_heart"
+    },
+    "r7": {
+      "text": "Your change is three seventy-six. Have a nice day!",
+      "voice": "af_jessica"
+    },
+    "r8": {
+      "text": "Thanks. You, too.",
+      "voice": "af_heart"
+    },
+    "is_it_half_off": {
+      "text": "Is it half off?",
+      "voice": "am_michael",
+      "contour": "rise"
+    },
+    "yes_it_is": {
+      "text": "Yes, it is.",
+      "voice": "af_heart"
+    },
+    "ask_16": {
+      "text": "Sixteen or sixty?",
+      "voice": "af_heart",
+      "ipa": "sˌɪkstˈiːn ɔːɹ sˈɪksti?"
+    },
+    "thirty": {
+      "text": "thirty",
+      "voice": "af_bella",
+      "ipa": "θˈɜːɾi."
+    },
+    "thirty__2": {
+      "text": "thirty",
+      "voice": "am_michael",
+      "ipa": "θˈɜːɾi."
+    },
+    "thirty__3": {
+      "text": "thirty",
+      "voice": "af_sarah",
+      "ipa": "θˈɜːɾi."
+    },
+    "thirty__4": {
+      "text": "thirty",
+      "voice": "am_adam",
+      "ipa": "θˈɜːɾi."
+    },
+    "sixteen": {
+      "text": "sixteen",
+      "voice": "af_bella",
+      "ipa": "sˌɪkstˈiːn."
+    },
+    "sixteen__2": {
+      "text": "sixteen",
+      "voice": "am_michael",
+      "ipa": "sˌɪkstˈiːn."
+    },
+    "sixteen__3": {
+      "text": "sixteen",
+      "voice": "af_sarah",
+      "ipa": "sˌɪkstˈiːn."
+    },
+    "sixteen__4": {
+      "text": "sixteen",
+      "voice": "am_adam",
+      "ipa": "sˌɪkstˈiːn."
+    },
+    "half": {
+      "text": "half",
+      "voice": "af_sarah",
+      "ipa": "hˈæf."
+    },
+    "half__2": {
+      "text": "half",
+      "voice": "am_adam",
+      "ipa": "hˈæf."
+    },
+    "half__3": {
+      "text": "half",
+      "voice": "am_fenrir",
+      "ipa": "hˈæf."
+    },
+    "p1999": {
+      "text": "nineteen ninety-nine",
+      "voice": "af_jessica"
+    },
+    "p305": {
+      "text": "three oh five",
+      "voice": "af_jessica"
+    },
+    "cash_or_card": {
+      "text": "Cash or card?",
+      "voice": "af_jessica"
+    },
+    "nice_day": {
+      "text": "Have a nice day!",
+      "voice": "af_jessica"
+    },
+    "c376": {
+      "text": "Your change is three seventy-six.",
+      "voice": "af_jessica"
+    },
+    "m_here": {
+      "text": "OK. Here's twenty.",
+      "voice": "af_heart"
+    },
+    "card_please": {
+      "text": "Card, please.",
+      "voice": "af_heart"
+    },
+    "a_nice": {
+      "text": "Thanks. You, too.",
+      "voice": "af_heart"
+    },
+    "q_need_bag": {
+      "text": "Do you need a bag?",
+      "voice": "af_jessica",
+      "contour": "rise"
+    },
+    "m_again": {
+      "text": "Sorry? Can you say that again?",
+      "voice": "af_heart",
+      "contour": "rise"
+    },
+    "q_total": {
+      "text": "Your total is twelve fifty.",
+      "voice": "af_jessica"
+    },
+    "a_total": {
+      "text": "Twelve fifty. Here you go.",
+      "voice": "af_heart"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Lan mua ô",
+          "body": [
+            "Bài này ôn lại cả tuần qua một lần đi mua đồ. Lan và Minh xem một cái ô đang giảm giá, rồi Lan ra quầy trả tiền. Bạn nghe đoạn hội thoại ba lượt như mọi bài."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Mua một cái ô, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "r1",
+              "chunks": [
+                {
+                  "en": "Nice umbrella!",
+                  "vi": "ô đẹp đấy!"
+                },
+                {
+                  "en": "Is it",
+                  "vi": "nó có đang"
+                },
+                {
+                  "en": "half off?",
+                  "vi": "giảm nửa giá không?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "r2",
+              "chunks": [
+                {
+                  "en": "Yes,",
+                  "vi": "có,"
+                },
+                {
+                  "en": "it is.",
+                  "vi": "đúng vậy."
+                },
+                {
+                  "en": "It's",
+                  "vi": "giá là"
+                },
+                {
+                  "en": "fifteen dollars.",
+                  "vi": "mười lăm đô."
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "r3",
+              "chunks": [
+                {
+                  "en": "Hi.",
+                  "vi": "chào chị."
+                },
+                {
+                  "en": "Your total",
+                  "vi": "tổng cộng của chị"
+                },
+                {
+                  "en": "is",
+                  "vi": "là"
+                },
+                {
+                  "en": "sixteen twenty-four.",
+                  "vi": "16 đô 24."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "r4",
+              "chunks": [
+                {
+                  "en": "Sorry?",
+                  "vi": "chị nói gì cơ?"
+                },
+                {
+                  "en": "Sixteen",
+                  "vi": "mười sáu"
+                },
+                {
+                  "en": "or",
+                  "vi": "hay"
+                },
+                {
+                  "en": "sixty?",
+                  "vi": "sáu mươi?"
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "r5",
+              "chunks": [
+                {
+                  "en": "Sixteen.",
+                  "vi": "mười sáu."
+                },
+                {
+                  "en": "Sixteen twenty-four.",
+                  "vi": "16 đô 24."
+                },
+                {
+                  "en": "Fifteen dollars,",
+                  "vi": "mười lăm đô,"
+                },
+                {
+                  "en": "plus tax.",
+                  "vi": "cộng thêm thuế."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "r6",
+              "chunks": [
+                {
+                  "en": "OK.",
+                  "vi": "vâng."
+                },
+                {
+                  "en": "Here's",
+                  "vi": "đây là"
+                },
+                {
+                  "en": "twenty.",
+                  "vi": "hai mươi đô."
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "r7",
+              "chunks": [
+                {
+                  "en": "Your change",
+                  "vi": "tiền thối của chị"
+                },
+                {
+                  "en": "is",
+                  "vi": "là"
+                },
+                {
+                  "en": "three seventy-six.",
+                  "vi": "3 đô 76."
+                },
+                {
+                  "en": "Have",
+                  "vi": "chúc chị có"
+                },
+                {
+                  "en": "a nice day!",
+                  "vi": "một ngày tốt lành!"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "r8",
+              "chunks": [
+                {
+                  "en": "Thanks.",
+                  "vi": "cảm ơn."
+                },
+                {
+                  "en": "You, too.",
+                  "vi": "chị cũng vậy nhé."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Mua một cái ô, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "r1",
+              "vi": "Ô đẹp đấy! Nó có đang giảm nửa giá không?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r2",
+              "vi": "Có. Giá là mười lăm đô."
+            },
+            {
+              "speaker": "staff",
+              "audio": "r3",
+              "vi": "Chào chị. Tổng cộng của chị là 16 đô 24."
+            },
+            {
+              "speaker": "lan",
+              "audio": "r4",
+              "vi": "Chị nói gì cơ? Mười sáu hay sáu mươi?"
+            },
+            {
+              "speaker": "staff",
+              "audio": "r5",
+              "vi": "Mười sáu. 16 đô 24. Mười lăm đô, cộng thêm thuế."
+            },
+            {
+              "speaker": "lan",
+              "audio": "r6",
+              "vi": "Vâng. Tôi gửi hai mươi đô."
+            },
+            {
+              "speaker": "staff",
+              "audio": "r7",
+              "vi": "Tiền thối của chị là 3 đô 76. Chúc chị một ngày tốt lành!"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r8",
+              "vi": "Cảm ơn. Chị cũng vậy nhé."
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Mua một cái ô, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "r1"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r2"
+            },
+            {
+              "speaker": "staff",
+              "audio": "r3"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r4"
+            },
+            {
+              "speaker": "staff",
+              "audio": "r5"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r6"
+            },
+            {
+              "speaker": "staff",
+              "audio": "r7"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r8"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Hai câu ghép từ cái đã học",
+          "body": [
+            "Minh hỏi {{is_it_half_off|Nó có đang giảm nửa giá không?}} Đây là khuôn Is it…? của tuần 2, ghép với half off của bài 4. Lan đáp {{yes_it_is|Có.}}",
+            "Ở quầy, Lan hỏi lại {{ask_16|Mười sáu hay sáu mươi?}}, theo đúng cách của Fifteen or fifty? và Seventeen or seventy?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "onlai",
+      "title": "Ôn lại",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Kiểm tra nhỏ",
+          "body": [
+            "Phần này có mười câu, ôn lại bài 1 đến bài 6. App không chấm điểm. Câu nào bạn chọn sai, thẻ từ liên quan được đưa lên đầu lịch ôn để bạn gặp lại sớm."
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một số rồi chọn số bạn vừa nghe.",
+          "audio": "thirty",
+          "layout": "row",
+          "options": [
+            {
+              "text": "13"
+            },
+            {
+              "text": "30",
+              "correct": true
+            }
+          ],
+          "explain": "thirty là 30: đuôi ngắn, không có /n/.",
+          "review": [
+            "w3-l2/30",
+            "w3-l2/13-30"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một số rồi chọn số bạn vừa nghe.",
+          "audio": "sixteen",
+          "layout": "row",
+          "options": [
+            {
+              "text": "16",
+              "correct": true
+            },
+            {
+              "text": "60"
+            }
+          ],
+          "explain": "sixteen là 16: có âm /n/ ở cuối và đuôi dài.",
+          "review": [
+            "w3-l1/16",
+            "w3-l2/13-30"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một giá tiền rồi chọn nhãn đúng.",
+          "tags": true,
+          "audio": "p1999",
+          "layout": "row",
+          "options": [
+            {
+              "text": "$90.99"
+            },
+            {
+              "text": "$19.99",
+              "correct": true
+            },
+            {
+              "text": "$19.90"
+            }
+          ],
+          "explain": "nineteen ninety-nine: 19 đô và 99 xu.",
+          "review": [
+            "w3-l3/twelve-fifty",
+            "w3-l3/99"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một giá tiền rồi chọn nhãn đúng.",
+          "tags": true,
+          "audio": "p305",
+          "layout": "row",
+          "options": [
+            {
+              "text": "$3.50"
+            },
+            {
+              "text": "$3.05",
+              "correct": true
+            }
+          ],
+          "explain": "three oh five: số xu nhỏ hơn 10 nên có oh ở giữa.",
+          "review": [
+            "w3-l3/oh-five"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "half",
+          "layout": "row",
+          "options": [
+            {
+              "text": "half",
+              "correct": true
+            },
+            {
+              "text": "have"
+            }
+          ],
+          "explain": "half kết thúc bằng /f/: chỉ có hơi, không rung.",
+          "review": [
+            "w3-l4/half"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu hỏi của người thu ngân rồi chọn câu đáp hợp với câu ấy.",
+          "audio": "cash_or_card",
+          "options": [
+            {
+              "text": "Yes, it is."
+            },
+            {
+              "text": "You, too."
+            },
+            {
+              "text": "Cash, please.",
+              "correct": true
+            }
+          ],
+          "explain": "Cash or card? hỏi bạn trả bằng tiền mặt hay thẻ.",
+          "review": [
+            "w3-l5/cash-or-card"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu của người thu ngân rồi chọn câu đáp hợp với câu ấy.",
+          "audio": "nice_day",
+          "options": [
+            {
+              "text": "Thanks. You, too.",
+              "correct": true
+            },
+            {
+              "text": "Yes, I do."
+            },
+            {
+              "text": "Here's twenty."
+            }
+          ],
+          "explain": "Have a nice day! là lời chúc khi chia tay. Bạn cảm ơn và chúc lại.",
+          "review": [
+            "w3-l1/nice-day",
+            "w3-l1/you-too"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn mua hai cái theo nhãn này. Chưa tính thuế, bạn trả bao nhiêu?",
+          "tag": "2 for $5",
+          "tags": true,
+          "layout": "row",
+          "options": [
+            {
+              "text": "$10"
+            },
+            {
+              "text": "$5",
+              "correct": true
+            },
+            {
+              "text": "$2.50"
+            }
+          ],
+          "explain": "2 for $5: hai cái, tổng cộng 5 đô.",
+          "review": [
+            "w3-l6/two-for-five"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Cái ô có nhãn $15 mà ở quầy Lan trả $16.24. Vì sao?",
+          "options": [
+            {
+              "text": "Cái ô đã hết giảm giá."
+            },
+            {
+              "text": "Lan mua hai cái ô."
+            },
+            {
+              "text": "Quầy đã cộng thêm thuế.",
+              "correct": true
+            }
+          ],
+          "explain": "Fifteen dollars, plus tax: giá trên nhãn chưa gồm thuế.",
+          "review": [
+            "w3-l6/plus-tax",
+            "w3-l6/tax"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe số tiền thối rồi gõ lại bằng chữ số.",
+          "audio": "c376",
+          "answer": "3.76",
+          "review": [
+            "w3-l5/your-change",
+            "w3-l3/twelve-fifty"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Bạn đóng vai Lan ở quầy tính tiền. Bạn nghe người thu ngân rồi thu âm câu của mình."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "ask",
+          "prompt": "Người thu ngân báo tổng tiền mà bạn chưa chắc. Bạn hỏi lại: mười sáu hay sáu mươi?",
+          "ask": "r3",
+          "model": "ask_16",
+          "say": "Sixteen or sixty?",
+          "focus": "Nghe xem sixteen của bạn có âm /n/ ở cuối, còn sixty thì không."
+        },
+        {
+          "type": "speak",
+          "id": "pay",
+          "prompt": "Người thu ngân nhắc lại tổng tiền. Bạn đưa một tờ hai mươi đô.",
+          "ask": "r5",
+          "model": "m_here",
+          "say": "OK. Here's twenty.",
+          "focus": "Nghe xem cuối Here's có âm /z/ không."
+        },
+        {
+          "type": "quick",
+          "id": "register",
+          "prompt": "Đáp nhanh",
+          "context": [
+            "Bây giờ bạn tập đáp ngay. Bạn đang ở quầy tính tiền với cái ô giảm nửa giá, và bạn trả bằng thẻ. Minh và người thu ngân nói theo thứ tự bất kỳ.",
+            "Có một câu bạn chưa học. Gặp câu không hiểu, bạn nói Sorry? Can you say that again?"
+          ],
+          "seconds": 4,
+          "items": [
+            {
+              "ask": "is_it_half_off",
+              "model": "yes_it_is",
+              "say": "Yes, it is.",
+              "review": [
+                "w3-l7/is-it-half-off"
+              ]
+            },
+            {
+              "ask": "q_total",
+              "model": "a_total",
+              "say": "Twelve fifty. Here you go.",
+              "review": [
+                "w3-l3/twelve-fifty"
+              ]
+            },
+            {
+              "ask": "cash_or_card",
+              "model": "card_please",
+              "say": "Card, please.",
+              "review": [
+                "w3-l5/card-please"
+              ]
+            },
+            {
+              "ask": "nice_day",
+              "model": "a_nice",
+              "say": "Thanks. You, too.",
+              "review": [
+                "w3-l1/you-too"
+              ]
+            },
+            {
+              "ask": "q_need_bag",
+              "model": "m_again",
+              "say": "Sorry? Can you say that again?",
+              "review": [
+                "w2-l6/say-again"
+              ],
+              "askVi": "Câu này nghĩa là \"Chị có cần túi không?\" Bạn chưa học từ need, nên hỏi lại là cách đáp đúng."
+            }
+          ]
+        },
+        {
+          "type": "compare",
+          "prompt": "So với đầu tuần",
+          "first": "w3-l1/pay",
+          "latest": "w3-l7/pay",
+          "firstLabel": "Bản thu ở bài 1: Twelve dollars. Here you go.",
+          "latestLabel": "Bản thu hôm nay",
+          "body": [
+            "Bạn nghe bản thu câu trả tiền ở bài 1, rồi nghe bản vừa thu. Để ý xem con số trong bản hôm nay có rõ hơn không, và các âm cuối có đủ không."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "cloze",
+          "id": "store",
+          "prompt": "Nghe lại đoạn hội thoại rồi gõ những chữ còn trống.",
+          "review": [
+            "w3-l5/your-change",
+            "w3-l4/half-off"
+          ],
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "r1",
+              "text": "Nice umbrella! Is it [[1:half]] [[2:off]]?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r2",
+              "text": "Yes, it is. It's [[1:fifteen]] dollars."
+            },
+            {
+              "speaker": "staff",
+              "audio": "r3",
+              "text": "Hi. Your [[1:total]] is sixteen [[2:twenty-four]]."
+            },
+            {
+              "speaker": "lan",
+              "audio": "r4",
+              "text": "Sorry? [[2:Sixteen]] or [[1:sixty]]?"
+            },
+            {
+              "speaker": "staff",
+              "audio": "r5",
+              "text": "Sixteen. Sixteen twenty-four. Fifteen [[2:dollars]], plus [[1:tax]]."
+            },
+            {
+              "speaker": "lan",
+              "audio": "r6",
+              "text": "OK. Here's [[1:twenty]]."
+            },
+            {
+              "speaker": "staff",
+              "audio": "r7",
+              "text": "Your [[1:change]] is three [[2:seventy-six]]. Have a nice day!"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r8",
+              "text": "Thanks. You, [[2:too]]."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tongket",
+      "title": "Tổng kết",
+      "steps": [
+        {
+          "type": "checklist",
+          "id": "week3",
+          "prompt": "Bạn đánh dấu những việc đã làm được",
+          "note": "Không ai chấm phần này. Việc nào chưa đánh dấu được, bạn ôn lại bài có việc ấy.",
+          "items": [
+            "Tôi đếm được từ 1 đến 100.",
+            "Tôi nghe ra thirteen với thirty, và hỏi lại được khi chưa chắc.",
+            "Tôi nghe ra một giá tiền đọc gọn, như twelve fifty.",
+            "Tôi trả lời được Cash or card? và nghe được tiền thối.",
+            "Tôi đọc đủ âm /f/ cuối của half và off."
+          ]
+        },
+        {
+          "type": "goal",
+          "key": "w3",
+          "week": 3,
+          "showGoal": "w2",
+          "prompt": "Mục tiêu tuần sau",
+          "body": [
+            "Bạn chọn một việc muốn làm được bằng tiếng Anh trong tuần tới, rồi gõ vào ô dưới đây.",
+            "Nếu giờ học của tuần này chưa hợp, bạn ghi luôn giờ học mới vào ô."
+          ],
+          "label": "Mục tiêu và giờ học của bạn cho tuần sau",
+          "placeholder": "Ví dụ: nói được hôm nay là thứ mấy; học lúc 8 giờ tối ở bàn ăn"
+        },
+        {
+          "type": "text",
+          "title": "Nghe thêm",
+          "body": [
+            "Nếu còn thời gian, bạn xem một bài của VOA Learning English có cảnh mua đồ ăn, trả tiền và nhận tiền thối: [Let's Learn English, Lesson 23: What Do You Want?](https://learningenglish.voanews.com/a/lets-learn-english-lesson-23-what-do-you-want/3413753.html)",
+            "Bài ấy dài hơn và có nhiều từ bạn chưa học. Bạn chỉ cần nghe ra các con số và từ change. Liên kết mở trang của VOA và cần có mạng."
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "is-it-half-off",
+      "en": "Is it half off?",
+      "vi": "Nó có đang giảm nửa giá không?",
+      "audio": "is_it_half_off"
+    },
+    {
+      "id": "sixteen-or-sixty",
+      "en": "Sixteen or sixty?",
+      "vi": "Mười sáu hay sáu mươi?",
+      "audio": "ask_16"
+    },
+    {
+      "id": "need-a-bag",
+      "en": "Do you need a bag?",
+      "vi": "Bạn có cần túi không?",
+      "audio": "q_need_bag"
+    }
+  ],
+  "canDo": [
+    "Làm trọn việc trả tiền ở quầy bằng tiếng Anh.",
+    "Biết những phần nào của tuần 3 còn cần ôn.",
+    "Chọn một việc muốn làm được trong tuần sau."
+  ],
+  "realTask": "Tuần này, bạn chọn một trong hai việc. Một là mua một món nhỏ và làm trọn việc trả tiền bằng tiếng Anh: nghe tổng tiền, nhắc lại con số, trả lời Cash or card?, rồi đáp lời chào. Hai là đọc to mười nhãn giá trong một cửa hàng hay trên một tờ quảng cáo."
+}

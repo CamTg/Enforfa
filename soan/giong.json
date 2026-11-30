@@ -41,6 +41,13 @@
   ],
   "extra": []
  },
+ "E|iː": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": []
+ },
  "E|ˈiː": {
   "main": [
    "af_bella",
@@ -347,6 +354,13 @@
   ],
   "extra": []
  },
+ "bill|bˈɪl": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": []
+ },
  "bird|bˈɜːɹd": {
   "main": [
    "af_bella",
@@ -355,6 +369,13 @@
   "extra": []
  },
  "book|bˈʊk": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": []
+ },
+ "boy|bˈY": {
   "main": [
    "af_bella",
    "word"
@@ -409,6 +430,13 @@
   ],
   "extra": []
  },
+ "cash|kˈæʃ": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": []
+ },
  "cat|kˈæt": {
   "main": [
    "af_bella",
@@ -416,7 +444,21 @@
   ],
   "extra": []
  },
+ "cents|sˈɛnts": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": []
+ },
  "chair|tʃˈɛɹ": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": []
+ },
+ "change|tʃˈeɪndʒ": {
   "main": [
    "af_bella",
    "word"
@@ -478,6 +520,20 @@
   ],
   "extra": []
  },
+ "dollars|dˈɑːlɚz": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": []
+ },
+ "each|ˈiːtʃ": {
+  "main": [
+   "af_bella",
+   "please"
+  ],
+  "extra": []
+ },
  "eat|ˈiːt": {
   "main": [
    "af_bella",
@@ -485,7 +541,54 @@
   ],
   "extra": []
  },
+ "eighteen|ˌeɪtˈiːn": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": [
+   [
+    "am_michael",
+    "word"
+   ],
+   [
+    "af_sarah",
+    "word"
+   ],
+   [
+    "am_adam",
+    "word"
+   ]
+  ]
+ },
+ "eighty|ˈeɪɾi": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": [
+   [
+    "am_michael",
+    "word"
+   ],
+   [
+    "am_adam",
+    "word"
+   ],
+   [
+    "af_heart",
+    "word"
+   ]
+  ]
+ },
  "eight|ˈeɪt": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": []
+ },
+ "eleven|ᵻlˈɛvən": {
   "main": [
    "af_bella",
    "word"
@@ -505,6 +608,46 @@
    "word"
   ],
   "extra": []
+ },
+ "fifteen|fˌɪftˈiːn": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": [
+   [
+    "am_michael",
+    "word"
+   ],
+   [
+    "af_sarah",
+    "word"
+   ],
+   [
+    "am_adam",
+    "word"
+   ]
+  ]
+ },
+ "fifty|fˈɪfti": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": [
+   [
+    "am_michael",
+    "word"
+   ],
+   [
+    "af_sarah",
+    "word"
+   ],
+   [
+    "am_adam",
+    "word"
+   ]
+  ]
  },
  "fill|fˈɪl": {
   "main": [
@@ -534,6 +677,46 @@
   ],
   "extra": []
  },
+ "forty|fˈɔːɹɾi": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": [
+   [
+    "am_michael",
+    "word"
+   ],
+   [
+    "af_sarah",
+    "word"
+   ],
+   [
+    "am_adam",
+    "word"
+   ]
+  ]
+ },
+ "fourteen|fˌɔːɹtˈiːn": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": [
+   [
+    "am_michael",
+    "word"
+   ],
+   [
+    "af_sarah",
+    "word"
+   ],
+   [
+    "am_adam",
+    "word"
+   ]
+  ]
+ },
  "four|fˈɔːɹ": {
   "main": [
    "af_bella",
@@ -562,12 +745,48 @@
   ],
   "extra": []
  },
+ "half|hˈæf": {
+  "main": [
+   "af_sarah",
+   "word"
+  ],
+  "extra": [
+   [
+    "am_adam",
+    "word"
+   ],
+   [
+    "am_fenrir",
+    "word"
+   ]
+  ]
+ },
  "hat|hˈæt": {
   "main": [
    "af_bella",
    "word"
   ],
   "extra": []
+ },
+ "have|hˈæv": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": [
+   [
+    "am_michael",
+    "word"
+   ],
+   [
+    "af_sarah",
+    "word"
+   ],
+   [
+    "am_adam",
+    "word"
+   ]
+  ]
  },
  "hospital|hˈɑːspɪɾəl": {
   "main": [
@@ -708,6 +927,46 @@
   ],
   "extra": []
  },
+ "nineteen|nˌaɪntˈiːn": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": [
+   [
+    "am_michael",
+    "word"
+   ],
+   [
+    "af_sarah",
+    "word"
+   ],
+   [
+    "am_adam",
+    "word"
+   ]
+  ]
+ },
+ "ninety|nˈaɪnti": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": [
+   [
+    "am_michael",
+    "word"
+   ],
+   [
+    "af_sarah",
+    "word"
+   ],
+   [
+    "am_adam",
+    "word"
+   ]
+  ]
+ },
  "nine|nˈaɪn": {
   "main": [
    "af_bella",
@@ -723,6 +982,20 @@
   "extra": []
  },
  "no|nˈoʊ": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": []
+ },
+ "off|ˈɔːf": {
+  "main": [
+   "af_sarah",
+   "word"
+  ],
+  "extra": []
+ },
+ "of|ˈʌv": {
   "main": [
    "af_bella",
    "word"
@@ -751,6 +1024,13 @@
   "extra": []
  },
  "pen|pˈɛn": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": []
+ },
+ "percent|pɚsˈɛnt": {
   "main": [
    "af_bella",
    "word"
@@ -806,6 +1086,53 @@
   ],
   "extra": []
  },
+ "safe|sˈeɪf": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": [
+   [
+    "af_sarah",
+    "word"
+   ],
+   [
+    "af_heart",
+    "word"
+   ],
+   [
+    "am_michael",
+    "please"
+   ]
+  ]
+ },
+ "sale|sˈeɪl": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": []
+ },
+ "save|sˈeɪv": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": [
+   [
+    "am_michael",
+    "word"
+   ],
+   [
+    "af_sarah",
+    "word"
+   ],
+   [
+    "am_adam",
+    "word"
+   ]
+  ]
+ },
  "school|skˈuːl": {
   "main": [
    "af_bella",
@@ -821,6 +1148,46 @@
   "extra": []
  },
  "see|sˈiː": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": [
+   [
+    "am_michael",
+    "word"
+   ],
+   [
+    "af_sarah",
+    "word"
+   ],
+   [
+    "am_adam",
+    "word"
+   ]
+  ]
+ },
+ "seventeen|sˌɛvəntˈiːn": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": [
+   [
+    "am_michael",
+    "word"
+   ],
+   [
+    "af_sarah",
+    "word"
+   ],
+   [
+    "am_adam",
+    "word"
+   ]
+  ]
+ },
+ "seventy|sˈɛvənti": {
   "main": [
    "af_bella",
    "word"
@@ -934,6 +1301,46 @@
    ]
   ]
  },
+ "sixteen|sˌɪkstˈiːn": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": [
+   [
+    "am_michael",
+    "word"
+   ],
+   [
+    "af_sarah",
+    "word"
+   ],
+   [
+    "am_adam",
+    "word"
+   ]
+  ]
+ },
+ "sixty|sˈɪksti": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": [
+   [
+    "am_michael",
+    "word"
+   ],
+   [
+    "am_adam",
+    "word"
+   ],
+   [
+    "af_heart",
+    "word"
+   ]
+  ]
+ },
  "six|sˈɪks": {
   "main": [
    "af_bella",
@@ -942,6 +1349,13 @@
   "extra": []
  },
  "stop|stˈɑːp": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": []
+ },
+ "tax|tˈæks": {
   "main": [
    "af_bella",
    "word"
@@ -976,6 +1390,46 @@
   ],
   "extra": []
  },
+ "thirteen|θˌɜːtˈiːn": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": [
+   [
+    "am_michael",
+    "word"
+   ],
+   [
+    "af_sarah",
+    "word"
+   ],
+   [
+    "am_adam",
+    "word"
+   ]
+  ]
+ },
+ "thirty|θˈɜːɾi": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": [
+   [
+    "am_michael",
+    "word"
+   ],
+   [
+    "af_sarah",
+    "word"
+   ],
+   [
+    "am_adam",
+    "word"
+   ]
+  ]
+ },
  "this|ðˈɪs": {
   "main": [
    "af_bella",
@@ -990,12 +1444,46 @@
   ],
   "extra": []
  },
+ "total|tˈoʊɾəl": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": []
+ },
  "tree|tɹˈiː": {
   "main": [
    "af_heart",
    "please"
   ],
   "extra": []
+ },
+ "twelve|twˈɛlv": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": []
+ },
+ "twenty|twˈɛnti": {
+  "main": [
+   "af_bella",
+   "word"
+  ],
+  "extra": [
+   [
+    "am_michael",
+    "word"
+   ],
+   [
+    "af_sarah",
+    "word"
+   ],
+   [
+    "am_adam",
+    "word"
+   ]
+  ]
  },
  "two|tˈuː": {
   "main": [
@@ -1042,6 +1530,13 @@
  "we|wˈiː": {
   "main": [
    "af_bella",
+   "word"
+  ],
+  "extra": []
+ },
+ "wife|wˈaɪf": {
+  "main": [
+   "af_sarah",
    "word"
   ],
   "extra": []

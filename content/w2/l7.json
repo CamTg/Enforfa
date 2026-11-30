@@ -782,6 +782,14 @@
           ],
           "label": "Mục tiêu và giờ học của bạn cho tuần sau",
           "placeholder": "Ví dụ: hỏi giá một món đồ bằng tiếng Anh; học lúc 8 giờ tối ở bàn ăn"
+        },
+        {
+          "type": "text",
+          "title": "Nghe thêm",
+          "body": [
+            "Nếu còn thời gian, bạn xem hai bài của loạt Let's Learn English do VOA Learning English làm. Bài 4 hỏi tên đồ vật, bài 5 hỏi một người đang ở đâu: [Lesson 4: What Is It?](https://learningenglish.voanews.com/a/lets-learn-english-lesson-4/3168920.html), [Lesson 5: Where Are You?](https://learningenglish.voanews.com/a/lets-learn-english-lesson-5-where-are-you/3168971.html)",
+            "Hai bài ấy có những từ bạn chưa học. Bạn chỉ cần nghe ra các câu What is it? và Where are you? cùng câu trả lời. Liên kết mở trang của VOA và cần có mạng."
+          ]
         }
       ]
     }

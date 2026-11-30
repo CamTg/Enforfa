@@ -18,7 +18,7 @@ ap.add_argument("--models", default=os.path.expanduser("~/tts/models"))
 args = ap.parse_args()
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-sys.path.insert(0, os.path.join(ROOT, "tools"))
+sys.path.insert(0, os.path.join(ROOT, "tools")); sys.path.insert(0, HERE)
 import build_audio as B
 from kokoro_onnx import Kokoro
 import sherpa_onnx
@@ -33,6 +33,9 @@ HOMO={"e":["e","ee"],"b":["b","be","bee"],"c":["c","see","sea"],"d":["d","dee"],
 "f":["f","ef"],"h":["h","age","aitch"],"i":["i","eye","aye"],"j":["j","jay"],"k":["k","kay","okay"],"l":["l","el","elle"],"m":["m","em"],"n":["n","en","and","an"],"o":["o","oh"],"q":["q","queue","cue"],"r":["r","are"],"s":["s","es","as"],"u":["u","you"],"w":["w","doubleu"],"x":["x","ex"],"y":["y","why"],
 "six":["six","6"],"fill":["fill","phil"],"no":["no","know"],"we":["we","wee"],"two":["two","to","too","2"],"zero":["zero","0"],"one":["one","1","won"],"three":["three","3"],"four":["four","4","for"],"five":["five","5"],"seven":["seven","7"],"eight":["eight","8","ate"],"nine":["nine","9"],"ten":["ten","10"],"oh":["oh","o"],
 "see":["see","sea","c"],"your":["your","you're","yore"],"bye":["bye","by","buy"],"hi":["hi","high"],"too":["too","to","two","2"],"june":["june"],"check":["check","cheque"],"feel":["feel"],"seat":["seat"],"meet":["meet","meat"],"right":["right","write"],"son":["son","sun"],"where":["where","wear"],"there":["there","their"],"day":["day"],"call":["call"],"boy":["boy"],"father":["father"],"ok":["ok","okay"]}
+from so import words as _num
+HOMO.update({_num(n):[_num(n),str(n)] for n in range(11,100)})
+HOMO.update({"sale":["sale","sail"],"cents":["cents","sense"],"tax":["tax","tacks"],"cash":["cash","cache"],"of":["of","uv"],"bill":["bill"],"wife":["wife"]})
 def ok(w,h):
     h=re.sub(r"[^a-z0-9]","",h.lower()); w=re.sub(r"[^a-z0-9]","",w.lower()); return h in HOMO.get(w,[w])
 

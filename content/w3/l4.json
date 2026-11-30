@@ -1,0 +1,962 @@
+{
+  "id": "w3-l4",
+  "title": "Âm /f/ cuối từ",
+  "goal": "Hết bài này, bạn đọc đủ âm /f/ cuối của half và off, nghe ra half với have, và đọc đủ hai âm cuối của twelve.",
+  "speakers": {
+    "doc": {
+      "name": "",
+      "voice": "af_heart"
+    },
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "minh": {
+      "name": "Minh",
+      "voice": "am_michael"
+    }
+  },
+  "listenNote": "Một đoạn hội thoại ngắn nghe ba lượt, và mười từ xếp theo âm cuối",
+  "audio": {
+    "d1": {
+      "text": "Nice bag!",
+      "voice": "am_michael"
+    },
+    "d2": {
+      "text": "Thanks. It's half off.",
+      "voice": "af_heart"
+    },
+    "d3": {
+      "text": "Half off?",
+      "voice": "am_michael",
+      "contour": "rise"
+    },
+    "d4": {
+      "text": "Yes. It's twelve dollars.",
+      "voice": "af_heart"
+    },
+    "half": {
+      "text": "half",
+      "voice": "af_sarah",
+      "ipa": "hˈæf."
+    },
+    "half__2": {
+      "text": "half",
+      "voice": "am_adam",
+      "ipa": "hˈæf."
+    },
+    "half__3": {
+      "text": "half",
+      "voice": "am_fenrir",
+      "ipa": "hˈæf."
+    },
+    "off": {
+      "text": "off",
+      "voice": "af_sarah",
+      "ipa": "ˈɔːf."
+    },
+    "safe": {
+      "text": "safe",
+      "voice": "af_bella",
+      "ipa": "sˈeɪf."
+    },
+    "safe__2": {
+      "text": "safe",
+      "voice": "af_sarah",
+      "ipa": "sˈeɪf."
+    },
+    "safe__3": {
+      "text": "safe",
+      "voice": "af_heart",
+      "ipa": "sˈeɪf."
+    },
+    "safe__4": {
+      "text": "safe",
+      "voice": "am_michael",
+      "ipa": "sˈeɪf.",
+      "cut": true
+    },
+    "wife": {
+      "text": "wife",
+      "voice": "af_sarah",
+      "ipa": "wˈaɪf."
+    },
+    "five": {
+      "text": "five",
+      "voice": "af_heart",
+      "ipa": "fˈaɪv.",
+      "cut": true
+    },
+    "have": {
+      "text": "have",
+      "voice": "af_bella",
+      "ipa": "hˈæv."
+    },
+    "have__2": {
+      "text": "have",
+      "voice": "am_michael",
+      "ipa": "hˈæv."
+    },
+    "have__3": {
+      "text": "have",
+      "voice": "af_sarah",
+      "ipa": "hˈæv."
+    },
+    "have__4": {
+      "text": "have",
+      "voice": "am_adam",
+      "ipa": "hˈæv."
+    },
+    "twelve": {
+      "text": "twelve",
+      "voice": "af_bella",
+      "ipa": "twˈɛlv."
+    },
+    "total": {
+      "text": "total",
+      "voice": "af_bella",
+      "ipa": "tˈoʊɾəl."
+    },
+    "bill": {
+      "text": "bill",
+      "voice": "af_bella",
+      "ipa": "bˈɪl."
+    },
+    "call": {
+      "text": "call",
+      "voice": "af_bella",
+      "ipa": "kˈɔːl."
+    },
+    "save": {
+      "text": "save",
+      "voice": "af_bella",
+      "ipa": "sˈeɪv."
+    },
+    "save__2": {
+      "text": "save",
+      "voice": "am_michael",
+      "ipa": "sˈeɪv."
+    },
+    "save__3": {
+      "text": "save",
+      "voice": "af_sarah",
+      "ipa": "sˈeɪv."
+    },
+    "save__4": {
+      "text": "save",
+      "voice": "am_adam",
+      "ipa": "sˈeɪv."
+    },
+    "of": {
+      "text": "of",
+      "voice": "af_bella",
+      "ipa": "ˈʌv."
+    },
+    "p_half": {
+      "text": "half, have, half, have.",
+      "voice": "af_sarah",
+      "spell": [
+        "hˈæf.",
+        "hˈæv.",
+        "hˈæf.",
+        "hˈæv."
+      ],
+      "gap": 0.45
+    },
+    "p_safe": {
+      "text": "safe, save, safe, save.",
+      "voice": "af_bella",
+      "spell": [
+        "sˈeɪf.",
+        "sˈeɪv.",
+        "sˈeɪf.",
+        "sˈeɪv."
+      ],
+      "gap": 0.45
+    },
+    "half_off": {
+      "text": "half off",
+      "voice": "af_heart"
+    },
+    "five_off": {
+      "text": "five dollars off",
+      "voice": "af_heart"
+    },
+    "five_bill": {
+      "text": "a five-dollar bill",
+      "voice": "af_heart"
+    },
+    "thirteen": {
+      "text": "thirteen",
+      "voice": "af_bella",
+      "ipa": "θˌɜːtˈiːn."
+    },
+    "thirteen__2": {
+      "text": "thirteen",
+      "voice": "am_michael",
+      "ipa": "θˌɜːtˈiːn."
+    },
+    "thirteen__3": {
+      "text": "thirteen",
+      "voice": "af_sarah",
+      "ipa": "θˌɜːtˈiːn."
+    },
+    "thirteen__4": {
+      "text": "thirteen",
+      "voice": "am_adam",
+      "ipa": "θˌɜːtˈiːn."
+    },
+    "fifty": {
+      "text": "fifty",
+      "voice": "af_bella",
+      "ipa": "fˈɪfti."
+    },
+    "fifty__2": {
+      "text": "fifty",
+      "voice": "am_michael",
+      "ipa": "fˈɪfti."
+    },
+    "fifty__3": {
+      "text": "fifty",
+      "voice": "af_sarah",
+      "ipa": "fˈɪfti."
+    },
+    "fifty__4": {
+      "text": "fifty",
+      "voice": "am_adam",
+      "ipa": "fˈɪfti."
+    },
+    "back": {
+      "text": "back",
+      "voice": "af_bella",
+      "ipa": "bˈæk."
+    },
+    "back__2": {
+      "text": "back",
+      "voice": "am_michael",
+      "ipa": "bˈæk."
+    },
+    "back__3": {
+      "text": "back",
+      "voice": "af_sarah",
+      "ipa": "bˈæk."
+    },
+    "back__4": {
+      "text": "back",
+      "voice": "am_adam",
+      "ipa": "bˈæk."
+    },
+    "live": {
+      "text": "live",
+      "voice": "af_heart",
+      "ipa": "lˈɪv.",
+      "cut": true
+    },
+    "its_half_off": {
+      "text": "It's half off.",
+      "voice": "af_heart"
+    },
+    "its_half_off__2": {
+      "text": "It's half off.",
+      "voice": "am_michael"
+    },
+    "its_half_off__3": {
+      "text": "It's half off.",
+      "voice": "af_jessica"
+    },
+    "m_f": {
+      "text": "half, off, safe, wife.",
+      "voice": "af_heart"
+    },
+    "m_vl": {
+      "text": "five, twelve, total, bill.",
+      "voice": "af_heart"
+    },
+    "m_12": {
+      "text": "It's twelve dollars.",
+      "voice": "af_heart"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Giảm nửa giá",
+          "body": [
+            "Minh khen cái túi mới của Lan. Bạn nghe đoạn hội thoại ba lượt, rồi nghe mười từ xếp theo âm cuối. Khi nghe, bạn để ý âm đứng cuối mỗi từ."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Giảm nửa giá, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "d1",
+              "chunks": [
+                {
+                  "en": "Nice bag!",
+                  "vi": "túi đẹp đấy!"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "chunks": [
+                {
+                  "en": "Thanks.",
+                  "vi": "cảm ơn."
+                },
+                {
+                  "en": "It's",
+                  "vi": "nó đang"
+                },
+                {
+                  "en": "half off.",
+                  "vi": "giảm nửa giá."
+                }
+              ]
+            },
+            {
+              "speaker": "minh",
+              "audio": "d3",
+              "chunks": [
+                {
+                  "en": "Half off?",
+                  "vi": "giảm nửa giá à?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "chunks": [
+                {
+                  "en": "Yes.",
+                  "vi": "ừ."
+                },
+                {
+                  "en": "It's",
+                  "vi": "giá là"
+                },
+                {
+                  "en": "twelve dollars.",
+                  "vi": "mười hai đô."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Giảm nửa giá, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "d1",
+              "vi": "Túi đẹp đấy!"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "vi": "Cảm ơn. Nó đang giảm nửa giá."
+            },
+            {
+              "speaker": "minh",
+              "audio": "d3",
+              "vi": "Giảm nửa giá à?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "vi": "Ừ. Giá là mười hai đô."
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Giảm nửa giá, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "d1"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2"
+            },
+            {
+              "speaker": "minh",
+              "audio": "d3"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4"
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Âm cuối /f/",
+          "layout": "list",
+          "lines": [
+            {
+              "speaker": "doc",
+              "audio": "half",
+              "chunks": [
+                {
+                  "en": "half",
+                  "vi": "/hæf/ · một nửa",
+                  "audio": "half"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "off",
+              "chunks": [
+                {
+                  "en": "off",
+                  "vi": "/ɔːf/ · giảm; tắt",
+                  "audio": "off"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "safe",
+              "chunks": [
+                {
+                  "en": "safe",
+                  "vi": "/seɪf/ · an toàn",
+                  "audio": "safe"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "wife",
+              "chunks": [
+                {
+                  "en": "wife",
+                  "vi": "/waɪf/ · vợ",
+                  "audio": "wife"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Ôn âm cuối /v/ và /l/",
+          "layout": "list",
+          "lines": [
+            {
+              "speaker": "doc",
+              "audio": "five",
+              "chunks": [
+                {
+                  "en": "five",
+                  "vi": "/faɪv/ · số năm",
+                  "audio": "five"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "have",
+              "chunks": [
+                {
+                  "en": "have",
+                  "vi": "/hæv/ · có",
+                  "audio": "have"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "twelve",
+              "chunks": [
+                {
+                  "en": "twelve",
+                  "vi": "/twɛlv/ · số mười hai",
+                  "audio": "twelve"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "total",
+              "chunks": [
+                {
+                  "en": "total",
+                  "vi": "/ˈtoʊtəl/ · tổng cộng",
+                  "audio": "total"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "bill",
+              "chunks": [
+                {
+                  "en": "bill",
+                  "vi": "/bɪl/ · tờ tiền; hóa đơn",
+                  "audio": "bill"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "call",
+              "chunks": [
+                {
+                  "en": "call",
+                  "vi": "/kɔːl/ · gọi điện",
+                  "audio": "call"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoc",
+      "title": "Học",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Âm /f/ ở cuối từ",
+          "body": [
+            "Tiếng Việt có âm /f/ ở đầu âm tiết, như trong \"phở\", nhưng không có ở cuối. Vì vậy người Việt hay bỏ âm này: half thành \"ha\", off thành \"o\".",
+            "Để đọc /f/, răng trên chạm nhẹ môi dưới và bạn thổi hơi ra. Ở cuối từ, bạn giữ tiếng gió ấy cho tới khi nghe rõ: {{half}}, {{off}}, {{safe}}, {{wife}}."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "/f/ và /v/",
+          "body": [
+            "/f/ và /v/ đặt môi và răng giống nhau. /v/ có rung ở cổ họng, còn /f/ chỉ có hơi. Bạn nghe liền từng cặp: {{p_half}} {{p_safe}}",
+            "Như với bed và bet ở tuần 2, nguyên âm đứng trước /v/ đọc dài hơn nguyên âm đứng trước /f/."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Chữ viết và cách đọc",
+          "body": [
+            "{{half}} viết có chữ l, nhưng chữ l ấy không được đọc.",
+            "{{off}} kết thúc bằng /f/. Còn {{of|của}}, viết chỉ khác một chữ f, lại kết thúc bằng /v/."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "half off",
+          "body": [
+            "{{half_off|giảm nửa giá}} là cụm bạn sẽ thấy trên biển giảm giá. Hai âm /f/ đứng cuối hai từ liền nhau, và bạn đọc đủ cả hai.",
+            "Đứng sau một số tiền, off nghĩa là giảm chừng ấy: {{five_off|giảm năm đô}}."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Ôn /v/ và /l/ cuối",
+          "body": [
+            "Hai âm cuối này bạn đã luyện ở tuần 2. Tuần này chúng nằm trong những từ về tiền: {{five}}, {{total}}, {{bill}}.",
+            "{{twelve}} kết thúc bằng hai âm liền nhau, /l/ rồi /v/. Bạn đưa đầu lưỡi lên cho /l/, rồi để răng trên chạm môi dưới cho /v/."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "bill",
+          "body": [
+            "{{bill}} có hai nghĩa hay gặp. Nghĩa thứ nhất là tờ tiền giấy: {{five_bill|một tờ năm đô}}.",
+            "Nghĩa thứ hai là hóa đơn phải trả, như hóa đơn tiền điện."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luyen",
+      "title": "Luyện",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Ôn tai, rồi tới /f/ và /v/",
+          "body": [
+            "Bốn câu đầu ôn lại các cặp số của bài 2 và hai cặp từ của tuần 1, tuần 2. Sau đó là các cặp từ của bài này.",
+            "Mỗi lần mở một câu, bạn nghe một giọng đọc khác nhau."
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một số rồi chọn số bạn vừa nghe.",
+          "audio": "thirteen",
+          "layout": "row",
+          "options": [
+            {
+              "text": "13",
+              "correct": true
+            },
+            {
+              "text": "30"
+            }
+          ],
+          "explain": "thirteen là 13: có âm /n/ ở cuối và đuôi dài.",
+          "review": [
+            "w3-l2/13-30"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một số rồi chọn số bạn vừa nghe.",
+          "audio": "fifty",
+          "layout": "row",
+          "options": [
+            {
+              "text": "15"
+            },
+            {
+              "text": "50",
+              "correct": true
+            }
+          ],
+          "explain": "fifty là 50: đuôi ngắn, không có /n/.",
+          "review": [
+            "w3-l2/50",
+            "w3-l2/13-30"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "back",
+          "layout": "row",
+          "options": [
+            {
+              "text": "bag"
+            },
+            {
+              "text": "back",
+              "correct": true
+            }
+          ],
+          "explain": "back có nguyên âm ngắn hơn và kết thúc bằng /k/.",
+          "review": [
+            "w2-l2/bag"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "live",
+          "layout": "row",
+          "options": [
+            {
+              "text": "leave"
+            },
+            {
+              "text": "live",
+              "correct": true
+            }
+          ],
+          "explain": "live có âm /ɪ/ ngắn.",
+          "review": [
+            "w1-l4/live"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "half",
+          "layout": "row",
+          "options": [
+            {
+              "text": "half",
+              "correct": true
+            },
+            {
+              "text": "have"
+            }
+          ],
+          "explain": "half kết thúc bằng /f/: chỉ có hơi, không rung.",
+          "review": [
+            "w3-l4/half"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "have",
+          "layout": "row",
+          "options": [
+            {
+              "text": "half"
+            },
+            {
+              "text": "have",
+              "correct": true
+            }
+          ],
+          "explain": "have kết thúc bằng /v/: có rung, và nguyên âm dài hơn.",
+          "review": [
+            "w3-l4/half"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "safe",
+          "layout": "row",
+          "options": [
+            {
+              "text": "safe",
+              "correct": true
+            },
+            {
+              "text": "save"
+            }
+          ],
+          "explain": "safe kết thúc bằng /f/: chỉ có hơi, không rung.",
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "save",
+          "layout": "row",
+          "options": [
+            {
+              "text": "safe"
+            },
+            {
+              "text": "save",
+              "correct": true
+            }
+          ],
+          "explain": "save kết thúc bằng /v/: có rung, và nguyên âm dài hơn.",
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe hai từ. Hai từ giống nhau hay khác nhau?",
+          "audio": [
+            "half",
+            "have"
+          ],
+          "layout": "row",
+          "options": [
+            {
+              "text": "Giống"
+            },
+            {
+              "text": "Khác",
+              "correct": true
+            }
+          ],
+          "explain": "Từ đầu là half, từ sau là have.",
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe hai từ. Hai từ giống nhau hay khác nhau?",
+          "audio": [
+            "safe",
+            "safe"
+          ],
+          "layout": "row",
+          "options": [
+            {
+              "text": "Giống",
+              "correct": true
+            },
+            {
+              "text": "Khác"
+            }
+          ],
+          "explain": "Cả hai lần đều là safe.",
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu dưới đây. Câu ấy nghĩa là gì?",
+          "audio": "its_half_off",
+          "options": [
+            {
+              "text": "Nó đang giảm nửa giá.",
+              "correct": true
+            },
+            {
+              "text": "Nó có một nửa."
+            },
+            {
+              "text": "Nó đã tắt."
+            }
+          ],
+          "explain": "It's half off nghĩa là món ấy đang giảm nửa giá.",
+          "review": [
+            "w3-l4/half-off"
+          ],
+          "vary": true
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Bạn đọc từng nhóm từ theo mẫu, thu âm lại, rồi nghe bản thu. Mỗi nhóm có một điểm cần chú ý khi nghe lại."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "f",
+          "prompt": "Đọc nhóm từ có âm cuối /f/.",
+          "model": "m_f",
+          "say": "half, off, safe, wife",
+          "focus": "Nghe xem cuối mỗi từ có tiếng gió của /f/ không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "vl",
+          "prompt": "Đọc nhóm từ ôn âm cuối /v/ và /l/.",
+          "model": "m_vl",
+          "say": "five, twelve, total, bill",
+          "focus": "Nghe xem twelve có đủ /l/ rồi /v/ ở cuối không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "halfoff",
+          "prompt": "Nói rằng món đồ đang giảm nửa giá.",
+          "model": "its_half_off",
+          "say": "It's half off.",
+          "focus": "Nghe xem bạn có đọc đủ cả hai âm /f/ không."
+        },
+        {
+          "type": "speak",
+          "id": "twelve",
+          "prompt": "Nói giá của món đồ: mười hai đô.",
+          "model": "m_12",
+          "say": "It's twelve dollars.",
+          "focus": "Nghe xem cuối twelve có âm /v/ không."
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe một từ rồi gõ lại.",
+          "audio": "half",
+          "answer": "half",
+          "review": [
+            "w3-l4/half"
+          ],
+          "vary": true
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe một từ rồi gõ lại.",
+          "audio": "off",
+          "answer": "off",
+          "review": [
+            "w3-l4/off"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe một từ rồi gõ lại.",
+          "audio": "twelve",
+          "answer": "twelve",
+          "review": [
+            "w3-l1/12"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "its_half_off",
+          "answer": "It's half off.",
+          "review": [
+            "w3-l4/half-off"
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "half",
+      "en": "half",
+      "vi": "một nửa /hæf/ (chữ l không đọc)",
+      "audio": "half"
+    },
+    {
+      "id": "off",
+      "en": "off",
+      "vi": "giảm; tắt /ɔːf/",
+      "audio": "off"
+    },
+    {
+      "id": "half-off",
+      "en": "half off",
+      "vi": "giảm nửa giá",
+      "audio": "half_off"
+    },
+    {
+      "id": "of",
+      "en": "of",
+      "vi": "của /əv/ (chữ f đọc là /v/)",
+      "audio": "of"
+    },
+    {
+      "id": "bill",
+      "en": "bill",
+      "vi": "tờ tiền giấy; hóa đơn /bɪl/",
+      "audio": "bill"
+    },
+    {
+      "id": "total",
+      "en": "total",
+      "vi": "tổng cộng /ˈtoʊtəl/",
+      "audio": "total"
+    },
+    {
+      "id": "five-off",
+      "en": "five dollars off",
+      "vi": "giảm năm đô",
+      "audio": "five_off"
+    }
+  ],
+  "canDo": [
+    "Đọc đủ âm /f/ ở cuối half, off.",
+    "Nghe ra half với have, safe với save.",
+    "Hiểu và nói được It's half off."
+  ],
+  "realTask": "Hôm nay, bạn tìm một biển giảm giá có chữ OFF, trong cửa hàng hoặc trên một tờ quảng cáo, rồi đọc to biển ấy và giữ đủ âm /f/ ở cuối."
+}

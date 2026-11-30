@@ -35,6 +35,25 @@ def norm(s):
     s = s.replace("okay", "ok").replace("oh", "o")
     return " ".join(s.split())
 
+# Whisper hay viết số bằng chữ số ("$12.50", "50% off"). numkey đưa cả hai bên về cùng một dạng để so.
+_ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
+_TENS = dict(zip("twenty thirty forty fifty sixty seventy eighty ninety".split(), range(20, 100, 10)))
+WORDNUM = {w: str(i) for i, w in enumerate(_ONES)}
+WORDNUM.update({w: str(n) for w, n in _TENS.items()})
+WORDNUM.update({f"{t}-{o}": str(n + i) for t, n in _TENS.items() for i, o in enumerate(_ONES[1:10], start=1)})
+WORDNUM.update({"oh": "0", "o": "0", "hundred": "00"})
+
+def numkey(s):
+    s = s.lower().replace("’", "'").replace("%", " percent ")
+    toks = re.findall(r"[a-z']+(?:-[a-z]+)?|\d+", s)
+    toks = [WORDNUM.get(t, t) for t in toks if t not in ("dollars", "dollar", "cents", "cent")]
+    toks = [t for i, t in enumerate(toks) if not (t == "and" and 0 < i < len(toks) - 1 and toks[i - 1].isdigit() and toks[i + 1].isdigit())]
+    out = []
+    for t in toks:
+        if t.isdigit() and out and out[-1].isdigit(): out[-1] += t
+        else: out.append(t)
+    return " ".join((t.lstrip("0") or "0") if t.isdigit() else t.replace("okay", "ok").replace("-", " ") for t in out)
+
 def load(path):
     wav = path + ".chk.wav"
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", path, "-ac", "1", "-ar", "16000", wav], check=True)
@@ -78,7 +97,7 @@ for p in files:
             r["missing"] = True; out.append(r); print("MISSING", f); continue
         x, sr = load(f)
         r.update(measure(x, sr)); r["heard"] = asr(x, sr)
-        r["ok"] = norm(r["heard"]) == norm(r["text"])
+        r["ok"] = norm(r["heard"]) == norm(r["text"]) or numkey(r["heard"]) == numkey(r["text"])
         out.append(r)
         print(("  " if r["ok"] else "!!"), lid, aid, "|", spec["text"], "|", r["heard"], "|", r["dur"], r["peak"], r["rms_db"], r["lead"], r["trail"], r["gap"], r["start_db"], r["end_db"], flush=True)
 if args.out:

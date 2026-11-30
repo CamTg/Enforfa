@@ -1,0 +1,816 @@
+{
+  "id": "w3-l5",
+  "title": "Trả tiền và nhận tiền thối",
+  "goal": "Hết bài này, bạn trả lời được Cash or card?, đưa tiền với Here's twenty, và nghe ra số tiền thối.",
+  "speakers": {
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "staff": {
+      "name": "Nhân viên",
+      "voice": "af_jessica"
+    }
+  },
+  "audio": {
+    "d1": {
+      "text": "Your total is seventeen fifty.",
+      "voice": "af_jessica"
+    },
+    "d2": {
+      "text": "Sorry? Seventeen or seventy?",
+      "voice": "af_heart",
+      "ipa": "sˈɑːɹi? sˌɛvəntˈiːn ɔːɹ sˈɛvənti?"
+    },
+    "d3": {
+      "text": "Seventeen. Seventeen fifty. Cash or card?",
+      "voice": "af_jessica",
+      "ipa": "sˌɛvəntˈiːn. sˈɛvəntˌiːn fˈɪfti. kˈæʃ ɔːɹ kˈɑːɹd?"
+    },
+    "d4": {
+      "text": "Cash. Here's twenty.",
+      "voice": "af_heart"
+    },
+    "d5": {
+      "text": "Your change is two fifty. Here you go.",
+      "voice": "af_jessica"
+    },
+    "d6": {
+      "text": "Thank you.",
+      "voice": "af_heart"
+    },
+    "cash_or_card": {
+      "text": "Cash or card?",
+      "voice": "af_jessica"
+    },
+    "cash_or_card__2": {
+      "text": "Cash or card?",
+      "voice": "am_adam"
+    },
+    "cash_or_card__3": {
+      "text": "Cash or card?",
+      "voice": "am_michael"
+    },
+    "card_please": {
+      "text": "Card, please.",
+      "voice": "af_heart"
+    },
+    "cash_please": {
+      "text": "Cash, please.",
+      "voice": "af_heart"
+    },
+    "heres_twenty": {
+      "text": "Here's twenty.",
+      "voice": "af_heart"
+    },
+    "your_change": {
+      "text": "Your change is two fifty.",
+      "voice": "af_jessica"
+    },
+    "ask_17": {
+      "text": "Seventeen or seventy?",
+      "voice": "af_heart",
+      "ipa": "sˌɛvəntˈiːn ɔːɹ sˈɛvənti?"
+    },
+    "cash": {
+      "text": "cash",
+      "voice": "af_bella",
+      "ipa": "kˈæʃ."
+    },
+    "card": {
+      "text": "card",
+      "voice": "af_sarah",
+      "ipa": "kˈɑːɹd."
+    },
+    "change": {
+      "text": "change",
+      "voice": "af_bella",
+      "ipa": "tʃˈeɪndʒ."
+    },
+    "seventeen": {
+      "text": "seventeen",
+      "voice": "af_bella",
+      "ipa": "sˌɛvəntˈiːn."
+    },
+    "seventeen__2": {
+      "text": "seventeen",
+      "voice": "am_michael",
+      "ipa": "sˌɛvəntˈiːn."
+    },
+    "seventeen__3": {
+      "text": "seventeen",
+      "voice": "af_sarah",
+      "ipa": "sˌɛvəntˈiːn."
+    },
+    "seventeen__4": {
+      "text": "seventeen",
+      "voice": "am_adam",
+      "ipa": "sˌɛvəntˈiːn."
+    },
+    "seventy": {
+      "text": "seventy",
+      "voice": "af_bella",
+      "ipa": "sˈɛvənti."
+    },
+    "seventy__2": {
+      "text": "seventy",
+      "voice": "am_michael",
+      "ipa": "sˈɛvənti."
+    },
+    "seventy__3": {
+      "text": "seventy",
+      "voice": "af_sarah",
+      "ipa": "sˈɛvənti."
+    },
+    "seventy__4": {
+      "text": "seventy",
+      "voice": "am_adam",
+      "ipa": "sˈɛvənti."
+    },
+    "t1750": {
+      "text": "Your total is seventeen fifty.",
+      "voice": "af_jessica"
+    },
+    "c350": {
+      "text": "Your change is three fifty.",
+      "voice": "af_jessica"
+    },
+    "c215": {
+      "text": "Your change is two fifteen.",
+      "voice": "af_jessica"
+    },
+    "q_bag": {
+      "text": "Do you have a bag?",
+      "voice": "af_jessica",
+      "contour": "rise"
+    },
+    "yes_i_do": {
+      "text": "Yes, I do.",
+      "voice": "af_heart"
+    },
+    "q_total15": {
+      "text": "Your total is fifteen dollars.",
+      "voice": "af_jessica"
+    },
+    "a_total15": {
+      "text": "Fifteen dollars. Here you go.",
+      "voice": "af_heart"
+    },
+    "q_nice": {
+      "text": "Have a nice day!",
+      "voice": "af_jessica"
+    },
+    "a_nice": {
+      "text": "Thanks. You, too.",
+      "voice": "af_heart"
+    },
+    "q_receipt": {
+      "text": "Do you want a receipt?",
+      "voice": "af_jessica",
+      "contour": "rise"
+    },
+    "m_again": {
+      "text": "Sorry? Can you say that again?",
+      "voice": "af_heart",
+      "contour": "rise"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Lan trả tiền mặt",
+          "body": [
+            "Lan trả tiền ở quầy. Lần này người thu ngân hỏi Lan trả bằng gì, rồi đưa lại tiền thối. Bạn nghe đoạn hội thoại ba lượt."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Tiền mặt hay thẻ, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "d1",
+              "chunks": [
+                {
+                  "en": "Your total",
+                  "vi": "tổng cộng của chị"
+                },
+                {
+                  "en": "is",
+                  "vi": "là"
+                },
+                {
+                  "en": "seventeen fifty.",
+                  "vi": "17 đô 50."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "chunks": [
+                {
+                  "en": "Sorry?",
+                  "vi": "chị nói gì cơ?"
+                },
+                {
+                  "en": "Seventeen",
+                  "vi": "mười bảy"
+                },
+                {
+                  "en": "or",
+                  "vi": "hay"
+                },
+                {
+                  "en": "seventy?",
+                  "vi": "bảy mươi?"
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "d3",
+              "chunks": [
+                {
+                  "en": "Seventeen.",
+                  "vi": "mười bảy."
+                },
+                {
+                  "en": "Seventeen fifty.",
+                  "vi": "17 đô 50."
+                },
+                {
+                  "en": "Cash",
+                  "vi": "tiền mặt"
+                },
+                {
+                  "en": "or card?",
+                  "vi": "hay thẻ?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "chunks": [
+                {
+                  "en": "Cash.",
+                  "vi": "tiền mặt."
+                },
+                {
+                  "en": "Here's",
+                  "vi": "đây là"
+                },
+                {
+                  "en": "twenty.",
+                  "vi": "hai mươi đô."
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "d5",
+              "chunks": [
+                {
+                  "en": "Your change",
+                  "vi": "tiền thối của chị"
+                },
+                {
+                  "en": "is",
+                  "vi": "là"
+                },
+                {
+                  "en": "two fifty.",
+                  "vi": "2 đô 50."
+                },
+                {
+                  "en": "Here you go.",
+                  "vi": "của chị đây."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d6",
+              "chunks": [
+                {
+                  "en": "Thank you.",
+                  "vi": "cảm ơn chị."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Tiền mặt hay thẻ, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "d1",
+              "vi": "Tổng cộng của chị là 17 đô 50."
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "vi": "Chị nói gì cơ? Mười bảy hay bảy mươi?"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d3",
+              "vi": "Mười bảy. 17 đô 50. Chị trả tiền mặt hay thẻ?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "vi": "Tiền mặt. Tôi gửi hai mươi đô."
+            },
+            {
+              "speaker": "staff",
+              "audio": "d5",
+              "vi": "Tiền thối của chị là 2 đô 50. Của chị đây."
+            },
+            {
+              "speaker": "lan",
+              "audio": "d6",
+              "vi": "Cảm ơn chị."
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Tiền mặt hay thẻ, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "d1"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d3"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d5"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoc",
+      "title": "Học",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Cash or card?",
+          "body": [
+            "{{cash_or_card|Tiền mặt hay thẻ?}} là câu người thu ngân hỏi để biết bạn trả bằng gì. {{cash}} là tiền mặt, {{card}} là thẻ.",
+            "Bạn đáp bằng một trong hai từ ấy, và thêm please cho lịch sự: {{card_please|Thẻ ạ.}} hoặc {{cash_please|Tiền mặt ạ.}}"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Here's twenty.",
+          "body": [
+            "Khi đưa tiền, bạn nói Here's rồi tới số tiền mình đưa: {{heres_twenty|Tôi gửi hai mươi đô.}}",
+            "Here's là dạng gọn của Here is. Trong câu này người ta thường bỏ chữ dollars, vì ai cũng hiểu đó là tiền."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "change",
+          "body": [
+            "{{change}} ở quầy tính tiền nghĩa là tiền thối: {{your_change|Tiền thối của chị là 2 đô 50.}}",
+            "Trong các tình huống khác, change còn có nghĩa là thay đổi. Ở quầy, bạn chỉ cần nghĩa tiền thối."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Nhẩm tiền thối",
+          "body": [
+            "Lan đưa 20 đô cho hóa đơn 17 đô 50, nên tiền thối là 2 đô 50.",
+            "Khi đã nhẩm trước, bạn chỉ còn phải nghe xem người thu ngân có nói đúng con số ấy không. Như vậy dễ hơn nhiều so với nghe một số hoàn toàn lạ."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Hỏi lại một con số",
+          "body": [
+            "Khi chưa chắc mình nghe số nào, bạn đọc cả hai số ra và để người kia chọn: {{ask_17|Mười bảy hay bảy mươi?}}",
+            "Đây là cách hỏi bạn đã gặp ở bài 2 với Fifteen or fifty? Người thu ngân sẽ nhắc lại đúng số, thường chậm và rõ hơn."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luyen",
+      "title": "Luyện",
+      "steps": [
+        {
+          "type": "choose",
+          "prompt": "Nghe câu hỏi của người thu ngân rồi chọn câu đáp hợp với câu ấy.",
+          "audio": "cash_or_card",
+          "options": [
+            {
+              "text": "Yes, I do."
+            },
+            {
+              "text": "Card, please.",
+              "correct": true
+            },
+            {
+              "text": "You, too."
+            }
+          ],
+          "explain": "Cash or card? hỏi bạn trả bằng tiền mặt hay thẻ.",
+          "review": [
+            "w3-l5/cash-or-card",
+            "w3-l5/card-please"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe tổng tiền rồi chọn nhãn đúng.",
+          "tags": true,
+          "audio": "t1750",
+          "layout": "row",
+          "options": [
+            {
+              "text": "$17.50",
+              "correct": true
+            },
+            {
+              "text": "$70.50"
+            },
+            {
+              "text": "$17.15"
+            }
+          ],
+          "explain": "seventeen fifty: 17 đô và 50 xu.",
+          "review": [
+            "w3-l3/twelve-fifty",
+            "w3-l2/13-30"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một số rồi chọn số bạn vừa nghe.",
+          "audio": "seventy",
+          "layout": "row",
+          "options": [
+            {
+              "text": "17"
+            },
+            {
+              "text": "70",
+              "correct": true
+            }
+          ],
+          "explain": "seventy là 70: đuôi ngắn, không có /n/.",
+          "review": [
+            "w3-l2/70",
+            "w3-l2/13-30"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một số rồi chọn số bạn vừa nghe.",
+          "audio": "seventeen",
+          "layout": "row",
+          "options": [
+            {
+              "text": "17",
+              "correct": true
+            },
+            {
+              "text": "70"
+            }
+          ],
+          "explain": "seventeen là 17: có âm /n/ ở cuối và đuôi dài.",
+          "review": [
+            "w3-l1/17",
+            "w3-l2/13-30"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Tổng tiền là $17.50 và bạn đưa $20. Tiền thối là bao nhiêu?",
+          "tags": true,
+          "layout": "row",
+          "options": [
+            {
+              "text": "$3.50"
+            },
+            {
+              "text": "$2.50",
+              "correct": true
+            },
+            {
+              "text": "$12.50"
+            }
+          ],
+          "explain": "20 trừ 17.50 còn 2.50.",
+          "review": [
+            "w3-l5/change"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe số tiền thối rồi chọn nhãn đúng.",
+          "tags": true,
+          "audio": "c350",
+          "layout": "row",
+          "options": [
+            {
+              "text": "$3.15"
+            },
+            {
+              "text": "$30.50"
+            },
+            {
+              "text": "$3.50",
+              "correct": true
+            }
+          ],
+          "explain": "three fifty: 3 đô và 50 xu.",
+          "review": [
+            "w3-l5/your-change"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe số tiền thối rồi chọn nhãn đúng.",
+          "tags": true,
+          "audio": "c215",
+          "layout": "row",
+          "options": [
+            {
+              "text": "$2.50"
+            },
+            {
+              "text": "$2.15",
+              "correct": true
+            }
+          ],
+          "explain": "two fifteen: 2 đô và 15 xu. fifteen có âm /n/ ở cuối.",
+          "review": [
+            "w3-l5/your-change",
+            "w3-l2/13-30"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn nghe tổng tiền mà chưa chắc là 17 hay 70 đô. Bạn nói câu nào?",
+          "options": [
+            {
+              "text": "Cash or card?"
+            },
+            {
+              "text": "Seventeen or seventy?",
+              "correct": true
+            },
+            {
+              "text": "Here's twenty."
+            }
+          ],
+          "explain": "Bạn đọc cả hai số ra để người thu ngân chọn.",
+          "review": [
+            "w3-l5/seventeen-or-seventy"
+          ]
+        },
+        {
+          "type": "order",
+          "prompt": "Bấm lần lượt các chữ để xếp thành câu \"Tiền thối của chị là 2 đô 50.\"",
+          "words": [
+            "is",
+            "two fifty",
+            "Your",
+            "change"
+          ],
+          "answer": [
+            "Your",
+            "change",
+            "is",
+            "two fifty"
+          ],
+          "audio": "your_change",
+          "gloss": "Tiền thối của chị là 2 đô 50.",
+          "review": [
+            "w3-l5/your-change"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Bạn đóng vai người mua ở quầy tính tiền. Bạn nghe người thu ngân, thu âm câu của mình, rồi nghe lại và so với mẫu."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "ask",
+          "prompt": "Người thu ngân báo tổng tiền mà bạn chưa chắc. Bạn hỏi lại: mười bảy hay bảy mươi?",
+          "ask": "d1",
+          "model": "ask_17",
+          "say": "Seventeen or seventy?",
+          "focus": "Nghe xem seventeen của bạn có âm /n/ ở cuối, còn seventy thì không."
+        },
+        {
+          "type": "speak",
+          "id": "card",
+          "prompt": "Người thu ngân hỏi bạn trả bằng gì. Bạn trả bằng thẻ.",
+          "ask": "cash_or_card",
+          "model": "card_please",
+          "say": "Card, please.",
+          "focus": "Nghe xem cuối card có âm /d/, và cuối please có âm /z/ không."
+        },
+        {
+          "type": "speak",
+          "id": "here",
+          "prompt": "Bạn trả tiền mặt và đưa một tờ hai mươi đô.",
+          "model": "heres_twenty",
+          "say": "Here's twenty.",
+          "focus": "Nghe xem cuối Here's có âm /z/ không."
+        },
+        {
+          "type": "quick",
+          "id": "register",
+          "prompt": "Đáp nhanh",
+          "context": [
+            "Bây giờ bạn tập đáp ngay. Bạn đang ở quầy tính tiền, có mang túi, và trả bằng thẻ. Người thu ngân nói theo thứ tự bất kỳ.",
+            "Có một câu bạn chưa học. Gặp câu không hiểu, bạn nói Sorry? Can you say that again?"
+          ],
+          "seconds": 4,
+          "items": [
+            {
+              "ask": "q_bag",
+              "model": "yes_i_do",
+              "say": "Yes, I do.",
+              "review": [
+                "w2-l3/yes-i-do"
+              ]
+            },
+            {
+              "ask": "cash_or_card",
+              "model": "card_please",
+              "say": "Card, please.",
+              "review": [
+                "w3-l5/card-please"
+              ]
+            },
+            {
+              "ask": "q_total15",
+              "model": "a_total15",
+              "say": "Fifteen dollars. Here you go.",
+              "review": [
+                "w3-l1/your-total"
+              ]
+            },
+            {
+              "ask": "q_nice",
+              "model": "a_nice",
+              "say": "Thanks. You, too.",
+              "review": [
+                "w3-l1/you-too"
+              ]
+            },
+            {
+              "ask": "q_receipt",
+              "model": "m_again",
+              "say": "Sorry? Can you say that again?",
+              "review": [
+                "w2-l6/say-again"
+              ],
+              "askVi": "Câu này nghĩa là \"Chị có lấy hóa đơn không?\" Bạn chưa học câu này, nên hỏi lại là cách đáp đúng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe rồi gõ lại số tiền bằng chữ số.",
+          "audio": "t1750",
+          "answer": "17.50",
+          "review": [
+            "w3-l3/twelve-fifty"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe rồi gõ lại số tiền bằng chữ số.",
+          "audio": "c215",
+          "answer": "2.15",
+          "review": [
+            "w3-l5/your-change"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "cash_or_card",
+          "answer": "Cash or card?",
+          "review": [
+            "w3-l5/cash-or-card"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "heres_twenty",
+          "answer": "Here's twenty.",
+          "review": [
+            "w3-l5/heres-twenty"
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "cash-or-card",
+      "en": "Cash or card?",
+      "vi": "Tiền mặt hay thẻ?",
+      "audio": "cash_or_card"
+    },
+    {
+      "id": "cash",
+      "en": "cash",
+      "vi": "tiền mặt",
+      "audio": "cash"
+    },
+    {
+      "id": "card-please",
+      "en": "Card, please.",
+      "vi": "Thẻ ạ.",
+      "audio": "card_please"
+    },
+    {
+      "id": "heres-twenty",
+      "en": "Here's twenty.",
+      "vi": "Tôi gửi hai mươi đô.",
+      "audio": "heres_twenty"
+    },
+    {
+      "id": "your-change",
+      "en": "Your change is…",
+      "vi": "Tiền thối của bạn là…",
+      "audio": "your_change"
+    },
+    {
+      "id": "change",
+      "en": "change",
+      "vi": "tiền thối",
+      "audio": "change"
+    },
+    {
+      "id": "seventeen-or-seventy",
+      "en": "Seventeen or seventy?",
+      "vi": "Mười bảy hay bảy mươi?",
+      "audio": "ask_17"
+    }
+  ],
+  "canDo": [
+    "Trả lời Cash or card? bằng Cash hoặc Card, please.",
+    "Đưa tiền với Here's twenty.",
+    "Nghe ra tiền thối trong câu Your change is…",
+    "Hỏi lại một con số: Seventeen or seventy?"
+  ],
+  "realTask": "Lần tới đi mua đồ, bạn nghe xem người thu ngân có hỏi Cash or card? không, và trả lời bằng tiếng Anh. Nếu trả tiền mặt, bạn nhẩm trước số tiền thối rồi nghe xem người thu ngân có nói đúng số ấy không."
+}
