@@ -1,0 +1,1252 @@
+{
+  "id": "w12-l2",
+  "title": "Ôn các âm của chặng 1, và cách đọc phiên âm",
+  "goal": "Bài này gom lại những âm bạn đã tập trong mười một tuần, kèm ký hiệu phiên âm của từng âm. Hết bài, bạn nhìn phiên âm của một từ trong từ điển và biết từ ấy có âm nào, nhấn ở đâu.",
+  "speakers": {
+    "doc": {
+      "name": "",
+      "voice": "af_heart"
+    },
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "minh": {
+      "name": "Minh",
+      "voice": "am_michael"
+    }
+  },
+  "listenNote": "Ba cặp nguyên âm và bảy cặp phụ âm, đều là các cặp bạn đã học",
+  "audio": {
+    "leave": {
+      "text": "leave",
+      "voice": "af_heart",
+      "ipa": "lˈiːv.",
+      "cut": true
+    },
+    "leave__2": {
+      "text": "leave",
+      "voice": "am_michael",
+      "ipa": "lˈiːv."
+    },
+    "leave__3": {
+      "text": "leave",
+      "voice": "af_sarah",
+      "ipa": "lˈiːv."
+    },
+    "leave__4": {
+      "text": "leave",
+      "voice": "am_adam",
+      "ipa": "lˈiːv."
+    },
+    "live": {
+      "text": "live",
+      "voice": "af_heart",
+      "ipa": "lˈɪv.",
+      "cut": true
+    },
+    "p_leave": {
+      "text": "leave, live, leave, live.",
+      "voice": "af_heart",
+      "spell": [
+        {
+          "ipa": "lˈiːv",
+          "word": "leave",
+          "cut": "please"
+        },
+        {
+          "ipa": "lˈɪv",
+          "word": "live",
+          "cut": "please"
+        },
+        {
+          "ipa": "lˈiːv",
+          "word": "leave",
+          "cut": "please"
+        },
+        {
+          "ipa": "lˈɪv",
+          "word": "live",
+          "cut": "please"
+        }
+      ],
+      "gap": 0.45
+    },
+    "late": {
+      "text": "late",
+      "voice": "af_bella",
+      "ipa": "lˈeɪt."
+    },
+    "late__2": {
+      "text": "late",
+      "voice": "am_michael",
+      "ipa": "lˈeɪt."
+    },
+    "late__3": {
+      "text": "late",
+      "voice": "af_sarah",
+      "ipa": "lˈeɪt."
+    },
+    "late__4": {
+      "text": "late",
+      "voice": "am_adam",
+      "ipa": "lˈeɪt."
+    },
+    "let": {
+      "text": "let",
+      "voice": "af_bella",
+      "ipa": "lˈɛt."
+    },
+    "let__2": {
+      "text": "let",
+      "voice": "am_michael",
+      "ipa": "lˈɛt."
+    },
+    "let__3": {
+      "text": "let",
+      "voice": "af_sarah",
+      "ipa": "lˈɛt."
+    },
+    "let__4": {
+      "text": "let",
+      "voice": "am_adam",
+      "ipa": "lˈɛt."
+    },
+    "p_late": {
+      "text": "late, let, late, let.",
+      "voice": "af_sarah",
+      "spell": [
+        "lˈeɪt.",
+        "lˈɛt.",
+        "lˈeɪt.",
+        "lˈɛt."
+      ],
+      "gap": 0.45
+    },
+    "bad": {
+      "text": "bad",
+      "voice": "af_bella",
+      "ipa": "bˈæd."
+    },
+    "bad__2": {
+      "text": "bad",
+      "voice": "am_michael",
+      "ipa": "bˈæd."
+    },
+    "bad__3": {
+      "text": "bad",
+      "voice": "af_sarah",
+      "ipa": "bˈæd."
+    },
+    "bad__4": {
+      "text": "bad",
+      "voice": "am_adam",
+      "ipa": "bˈæd."
+    },
+    "bed": {
+      "text": "bed",
+      "voice": "af_sarah",
+      "ipa": "bˈɛd."
+    },
+    "bed__2": {
+      "text": "bed",
+      "voice": "am_michael",
+      "ipa": "bˈɛd."
+    },
+    "bed__3": {
+      "text": "bed",
+      "voice": "am_adam",
+      "ipa": "bˈɛd."
+    },
+    "p_bad": {
+      "text": "bad, bed, bad, bed.",
+      "voice": "af_sarah",
+      "spell": [
+        "bˈæd.",
+        "bˈɛd.",
+        "bˈæd.",
+        "bˈɛd."
+      ],
+      "gap": 0.45
+    },
+    "day": {
+      "text": "day",
+      "voice": "af_bella",
+      "ipa": "dˈeɪ."
+    },
+    "they": {
+      "text": "they",
+      "voice": "af_bella",
+      "ipa": "ðˈeɪ."
+    },
+    "they__2": {
+      "text": "they",
+      "voice": "am_michael",
+      "ipa": "ðˈeɪ."
+    },
+    "they__3": {
+      "text": "they",
+      "voice": "af_sarah",
+      "ipa": "ðˈeɪ."
+    },
+    "they__4": {
+      "text": "they",
+      "voice": "am_adam",
+      "ipa": "ðˈeɪ."
+    },
+    "p_day": {
+      "text": "day, they, day, they.",
+      "voice": "af_bella",
+      "spell": [
+        "dˈeɪ.",
+        "ðˈeɪ.",
+        "dˈeɪ.",
+        "ðˈeɪ."
+      ],
+      "gap": 0.45
+    },
+    "ship": {
+      "text": "ship",
+      "voice": "af_bella",
+      "ipa": "ʃˈɪp."
+    },
+    "ship__2": {
+      "text": "ship",
+      "voice": "af_sarah",
+      "ipa": "ʃˈɪp."
+    },
+    "ship__3": {
+      "text": "ship",
+      "voice": "am_adam",
+      "ipa": "ʃˈɪp."
+    },
+    "ship__4": {
+      "text": "ship",
+      "voice": "af_heart",
+      "ipa": "ʃˈɪp."
+    },
+    "chip": {
+      "text": "chip",
+      "voice": "af_bella",
+      "ipa": "tʃˈɪp.",
+      "cut": true
+    },
+    "chip__2": {
+      "text": "chip",
+      "voice": "am_michael",
+      "ipa": "tʃˈɪp."
+    },
+    "chip__3": {
+      "text": "chip",
+      "voice": "am_adam",
+      "ipa": "tʃˈɪp."
+    },
+    "chip__4": {
+      "text": "chip",
+      "voice": "af_heart",
+      "ipa": "tʃˈɪp.",
+      "cut": true
+    },
+    "p_ship": {
+      "text": "ship, chip, ship, chip.",
+      "voice": "af_bella",
+      "spell": [
+        "ʃˈɪp.",
+        {
+          "ipa": "tʃˈɪp",
+          "word": "chip",
+          "cut": "please"
+        },
+        "ʃˈɪp.",
+        {
+          "ipa": "tʃˈɪp",
+          "word": "chip",
+          "cut": "please"
+        }
+      ],
+      "gap": 0.45
+    },
+    "light": {
+      "text": "light",
+      "voice": "af_bella",
+      "ipa": "lˈaɪt."
+    },
+    "light__2": {
+      "text": "light",
+      "voice": "am_michael",
+      "ipa": "lˈaɪt."
+    },
+    "light__3": {
+      "text": "light",
+      "voice": "af_sarah",
+      "ipa": "lˈaɪt."
+    },
+    "light__4": {
+      "text": "light",
+      "voice": "am_adam",
+      "ipa": "lˈaɪt."
+    },
+    "night": {
+      "text": "night",
+      "voice": "af_bella",
+      "ipa": "nˈaɪt."
+    },
+    "night__2": {
+      "text": "night",
+      "voice": "am_michael",
+      "ipa": "nˈaɪt."
+    },
+    "night__3": {
+      "text": "night",
+      "voice": "af_sarah",
+      "ipa": "nˈaɪt."
+    },
+    "night__4": {
+      "text": "night",
+      "voice": "am_adam",
+      "ipa": "nˈaɪt."
+    },
+    "p_light": {
+      "text": "light, night, light, night.",
+      "voice": "af_bella",
+      "spell": [
+        "lˈaɪt.",
+        "nˈaɪt.",
+        "lˈaɪt.",
+        "nˈaɪt."
+      ],
+      "gap": 0.45
+    },
+    "ice": {
+      "text": "ice",
+      "voice": "af_bella",
+      "ipa": "ˈaɪs."
+    },
+    "ice__2": {
+      "text": "ice",
+      "voice": "am_fenrir",
+      "ipa": "ˈaɪs."
+    },
+    "eyes": {
+      "text": "eyes",
+      "voice": "af_bella",
+      "ipa": "ˈaɪz."
+    },
+    "eyes__2": {
+      "text": "eyes",
+      "voice": "am_michael",
+      "ipa": "ˈaɪz."
+    },
+    "eyes__3": {
+      "text": "eyes",
+      "voice": "af_sarah",
+      "ipa": "ˈaɪz."
+    },
+    "eyes__4": {
+      "text": "eyes",
+      "voice": "am_adam",
+      "ipa": "ˈaɪz."
+    },
+    "p_ice": {
+      "text": "ice, eyes, ice, eyes.",
+      "voice": "af_bella",
+      "spell": [
+        "ˈaɪs.",
+        "ˈaɪz.",
+        "ˈaɪs.",
+        "ˈaɪz."
+      ],
+      "gap": 0.45
+    },
+    "bag": {
+      "text": "bag",
+      "voice": "af_bella",
+      "ipa": "bˈæɡ."
+    },
+    "bag__2": {
+      "text": "bag",
+      "voice": "am_michael",
+      "ipa": "bˈæɡ."
+    },
+    "bag__3": {
+      "text": "bag",
+      "voice": "af_sarah",
+      "ipa": "bˈæɡ."
+    },
+    "bag__4": {
+      "text": "bag",
+      "voice": "am_adam",
+      "ipa": "bˈæɡ."
+    },
+    "back": {
+      "text": "back",
+      "voice": "af_bella",
+      "ipa": "bˈæk."
+    },
+    "back__2": {
+      "text": "back",
+      "voice": "am_michael",
+      "ipa": "bˈæk."
+    },
+    "back__3": {
+      "text": "back",
+      "voice": "af_sarah",
+      "ipa": "bˈæk."
+    },
+    "back__4": {
+      "text": "back",
+      "voice": "am_adam",
+      "ipa": "bˈæk."
+    },
+    "p_bag": {
+      "text": "bag, back, bag, back.",
+      "voice": "af_bella",
+      "spell": [
+        "bˈæɡ.",
+        "bˈæk.",
+        "bˈæɡ.",
+        "bˈæk."
+      ],
+      "gap": 0.45
+    },
+    "four": {
+      "text": "four",
+      "voice": "af_bella",
+      "ipa": "fˈɔːɹ."
+    },
+    "fourth": {
+      "text": "fourth",
+      "voice": "af_sarah",
+      "ipa": "fˈɔːɹθ."
+    },
+    "fourth__2": {
+      "text": "fourth",
+      "voice": "am_michael",
+      "ipa": "fˈɔːɹθ."
+    },
+    "fourth__3": {
+      "text": "fourth",
+      "voice": "af_heart",
+      "ipa": "fˈɔːɹθ.",
+      "cut": true
+    },
+    "p_four": {
+      "text": "four, fourth, four, fourth.",
+      "voice": "af_bella",
+      "spell": [
+        "fˈɔːɹ.",
+        "fˈɔːɹθ.",
+        "fˈɔːɹ.",
+        "fˈɔːɹθ."
+      ],
+      "gap": 0.45
+    },
+    "top": {
+      "text": "top",
+      "voice": "af_bella",
+      "ipa": "tˈɑːp."
+    },
+    "top__2": {
+      "text": "top",
+      "voice": "am_michael",
+      "ipa": "tˈɑːp."
+    },
+    "top__3": {
+      "text": "top",
+      "voice": "af_sarah",
+      "ipa": "tˈɑːp."
+    },
+    "top__4": {
+      "text": "top",
+      "voice": "af_heart",
+      "ipa": "tˈɑːp."
+    },
+    "stop": {
+      "text": "stop",
+      "voice": "af_bella",
+      "ipa": "stˈɑːp."
+    },
+    "p_top": {
+      "text": "top, stop, top, stop.",
+      "voice": "af_bella",
+      "spell": [
+        "tˈɑːp.",
+        "stˈɑːp.",
+        "tˈɑːp.",
+        "stˈɑːp."
+      ],
+      "gap": 0.45
+    },
+    "think": {
+      "text": "think",
+      "voice": "af_heart",
+      "ipa": "θˈɪŋk.",
+      "cut": true
+    },
+    "this": {
+      "text": "this",
+      "voice": "af_bella",
+      "ipa": "ðˈɪs."
+    },
+    "she": {
+      "text": "she",
+      "voice": "af_bella",
+      "ipa": "ʃˈiː."
+    },
+    "chair": {
+      "text": "chair",
+      "voice": "af_bella",
+      "ipa": "tʃˈɛɹ."
+    },
+    "job": {
+      "text": "job",
+      "voice": "af_bella",
+      "ipa": "dʒˈɑːb."
+    },
+    "his": {
+      "text": "his",
+      "voice": "af_bella",
+      "ipa": "hˈɪz."
+    },
+    "doctor": {
+      "text": "doctor",
+      "voice": "af_bella",
+      "ipa": "dˈɑːktɚ."
+    },
+    "three": {
+      "text": "three",
+      "voice": "af_heart",
+      "ipa": "θɹˈiː.",
+      "cut": true
+    },
+    "thirteen": {
+      "text": "thirteen",
+      "voice": "af_bella",
+      "ipa": "θˌɜːtˈiːn."
+    },
+    "thirty": {
+      "text": "thirty",
+      "voice": "af_bella",
+      "ipa": "θˈɜːɾi."
+    },
+    "m_v": {
+      "text": "leave, live, late, let.",
+      "voice": "af_bella",
+      "spell": [
+        "lˈiːv.",
+        "lˈɪv.",
+        "lˈeɪt.",
+        "lˈɛt."
+      ],
+      "gap": 0.35
+    },
+    "m_v2": {
+      "text": "bad, bed.",
+      "voice": "af_sarah",
+      "spell": [
+        "bˈæd.",
+        "bˈɛd."
+      ],
+      "gap": 0.35
+    },
+    "m_c": {
+      "text": "think, this, she, chair, job.",
+      "voice": "af_bella",
+      "spell": [
+        "θˈɪŋk.",
+        "ðˈɪs.",
+        "ʃˈiː.",
+        "tʃˈɛɹ.",
+        "dʒˈɑːb."
+      ],
+      "gap": 0.35
+    },
+    "m_f": {
+      "text": "his, eyes, bag, fourth, stop.",
+      "voice": "af_bella",
+      "spell": [
+        "hˈɪz.",
+        "ˈaɪz.",
+        "bˈæɡ.",
+        "fˈɔːɹθ.",
+        "stˈɑːp."
+      ],
+      "gap": 0.35
+    },
+    "c_th": {
+      "text": "think, this.",
+      "voice": "af_bella",
+      "spell": [
+        "θˈɪŋk.",
+        "ðˈɪs."
+      ],
+      "gap": 0.35
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Mười cặp âm của chặng 1",
+          "body": [
+            "Đây là những cặp bạn đã tập ở các bài phát âm từ tuần 1 tới tuần 10. Dưới mỗi từ là ký hiệu phiên âm của âm cần để ý.",
+            "Ở mỗi cặp, bạn bấm Nghe cả đoạn để nghe theo thứ tự A, B, A, B."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Ba cặp nguyên âm",
+          "layout": "pairs",
+          "lines": [
+            {
+              "speaker": "doc",
+              "audio": "p_leave",
+              "chunks": [
+                {
+                  "en": "leave",
+                  "vi": "/iː/",
+                  "audio": "leave"
+                },
+                {
+                  "en": "live",
+                  "vi": "/ɪ/",
+                  "audio": "live"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_late",
+              "chunks": [
+                {
+                  "en": "late",
+                  "vi": "/eɪ/",
+                  "audio": "late"
+                },
+                {
+                  "en": "let",
+                  "vi": "/ɛ/",
+                  "audio": "let"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_bad",
+              "chunks": [
+                {
+                  "en": "bad",
+                  "vi": "/æ/",
+                  "audio": "bad"
+                },
+                {
+                  "en": "bed",
+                  "vi": "/ɛ/",
+                  "audio": "bed"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Bảy cặp phụ âm",
+          "layout": "pairs",
+          "lines": [
+            {
+              "speaker": "doc",
+              "audio": "p_day",
+              "chunks": [
+                {
+                  "en": "day",
+                  "vi": "/d/",
+                  "audio": "day"
+                },
+                {
+                  "en": "they",
+                  "vi": "/ð/",
+                  "audio": "they"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_ship",
+              "chunks": [
+                {
+                  "en": "ship",
+                  "vi": "/ʃ/",
+                  "audio": "ship"
+                },
+                {
+                  "en": "chip",
+                  "vi": "/tʃ/",
+                  "audio": "chip"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_light",
+              "chunks": [
+                {
+                  "en": "light",
+                  "vi": "/l/",
+                  "audio": "light"
+                },
+                {
+                  "en": "night",
+                  "vi": "/n/",
+                  "audio": "night"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_ice",
+              "chunks": [
+                {
+                  "en": "ice",
+                  "vi": "/s/",
+                  "audio": "ice"
+                },
+                {
+                  "en": "eyes",
+                  "vi": "/z/",
+                  "audio": "eyes"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_bag",
+              "chunks": [
+                {
+                  "en": "bag",
+                  "vi": "/ɡ/",
+                  "audio": "bag"
+                },
+                {
+                  "en": "back",
+                  "vi": "/k/",
+                  "audio": "back"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_four",
+              "chunks": [
+                {
+                  "en": "four",
+                  "vi": "không có /θ/",
+                  "audio": "four"
+                },
+                {
+                  "en": "fourth",
+                  "vi": "/θ/",
+                  "audio": "fourth"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_top",
+              "chunks": [
+                {
+                  "en": "top",
+                  "vi": "/t/",
+                  "audio": "top"
+                },
+                {
+                  "en": "stop",
+                  "vi": "/st/",
+                  "audio": "stop"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoc",
+      "title": "Học",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Phiên âm để làm gì",
+          "body": [
+            "Chữ viết tiếng Anh không cho biết chắc cách đọc: chữ a trong late, bad và father là ba âm khác nhau. Vì vậy từ điển ghi thêm phiên âm, nằm giữa hai dấu gạch chéo, mỗi ký hiệu là đúng một âm.",
+            "Bạn không cần thuộc cả bảng ký hiệu. Biết mười hai ký hiệu dưới đây là bạn đã đọc được phần khó nhất của phiên âm, vì những ký hiệu còn lại hầu hết trông giống chữ cái thường và đọc như bạn đoán."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Năm ký hiệu nguyên âm",
+          "body": [
+            "/iː/ là âm dài trong {{leave}}. Dấu ː cho biết âm kéo dài. /ɪ/ là âm ngắn trong {{live}}.",
+            "/eɪ/ là âm trong {{late}}, miệng khép dần lại. /ɛ/ là âm trong {{let}} và {{bed}}. /æ/ là âm trong {{bad}}, miệng mở rộng.",
+            "Thêm một ký hiệu bạn gặp ở khắp nơi: /ə/, âm ngắn và mờ trong những âm tiết không nhấn, như âm tiết sau của {{doctor}}."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Sáu ký hiệu phụ âm",
+          "body": [
+            "/θ/ là âm th không rung trong {{think}} và {{three}}. /ð/ là âm th có rung trong {{this}}.",
+            "/ʃ/ là âm đầu của {{she}}. /tʃ/ là âm đầu của {{chair}}. /dʒ/ là âm đầu của {{job}}.",
+            "/z/ là âm cuối của {{his}}, dù chữ viết là s."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Dấu nhấn",
+          "body": [
+            "Dấu ˈ đứng ngay trước âm tiết được nhấn. Phiên âm của doctor là /ˈdɑːktər/: dấu nhấn đứng đầu, nên bạn nhấn DOC.",
+            "Phiên âm của thirteen là /ˌθɜːrˈtiːn/, dấu nhấn đứng trước teen: {{thirteen}}. Phiên âm của thirty là /ˈθɜːrti/, dấu nhấn đứng đầu: {{thirty}}.",
+            "Chỉ cần nhìn dấu này, bạn đã tránh được lỗi nhấn sai âm tiết, là lỗi làm người nghe khó hiểu nhất."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Cách dùng khi tự học",
+          "body": [
+            "Khi gặp một từ mới, bạn làm ba việc: bấm nghe từ điển đọc, nhìn phiên âm để tìm dấu nhấn, rồi tìm xem trong từ có âm nào thuộc mười hai ký hiệu này không.",
+            "Các từ điển ghi hơi khác nhau ở vài nguyên âm. Chẳng hạn âm /ɛ/ của bed được nhiều từ điển ghi là /e/. Bạn chọn một từ điển và dùng quen cách ghi của nó."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luyen",
+      "title": "Luyện",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Nghe, rồi đọc ký hiệu",
+          "body": [
+            "Tám câu đầu là nghe và chọn từ. Sáu câu sau, bạn nhìn ký hiệu phiên âm và chọn từ có âm ấy.",
+            "Mỗi lần mở một câu nghe, bạn nghe một giọng đọc khác nhau."
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "live",
+          "layout": "row",
+          "options": [
+            {
+              "text": "leave"
+            },
+            {
+              "text": "live",
+              "correct": true
+            }
+          ],
+          "explain": "live có âm /ɪ/ ngắn.",
+          "review": [
+            "w1-l4/live"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "late",
+          "layout": "row",
+          "options": [
+            {
+              "text": "late",
+              "correct": true
+            },
+            {
+              "text": "let"
+            }
+          ],
+          "explain": "late có âm /eɪ/.",
+          "review": [
+            "w4-l2/late"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "bad",
+          "layout": "row",
+          "options": [
+            {
+              "text": "bad",
+              "correct": true
+            },
+            {
+              "text": "bed"
+            }
+          ],
+          "explain": "bad có âm /æ/: miệng mở rộng.",
+          "review": [
+            "w9-l2/bad"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "they",
+          "layout": "row",
+          "options": [
+            {
+              "text": "day"
+            },
+            {
+              "text": "they",
+              "correct": true
+            }
+          ],
+          "explain": "they bắt đầu bằng /ð/.",
+          "review": [
+            "w7-l2/they"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "ship",
+          "layout": "row",
+          "options": [
+            {
+              "text": "ship",
+              "correct": true
+            },
+            {
+              "text": "chip"
+            }
+          ],
+          "explain": "ship bắt đầu bằng /ʃ/, không có cú chặn ở đầu.",
+          "review": [
+            "w2-l4/she"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "ice",
+          "layout": "row",
+          "options": [
+            {
+              "text": "ice",
+              "correct": true
+            },
+            {
+              "text": "eyes"
+            }
+          ],
+          "explain": "ice kết thúc bằng /s/.",
+          "review": [
+            "w7-l4/eyes"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "bag",
+          "layout": "row",
+          "options": [
+            {
+              "text": "bag",
+              "correct": true
+            },
+            {
+              "text": "back"
+            }
+          ],
+          "explain": "bag: nguyên âm dài, kết thúc bằng /ɡ/.",
+          "review": [
+            "w10-l4/bag"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "fourth",
+          "layout": "row",
+          "options": [
+            {
+              "text": "four"
+            },
+            {
+              "text": "fourth",
+              "correct": true
+            }
+          ],
+          "explain": "fourth có /θ/ ở cuối.",
+          "review": [
+            "w5-l2/4th"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Ký hiệu này là âm của từ nào?",
+          "tag": "/ʃ/",
+          "layout": "row",
+          "options": [
+            {
+              "text": "she",
+              "correct": true
+            },
+            {
+              "text": "chair"
+            },
+            {
+              "text": "job"
+            }
+          ],
+          "explain": "/ʃ/ là âm đầu của she.",
+          "review": [
+            "w12-l2/sh-ch-j"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Ký hiệu này là âm của từ nào?",
+          "tag": "/ð/",
+          "layout": "row",
+          "options": [
+            {
+              "text": "think"
+            },
+            {
+              "text": "this",
+              "correct": true
+            }
+          ],
+          "explain": "/ð/ là âm th có rung, như trong this.",
+          "review": [
+            "w12-l2/th"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Ký hiệu này là âm của từ nào?",
+          "tag": "/æ/",
+          "layout": "row",
+          "options": [
+            {
+              "text": "bed"
+            },
+            {
+              "text": "bad",
+              "correct": true
+            },
+            {
+              "text": "late"
+            }
+          ],
+          "explain": "/æ/ là âm trong bad.",
+          "review": [
+            "w12-l2/vowels"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Ký hiệu này là âm của từ nào?",
+          "tag": "/iː/",
+          "layout": "row",
+          "options": [
+            {
+              "text": "live"
+            },
+            {
+              "text": "leave",
+              "correct": true
+            }
+          ],
+          "explain": "Dấu ː cho biết âm dài: leave.",
+          "review": [
+            "w12-l2/vowels"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Theo phiên âm này, từ được nhấn ở âm tiết nào?",
+          "tag": "/ˈdɑːktər/",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Âm tiết đầu",
+              "correct": true
+            },
+            {
+              "text": "Âm tiết sau"
+            }
+          ],
+          "explain": "Dấu ˈ đứng trước âm tiết đầu: DOC-tor.",
+          "review": [
+            "w12-l2/stress"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Phiên âm này là của số nào?",
+          "tag": "/ˌθɜːrˈtiːn/",
+          "layout": "row",
+          "options": [
+            {
+              "text": "13",
+              "correct": true
+            },
+            {
+              "text": "30"
+            }
+          ],
+          "explain": "Dấu nhấn đứng trước teen, và cuối từ có /n/: thirteen.",
+          "review": [
+            "w12-l2/stress",
+            "w3-l2/13-30"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Bạn đọc từng nhóm theo mẫu, thu âm lại, rồi nghe bản thu. Mỗi nhóm có một điểm cần chú ý khi nghe lại."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "v",
+          "prompt": "Đọc bốn từ, hai cặp nguyên âm.",
+          "model": "m_v",
+          "say": "leave, live, late, let",
+          "focus": "Nghe xem leave có dài hơn live, và late có khác let không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "v2",
+          "prompt": "Đọc cặp /æ/ và /ɛ/.",
+          "model": "m_v2",
+          "say": "bad, bed",
+          "focus": "Nghe xem miệng bạn có mở rộng hơn ở bad không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "c",
+          "prompt": "Đọc năm từ có các âm đầu khó.",
+          "model": "m_c",
+          "say": "think, this, she, chair, job",
+          "focus": "Nghe xem think và this có âm th, còn she và chair có khác nhau không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "f",
+          "prompt": "Đọc năm từ có âm cuối và cụm phụ âm.",
+          "model": "m_f",
+          "say": "his, eyes, bag, fourth, stop",
+          "focus": "Nghe xem cuối mỗi từ có đủ âm không.",
+          "check": false
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe một từ rồi gõ lại.",
+          "audio": "live",
+          "answer": "live",
+          "review": [
+            "w1-l4/live"
+          ],
+          "vary": true
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe một từ rồi gõ lại.",
+          "audio": "bad",
+          "answer": "bad",
+          "review": [
+            "w9-l2/bad"
+          ],
+          "vary": true
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe một từ rồi gõ lại.",
+          "audio": "they",
+          "answer": "they",
+          "review": [
+            "w7-l2/they"
+          ],
+          "vary": true
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe một từ rồi gõ lại.",
+          "audio": "fourth",
+          "answer": "fourth",
+          "review": [
+            "w5-l2/4th"
+          ],
+          "vary": true
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "vowels",
+      "en": "/iː/ leave · /ɪ/ live · /eɪ/ late · /ɛ/ let · /æ/ bad",
+      "vi": "Năm ký hiệu nguyên âm của chặng 1.",
+      "audio": "m_v"
+    },
+    {
+      "id": "th",
+      "en": "/θ/ think · /ð/ this",
+      "vi": "Hai âm th: không rung và có rung.",
+      "audio": "c_th"
+    },
+    {
+      "id": "sh-ch-j",
+      "en": "/ʃ/ she · /tʃ/ chair · /dʒ/ job",
+      "vi": "Ba âm xì.",
+      "audio": "m_c"
+    },
+    {
+      "id": "stress",
+      "en": "/ˈdɑːktər/",
+      "vi": "Dấu ˈ đứng trước âm tiết được nhấn: DOC-tor.",
+      "audio": "doctor"
+    }
+  ],
+  "canDo": [
+    "Nhận ra mười hai ký hiệu phiên âm đã học.",
+    "Tìm dấu nhấn ˈ trong phiên âm của một từ.",
+    "Nghe ra các cặp âm đã học trong chặng 1."
+  ],
+  "realTask": "Hôm nay, bạn tra một từ mới bất kỳ trong một từ điển Anh Việt trên điện thoại, tìm dòng phiên âm nằm giữa hai dấu gạch chéo, rồi chỉ ra dấu nhấn và ít nhất một ký hiệu bạn đã học trong bài này."
+}

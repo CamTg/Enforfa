@@ -1,0 +1,1028 @@
+{
+  "id": "w7-l2",
+  "title": "Âm /ð/ giữa từ: mother, father, brother",
+  "goal": "Hết bài này, bạn đọc được âm /ð/ trong mother, father, brother, nghe ra day với they, và biết thêm bốn từ về người thân.",
+  "speakers": {
+    "doc": {
+      "name": "",
+      "voice": "af_heart"
+    },
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "minh": {
+      "name": "Minh",
+      "voice": "am_michael"
+    }
+  },
+  "listenNote": "Một đoạn hội thoại ngắn nghe ba lượt, sáu từ có âm /ð/ và ba cặp từ",
+  "audio": {
+    "d1": {
+      "text": "Who's this?",
+      "voice": "am_michael",
+      "contour": "fall"
+    },
+    "d2": {
+      "text": "This is my mother, and this is my father.",
+      "voice": "af_heart"
+    },
+    "d3": {
+      "text": "And this is your brother?",
+      "voice": "am_michael",
+      "contour": "rise"
+    },
+    "d4": {
+      "text": "Yes. They live in Vietnam.",
+      "voice": "af_heart"
+    },
+    "mother": {
+      "text": "mother",
+      "voice": "af_bella",
+      "ipa": "mˈʌðɚ."
+    },
+    "father": {
+      "text": "father",
+      "voice": "af_bella",
+      "ipa": "fˈɑːðɚ."
+    },
+    "brother": {
+      "text": "brother",
+      "voice": "af_bella",
+      "ipa": "bɹˈʌðɚ."
+    },
+    "brother__2": {
+      "text": "brother",
+      "voice": "am_michael",
+      "ipa": "bɹˈʌðɚ."
+    },
+    "brother__3": {
+      "text": "brother",
+      "voice": "af_sarah",
+      "ipa": "bɹˈʌðɚ."
+    },
+    "brother__4": {
+      "text": "brother",
+      "voice": "am_adam",
+      "ipa": "bɹˈʌðɚ."
+    },
+    "grandmother": {
+      "text": "grandmother",
+      "voice": "af_bella",
+      "ipa": "ɡɹˈænmʌðɚ."
+    },
+    "grandfather": {
+      "text": "grandfather",
+      "voice": "af_bella",
+      "ipa": "ɡɹˈænfɑːðɚ."
+    },
+    "together": {
+      "text": "together",
+      "voice": "af_bella",
+      "ipa": "təɡˈɛðɚ."
+    },
+    "sister": {
+      "text": "sister",
+      "voice": "af_bella",
+      "ipa": "sˈɪstɚ."
+    },
+    "day": {
+      "text": "day",
+      "voice": "af_bella",
+      "ipa": "dˈeɪ."
+    },
+    "they": {
+      "text": "they",
+      "voice": "af_bella",
+      "ipa": "ðˈeɪ."
+    },
+    "they__2": {
+      "text": "they",
+      "voice": "am_michael",
+      "ipa": "ðˈeɪ."
+    },
+    "they__3": {
+      "text": "they",
+      "voice": "af_sarah",
+      "ipa": "ðˈeɪ."
+    },
+    "they__4": {
+      "text": "they",
+      "voice": "am_adam",
+      "ipa": "ðˈeɪ."
+    },
+    "p_day": {
+      "text": "day, they, day, they.",
+      "voice": "af_bella",
+      "spell": [
+        "dˈeɪ.",
+        "ðˈeɪ.",
+        "dˈeɪ.",
+        "ðˈeɪ."
+      ],
+      "gap": 0.45
+    },
+    "den": {
+      "text": "den",
+      "voice": "af_sarah",
+      "ipa": "dˈɛn."
+    },
+    "den__2": {
+      "text": "den",
+      "voice": "af_heart",
+      "ipa": "dˈɛn."
+    },
+    "then": {
+      "text": "then",
+      "voice": "af_bella",
+      "ipa": "ðˈɛn."
+    },
+    "then__2": {
+      "text": "then",
+      "voice": "am_michael",
+      "ipa": "ðˈɛn."
+    },
+    "then__3": {
+      "text": "then",
+      "voice": "af_sarah",
+      "ipa": "ðˈɛn."
+    },
+    "then__4": {
+      "text": "then",
+      "voice": "am_adam",
+      "ipa": "ðˈɛn."
+    },
+    "p_den": {
+      "text": "den, then, den, then.",
+      "voice": "af_sarah",
+      "spell": [
+        "dˈɛn.",
+        "ðˈɛn.",
+        "dˈɛn.",
+        "ðˈɛn."
+      ],
+      "gap": 0.45
+    },
+    "dare": {
+      "text": "dare",
+      "voice": "af_bella",
+      "ipa": "dˈɛɹ."
+    },
+    "dare__2": {
+      "text": "dare",
+      "voice": "af_sarah",
+      "ipa": "dˈɛɹ."
+    },
+    "dare__3": {
+      "text": "dare",
+      "voice": "af_heart",
+      "ipa": "dˈɛɹ."
+    },
+    "there": {
+      "text": "there",
+      "voice": "af_bella",
+      "ipa": "ðˈɛɹ."
+    },
+    "there__2": {
+      "text": "there",
+      "voice": "am_michael",
+      "ipa": "ðˈɛɹ."
+    },
+    "there__3": {
+      "text": "there",
+      "voice": "am_adam",
+      "ipa": "ðˈɛɹ."
+    },
+    "there__4": {
+      "text": "there",
+      "voice": "af_heart",
+      "ipa": "ðˈɛɹ."
+    },
+    "p_dare": {
+      "text": "dare, there, dare, there.",
+      "voice": "af_bella",
+      "spell": [
+        "dˈɛɹ.",
+        "ðˈɛɹ.",
+        "dˈɛɹ.",
+        "ðˈɛɹ."
+      ],
+      "gap": 0.45
+    },
+    "this": {
+      "text": "this",
+      "voice": "af_bella",
+      "ipa": "ðˈɪs."
+    },
+    "that": {
+      "text": "that",
+      "voice": "af_bella",
+      "ipa": "ðˈæt."
+    },
+    "they_live": {
+      "text": "They live in Vietnam.",
+      "voice": "af_heart"
+    },
+    "my_mother": {
+      "text": "This is my mother.",
+      "voice": "af_heart"
+    },
+    "my_brother": {
+      "text": "This is my brother.",
+      "voice": "af_heart"
+    },
+    "top": {
+      "text": "top",
+      "voice": "af_bella",
+      "ipa": "tˈɑːp."
+    },
+    "top__2": {
+      "text": "top",
+      "voice": "am_michael",
+      "ipa": "tˈɑːp."
+    },
+    "top__3": {
+      "text": "top",
+      "voice": "af_sarah",
+      "ipa": "tˈɑːp."
+    },
+    "top__4": {
+      "text": "top",
+      "voice": "af_heart",
+      "ipa": "tˈɑːp."
+    },
+    "fourth": {
+      "text": "fourth",
+      "voice": "af_sarah",
+      "ipa": "fˈɔːɹθ."
+    },
+    "fourth__2": {
+      "text": "fourth",
+      "voice": "am_michael",
+      "ipa": "fˈɔːɹθ."
+    },
+    "fourth__3": {
+      "text": "fourth",
+      "voice": "af_heart",
+      "ipa": "fˈɔːɹθ.",
+      "cut": true
+    },
+    "let": {
+      "text": "let",
+      "voice": "af_bella",
+      "ipa": "lˈɛt."
+    },
+    "let__2": {
+      "text": "let",
+      "voice": "am_michael",
+      "ipa": "lˈɛt."
+    },
+    "let__3": {
+      "text": "let",
+      "voice": "af_sarah",
+      "ipa": "lˈɛt."
+    },
+    "let__4": {
+      "text": "let",
+      "voice": "am_adam",
+      "ipa": "lˈɛt."
+    },
+    "thirteen": {
+      "text": "thirteen",
+      "voice": "af_bella",
+      "ipa": "θˌɜːtˈiːn."
+    },
+    "thirteen__2": {
+      "text": "thirteen",
+      "voice": "am_michael",
+      "ipa": "θˌɜːtˈiːn."
+    },
+    "thirteen__3": {
+      "text": "thirteen",
+      "voice": "af_sarah",
+      "ipa": "θˌɜːtˈiːn."
+    },
+    "thirteen__4": {
+      "text": "thirteen",
+      "voice": "am_adam",
+      "ipa": "θˌɜːtˈiːn."
+    },
+    "m_a": {
+      "text": "mother, father, brother.",
+      "voice": "af_heart"
+    },
+    "m_b": {
+      "text": "this, that, they, there.",
+      "voice": "af_bella",
+      "spell": [
+        "ðˈɪs.",
+        "ðˈæt.",
+        "ðˈeɪ.",
+        "ðˈɛɹ."
+      ],
+      "gap": 0.35
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Thêm người trong ảnh",
+          "body": [
+            "Lan cho Minh xem một tấm ảnh nữa. Bạn nghe đoạn hội thoại ba lượt, rồi nghe sáu từ có âm /ð/ ở giữa và ba cặp từ.",
+            "Ở phần các cặp từ, bạn bấm Nghe cả đoạn để nghe từng cặp đọc theo thứ tự A, B, A, B."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Bố mẹ và anh trai, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "d1",
+              "chunks": [
+                {
+                  "en": "Who's",
+                  "vi": "ai"
+                },
+                {
+                  "en": "this?",
+                  "vi": "đây?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "chunks": [
+                {
+                  "en": "This is",
+                  "vi": "đây là"
+                },
+                {
+                  "en": "my mother,",
+                  "vi": "mẹ tôi,"
+                },
+                {
+                  "en": "and this is",
+                  "vi": "còn đây là"
+                },
+                {
+                  "en": "my father.",
+                  "vi": "bố tôi."
+                }
+              ]
+            },
+            {
+              "speaker": "minh",
+              "audio": "d3",
+              "chunks": [
+                {
+                  "en": "And this is",
+                  "vi": "còn đây là"
+                },
+                {
+                  "en": "your brother?",
+                  "vi": "anh trai bạn à?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "chunks": [
+                {
+                  "en": "Yes.",
+                  "vi": "ừ."
+                },
+                {
+                  "en": "They live",
+                  "vi": "họ sống"
+                },
+                {
+                  "en": "in Vietnam.",
+                  "vi": "ở Việt Nam."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Bố mẹ và anh trai, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "d1",
+              "vi": "Đây là ai?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "vi": "Đây là mẹ tôi, còn đây là bố tôi."
+            },
+            {
+              "speaker": "minh",
+              "audio": "d3",
+              "vi": "Còn đây là anh trai bạn à?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "vi": "Ừ. Họ sống ở Việt Nam."
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Bố mẹ và anh trai, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "d1"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2"
+            },
+            {
+              "speaker": "minh",
+              "audio": "d3"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4"
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Sáu từ có âm /ð/ ở giữa",
+          "layout": "list",
+          "lines": [
+            {
+              "speaker": "doc",
+              "audio": "mother",
+              "chunks": [
+                {
+                  "en": "mother",
+                  "vi": "/ˈmʌðər/ · mẹ",
+                  "audio": "mother"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "father",
+              "chunks": [
+                {
+                  "en": "father",
+                  "vi": "/ˈfɑːðər/ · bố",
+                  "audio": "father"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "brother",
+              "chunks": [
+                {
+                  "en": "brother",
+                  "vi": "/ˈbrʌðər/ · anh trai, em trai",
+                  "audio": "brother"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "grandmother",
+              "chunks": [
+                {
+                  "en": "grandmother",
+                  "vi": "/ˈɡrænmʌðər/ · bà",
+                  "audio": "grandmother"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "grandfather",
+              "chunks": [
+                {
+                  "en": "grandfather",
+                  "vi": "/ˈɡrænfɑːðər/ · ông",
+                  "audio": "grandfather"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "together",
+              "chunks": [
+                {
+                  "en": "together",
+                  "vi": "/təˈɡɛðər/ · cùng nhau",
+                  "audio": "together"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Ba cặp /d/ và /ð/",
+          "layout": "pairs",
+          "lines": [
+            {
+              "speaker": "doc",
+              "audio": "p_day",
+              "chunks": [
+                {
+                  "en": "day",
+                  "vi": "/d/",
+                  "audio": "day"
+                },
+                {
+                  "en": "they",
+                  "vi": "/ð/",
+                  "audio": "they"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_den",
+              "chunks": [
+                {
+                  "en": "den",
+                  "vi": "/d/",
+                  "audio": "den"
+                },
+                {
+                  "en": "then",
+                  "vi": "/ð/",
+                  "audio": "then"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_dare",
+              "chunks": [
+                {
+                  "en": "dare",
+                  "vi": "/d/",
+                  "audio": "dare"
+                },
+                {
+                  "en": "there",
+                  "vi": "/ð/",
+                  "audio": "there"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoc",
+      "title": "Học",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Âm /ð/ bạn đã gặp",
+          "body": [
+            "Ở tuần 1 bạn đã gặp /ð/ ở đầu {{this}} và {{that}}. Trong các từ về gia đình, âm ấy nằm ở giữa từ: {{mother}}, {{father}}, {{brother}}.",
+            "Chữ viết của nó luôn là th. Cùng hai chữ th ấy, trong three và fourth lại là /θ/, không rung. /ð/ thì có rung ở cổ họng."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Cách đọc",
+          "body": [
+            "Bạn đặt đầu lưỡi giữa hai hàm răng, để hơi đi qua và cho cổ họng rung. Đặt tay lên cổ, bạn thấy rung suốt lúc đọc /ð/.",
+            "Ở giữa từ, lưỡi chỉ chạm răng rất nhanh rồi rút về để đọc âm tiếp theo: mo-ther, fa-ther, bro-ther. Cả ba từ nhấn ở âm tiết đầu."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "/ð/ và /d/",
+          "body": [
+            "Người Việt hay thay /ð/ bằng /d/, vì đó là âm gần nhất. Với /d/, đầu lưỡi chặn hẳn hơi lại sau răng rồi bật ra. Với /ð/, hơi vẫn đi qua liên tục.",
+            "Bạn nghe liền từng cặp: {{p_day}} {{p_den}} {{p_dare}}",
+            "Trong câu, đổi /ð/ thành /d/ ít khi làm người nghe hiểu sai, nên bạn không cần lo quá. Bạn tập để nghe ra âm này và nói được nó trong những từ về gia đình."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Thêm từ về người thân",
+          "body": [
+            "{{mother|mẹ}} và {{father|bố}}; {{brother|anh trai hoặc em trai}} và {{sister|chị gái hoặc em gái}}. Ông bà là {{grandfather}} và {{grandmother}}.",
+            "Tiếng Anh không có từ riêng cho anh và em. Muốn nói rõ, người ta thêm older (lớn hơn) hoặc younger (nhỏ hơn) ở trước; phần đó bạn sẽ học sau."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "they",
+          "body": [
+            "{{they|họ}} dùng để nói về hai người trở lên: {{they_live|Họ sống ở Việt Nam.}}"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luyen",
+      "title": "Luyện",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Ôn tai, rồi tới /d/ và /ð/",
+          "body": [
+            "Bốn câu đầu ôn lại các cặp của những tuần trước. Sau đó là các cặp của bài này.",
+            "Mỗi lần mở một câu, bạn nghe một giọng đọc khác nhau."
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "top",
+          "layout": "row",
+          "options": [
+            {
+              "text": "top",
+              "correct": true
+            },
+            {
+              "text": "stop"
+            }
+          ],
+          "explain": "top bắt đầu thẳng bằng /t/.",
+          "review": [
+            "w6-l2/stop"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "fourth",
+          "layout": "row",
+          "options": [
+            {
+              "text": "four"
+            },
+            {
+              "text": "fourth",
+              "correct": true
+            }
+          ],
+          "explain": "fourth có âm /θ/ ở cuối.",
+          "review": [
+            "w5-l2/4th"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "let",
+          "layout": "row",
+          "options": [
+            {
+              "text": "late"
+            },
+            {
+              "text": "let",
+              "correct": true
+            }
+          ],
+          "explain": "let có âm /ɛ/ ngắn.",
+          "review": [
+            "w4-l2/let"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một số rồi chọn số bạn vừa nghe.",
+          "audio": "thirteen",
+          "layout": "row",
+          "options": [
+            {
+              "text": "13",
+              "correct": true
+            },
+            {
+              "text": "30"
+            }
+          ],
+          "explain": "thirteen là 13: có âm /n/ ở cuối.",
+          "review": [
+            "w3-l2/13-30"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "they",
+          "layout": "row",
+          "options": [
+            {
+              "text": "day"
+            },
+            {
+              "text": "they",
+              "correct": true
+            }
+          ],
+          "explain": "they bắt đầu bằng /ð/: hơi đi qua liên tục.",
+          "review": [
+            "w7-l2/they"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "day",
+          "layout": "row",
+          "options": [
+            {
+              "text": "day",
+              "correct": true
+            },
+            {
+              "text": "they"
+            }
+          ],
+          "explain": "day bắt đầu bằng /d/: hơi bị chặn rồi bật ra.",
+          "review": [
+            "w4-l2/day"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "then",
+          "layout": "row",
+          "options": [
+            {
+              "text": "den"
+            },
+            {
+              "text": "then",
+              "correct": true
+            }
+          ],
+          "explain": "then bắt đầu bằng /ð/.",
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "dare",
+          "layout": "row",
+          "options": [
+            {
+              "text": "dare",
+              "correct": true
+            },
+            {
+              "text": "there"
+            }
+          ],
+          "explain": "dare bắt đầu bằng /d/.",
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn nghĩa của từ ấy.",
+          "audio": "brother",
+          "layout": "row",
+          "options": [
+            {
+              "text": "mẹ"
+            },
+            {
+              "text": "bố"
+            },
+            {
+              "text": "anh trai, em trai",
+              "correct": true
+            }
+          ],
+          "explain": "brother là anh trai hoặc em trai.",
+          "review": [
+            "w7-l2/brother"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn nghĩa của từ ấy.",
+          "audio": "grandmother",
+          "layout": "row",
+          "options": [
+            {
+              "text": "bà",
+              "correct": true
+            },
+            {
+              "text": "ông"
+            },
+            {
+              "text": "mẹ"
+            }
+          ],
+          "explain": "grandmother là bà.",
+          "review": [
+            "w7-l2/grandmother"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Chị gái của bạn, tiếng Anh gọi là gì?",
+          "layout": "row",
+          "options": [
+            {
+              "text": "my sister",
+              "correct": true
+            },
+            {
+              "text": "my brother"
+            },
+            {
+              "text": "my daughter"
+            }
+          ],
+          "explain": "sister là chị gái hoặc em gái.",
+          "review": [
+            "w7-l2/sister"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Bạn đọc từng nhóm theo mẫu, thu âm lại, rồi nghe bản thu. Mỗi nhóm có một điểm cần chú ý khi nghe lại."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "a",
+          "prompt": "Đọc ba từ có âm /ð/ ở giữa.",
+          "model": "m_a",
+          "say": "mother, father, brother",
+          "focus": "Nghe xem giữa mỗi từ là /ð/, có hơi đi qua, hay bạn đã đọc thành /d/.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "b",
+          "prompt": "Đọc bốn từ có âm /ð/ ở đầu.",
+          "model": "m_b",
+          "say": "this, that, they, there",
+          "focus": "Nghe xem đầu mỗi từ có rung không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "mother",
+          "prompt": "Giới thiệu mẹ của bạn.",
+          "model": "my_mother",
+          "say": "This is my mother.",
+          "focus": "Nghe xem this và mother có âm /ð/ không."
+        },
+        {
+          "type": "speak",
+          "id": "brother",
+          "prompt": "Giới thiệu anh trai hoặc em trai của bạn. Nếu không có, bạn đọc theo mẫu.",
+          "model": "my_brother",
+          "say": "This is my brother.",
+          "focus": "Nghe xem đầu brother có đủ /b/ rồi /r/ không."
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe một từ rồi gõ lại.",
+          "audio": "mother",
+          "answer": "mother",
+          "review": [
+            "w7-l2/mother"
+          ],
+          "vary": true
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe một từ rồi gõ lại.",
+          "audio": "father",
+          "answer": "father",
+          "review": [
+            "w7-l2/father"
+          ],
+          "vary": true
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe một từ rồi gõ lại.",
+          "audio": "brother",
+          "answer": "brother",
+          "review": [
+            "w7-l2/brother"
+          ],
+          "vary": true
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "they_live",
+          "answer": "They live in Vietnam.",
+          "review": [
+            "w7-l2/they"
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "mother",
+      "en": "mother",
+      "vi": "mẹ /ˈmʌðər/",
+      "audio": "mother"
+    },
+    {
+      "id": "father",
+      "en": "father",
+      "vi": "bố /ˈfɑːðər/",
+      "audio": "father"
+    },
+    {
+      "id": "brother",
+      "en": "brother",
+      "vi": "anh trai, em trai /ˈbrʌðər/",
+      "audio": "brother"
+    },
+    {
+      "id": "sister",
+      "en": "sister",
+      "vi": "chị gái, em gái /ˈsɪstər/",
+      "audio": "sister"
+    },
+    {
+      "id": "grandmother",
+      "en": "grandmother",
+      "vi": "bà",
+      "audio": "grandmother"
+    },
+    {
+      "id": "grandfather",
+      "en": "grandfather",
+      "vi": "ông",
+      "audio": "grandfather"
+    },
+    {
+      "id": "they",
+      "en": "they",
+      "vi": "họ (hai người trở lên) /ðeɪ/",
+      "audio": "they"
+    },
+    {
+      "id": "they-live",
+      "en": "They live in Vietnam.",
+      "vi": "Họ sống ở Việt Nam.",
+      "audio": "they_live"
+    }
+  ],
+  "canDo": [
+    "Đọc âm /ð/ trong mother, father, brother.",
+    "Nghe ra day với they, den với then.",
+    "Nói This is my mother. và This is my brother."
+  ],
+  "realTask": "Hôm nay, bạn nói to tên gọi tiếng Anh của bố, mẹ và anh chị em mình, mỗi từ năm lần, trước gương. Bạn nhìn xem đầu lưỡi có ló ra giữa hai hàm răng ở âm /ð/ không."
+}

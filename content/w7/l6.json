@@ -1,0 +1,638 @@
+{
+  "id": "w7-l6",
+  "title": "Ô Emergency contact trên mẫu đơn",
+  "goal": "Hết bài này, bạn hiểu và điền được phần Emergency contact của một mẫu đơn: tên người cần báo tin, quan hệ với bạn và số điện thoại của họ. Bạn cũng có một cách học từ theo sơ đồ gia đình.",
+  "speakers": {
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "staff": {
+      "name": "Nhân viên",
+      "voice": "af_jessica"
+    }
+  },
+  "audio": {
+    "d1": {
+      "text": "Who is your emergency contact?",
+      "voice": "af_jessica",
+      "contour": "fall"
+    },
+    "d2": {
+      "text": "My husband. His name is Nam Nguyen.",
+      "voice": "af_heart",
+      "ipa": "maɪ hˈʌsbənd. hɪz nˈeɪm ɪz nˈɑːm ŋwˈɪn."
+    },
+    "d3": {
+      "text": "What's his phone number?",
+      "voice": "af_jessica",
+      "contour": "fall"
+    },
+    "d4": {
+      "text": "Seven one three, five five five, oh one nine eight.",
+      "voice": "af_heart"
+    },
+    "emergency_contact": {
+      "text": "emergency contact",
+      "voice": "af_heart"
+    },
+    "relationship": {
+      "text": "relationship",
+      "voice": "af_heart"
+    },
+    "friend": {
+      "text": "friend",
+      "voice": "af_heart"
+    },
+    "who_is": {
+      "text": "Who is your emergency contact?",
+      "voice": "af_heart"
+    },
+    "in_case": {
+      "text": "in case of emergency",
+      "voice": "af_heart"
+    },
+    "husband": {
+      "text": "husband",
+      "voice": "af_bella",
+      "ipa": "hˈʌzbənd."
+    },
+    "wife": {
+      "text": "wife",
+      "voice": "af_sarah",
+      "ipa": "wˈaɪf."
+    },
+    "mother": {
+      "text": "mother",
+      "voice": "af_bella",
+      "ipa": "mˈʌðɚ."
+    },
+    "father": {
+      "text": "father",
+      "voice": "af_bella",
+      "ipa": "fˈɑːðɚ."
+    },
+    "son": {
+      "text": "son",
+      "voice": "af_bella",
+      "ipa": "sˈʌn."
+    },
+    "daughter": {
+      "text": "daughter",
+      "voice": "af_bella",
+      "ipa": "dˈɔːɾɚ."
+    },
+    "brother": {
+      "text": "brother",
+      "voice": "af_bella",
+      "ipa": "bɹˈʌðɚ."
+    },
+    "sister": {
+      "text": "sister",
+      "voice": "af_bella",
+      "ipa": "sˈɪstɚ."
+    },
+    "r1": {
+      "text": "My emergency contact is my sister.",
+      "voice": "af_heart"
+    },
+    "r2": {
+      "text": "My emergency contact is my son.",
+      "voice": "am_michael"
+    },
+    "ph1": {
+      "text": "832-555-0164",
+      "voice": "af_bella",
+      "spell": [
+        "ˈeɪt θɹˈiː tˈuː,",
+        "fˈaɪv fˈaɪv fˈaɪv,",
+        "ˈoʊ wˈʌn sˈɪks fˈɔːɹ."
+      ],
+      "gap": 0.45
+    },
+    "m_ec": {
+      "text": "My emergency contact is my husband.",
+      "voice": "af_heart"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Một ô mới trên mẫu đơn",
+          "body": [
+            "Lan đăng ký ở phòng khám. Sau phần tên và địa chỉ, nhân viên hỏi một câu mới. Bạn nghe đoạn hội thoại ba lượt."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Người cần báo tin, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "d1",
+              "chunks": [
+                {
+                  "en": "Who is",
+                  "vi": "ai là"
+                },
+                {
+                  "en": "your emergency contact?",
+                  "vi": "người cần báo tin của chị?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "chunks": [
+                {
+                  "en": "My husband.",
+                  "vi": "chồng tôi."
+                },
+                {
+                  "en": "His name",
+                  "vi": "tên anh ấy"
+                },
+                {
+                  "en": "is Nam Nguyen.",
+                  "vi": "là Nam Nguyễn."
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "d3",
+              "chunks": [
+                {
+                  "en": "What's",
+                  "vi": "là gì"
+                },
+                {
+                  "en": "his phone number?",
+                  "vi": "số điện thoại của anh ấy?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "chunks": [
+                {
+                  "en": "Seven one three,",
+                  "vi": "bảy một ba,"
+                },
+                {
+                  "en": "five five five,",
+                  "vi": "năm năm năm,"
+                },
+                {
+                  "en": "oh one nine eight.",
+                  "vi": "không một chín tám."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Người cần báo tin, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "d1",
+              "vi": "Khi có việc khẩn cấp thì chúng tôi báo cho ai, thưa chị?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "vi": "Chồng tôi. Anh ấy tên là Nam Nguyễn."
+            },
+            {
+              "speaker": "staff",
+              "audio": "d3",
+              "vi": "Số điện thoại của anh ấy là gì?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "vi": "713-555-0198."
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Người cần báo tin, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "d1"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d3"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoc",
+      "title": "Học",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Emergency contact là gì",
+          "body": [
+            "{{emergency_contact|người cần báo tin khi khẩn cấp}} là người mà phòng khám, trường học hay chỗ làm sẽ gọi nếu có chuyện xảy ra với bạn. Bạn đã gặp từ emergency ở bài gọi 911.",
+            "Hầu hết mẫu đơn ở Mỹ đều có phần này. Có mẫu ghi {{in_case|khi có việc khẩn cấp}}, viết tắt là ICE, với cùng một nghĩa."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Ba ô của phần này",
+          "body": [
+            "Phần này thường có ba ô: [[EMERGENCY CONTACT|Name|Relationship|Phone]]",
+            "Name là họ tên của người ấy. Phone là số điện thoại của người ấy, không phải số của bạn.",
+            "{{relationship|quan hệ}} hỏi người ấy là gì của bạn. Bạn điền một từ về gia đình đã học trong tuần này."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Điền ô Relationship",
+          "body": [
+            "Bạn viết người ấy là gì của mình, bằng một từ: {{husband}}, {{wife}}, {{mother}}, {{father}}, {{son}}, {{daughter}}, {{brother}}, {{sister}}.",
+            "Nếu người ấy không phải người nhà, bạn viết {{friend|bạn}}.",
+            "Đây là phần Lan đã điền: [[EMERGENCY CONTACT|Name: Nam Nguyen|Relationship: Husband|Phone: 713-555-0198]]"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Chọn ai",
+          "body": [
+            "Bạn nên chọn một người ở gần, nghe máy được trong giờ làm việc, và nếu được thì nói được chút tiếng Anh. Bạn cho người ấy biết là mình đã ghi tên họ.",
+            "Trường học của con bạn cũng hỏi phần này. Khi đó bạn là emergency contact của con, và ô Relationship ghi Mother hoặc Father."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Cách học: sơ đồ gia đình",
+          "body": [
+            "Bạn vẽ một sơ đồ nhỏ về gia đình mình: bố mẹ ở trên, bạn và anh chị em ở giữa, các con ở dưới. Cạnh mỗi người bạn ghi một từ tiếng Anh: mother, brother, son.",
+            "Từ gắn với một người thật thì dễ nhớ hơn từ đứng một mình trong danh sách. Mỗi ngày bạn nhìn sơ đồ và nói một câu về một người: This is my mother. Her name is…"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luyen",
+      "title": "Luyện",
+      "steps": [
+        {
+          "type": "choose",
+          "prompt": "Ô này hỏi điều gì?",
+          "tag": "Relationship",
+          "options": [
+            {
+              "text": "Người ấy tên gì"
+            },
+            {
+              "text": "Người ấy là gì của bạn",
+              "correct": true
+            },
+            {
+              "text": "Người ấy ở đâu"
+            }
+          ],
+          "explain": "Relationship hỏi quan hệ: người ấy là gì của bạn.",
+          "review": [
+            "w7-l6/relationship"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Emergency contact của bạn là chồng bạn. Bạn viết gì vào ô này?",
+          "tag": "Relationship",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Wife"
+            },
+            {
+              "text": "Husband",
+              "correct": true
+            },
+            {
+              "text": "Nam"
+            }
+          ],
+          "explain": "Bạn viết người ấy là gì của mình: Husband.",
+          "review": [
+            "w7-l6/relationship",
+            "w7-l1/husband"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Emergency contact của bạn là mẹ bạn. Bạn viết gì vào ô này?",
+          "tag": "Relationship",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Father"
+            },
+            {
+              "text": "Daughter"
+            },
+            {
+              "text": "Mother",
+              "correct": true
+            }
+          ],
+          "explain": "Mẹ là Mother.",
+          "review": [
+            "w7-l2/mother"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Ở phần Emergency contact, ô Phone ghi số của ai?",
+          "tag": "EMERGENCY CONTACT|Name|Relationship|Phone",
+          "options": [
+            {
+              "text": "Số của bạn"
+            },
+            {
+              "text": "Số của người cần báo tin",
+              "correct": true
+            },
+            {
+              "text": "Số của phòng khám"
+            }
+          ],
+          "explain": "Mọi ô trong phần này đều nói về người cần báo tin.",
+          "review": [
+            "w7-l6/emergency-contact"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Theo mẫu đơn này, Nam là gì của người điền đơn?",
+          "tag": "EMERGENCY CONTACT|Name: Nam Nguyen|Relationship: Husband|Phone: 713-555-0198",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Chồng",
+              "correct": true
+            },
+            {
+              "text": "Anh trai"
+            },
+            {
+              "text": "Con trai"
+            }
+          ],
+          "explain": "Ô Relationship ghi Husband.",
+          "review": [
+            "w7-l1/husband"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn điền đơn nhập học cho con gái, và ghi mình là người cần báo tin. Bạn là bố của bé. Ô Relationship ghi gì?",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Daughter"
+            },
+            {
+              "text": "Father",
+              "correct": true
+            },
+            {
+              "text": "Husband"
+            }
+          ],
+          "explain": "Ô này ghi bạn là gì của người có tên trên đơn. Bạn là bố của bé: Father.",
+          "review": [
+            "w7-l6/relationship",
+            "w7-l2/father"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Người cần báo tin của bạn là một người bạn. Bạn viết gì vào ô Relationship?",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Family"
+            },
+            {
+              "text": "Brother"
+            },
+            {
+              "text": "Friend",
+              "correct": true
+            }
+          ],
+          "explain": "Friend là bạn.",
+          "review": [
+            "w7-l6/friend"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn ý đúng.",
+          "audio": "r1",
+          "options": [
+            {
+              "text": "Người cần báo tin là chị hoặc em gái.",
+              "correct": true
+            },
+            {
+              "text": "Người cần báo tin là con trai."
+            },
+            {
+              "text": "Người cần báo tin là con gái."
+            }
+          ],
+          "explain": "My emergency contact is my sister.",
+          "review": [
+            "w7-l6/emergency-contact",
+            "w7-l2/sister"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn ý đúng.",
+          "audio": "r2",
+          "options": [
+            {
+              "text": "Người cần báo tin là chồng."
+            },
+            {
+              "text": "Người cần báo tin là con gái."
+            },
+            {
+              "text": "Người cần báo tin là con trai.",
+              "correct": true
+            }
+          ],
+          "explain": "My emergency contact is my son.",
+          "review": [
+            "w7-l6/emergency-contact",
+            "w7-l1/son"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe số điện thoại của một người cần báo tin rồi gõ lại bằng chữ số.",
+          "audio": "ph1",
+          "answer": "832-555-0164",
+          "note": "Bạn gõ có dấu gạch hay không đều được.",
+          "review": [
+            "w6-l4/phone"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Bạn nghe câu mẫu, thu âm câu của mình, rồi nghe lại và so với mẫu."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "who",
+          "prompt": "Nhân viên hỏi ai là người cần báo tin của bạn. Bạn nói người ấy là gì của mình, rồi nói tên.",
+          "ask": "d1",
+          "model": "d2",
+          "say": "My [husband / wife / sister…]. [His / Her] name is [tên].",
+          "focus": "Nghe xem bạn dùng his hay her có đúng không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "phone",
+          "prompt": "Nhân viên hỏi số điện thoại của người ấy. Bạn đọc số thành ba nhóm.",
+          "ask": "d3",
+          "model": "d4",
+          "say": "[ba số], [ba số], [bốn số].",
+          "focus": "Nghe xem bạn có ngừng giữa các nhóm không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "ec",
+          "prompt": "Đọc cả câu về người cần báo tin của Lan.",
+          "model": "m_ec",
+          "say": "My emergency contact is my husband.",
+          "focus": "Nghe xem emergency có nhấn ở âm tiết thứ hai, và contact có đủ âm /kt/ ở cuối không."
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe một từ rồi gõ lại.",
+          "audio": "husband",
+          "answer": "husband",
+          "review": [
+            "w7-l1/husband"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe một từ rồi gõ lại.",
+          "audio": "daughter",
+          "answer": "daughter",
+          "review": [
+            "w7-l1/daughter"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "m_ec",
+          "answer": "My emergency contact is my husband.",
+          "review": [
+            "w7-l6/emergency-contact"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "intro",
+          "prompt": "Gõ quan hệ của người cần báo tin với bạn, như bạn sẽ viết vào ô Relationship.",
+          "example": "Sister",
+          "pattern": "^(husband|wife|mother|father|son|daughter|brother|sister|friend|grandmother|grandfather)$",
+          "patternOk": "Đúng rồi. Đó là từ bạn viết vào ô Relationship.",
+          "patternHelp": "Bạn gõ một từ về gia đình đã học trong tuần này, hoặc friend. Ví dụ:"
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "emergency-contact",
+      "en": "emergency contact",
+      "vi": "người cần báo tin khi có việc khẩn cấp",
+      "audio": "emergency_contact"
+    },
+    {
+      "id": "relationship",
+      "en": "relationship",
+      "vi": "quan hệ (người ấy là gì của bạn)",
+      "audio": "relationship"
+    },
+    {
+      "id": "friend",
+      "en": "friend",
+      "vi": "bạn",
+      "audio": "friend"
+    },
+    {
+      "id": "who-is",
+      "en": "Who is your emergency contact?",
+      "vi": "Ai là người cần báo tin của bạn?",
+      "audio": "who_is"
+    },
+    {
+      "id": "my-ec",
+      "en": "My emergency contact is my husband.",
+      "vi": "Người cần báo tin của tôi là chồng tôi.",
+      "audio": "m_ec"
+    }
+  ],
+  "canDo": [
+    "Hiểu các ô Emergency contact, Name, Relationship, Phone.",
+    "Điền ô Relationship bằng một từ về gia đình.",
+    "Nói ai là emergency contact của mình."
+  ],
+  "realTask": "Hôm nay, bạn chọn một người làm emergency contact của mình, rồi ghi tên, quan hệ và số điện thoại của người ấy bằng tiếng Anh vào tấm thẻ thông tin đã làm ở tuần 6. Bạn báo cho người ấy biết."
+}

@@ -1,0 +1,838 @@
+{
+  "id": "w7-l7",
+  "title": "Ôn tuần và thử ngoài đời",
+  "goal": "Bài này không thêm khuôn câu mới. Bạn ôn cả tuần qua một đoạn hội thoại về gia đình Minh, làm một bài kiểm tra nhỏ, rồi tự đánh giá và đặt mục tiêu cho tuần sau.",
+  "speakers": {
+    "doc": {
+      "name": "",
+      "voice": "af_heart"
+    },
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "minh": {
+      "name": "Minh",
+      "voice": "am_michael"
+    },
+    "staff": {
+      "name": "Nhân viên",
+      "voice": "af_jessica"
+    }
+  },
+  "listenNote": "Một đoạn hội thoại nghe ba lượt, và một bài kiểm tra nhỏ mười câu",
+  "audio": {
+    "r1": {
+      "text": "Who's this?",
+      "voice": "af_heart",
+      "contour": "fall"
+    },
+    "r2": {
+      "text": "This is my wife, and this is my son.",
+      "voice": "am_michael"
+    },
+    "r3": {
+      "text": "How old is he?",
+      "voice": "af_heart",
+      "contour": "fall"
+    },
+    "r4": {
+      "text": "He's four.",
+      "voice": "am_michael"
+    },
+    "r5": {
+      "text": "Do you have brothers and sisters?",
+      "voice": "af_heart",
+      "contour": "rise"
+    },
+    "r6": {
+      "text": "Yes, I do. I have two sisters.",
+      "voice": "am_michael"
+    },
+    "r7": {
+      "text": "Are they in Vietnam?",
+      "voice": "af_heart",
+      "contour": "rise"
+    },
+    "r8": {
+      "text": "No. They're in Houston with my parents.",
+      "voice": "am_michael"
+    },
+    "they": {
+      "text": "they",
+      "voice": "af_bella",
+      "ipa": "ðˈeɪ."
+    },
+    "they__2": {
+      "text": "they",
+      "voice": "am_michael",
+      "ipa": "ðˈeɪ."
+    },
+    "they__3": {
+      "text": "they",
+      "voice": "af_sarah",
+      "ipa": "ðˈeɪ."
+    },
+    "they__4": {
+      "text": "they",
+      "voice": "am_adam",
+      "ipa": "ðˈeɪ."
+    },
+    "ice": {
+      "text": "ice",
+      "voice": "af_bella",
+      "ipa": "ˈaɪs."
+    },
+    "ice__2": {
+      "text": "ice",
+      "voice": "am_fenrir",
+      "ipa": "ˈaɪs."
+    },
+    "night": {
+      "text": "night",
+      "voice": "af_bella",
+      "ipa": "nˈaɪt."
+    },
+    "night__2": {
+      "text": "night",
+      "voice": "am_michael",
+      "ipa": "nˈaɪt."
+    },
+    "night__3": {
+      "text": "night",
+      "voice": "af_sarah",
+      "ipa": "nˈaɪt."
+    },
+    "night__4": {
+      "text": "night",
+      "voice": "am_adam",
+      "ipa": "nˈaɪt."
+    },
+    "daughter": {
+      "text": "daughter",
+      "voice": "af_bella",
+      "ipa": "dˈɔːɾɚ."
+    },
+    "h1": {
+      "text": "She's nine.",
+      "voice": "af_heart"
+    },
+    "h2": {
+      "text": "I have three brothers.",
+      "voice": "am_michael"
+    },
+    "q_ec": {
+      "text": "Who is your emergency contact?",
+      "voice": "af_jessica",
+      "contour": "fall"
+    },
+    "q_kids": {
+      "text": "Do you have children?",
+      "voice": "af_heart",
+      "contour": "rise"
+    },
+    "q_old": {
+      "text": "How old is your daughter?",
+      "voice": "am_michael",
+      "contour": "fall"
+    },
+    "m_wife": {
+      "text": "This is my wife, and this is my son.",
+      "voice": "am_michael"
+    },
+    "m_ten": {
+      "text": "She's ten.",
+      "voice": "af_heart"
+    },
+    "m_kids": {
+      "text": "Yes, I do. I have two children.",
+      "voice": "af_heart"
+    },
+    "m_ec": {
+      "text": "My husband. His name is Nam Nguyen.",
+      "voice": "af_heart",
+      "ipa": "maɪ hˈʌsbənd. hɪz nˈeɪm ɪz nˈɑːm ŋwˈɪn."
+    },
+    "q_live": {
+      "text": "Do they live with you?",
+      "voice": "am_michael",
+      "contour": "rise"
+    },
+    "m_again": {
+      "text": "Sorry? Can you say that again?",
+      "voice": "af_heart",
+      "contour": "rise"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Tới lượt Minh",
+          "body": [
+            "Bài này ôn lại cả tuần qua một đoạn hội thoại. Lần này Minh cho Lan xem ảnh gia đình mình. Bạn nghe ba lượt như mọi bài."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Tấm ảnh của Minh, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "lan",
+              "audio": "r1",
+              "chunks": [
+                {
+                  "en": "Who's",
+                  "vi": "ai"
+                },
+                {
+                  "en": "this?",
+                  "vi": "đây?"
+                }
+              ]
+            },
+            {
+              "speaker": "minh",
+              "audio": "r2",
+              "chunks": [
+                {
+                  "en": "This is",
+                  "vi": "đây là"
+                },
+                {
+                  "en": "my wife,",
+                  "vi": "vợ tôi,"
+                },
+                {
+                  "en": "and this is",
+                  "vi": "còn đây là"
+                },
+                {
+                  "en": "my son.",
+                  "vi": "con trai tôi."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "r3",
+              "chunks": [
+                {
+                  "en": "How old",
+                  "vi": "bao nhiêu tuổi"
+                },
+                {
+                  "en": "is he?",
+                  "vi": "thằng bé?"
+                }
+              ]
+            },
+            {
+              "speaker": "minh",
+              "audio": "r4",
+              "chunks": [
+                {
+                  "en": "He's",
+                  "vi": "thằng bé"
+                },
+                {
+                  "en": "four.",
+                  "vi": "bốn tuổi."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "r5",
+              "chunks": [
+                {
+                  "en": "Do you have",
+                  "vi": "bạn có"
+                },
+                {
+                  "en": "brothers",
+                  "vi": "anh em trai"
+                },
+                {
+                  "en": "and sisters?",
+                  "vi": "và chị em gái không?"
+                }
+              ]
+            },
+            {
+              "speaker": "minh",
+              "audio": "r6",
+              "chunks": [
+                {
+                  "en": "Yes, I do.",
+                  "vi": "có."
+                },
+                {
+                  "en": "I have",
+                  "vi": "tôi có"
+                },
+                {
+                  "en": "two sisters.",
+                  "vi": "hai chị em gái."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "r7",
+              "chunks": [
+                {
+                  "en": "Are they",
+                  "vi": "họ có"
+                },
+                {
+                  "en": "in Vietnam?",
+                  "vi": "ở Việt Nam không?"
+                }
+              ]
+            },
+            {
+              "speaker": "minh",
+              "audio": "r8",
+              "chunks": [
+                {
+                  "en": "No.",
+                  "vi": "không."
+                },
+                {
+                  "en": "They're",
+                  "vi": "họ"
+                },
+                {
+                  "en": "in Houston",
+                  "vi": "ở Houston"
+                },
+                {
+                  "en": "with my parents.",
+                  "vi": "với bố mẹ tôi."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Tấm ảnh của Minh, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "lan",
+              "audio": "r1",
+              "vi": "Đây là ai?"
+            },
+            {
+              "speaker": "minh",
+              "audio": "r2",
+              "vi": "Đây là vợ tôi, còn đây là con trai tôi."
+            },
+            {
+              "speaker": "lan",
+              "audio": "r3",
+              "vi": "Thằng bé mấy tuổi?"
+            },
+            {
+              "speaker": "minh",
+              "audio": "r4",
+              "vi": "Thằng bé bốn tuổi."
+            },
+            {
+              "speaker": "lan",
+              "audio": "r5",
+              "vi": "Bạn có anh chị em không?"
+            },
+            {
+              "speaker": "minh",
+              "audio": "r6",
+              "vi": "Có. Tôi có hai chị em gái."
+            },
+            {
+              "speaker": "lan",
+              "audio": "r7",
+              "vi": "Họ ở Việt Nam à?"
+            },
+            {
+              "speaker": "minh",
+              "audio": "r8",
+              "vi": "Không. Họ ở Houston với bố mẹ tôi."
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Tấm ảnh của Minh, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "lan",
+              "audio": "r1"
+            },
+            {
+              "speaker": "minh",
+              "audio": "r2"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r3"
+            },
+            {
+              "speaker": "minh",
+              "audio": "r4"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r5"
+            },
+            {
+              "speaker": "minh",
+              "audio": "r6"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r7"
+            },
+            {
+              "speaker": "minh",
+              "audio": "r8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "onlai",
+      "title": "Ôn lại",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Kiểm tra nhỏ",
+          "body": [
+            "Phần này có mười câu, ôn lại bài 1 đến bài 6. App không chấm điểm. Câu nào bạn chọn sai, thẻ từ liên quan được đưa lên đầu lịch ôn để bạn gặp lại sớm."
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn nghĩa của từ ấy.",
+          "audio": "daughter",
+          "layout": "row",
+          "options": [
+            {
+              "text": "con trai"
+            },
+            {
+              "text": "con gái",
+              "correct": true
+            },
+            {
+              "text": "chị em gái"
+            }
+          ],
+          "explain": "daughter là con gái.",
+          "review": [
+            "w7-l1/daughter"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Chọn his hay her: This is my wife. ___ name is Lan.",
+          "layout": "row",
+          "options": [
+            {
+              "text": "His"
+            },
+            {
+              "text": "Her",
+              "correct": true
+            }
+          ],
+          "explain": "Vợ là nữ, nên dùng Her.",
+          "review": [
+            "w7-l1/her-name"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "they",
+          "layout": "row",
+          "options": [
+            {
+              "text": "day"
+            },
+            {
+              "text": "they",
+              "correct": true
+            }
+          ],
+          "explain": "they bắt đầu bằng /ð/.",
+          "review": [
+            "w7-l2/they"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "ice",
+          "layout": "row",
+          "options": [
+            {
+              "text": "ice",
+              "correct": true
+            },
+            {
+              "text": "eyes"
+            }
+          ],
+          "explain": "ice kết thúc bằng /s/.",
+          "review": [
+            "w7-l4/eyes"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "night",
+          "layout": "row",
+          "options": [
+            {
+              "text": "light"
+            },
+            {
+              "text": "night",
+              "correct": true
+            }
+          ],
+          "explain": "night bắt đầu bằng /n/.",
+          "review": [
+            "w7-l4/light"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn ý đúng.",
+          "audio": "h1",
+          "options": [
+            {
+              "text": "Một bé trai chín tuổi"
+            },
+            {
+              "text": "Một bé gái chín tuổi",
+              "correct": true
+            },
+            {
+              "text": "Một bé gái mười chín tuổi"
+            }
+          ],
+          "explain": "She's nine.",
+          "review": [
+            "w7-l3/shes"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Chọn từ đúng: This is my mother, and this is my father. ___ in Vietnam.",
+          "layout": "row",
+          "options": [
+            {
+              "text": "He's"
+            },
+            {
+              "text": "We're"
+            },
+            {
+              "text": "They're",
+              "correct": true
+            }
+          ],
+          "explain": "Hai người thì dùng They're.",
+          "review": [
+            "w7-l3/theyre"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu hỏi rồi chọn câu đáp hợp với câu ấy.",
+          "audio": "q_kids",
+          "options": [
+            {
+              "text": "Yes, I do. I have one son.",
+              "correct": true
+            },
+            {
+              "text": "Yes, I am."
+            },
+            {
+              "text": "He's my son."
+            }
+          ],
+          "explain": "Do you have children? đáp bằng Yes, I do. hoặc No, I don't.",
+          "review": [
+            "w7-l5/do-you-have",
+            "w7-l5/yes-i-do"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn ý đúng.",
+          "audio": "h2",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Ba chị em gái"
+            },
+            {
+              "text": "Hai anh em trai"
+            },
+            {
+              "text": "Ba anh em trai",
+              "correct": true
+            }
+          ],
+          "explain": "I have three brothers.",
+          "review": [
+            "w7-l5/i-have-one",
+            "w7-l2/brother"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Theo mẫu đơn này, Mai là gì của người điền đơn?",
+          "tag": "EMERGENCY CONTACT|Name: Mai Nguyen|Relationship: Daughter|Phone: 713-555-0127",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Mẹ"
+            },
+            {
+              "text": "Con gái",
+              "correct": true
+            },
+            {
+              "text": "Chị gái"
+            }
+          ],
+          "explain": "Ô Relationship ghi Daughter.",
+          "review": [
+            "w7-l6/relationship"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Ở hai câu đầu, bạn nói về gia đình thật của mình. Sau đó bạn đáp nhanh trong vai Lan."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "intro",
+          "prompt": "Giới thiệu hai người trong gia đình bạn, như khi chỉ vào một tấm ảnh.",
+          "ask": "r1",
+          "model": "m_wife",
+          "say": "This is my […], and this is my […].",
+          "focus": "Nghe xem this có âm /ð/ ở đầu, và is có âm /z/ ở cuối không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "have",
+          "prompt": "Nói bạn có mấy con hoặc mấy anh chị em.",
+          "model": "r6",
+          "say": "I have [số] […].",
+          "focus": "Nghe xem bạn có đọc chữ s ở cuối khi có từ hai người trở lên không.",
+          "check": false
+        },
+        {
+          "type": "quick",
+          "id": "lan",
+          "prompt": "Đáp nhanh",
+          "context": [
+            "Bây giờ bạn tập đáp ngay, trong vai Lan: hai con, con gái mười tuổi, người cần báo tin là chồng, tên Nam Nguyễn.",
+            "Có một câu bạn chưa học. Gặp câu không hiểu, bạn nói Sorry? Can you say that again?"
+          ],
+          "seconds": 4,
+          "items": [
+            {
+              "ask": "q_kids",
+              "model": "m_kids",
+              "say": "Yes, I do. I have two children.",
+              "review": [
+                "w7-l5/i-have-two"
+              ]
+            },
+            {
+              "ask": "q_old",
+              "model": "m_ten",
+              "say": "She's ten.",
+              "review": [
+                "w7-l3/shes"
+              ]
+            },
+            {
+              "ask": "q_ec",
+              "model": "m_ec",
+              "say": "My husband. His name is Nam Nguyen.",
+              "review": [
+                "w7-l6/who-is"
+              ]
+            },
+            {
+              "ask": "q_live",
+              "model": "m_again",
+              "say": "Sorry? Can you say that again?",
+              "review": [
+                "w2-l6/say-again"
+              ],
+              "askVi": "Câu này nghĩa là \"Họ có sống cùng bạn không?\" Bạn chưa học câu này, nên hỏi lại là cách đáp đúng."
+            }
+          ]
+        },
+        {
+          "type": "compare",
+          "prompt": "So với đầu tuần",
+          "first": "w7-l1/one",
+          "latest": "w7-l7/intro",
+          "firstLabel": "Bản thu ở bài 1: This is my…",
+          "latestLabel": "Bản thu hôm nay",
+          "body": [
+            "Bạn nghe bản thu lời giới thiệu ở bài 1, rồi nghe bản vừa thu. Để ý xem hôm nay âm /ð/ ở đầu this và âm /z/ ở cuối is, his có rõ hơn không."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "cloze",
+          "id": "photo",
+          "prompt": "Nghe lại đoạn hội thoại rồi gõ những chữ còn trống.",
+          "review": [
+            "w7-l1/whos-this",
+            "w7-l5/do-you-have"
+          ],
+          "lines": [
+            {
+              "speaker": "lan",
+              "audio": "r1",
+              "text": "[[1:Who's]] this?"
+            },
+            {
+              "speaker": "minh",
+              "audio": "r2",
+              "text": "This is my [[1:wife]], and this is my [[2:son]]."
+            },
+            {
+              "speaker": "lan",
+              "audio": "r3",
+              "text": "How [[1:old]] is [[2:he]]?"
+            },
+            {
+              "speaker": "minh",
+              "audio": "r4",
+              "text": "[[2:He's]] [[1:four]]."
+            },
+            {
+              "speaker": "lan",
+              "audio": "r5",
+              "text": "Do you [[2:have]] brothers and [[1:sisters]]?"
+            },
+            {
+              "speaker": "minh",
+              "audio": "r6",
+              "text": "Yes, I [[2:do]]. I have [[1:two]] sisters."
+            },
+            {
+              "speaker": "lan",
+              "audio": "r7",
+              "text": "Are [[1:they]] in Vietnam?"
+            },
+            {
+              "speaker": "minh",
+              "audio": "r8",
+              "text": "No. [[2:They're]] in Houston with my [[1:parents]]."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tongket",
+      "title": "Tổng kết",
+      "steps": [
+        {
+          "type": "checklist",
+          "id": "week7",
+          "prompt": "Bạn đánh dấu những việc đã làm được",
+          "note": "Không ai chấm phần này. Việc nào chưa đánh dấu được, bạn ôn lại bài có việc ấy.",
+          "items": [
+            "Tôi giới thiệu được người trong gia đình bằng This is my…",
+            "Tôi dùng đúng his và her, he's và she's.",
+            "Tôi hỏi và đáp được tuổi của trẻ em.",
+            "Tôi nói được mình có mấy con, mấy anh chị em.",
+            "Tôi điền được phần Emergency contact của một mẫu đơn.",
+            "Tôi đọc mother, father, brother với âm /ð/ ở giữa."
+          ]
+        },
+        {
+          "type": "goal",
+          "key": "w7",
+          "week": 7,
+          "showGoal": "w6",
+          "prompt": "Mục tiêu tuần sau",
+          "body": [
+            "Bạn chọn một việc muốn làm được bằng tiếng Anh trong tuần tới, rồi gõ vào ô dưới đây.",
+            "Tuần sau học cách hỏi đường trong một toà nhà: nhà vệ sinh, thang máy, lối ra ở đâu."
+          ],
+          "label": "Mục tiêu và giờ học của bạn cho tuần sau",
+          "placeholder": "Ví dụ: hỏi được nhà vệ sinh ở đâu trong siêu thị; học lúc 8 giờ tối ở bàn ăn"
+        },
+        {
+          "type": "text",
+          "title": "Nghe thêm",
+          "body": [
+            "Nếu còn thời gian, bạn xem một bài của VOA Learning English có cùng chủ đề gia đình: [Lesson 12: Meet My Family](https://learningenglish.voanews.com/a/lets-learn-english-lesson-12-meet-my-family/3301733.html)",
+            "Bài ấy có nhiều từ về họ hàng hơn tuần này. Bạn nghe để nhận ra những từ đã học, không cần hiểu hết. Liên kết mở trang của VOA và cần có mạng."
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "how-old-he",
+      "en": "How old is he?",
+      "vi": "Thằng bé (anh ấy) mấy tuổi?",
+      "audio": "r3"
+    },
+    {
+      "id": "with-my-parents",
+      "en": "They're in Houston with my parents.",
+      "vi": "Họ ở Houston với bố mẹ tôi.",
+      "audio": "r8"
+    }
+  ],
+  "canDo": [
+    "Giới thiệu người trong gia đình và nói tên, tuổi của họ.",
+    "Hỏi và đáp về con cái, anh chị em.",
+    "Biết những phần nào của tuần 7 còn cần ôn."
+  ],
+  "realTask": "Tuần này, bạn cho một người nói tiếng Anh xem một tấm ảnh gia đình và giới thiệu ít nhất hai người trong ảnh: This is my… His name is… hoặc Her name is… Nếu chưa gặp được ai, bạn thu âm lời giới thiệu ấy và gửi cho một người thân."
+}

@@ -1,0 +1,422 @@
+{
+  "id": "w12-l7",
+  "title": "Kiểm tra chặng 1: nói, và tổng kết",
+  "goal": "Bài cuối của chặng 1. Bạn thu âm bảy câu trả lời về chính mình, đáp nhanh một lượt tám câu, rồi tự đánh giá phần nói và cả mười hai tuần. App không chấm phần nói: bạn nghe lại bản thu của mình, so với mẫu và tự đánh dấu.",
+  "speakers": {
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "staff": {
+      "name": "Nhân viên",
+      "voice": "af_jessica"
+    },
+    "minh": {
+      "name": "Minh",
+      "voice": "am_michael"
+    },
+    "anna": {
+      "name": "Anna",
+      "voice": "af_sarah"
+    },
+    "boss": {
+      "name": "Quản lý",
+      "voice": "am_adam"
+    }
+  },
+  "listenNote": "Bảy câu thu âm và tám câu đáp nhanh",
+  "audio": {
+    "tell_me": {
+      "text": "Tell me about yourself.",
+      "voice": "af_jessica",
+      "ipa": "tˈɛl mˌiː ɐbˌaʊt jɔːɹsˈɛlf"
+    },
+    "m_full": {
+      "text": "My name is Lan Nguyen. I'm from Vietnam. I live in Houston. I have a husband and two children. I'm a cook. I work at a restaurant.",
+      "voice": "af_heart",
+      "ipa": "maɪ nˈeɪm ɪz lˈɑːn ŋwˈɪn. aɪm fɹʌm vˌiːətnˈɑːm. aɪ lˈɪv ɪn hjˈuːstən. aɪ hæv ɐ hˈʌsbənd ænd tˈuː tʃˈɪldɹən. aɪm ɐ kˈʊk. aɪ wˈɜːk æɾɚ ɹˈɛstɹɑːnt."
+    },
+    "q_spell": {
+      "text": "Can you spell your last name, please?",
+      "voice": "af_jessica",
+      "contour": "rise"
+    },
+    "a_spell": {
+      "text": "N, G, U, Y, E, N.",
+      "voice": "af_heart"
+    },
+    "q_dob": {
+      "text": "What's your date of birth?",
+      "voice": "af_jessica",
+      "contour": "fall"
+    },
+    "a_dob": {
+      "text": "May third, nineteen ninety.",
+      "voice": "af_heart"
+    },
+    "q_addr": {
+      "text": "What's your address?",
+      "voice": "af_jessica",
+      "contour": "fall"
+    },
+    "a_addr": {
+      "text": "Twenty-five Oak Street, Apartment three, Houston, Texas.",
+      "voice": "af_heart"
+    },
+    "q_phone": {
+      "text": "What's your phone number?",
+      "voice": "af_jessica",
+      "contour": "fall"
+    },
+    "a_phone": {
+      "text": "It's seven one three, five five five, oh one four two.",
+      "voice": "af_heart"
+    },
+    "m_price": {
+      "text": "Excuse me. How much is this jacket?",
+      "voice": "af_heart",
+      "contour": "fall",
+      "ipa": "ɛkskjˈuːz mˌiː. hˌaʊ mˈʌtʃ ɪz ðɪs dʒˈækɪt?"
+    },
+    "m_today": {
+      "text": "It's cold and rainy today. I'm tired.",
+      "voice": "af_heart"
+    },
+    "q_how": {
+      "text": "Hi, Lan. How are you?",
+      "voice": "am_michael",
+      "contour": "fall",
+      "ipa": "hˈaɪ, lˈɑːn. hˈaʊ ɑːɹ juː?"
+    },
+    "a_how": {
+      "text": "Good, thanks. And you?",
+      "voice": "af_heart"
+    },
+    "q_time": {
+      "text": "Excuse me. What time is it?",
+      "voice": "af_sarah",
+      "contour": "fall",
+      "ipa": "ɛkskjˈuːz mˌiː. wˌʌt tˈaɪm ɪz ɪt?"
+    },
+    "a_time": {
+      "text": "It's seven thirty.",
+      "voice": "af_heart"
+    },
+    "q_cash": {
+      "text": "Cash or card?",
+      "voice": "af_jessica"
+    },
+    "a_card": {
+      "text": "Card, please.",
+      "voice": "af_heart"
+    },
+    "q_kids": {
+      "text": "Do you have children?",
+      "voice": "af_sarah",
+      "contour": "rise"
+    },
+    "a_kids": {
+      "text": "Yes, I do. I have two children.",
+      "voice": "af_heart"
+    },
+    "q_do": {
+      "text": "What do you do?",
+      "voice": "am_adam",
+      "contour": "fall"
+    },
+    "a_do": {
+      "text": "I'm a cook.",
+      "voice": "af_heart"
+    },
+    "q_free": {
+      "text": "Are you free on Sunday?",
+      "voice": "am_michael",
+      "contour": "rise"
+    },
+    "a_free": {
+      "text": "Yes, I am.",
+      "voice": "af_heart"
+    },
+    "q_else": {
+      "text": "Anything else?",
+      "voice": "af_jessica",
+      "contour": "rise"
+    },
+    "a_else": {
+      "text": "No, thank you. That's all.",
+      "voice": "af_heart"
+    },
+    "q_ride": {
+      "text": "Do you need a ride home?",
+      "voice": "am_michael",
+      "contour": "rise"
+    },
+    "m_again": {
+      "text": "Sorry? Can you say that again?",
+      "voice": "af_heart",
+      "contour": "rise"
+    }
+  },
+  "parts": [
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Bảy câu về chính bạn",
+          "body": [
+            "Ở sáu câu đầu, bạn trả lời bằng thông tin thật của mình. Mẫu là câu trả lời của Lan, để bạn so nhịp và giọng.",
+            "Mỗi câu bạn thu một lần rồi nghe lại. Câu nào bạn thấy chưa ổn, bạn thu lại; số lần thu không bị tính."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "intro",
+          "prompt": "Tự giới thiệu bằng sáu câu, không nhìn giấy.",
+          "ask": "tell_me",
+          "model": "m_full",
+          "say": "Tên. Quê. Nơi ở. Gia đình. Nghề. Nơi làm.",
+          "focus": "Nghe xem bạn có nói đủ sáu ý mà không dừng lâu không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "spell",
+          "prompt": "Đánh vần họ của bạn.",
+          "ask": "q_spell",
+          "model": "a_spell",
+          "say": "[từng chữ cái trong họ của bạn]",
+          "focus": "Nghe xem từng chữ cái có rời nhau và đúng tên chữ không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "dob",
+          "prompt": "Nói ngày sinh của bạn: tháng, ngày, năm.",
+          "ask": "q_dob",
+          "model": "a_dob",
+          "say": "[tháng] [ngày], [năm sinh của bạn]",
+          "focus": "Nghe xem số thứ tự của ngày có âm cuối không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "addr",
+          "prompt": "Nói trọn địa chỉ của bạn: số nhà, đường, căn hộ nếu có, thành phố, tiểu bang.",
+          "ask": "q_addr",
+          "model": "a_addr",
+          "say": "[số nhà] [tên đường], [thành phố], [tiểu bang]",
+          "focus": "Nghe xem số nhà có rõ từng số không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "phone",
+          "prompt": "Nói số điện thoại của bạn, ngắt thành ba nhóm số.",
+          "ask": "q_phone",
+          "model": "a_phone",
+          "say": "It's [số điện thoại của bạn].",
+          "focus": "Nghe xem bạn có ngắt nhóm và có đọc rõ từng số không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "today",
+          "prompt": "Nói hôm nay trời thế nào và bạn thấy thế nào.",
+          "model": "m_today",
+          "say": "It's […] today. I'm […].",
+          "focus": "Nghe xem giọng bạn có rơi xuống ở cuối mỗi câu không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "price",
+          "prompt": "Bạn ở cửa hàng. Hỏi giá một cái áo khoác.",
+          "model": "m_price",
+          "say": "Excuse me. How much is this jacket?",
+          "focus": "Nghe xem cuối much có âm /tʃ/, và giọng có rơi xuống ở cuối câu hỏi không."
+        },
+        {
+          "type": "compare",
+          "prompt": "So với ngày đầu tiên",
+          "first": "w1-l1/intro",
+          "latest": "w12-l7/intro",
+          "firstLabel": "Bản thu ở bài đầu tiên: Hi. My name is…",
+          "latestLabel": "Bản thu hôm nay: sáu câu",
+          "body": [
+            "Bạn nghe bản thu ở bài đầu tiên của tuần 1, rồi nghe bản vừa thu. Hai bản cách nhau mười hai tuần học."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dap",
+      "title": "Đáp nhanh",
+      "steps": [
+        {
+          "type": "quick",
+          "id": "stage",
+          "prompt": "Đáp nhanh",
+          "context": [
+            "Bạn đáp ngay trong vai Lan. Lan khoẻ, đồng hồ đang chỉ 7 giờ 30, Lan trả bằng thẻ, có hai con, làm đầu bếp, Chủ nhật rảnh, và không mua gì thêm.",
+            "Có một câu bạn chưa học. Gặp câu không hiểu, bạn nói Sorry? Can you say that again?"
+          ],
+          "seconds": 5,
+          "items": [
+            {
+              "ask": "q_how",
+              "model": "a_how",
+              "say": "Good, thanks. And you?",
+              "review": [
+                "w1-l1/good-thanks",
+                "w1-l1/and-you"
+              ]
+            },
+            {
+              "ask": "q_time",
+              "model": "a_time",
+              "say": "It's seven thirty.",
+              "review": [
+                "w4-l1/its-730"
+              ]
+            },
+            {
+              "ask": "q_cash",
+              "model": "a_card",
+              "say": "Card, please.",
+              "review": [
+                "w3-l5/card-please"
+              ]
+            },
+            {
+              "ask": "q_kids",
+              "model": "a_kids",
+              "say": "Yes, I do. I have two children.",
+              "review": [
+                "w7-l5/i-have-two"
+              ]
+            },
+            {
+              "ask": "q_do",
+              "model": "a_do",
+              "say": "I'm a cook.",
+              "review": [
+                "w11-l1/im-a"
+              ]
+            },
+            {
+              "ask": "q_free",
+              "model": "a_free",
+              "say": "Yes, I am.",
+              "review": [
+                "w9-l5/free"
+              ]
+            },
+            {
+              "ask": "q_else",
+              "model": "a_else",
+              "say": "No, thank you. That's all.",
+              "review": [
+                "w10-l5/thats-all"
+              ]
+            },
+            {
+              "ask": "q_ride",
+              "model": "m_again",
+              "say": "Sorry? Can you say that again?",
+              "review": [
+                "w2-l6/say-again"
+              ],
+              "askVi": "Câu này nghĩa là \"Bạn có cần đi nhờ xe về nhà không?\" Bạn chưa học câu này, nên hỏi lại là cách đáp đúng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tongket",
+      "title": "Tổng kết",
+      "steps": [
+        {
+          "type": "checklist",
+          "id": "stage1-speak",
+          "prompt": "Phần nói: bạn nghe lại các bản thu rồi đánh dấu",
+          "note": "Bạn tự chấm phần này. Bạn chỉ đánh dấu những điều bạn nghe thấy rõ trong bản thu của mình.",
+          "items": [
+            "Tôi nói được sáu câu tự giới thiệu mà không nhìn giấy.",
+            "Tôi đánh vần được họ của mình, từng chữ cái rõ ràng.",
+            "Tôi nói được ngày sinh theo thứ tự tháng, ngày, năm.",
+            "Tôi nói được trọn địa chỉ và số điện thoại của mình.",
+            "Trong lượt đáp nhanh, tôi đáp kịp ít nhất sáu trên tám câu.",
+            "Gặp câu không hiểu, tôi nói được Sorry? Can you say that again?",
+            "Người nghe bản thu của tôi sẽ nghe ra âm cuối ở những từ như five, is, street."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Đọc kết quả phần nói",
+          "body": [
+            "Đánh dấu được sáu hay bảy dòng: phần nói của bạn theo kịp chặng 1.",
+            "Đánh dấu được bốn hay năm dòng: bạn học tiếp được, và mỗi ngày làm lại phần Nói của một bài cũ.",
+            "Đánh dấu được ba dòng trở xuống: bạn dành một tuần làm lại phần Nói của bài 1 và bài 3 ở mỗi tuần trước khi sang chặng 2."
+          ]
+        },
+        {
+          "type": "checklist",
+          "id": "stage1",
+          "prompt": "Mười hai tuần: bạn đánh dấu những việc đã làm được ngoài đời hoặc trong app",
+          "note": "Việc nào chưa đánh dấu được, tuần ghi trong ngoặc là tuần bạn nên mở lại.",
+          "items": [
+            "Tôi chào hỏi và tự giới thiệu được. (tuần 1)",
+            "Tôi đánh vần được tên và nói được số điện thoại. (tuần 1)",
+            "Tôi hỏi lại được khi không hiểu. (tuần 2)",
+            "Tôi nghe được giá tiền và tổng tiền. (tuần 3)",
+            "Tôi hỏi và nói được giờ, đọc được biển giờ mở cửa. (tuần 4)",
+            "Tôi nói và điền được ngày sinh. (tuần 5)",
+            "Tôi nói và viết được địa chỉ, và biết nói gì khi gọi 911. (tuần 6)",
+            "Tôi giới thiệu được gia đình và điền được ô Emergency contact. (tuần 7)",
+            "Tôi hỏi được đường trong một toà nhà và đọc được biển trên cửa. (tuần 8)",
+            "Tôi nói được về thời tiết, về cảm giác của mình và các ngày trong tuần. (tuần 9)",
+            "Tôi hỏi được giá, gọi được món và đọc được hoá đơn. (tuần 10)",
+            "Tôi nói được nghề của mình và điền được một mẫu đăng ký. (tuần 11)"
+          ]
+        },
+        {
+          "type": "goal",
+          "key": "w12",
+          "week": 12,
+          "showGoal": "w11",
+          "prompt": "Mục tiêu cho chặng 2",
+          "body": [
+            "Bạn đã học xong chặng 1. Chặng 2 mở đầu bằng bốn tuần về mua hàng và ăn uống: nói mình cần gì, muốn gì, gọi món và trả tiền.",
+            "Bạn chọn một việc muốn làm được bằng tiếng Anh trong tháng tới, rồi gõ vào ô dưới đây."
+          ],
+          "label": "Mục tiêu và giờ học của bạn cho tháng tới",
+          "placeholder": "Ví dụ: tự gọi món ở một quán ăn; học lúc 8 giờ tối ở bàn ăn"
+        },
+        {
+          "type": "text",
+          "title": "Trước khi sang chặng 2",
+          "body": [
+            "Nếu app chưa hiện tuần 13, các bài của chặng 2 đang được soạn. Trong lúc chờ, bạn ôn thẻ từ mỗi ngày và làm lại những bài thuộc phần có ít câu đúng trong hai bài kiểm tra vừa rồi."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Nghe thêm",
+          "body": [
+            "Bạn xem lại sáu bài đầu của VOA Learning English, những bài bạn đã gặp ở các tuần trước: [Lesson 1: Welcome!](https://learningenglish.voanews.com/a/lets-learn-english-lesson-one/3111026.html), [Lesson 2: Hello, I'm Anna!](https://learningenglish.voanews.com/a/lets-learn-english-lesson-2-hello/3113733.html), [Lesson 3: I'm Here!](https://learningenglish.voanews.com/a/lets-learn-english-lesson-3-i-am-here/3126527.html), [Lesson 4: What Is It?](https://learningenglish.voanews.com/a/lets-learn-english-lesson-4/3168920.html), [Lesson 5: Where Are You?](https://learningenglish.voanews.com/a/lets-learn-english-lesson-5-where-are-you/3168971.html), [Lesson 6: Where Is the Gym?](https://learningenglish.voanews.com/a/lets-learn-english-lesson-6-where-is-the-gym/3225958.html)",
+            "Lần này bạn nghe không nhìn phụ đề trước, rồi để ý xem mình hiểu thêm được bao nhiêu so với lần đầu. Liên kết mở trang của VOA và cần có mạng."
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [],
+  "canDo": [
+    "Trả lời liền mạch những câu hỏi về bản thân: tên, quê, nơi ở, gia đình, nghề, ngày sinh, địa chỉ, số điện thoại.",
+    "Biết mình đã làm được gì sau mười hai tuần, và cần ôn gì trước chặng 2."
+  ],
+  "realTask": "Tuần này, bạn tự giới thiệu bằng tiếng Anh với một người thật: một hàng xóm, một đồng nghiệp, một nhân viên ở nơi bạn hay ghé. Bạn nói ít nhất ba câu, và hỏi lại người ấy một câu."
+}

@@ -13,6 +13,7 @@ SPEAKERS = {
     "staff": {"name": "Nhân viên", "voice": STAFF},
     "boss": {"name": "Quản lý", "voice": BOSS},
     "dispatcher": {"name": "Tổng đài 911", "voice": BOSS},
+    "anna": {"name": "Anna", "voice": "af_sarah"},
 }
 VOICE_OF = {k: v["voice"] for k, v in SPEAKERS.items()}
 
@@ -37,7 +38,7 @@ def name_ipa(text):
         models = os.environ.get("ENFORFA_MODELS", os.path.expanduser("~/tts/models"))
         k = Kokoro(os.path.join(models, "kokoro-v1.0.onnx"), os.path.join(models, "voices-v1.0.bin"))
         spoken = NAME.sub(lambda m: {"Lan": "Lahn", "Nguyen": "Win", "Minh": "Min", "Nam": "Nahm", "Mai": "My", "Huy": "Hwee"}[m.group()], text)
-        TEN[text] = k.tokenizer.phonemize(spoken, "en-us").replace("wˈɪn", "ŋwˈɪn")
+        TEN[text] = k.tokenizer.phonemize(spoken, "en-us").replace("wˈɪn", "ŋwˈɪn").replace("ˈeɪtʃwˈiː", "hwˈiː")
         with open(TEN_PATH, "w") as f:
             json.dump(TEN, f, ensure_ascii=False, indent=1); f.write("\n")
     return TEN[text]
@@ -209,6 +210,9 @@ class Lesson:
         for spec in self.audio.values():
             if "ipa" not in spec and "spell" not in spec and NAME.search(spec["text"]):
                 spec["ipa"] = name_ipa(spec["text"])
+            # Kokoro đọc "Excuse me" với excuse là danh từ (/s/ cuối). Sửa thành động từ (/z/).
+            if "spell" not in spec and re.search(r"\bexcuse me\b", spec["text"], re.I):
+                spec["ipa"] = (spec["ipa"] if "ipa" in spec else staff_ipa(spec["text"])).replace("ɛkskjˈuːs mˌiː", "ɛkskjˈuːz mˌiː")
             # Từ tuần 4: câu kể của giọng af_jessica luôn đọc theo phiên âm không có dấu câu cuối (xem staff_ipa).
             if int(w[1:]) >= 4 and spec["voice"] == STAFF and "spell" not in spec and spec["text"].rstrip()[-1] in ".!":
                 spec["ipa"] = (spec["ipa"] if "ipa" in spec else staff_ipa(spec["text"])).rstrip(".!")

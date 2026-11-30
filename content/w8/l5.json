@@ -1,0 +1,693 @@
+{
+  "id": "w8-l5",
+  "title": "Biển chỉ dẫn trong toà nhà",
+  "goal": "Hết bài này, bạn đọc được những tấm biển hay gặp nhất trong một toà nhà: EXIT, ENTRANCE, RESTROOMS, MEN, WOMEN, PUSH, PULL, OUT OF ORDER, EMPLOYEES ONLY, và đọc được bảng chỉ dẫn các tầng.",
+  "speakers": {
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "minh": {
+      "name": "Minh",
+      "voice": "am_michael"
+    }
+  },
+  "audio": {
+    "d1": {
+      "text": "The door is closed.",
+      "voice": "af_heart"
+    },
+    "d2": {
+      "text": "No, it's open. Look. It says pull.",
+      "voice": "am_michael"
+    },
+    "d3": {
+      "text": "Oh! Pull, not push. Thank you.",
+      "voice": "af_heart"
+    },
+    "d4": {
+      "text": "And the elevator is out of order. The stairs are over there.",
+      "voice": "am_michael"
+    },
+    "exit": {
+      "text": "exit",
+      "voice": "af_bella",
+      "ipa": "ˈɛɡzɪt."
+    },
+    "entrance": {
+      "text": "entrance",
+      "voice": "af_bella",
+      "ipa": "ˈɛntɹəns."
+    },
+    "push": {
+      "text": "push",
+      "voice": "af_bella",
+      "ipa": "pˈʊʃ."
+    },
+    "pull": {
+      "text": "pull",
+      "voice": "af_bella",
+      "ipa": "pˈʊl."
+    },
+    "men": {
+      "text": "men",
+      "voice": "af_sarah",
+      "ipa": "mˈɛn."
+    },
+    "women": {
+      "text": "women",
+      "voice": "af_bella",
+      "ipa": "wˈɪmɪn."
+    },
+    "restrooms": {
+      "text": "restrooms",
+      "voice": "af_heart"
+    },
+    "out_of_order": {
+      "text": "out of order",
+      "voice": "af_heart"
+    },
+    "employees_only": {
+      "text": "employees only",
+      "voice": "af_heart"
+    },
+    "it_says": {
+      "text": "It says pull.",
+      "voice": "am_michael",
+      "ipa": "ɪt sˈɛz: pˈʊl."
+    },
+    "s_ooo": {
+      "text": "The elevator is out of order.",
+      "voice": "am_michael"
+    },
+    "what_mean": {
+      "text": "What does that mean?",
+      "voice": "af_heart",
+      "contour": "fall"
+    },
+    "dir3": {
+      "text": "The lab is on the third floor.",
+      "voice": "af_heart"
+    },
+    "directory": {
+      "text": "directory",
+      "voice": "af_heart"
+    },
+    "r1": {
+      "text": "It says push.",
+      "voice": "af_heart"
+    },
+    "r2": {
+      "text": "The restroom is out of order.",
+      "voice": "af_heart"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Lan đẩy mãi không được",
+          "body": [
+            "Lan và Minh tới một toà nhà. Lan đẩy cửa mà cửa không mở. Bạn nghe đoạn hội thoại ba lượt."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Cánh cửa không mở, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "lan",
+              "audio": "d1",
+              "chunks": [
+                {
+                  "en": "The door",
+                  "vi": "cái cửa"
+                },
+                {
+                  "en": "is closed.",
+                  "vi": "đóng rồi."
+                }
+              ]
+            },
+            {
+              "speaker": "minh",
+              "audio": "d2",
+              "chunks": [
+                {
+                  "en": "No,",
+                  "vi": "không,"
+                },
+                {
+                  "en": "it's open.",
+                  "vi": "nó mở mà."
+                },
+                {
+                  "en": "Look.",
+                  "vi": "nhìn này."
+                },
+                {
+                  "en": "It says",
+                  "vi": "nó ghi"
+                },
+                {
+                  "en": "pull.",
+                  "vi": "kéo."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d3",
+              "chunks": [
+                {
+                  "en": "Oh!",
+                  "vi": "ồ!"
+                },
+                {
+                  "en": "Pull,",
+                  "vi": "kéo,"
+                },
+                {
+                  "en": "not push.",
+                  "vi": "không phải đẩy."
+                },
+                {
+                  "en": "Thank you.",
+                  "vi": "cảm ơn bạn."
+                }
+              ]
+            },
+            {
+              "speaker": "minh",
+              "audio": "d4",
+              "chunks": [
+                {
+                  "en": "And the elevator",
+                  "vi": "còn thang máy"
+                },
+                {
+                  "en": "is out of order.",
+                  "vi": "đang hỏng."
+                },
+                {
+                  "en": "The stairs",
+                  "vi": "cầu thang bộ"
+                },
+                {
+                  "en": "are over there.",
+                  "vi": "ở đằng kia."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Cánh cửa không mở, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "lan",
+              "audio": "d1",
+              "vi": "Cửa đóng rồi."
+            },
+            {
+              "speaker": "minh",
+              "audio": "d2",
+              "vi": "Không, cửa mở mà. Nhìn này. Biển ghi \"kéo\"."
+            },
+            {
+              "speaker": "lan",
+              "audio": "d3",
+              "vi": "Ồ! Kéo chứ không phải đẩy. Cảm ơn bạn."
+            },
+            {
+              "speaker": "minh",
+              "audio": "d4",
+              "vi": "Mà thang máy đang hỏng. Cầu thang bộ ở đằng kia."
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Cánh cửa không mở, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "lan",
+              "audio": "d1"
+            },
+            {
+              "speaker": "minh",
+              "audio": "d2"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d3"
+            },
+            {
+              "speaker": "minh",
+              "audio": "d4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoc",
+      "title": "Học",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Ra và vào",
+          "body": [
+            "Biển [[EXIT]] là {{exit|lối ra}}. Ở Mỹ, biển này thường có chữ đỏ hoặc xanh và luôn sáng đèn, để ai cũng tìm được lối thoát khi có cháy.",
+            "Biển [[ENTRANCE]] là {{entrance|lối vào}}. Có nơi ghi ENTER với cùng nghĩa."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Đẩy và kéo",
+          "body": [
+            "Trên cửa thường có một trong hai chữ: [[PUSH]] là {{push|đẩy}}, [[PULL]] là {{pull|kéo}}.",
+            "Hai từ bắt đầu giống nhau nên dễ lẫn. Push kết thúc bằng /ʃ/ như trong she. Pull kết thúc bằng /l/.",
+            "Khi kể lại điều một tấm biển ghi, người ta dùng It says: {{it_says|Nó ghi \"kéo\".}}"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Nhà vệ sinh",
+          "body": [
+            "Biển chỉ đường ghi [[RESTROOMS]], có s vì thường có hai phòng: {{restrooms}}. Trên từng cửa ghi [[MEN]] cho {{men|nam}} và [[WOMEN]] cho {{women|nữ}}.",
+            "Women viết với chữ o nhưng đọc là /ˈwɪmɪn/, âm đầu như trong win."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Hai biển báo không dùng được, không vào được",
+          "body": [
+            "[[OUT OF ORDER]] là {{out_of_order|đang hỏng, tạm ngưng}}. Bạn gặp biển này trên thang máy, máy bán hàng, nhà vệ sinh: {{s_ooo|Thang máy đang hỏng.}}",
+            "[[EMPLOYEES ONLY]] là {{employees_only|chỉ dành cho nhân viên}}. Khách không đi qua cửa có biển này."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Bảng chỉ dẫn các tầng",
+          "body": [
+            "Ở sảnh nhiều toà nhà có một tấm bảng tên là {{directory|bảng chỉ dẫn}}, ghi mỗi tầng có những gì: [[DIRECTORY|1  Front Desk · Pharmacy|2  Dr. Lee · Dr. Tran|3  Lab · Office]]",
+            "Số ở đầu dòng là số tầng. Bạn tìm tên nơi cần tới, rồi nhìn sang số ở đầu dòng ấy: {{dir3|Phòng xét nghiệm ở tầng ba.}}",
+            "Dr. là chữ viết tắt của Doctor, đứng trước họ của bác sĩ."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Gặp biển chưa hiểu",
+          "body": [
+            "Bạn chỉ vào tấm biển và hỏi một người gần đó: {{what_mean|Cái đó nghĩa là gì?}} Đây là câu bạn đã dùng với mẫu đơn ở tuần 6."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luyen",
+      "title": "Luyện",
+      "steps": [
+        {
+          "type": "choose",
+          "prompt": "Bạn muốn ra khỏi toà nhà. Bạn đi theo biển nào?",
+          "tags": true,
+          "layout": "row",
+          "options": [
+            {
+              "text": "ENTRANCE"
+            },
+            {
+              "text": "EXIT",
+              "correct": true
+            },
+            {
+              "text": "EMPLOYEES ONLY"
+            }
+          ],
+          "explain": "EXIT là lối ra.",
+          "review": [
+            "w8-l1/exit"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Cửa có biển này. Bạn làm gì?",
+          "tag": "PULL",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Đẩy cửa"
+            },
+            {
+              "text": "Kéo cửa",
+              "correct": true
+            },
+            {
+              "text": "Không vào"
+            }
+          ],
+          "explain": "PULL là kéo.",
+          "review": [
+            "w8-l5/pull"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Cửa có biển này. Bạn làm gì?",
+          "tag": "PUSH",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Đẩy cửa",
+              "correct": true
+            },
+            {
+              "text": "Kéo cửa"
+            },
+            {
+              "text": "Không vào"
+            }
+          ],
+          "explain": "PUSH là đẩy.",
+          "review": [
+            "w8-l5/push"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Cửa có biển này. Bạn là khách. Bạn làm gì?",
+          "tag": "EMPLOYEES ONLY",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Đẩy cửa"
+            },
+            {
+              "text": "Kéo cửa"
+            },
+            {
+              "text": "Không vào",
+              "correct": true
+            }
+          ],
+          "explain": "EMPLOYEES ONLY: chỉ dành cho nhân viên.",
+          "review": [
+            "w8-l5/employees-only"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Thang máy có biển này. Bạn làm gì?",
+          "tag": "OUT OF ORDER",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Đi thang máy"
+            },
+            {
+              "text": "Đi cầu thang bộ",
+              "correct": true
+            },
+            {
+              "text": "Chờ ở đó"
+            }
+          ],
+          "explain": "OUT OF ORDER: thang máy đang hỏng.",
+          "review": [
+            "w8-l5/out-of-order"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Cửa nhà vệ sinh nào dành cho nữ?",
+          "tags": true,
+          "layout": "row",
+          "options": [
+            {
+              "text": "MEN"
+            },
+            {
+              "text": "WOMEN",
+              "correct": true
+            }
+          ],
+          "explain": "WOMEN là nữ, MEN là nam.",
+          "review": [
+            "w8-l5/women"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn nhìn bảng rồi trả lời. Nhà thuốc ở tầng mấy?",
+          "tag": "DIRECTORY|1  Front Desk · Pharmacy|2  Dr. Lee · Dr. Tran|3  Lab · Office",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Tầng một",
+              "correct": true
+            },
+            {
+              "text": "Tầng hai"
+            },
+            {
+              "text": "Tầng ba"
+            }
+          ],
+          "explain": "Pharmacy nằm ở dòng số 1.",
+          "review": [
+            "w8-l5/directory",
+            "w8-l3/pharmacy"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn nhìn bảng rồi trả lời. Bạn có hẹn với bác sĩ Tran. Bạn lên tầng mấy?",
+          "tag": "DIRECTORY|1  Front Desk · Pharmacy|2  Dr. Lee · Dr. Tran|3  Lab · Office",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Tầng một"
+            },
+            {
+              "text": "Tầng hai",
+              "correct": true
+            },
+            {
+              "text": "Tầng ba"
+            }
+          ],
+          "explain": "Dr. Tran nằm ở dòng số 2.",
+          "review": [
+            "w8-l5/directory"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn tấm biển người ấy đang đọc.",
+          "tags": true,
+          "audio": "r1",
+          "layout": "row",
+          "options": [
+            {
+              "text": "PULL"
+            },
+            {
+              "text": "PUSH",
+              "correct": true
+            }
+          ],
+          "explain": "It says push. Push kết thúc bằng /ʃ/.",
+          "review": [
+            "w8-l5/push"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn ý đúng.",
+          "audio": "r2",
+          "options": [
+            {
+              "text": "Nhà vệ sinh ở bên phải."
+            },
+            {
+              "text": "Nhà vệ sinh đang hỏng.",
+              "correct": true
+            },
+            {
+              "text": "Nhà vệ sinh chỉ dành cho nhân viên."
+            }
+          ],
+          "explain": "The restroom is out of order.",
+          "review": [
+            "w8-l5/out-of-order"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Bạn nghe câu mẫu, thu âm câu của mình, rồi nghe lại và so với mẫu."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "says",
+          "prompt": "Bạn của bạn đẩy mãi một cánh cửa có biển này. Bạn nói cho họ biết biển ghi gì.",
+          "tag": "PULL",
+          "model": "it_says",
+          "say": "It says pull.",
+          "focus": "Nghe xem cuối pull có âm /l/, và đầu từ là /p/ có bật hơi không."
+        },
+        {
+          "type": "speak",
+          "id": "ooo",
+          "prompt": "Nói cho một người biết thang máy đang hỏng.",
+          "tag": "OUT OF ORDER",
+          "model": "s_ooo",
+          "say": "The elevator is out of order.",
+          "focus": "Nghe xem out of order có đọc nối liền không: ou-to-vorder."
+        },
+        {
+          "type": "speak",
+          "id": "dir",
+          "prompt": "Bạn nhìn bảng và nói phòng xét nghiệm ở tầng mấy.",
+          "tag": "DIRECTORY|1  Front Desk · Pharmacy|2  Dr. Lee · Dr. Tran|3  Lab · Office",
+          "model": "dir3",
+          "say": "The lab is on the third floor.",
+          "focus": "Nghe xem third có âm /θ/ ở đầu không."
+        },
+        {
+          "type": "speak",
+          "id": "ask",
+          "prompt": "Bạn chỉ vào một tấm biển chưa hiểu và hỏi nghĩa.",
+          "model": "what_mean",
+          "say": "What does that mean?",
+          "focus": "Nghe xem cuối mean có âm /n/ không."
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe một từ rồi gõ lại.",
+          "audio": "exit",
+          "answer": "exit",
+          "review": [
+            "w8-l1/exit"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe một từ rồi gõ lại.",
+          "audio": "push",
+          "answer": "push",
+          "review": [
+            "w8-l5/push"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe một từ rồi gõ lại.",
+          "audio": "pull",
+          "answer": "pull",
+          "review": [
+            "w8-l5/pull"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "s_ooo",
+          "answer": "The elevator is out of order.",
+          "review": [
+            "w8-l5/out-of-order"
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "entrance",
+      "en": "ENTRANCE",
+      "vi": "lối vào",
+      "audio": "entrance"
+    },
+    {
+      "id": "push",
+      "en": "PUSH",
+      "vi": "đẩy",
+      "audio": "push"
+    },
+    {
+      "id": "pull",
+      "en": "PULL",
+      "vi": "kéo",
+      "audio": "pull"
+    },
+    {
+      "id": "men",
+      "en": "MEN",
+      "vi": "nam",
+      "audio": "men"
+    },
+    {
+      "id": "women",
+      "en": "WOMEN",
+      "vi": "nữ /ˈwɪmɪn/",
+      "audio": "women"
+    },
+    {
+      "id": "out-of-order",
+      "en": "OUT OF ORDER",
+      "vi": "đang hỏng, tạm ngưng",
+      "audio": "out_of_order"
+    },
+    {
+      "id": "employees-only",
+      "en": "EMPLOYEES ONLY",
+      "vi": "chỉ dành cho nhân viên",
+      "audio": "employees_only"
+    },
+    {
+      "id": "directory",
+      "en": "directory",
+      "vi": "bảng chỉ dẫn các tầng",
+      "audio": "directory"
+    },
+    {
+      "id": "it-says",
+      "en": "It says pull.",
+      "vi": "Nó ghi \"kéo\".",
+      "audio": "it_says"
+    }
+  ],
+  "canDo": [
+    "Đọc được EXIT, ENTRANCE, RESTROOMS, MEN, WOMEN.",
+    "Biết PUSH là đẩy, PULL là kéo.",
+    "Hiểu OUT OF ORDER và EMPLOYEES ONLY.",
+    "Tìm một nơi trên bảng chỉ dẫn các tầng."
+  ],
+  "realTask": "Hôm nay, ở một toà nhà hay cửa hàng bạn tới, bạn tìm ít nhất năm tấm biển tiếng Anh và đọc to từng tấm. Tấm nào chưa hiểu, bạn chụp lại để tra hoặc hỏi: What does that mean?"
+}

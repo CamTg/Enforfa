@@ -1,0 +1,982 @@
+{
+  "id": "w8-l6",
+  "title": "Ôn tuần 5 đến 8: nghe và đọc",
+  "goal": "Bài này không có nội dung mới. Bạn nghe một đoạn hội thoại gom cả bốn tuần vừa qua, rồi làm hai mươi câu ôn. Câu nào sai, thẻ từ liên quan được đưa lên đầu lịch ôn.",
+  "speakers": {
+    "doc": {
+      "name": "",
+      "voice": "af_heart"
+    },
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "staff": {
+      "name": "Nhân viên",
+      "voice": "af_jessica"
+    },
+    "minh": {
+      "name": "Minh",
+      "voice": "am_michael"
+    },
+    "boss": {
+      "name": "Quản lý",
+      "voice": "am_adam"
+    }
+  },
+  "listenNote": "Một đoạn hội thoại ở phòng khám nghe ba lượt, và hai mươi câu ôn",
+  "audio": {
+    "r1": {
+      "text": "What's your date of birth?",
+      "voice": "af_jessica",
+      "contour": "fall"
+    },
+    "r2": {
+      "text": "May third, nineteen ninety.",
+      "voice": "af_heart"
+    },
+    "r3": {
+      "text": "And your address?",
+      "voice": "af_jessica",
+      "contour": "rise"
+    },
+    "r4": {
+      "text": "Twenty-five Oak Street, Apartment three.",
+      "voice": "af_heart"
+    },
+    "r5": {
+      "text": "Who is your emergency contact?",
+      "voice": "af_jessica",
+      "contour": "fall"
+    },
+    "r6": {
+      "text": "My husband. His name is Nam.",
+      "voice": "af_heart",
+      "ipa": "maɪ hˈʌsbənd. hɪz nˈeɪm ɪz nˈɑːm."
+    },
+    "r7": {
+      "text": "Thank you. Please go to the second floor. The office is across from the elevator.",
+      "voice": "af_jessica",
+      "ipa": "θˈæŋk juː. plˈiːz ɡˌoʊ tə ðə sˈɛkənd flˈɔːɹ. ðɪ ˈɑːfɪs ɪz əkɹˌɑːs fɹʌmðɪ ˈɛlɪvˌeɪɾɚ"
+    },
+    "r8": {
+      "text": "The second floor, across from the elevator. Thank you.",
+      "voice": "af_heart"
+    },
+    "fourth": {
+      "text": "fourth",
+      "voice": "af_sarah",
+      "ipa": "fˈɔːɹθ."
+    },
+    "fourth__2": {
+      "text": "fourth",
+      "voice": "am_michael",
+      "ipa": "fˈɔːɹθ."
+    },
+    "fourth__3": {
+      "text": "fourth",
+      "voice": "af_heart",
+      "ipa": "fˈɔːɹθ.",
+      "cut": true
+    },
+    "stop": {
+      "text": "stop",
+      "voice": "af_bella",
+      "ipa": "stˈɑːp."
+    },
+    "q_bday": {
+      "text": "When is your birthday?",
+      "voice": "am_michael",
+      "contour": "fall"
+    },
+    "d_0704": {
+      "text": "July fourth.",
+      "voice": "am_michael"
+    },
+    "y_2015": {
+      "text": "Twenty fifteen.",
+      "voice": "af_heart",
+      "ipa": "twˈɛnti fˌɪftˈiːn."
+    },
+    "h_1408": {
+      "text": "I live at fourteen oh eight Lake Avenue.",
+      "voice": "am_michael",
+      "ipa": "aɪ lˈɪv æt fˌɔːɹtˈiːn ˈoʊ ˈeɪt lˈeɪk ˈævənˌuː."
+    },
+    "q_emerg": {
+      "text": "What's your emergency?",
+      "voice": "am_adam",
+      "contour": "fall"
+    },
+    "ph": {
+      "text": "281-555-0139",
+      "voice": "af_bella",
+      "spell": [
+        "tˈuː ˈeɪt wˈʌn,",
+        "fˈaɪv fˈaɪv fˈaɪv,",
+        "ˈoʊ wˈʌn θɹˈiː nˈaɪn."
+      ],
+      "gap": 0.45
+    },
+    "they": {
+      "text": "they",
+      "voice": "af_bella",
+      "ipa": "ðˈeɪ."
+    },
+    "they__2": {
+      "text": "they",
+      "voice": "am_michael",
+      "ipa": "ðˈeɪ."
+    },
+    "they__3": {
+      "text": "they",
+      "voice": "af_sarah",
+      "ipa": "ðˈeɪ."
+    },
+    "they__4": {
+      "text": "they",
+      "voice": "am_adam",
+      "ipa": "ðˈeɪ."
+    },
+    "light": {
+      "text": "light",
+      "voice": "af_bella",
+      "ipa": "lˈaɪt."
+    },
+    "light__2": {
+      "text": "light",
+      "voice": "am_michael",
+      "ipa": "lˈaɪt."
+    },
+    "light__3": {
+      "text": "light",
+      "voice": "af_sarah",
+      "ipa": "lˈaɪt."
+    },
+    "light__4": {
+      "text": "light",
+      "voice": "am_adam",
+      "ipa": "lˈaɪt."
+    },
+    "s_shes": {
+      "text": "She's twelve.",
+      "voice": "af_heart"
+    },
+    "q_kids": {
+      "text": "Do you have children?",
+      "voice": "am_michael",
+      "contour": "rise"
+    },
+    "s_right": {
+      "text": "It's over there, on the right.",
+      "voice": "am_adam"
+    },
+    "s_third": {
+      "text": "It's on the third floor, next to the stairs.",
+      "voice": "am_michael"
+    },
+    "q_where": {
+      "text": "Where is the exit?",
+      "voice": "af_heart",
+      "contour": "fall"
+    },
+    "r7x": {
+      "text": "Please go to the second floor.",
+      "voice": "af_jessica",
+      "ipa": "plˈiːz ɡˌoʊ tə ðə sˈɛkənd flˈɔːɹ"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Bốn tuần trong một cuộc trao đổi",
+          "body": [
+            "Lan đăng ký ở quầy tiếp đón của một phòng khám. Lan dùng lại những gì đã học từ tuần 5 đến tuần 8: ngày sinh, địa chỉ, người cần báo tin, và nghe chỉ đường. Bạn nghe ba lượt như mọi bài.",
+            "Có một câu ghép từ những từ bạn đã biết: Please go to the second floor."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Đăng ký ở quầy tiếp đón, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "r1",
+              "chunks": [
+                {
+                  "en": "What's",
+                  "vi": "là gì"
+                },
+                {
+                  "en": "your date of birth?",
+                  "vi": "ngày sinh của chị?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "r2",
+              "chunks": [
+                {
+                  "en": "May third,",
+                  "vi": "mùng ba tháng Năm,"
+                },
+                {
+                  "en": "nineteen ninety.",
+                  "vi": "năm 1990."
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "r3",
+              "chunks": [
+                {
+                  "en": "And",
+                  "vi": "còn"
+                },
+                {
+                  "en": "your address?",
+                  "vi": "địa chỉ của chị?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "r4",
+              "chunks": [
+                {
+                  "en": "Twenty-five Oak Street,",
+                  "vi": "số 25 đường Oak,"
+                },
+                {
+                  "en": "Apartment three.",
+                  "vi": "căn hộ số 3."
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "r5",
+              "chunks": [
+                {
+                  "en": "Who is",
+                  "vi": "ai là"
+                },
+                {
+                  "en": "your emergency contact?",
+                  "vi": "người cần báo tin của chị?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "r6",
+              "chunks": [
+                {
+                  "en": "My husband.",
+                  "vi": "chồng tôi."
+                },
+                {
+                  "en": "His name",
+                  "vi": "tên anh ấy"
+                },
+                {
+                  "en": "is Nam.",
+                  "vi": "là Nam."
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "r7",
+              "chunks": [
+                {
+                  "en": "Thank you.",
+                  "vi": "cảm ơn chị."
+                },
+                {
+                  "en": "Please go",
+                  "vi": "mời chị lên"
+                },
+                {
+                  "en": "to the second floor.",
+                  "vi": "tầng hai."
+                },
+                {
+                  "en": "The office",
+                  "vi": "phòng khám"
+                },
+                {
+                  "en": "is across from",
+                  "vi": "ở đối diện"
+                },
+                {
+                  "en": "the elevator.",
+                  "vi": "thang máy."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "r8",
+              "chunks": [
+                {
+                  "en": "The second floor,",
+                  "vi": "tầng hai,"
+                },
+                {
+                  "en": "across from",
+                  "vi": "đối diện"
+                },
+                {
+                  "en": "the elevator.",
+                  "vi": "thang máy."
+                },
+                {
+                  "en": "Thank you.",
+                  "vi": "cảm ơn chị."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Đăng ký ở quầy tiếp đón, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "r1",
+              "vi": "Ngày sinh của chị là gì?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r2",
+              "vi": "Mùng ba tháng Năm, năm 1990."
+            },
+            {
+              "speaker": "staff",
+              "audio": "r3",
+              "vi": "Còn địa chỉ của chị?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r4",
+              "vi": "Số 25 đường Oak, căn hộ số 3."
+            },
+            {
+              "speaker": "staff",
+              "audio": "r5",
+              "vi": "Ai là người cần báo tin của chị?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r6",
+              "vi": "Chồng tôi. Anh ấy tên là Nam."
+            },
+            {
+              "speaker": "staff",
+              "audio": "r7",
+              "vi": "Cảm ơn chị. Mời chị lên tầng hai. Phòng khám ở đối diện thang máy."
+            },
+            {
+              "speaker": "lan",
+              "audio": "r8",
+              "vi": "Tầng hai, đối diện thang máy. Cảm ơn chị."
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Đăng ký ở quầy tiếp đón, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "r1"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r2"
+            },
+            {
+              "speaker": "staff",
+              "audio": "r3"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r4"
+            },
+            {
+              "speaker": "staff",
+              "audio": "r5"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r6"
+            },
+            {
+              "speaker": "staff",
+              "audio": "r7"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "on56",
+      "title": "Ôn tuần 5 và 6",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Mười câu của tuần 5 và tuần 6",
+          "body": [
+            "App không chấm điểm phần này. Bạn làm thong thả, và nghe lại bao nhiêu lần cũng được."
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu hỏi rồi chọn câu đáp hợp với câu ấy.",
+          "audio": "q_bday",
+          "options": [
+            {
+              "text": "It's at three."
+            },
+            {
+              "text": "It's in March.",
+              "correct": true
+            },
+            {
+              "text": "It's three dollars."
+            }
+          ],
+          "explain": "When is your birthday? hỏi sinh nhật của bạn.",
+          "review": [
+            "w5-l1/when-birthday",
+            "w5-l1/in-may"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "fourth",
+          "layout": "row",
+          "options": [
+            {
+              "text": "four"
+            },
+            {
+              "text": "fourth",
+              "correct": true
+            }
+          ],
+          "explain": "fourth có âm /θ/ ở cuối.",
+          "review": [
+            "w5-l2/4th"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Ngày này viết theo kiểu Mỹ. Đó là ngày nào?",
+          "tag": "03/05/2026",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Mùng 5 tháng Ba",
+              "correct": true
+            },
+            {
+              "text": "Mùng 3 tháng Năm"
+            }
+          ],
+          "explain": "Ở Mỹ, tháng đứng trước: 03 là tháng Ba, 05 là ngày mùng 5.",
+          "review": [
+            "w5-l6/mmddyyyy",
+            "w5-l6/month-first"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe một ngày rồi gõ lại bằng chữ số, tháng trước, ngày sau.",
+          "audio": "d_0704",
+          "answer": "7/4",
+          "note": "Bạn gõ 5/3 hay 05/03 đều được.",
+          "review": [
+            "w5-l3/may-third"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một năm rồi chọn năm đúng.",
+          "tags": true,
+          "audio": "y_2015",
+          "layout": "row",
+          "options": [
+            {
+              "text": "2005"
+            },
+            {
+              "text": "2015",
+              "correct": true
+            },
+            {
+              "text": "2050"
+            }
+          ],
+          "explain": "twenty fifteen: 2015.",
+          "review": [
+            "w5-l4/2015"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Thẻ này hết hạn khi nào?",
+          "tag": "EXP 08/27",
+          "options": [
+            {
+              "text": "Tháng 8 năm 2027",
+              "correct": true
+            },
+            {
+              "text": "Ngày 27 tháng 8"
+            },
+            {
+              "text": "Ngày 8 tháng 2"
+            }
+          ],
+          "explain": "EXP là ngày hết hạn, ghi tháng rồi tới hai số cuối của năm.",
+          "review": [
+            "w5-l6/exp"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một địa chỉ rồi chọn số nhà đúng.",
+          "tags": true,
+          "audio": "h_1408",
+          "layout": "row",
+          "options": [
+            {
+              "text": "1480"
+            },
+            {
+              "text": "4008"
+            },
+            {
+              "text": "1408",
+              "correct": true
+            }
+          ],
+          "explain": "fourteen oh eight: 14 rồi 08.",
+          "review": [
+            "w6-l1/1408"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "stop",
+          "layout": "row",
+          "options": [
+            {
+              "text": "top"
+            },
+            {
+              "text": "stop",
+              "correct": true
+            }
+          ],
+          "explain": "stop có tiếng xì của /s/ ở đầu.",
+          "review": [
+            "w6-l2/stop"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Trên phong bì này, CA là gì?",
+          "tag": "Minh Tran|410 Lake Ave, Unit 2|San Jose, CA 95112",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Thành phố"
+            },
+            {
+              "text": "Bang",
+              "correct": true
+            },
+            {
+              "text": "Tên đường"
+            }
+          ],
+          "explain": "CA là chữ viết tắt của bang California.",
+          "review": [
+            "w6-l2/state",
+            "w6-l3/city"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu hỏi của tổng đài 911 rồi chọn câu đáp hợp với câu ấy.",
+          "audio": "q_emerg",
+          "options": [
+            {
+              "text": "It's on the left."
+            },
+            {
+              "text": "I need an ambulance.",
+              "correct": true
+            },
+            {
+              "text": "Yes, I do."
+            }
+          ],
+          "explain": "What's your emergency? hỏi bạn gặp việc gì.",
+          "review": [
+            "w6-l5/q-what",
+            "w6-l5/ambulance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "on78",
+      "title": "Ôn tuần 7 và 8",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Mười câu của tuần 7 và tuần 8",
+          "body": [
+            "Phần này ôn gia đình, biển chỉ dẫn và câu chỉ đường."
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Chọn his hay her: This is my son. ___ name is Huy.",
+          "layout": "row",
+          "options": [
+            {
+              "text": "His",
+              "correct": true
+            },
+            {
+              "text": "Her"
+            }
+          ],
+          "explain": "Con trai là nam, nên dùng His.",
+          "review": [
+            "w7-l1/his-name"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "they",
+          "layout": "row",
+          "options": [
+            {
+              "text": "day"
+            },
+            {
+              "text": "they",
+              "correct": true
+            }
+          ],
+          "explain": "they bắt đầu bằng /ð/.",
+          "review": [
+            "w7-l2/they"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn ý đúng.",
+          "audio": "s_shes",
+          "options": [
+            {
+              "text": "Một bé gái mười hai tuổi",
+              "correct": true
+            },
+            {
+              "text": "Một bé trai mười hai tuổi"
+            },
+            {
+              "text": "Một bé gái hai mươi tuổi"
+            }
+          ],
+          "explain": "She's twelve.",
+          "review": [
+            "w7-l3/shes"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "light",
+          "layout": "row",
+          "options": [
+            {
+              "text": "light",
+              "correct": true
+            },
+            {
+              "text": "night"
+            }
+          ],
+          "explain": "light bắt đầu bằng /l/.",
+          "review": [
+            "w7-l4/light"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu hỏi rồi chọn câu đáp hợp với câu ấy.",
+          "audio": "q_kids",
+          "layout": "row",
+          "options": [
+            {
+              "text": "No, I'm not."
+            },
+            {
+              "text": "No, I don't.",
+              "correct": true
+            },
+            {
+              "text": "No, it isn't."
+            }
+          ],
+          "explain": "Câu hỏi mở bằng Do, nên câu đáp dùng don't.",
+          "review": [
+            "w7-l5/yes-i-do"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Theo mẫu đơn này, Hoa là gì của người điền đơn?",
+          "tag": "EMERGENCY CONTACT|Name: Hoa Tran|Relationship: Wife|Phone: 408-555-0133",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Chị gái"
+            },
+            {
+              "text": "Mẹ"
+            },
+            {
+              "text": "Vợ",
+              "correct": true
+            }
+          ],
+          "explain": "Ô Relationship ghi Wife.",
+          "review": [
+            "w7-l6/relationship",
+            "w7-l1/wife"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu chỉ đường rồi chọn ý đúng.",
+          "audio": "s_right",
+          "options": [
+            {
+              "text": "Đằng kia, bên trái"
+            },
+            {
+              "text": "Đằng kia, bên phải",
+              "correct": true
+            },
+            {
+              "text": "Ngay đây, bên phải"
+            }
+          ],
+          "explain": "It's over there, on the right.",
+          "review": [
+            "w8-l1/on-right",
+            "w8-l1/over-there"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu chỉ đường rồi chọn ý đúng.",
+          "audio": "s_third",
+          "options": [
+            {
+              "text": "Tầng ba, đối diện cầu thang bộ"
+            },
+            {
+              "text": "Tầng hai, cạnh cầu thang bộ"
+            },
+            {
+              "text": "Tầng ba, cạnh cầu thang bộ",
+              "correct": true
+            }
+          ],
+          "explain": "It's on the third floor, next to the stairs.",
+          "review": [
+            "w8-l3/next-to",
+            "w8-l3/second-floor"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Cửa có biển này. Bạn làm gì?",
+          "tag": "PUSH",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Đẩy cửa",
+              "correct": true
+            },
+            {
+              "text": "Kéo cửa"
+            },
+            {
+              "text": "Không vào"
+            }
+          ],
+          "explain": "PUSH là đẩy.",
+          "review": [
+            "w8-l5/push"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn nhìn bảng rồi trả lời. Phòng xét nghiệm (Lab) ở tầng mấy?",
+          "tag": "DIRECTORY|1  Front Desk · Pharmacy|2  Dr. Lee · Dr. Tran|3  Lab · Office",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Tầng một"
+            },
+            {
+              "text": "Tầng hai"
+            },
+            {
+              "text": "Tầng ba",
+              "correct": true
+            }
+          ],
+          "explain": "Lab nằm ở dòng số 3.",
+          "review": [
+            "w8-l5/directory"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe một số điện thoại rồi gõ lại bằng chữ số.",
+          "audio": "ph",
+          "answer": "281-555-0139",
+          "note": "Bạn gõ có dấu gạch hay không đều được.",
+          "review": [
+            "w6-l4/phone"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "r5",
+          "answer": "Who is your emergency contact?",
+          "review": [
+            "w7-l6/who-is"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "q_where",
+          "answer": "Where is the exit?",
+          "review": [
+            "w8-l1/where-is"
+          ]
+        },
+        {
+          "type": "cloze",
+          "id": "desk",
+          "prompt": "Nghe lại đoạn hội thoại rồi gõ những chữ còn trống.",
+          "review": [
+            "w5-l5/q-dob",
+            "w8-l3/across-from"
+          ],
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "r1",
+              "text": "What's your [[1:date]] of [[2:birth]]?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r2",
+              "text": "May [[1:third]], nineteen [[2:ninety]]."
+            },
+            {
+              "speaker": "staff",
+              "audio": "r3",
+              "text": "And your [[1:address]]?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r4",
+              "text": "Twenty-five Oak [[1:Street]], [[2:Apartment]] three."
+            },
+            {
+              "speaker": "staff",
+              "audio": "r5",
+              "text": "Who is your [[2:emergency]] [[1:contact]]?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r6",
+              "text": "My [[1:husband]]. [[2:His]] name is Nam."
+            },
+            {
+              "speaker": "staff",
+              "audio": "r7",
+              "text": "Thank you. Please go to the [[1:second]] floor. The office is [[2:across]] from the elevator."
+            },
+            {
+              "speaker": "lan",
+              "audio": "r8",
+              "text": "The second [[1:floor]], across from the [[2:elevator]]. Thank you."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "please-go",
+      "en": "Please go to the second floor.",
+      "vi": "Mời bạn lên tầng hai.",
+      "audio": "r7x"
+    }
+  ],
+  "canDo": [
+    "Theo được một cuộc trao đổi ở quầy tiếp đón: ngày sinh, địa chỉ, người cần báo tin, đường tới phòng khám.",
+    "Biết những điểm nào của tuần 5 đến tuần 8 còn cần ôn."
+  ],
+  "realTask": "Hôm nay, bạn mở mục thẻ từ và ôn hết các thẻ đang tới hạn. Sau đó bạn chọn một bài trong tuần 5 đến tuần 8 mà bạn thấy khó nhất, và làm lại phần Luyện của bài ấy."
+}

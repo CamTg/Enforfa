@@ -1,0 +1,716 @@
+{
+  "id": "w7-l1",
+  "title": "Đây là gia đình tôi",
+  "goal": "Hết bài này, bạn giới thiệu được chồng, vợ, con trai, con gái của mình với This is my…, nói tên từng người với His name is… và Her name is…, và hỏi được Who's this?",
+  "speakers": {
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "minh": {
+      "name": "Minh",
+      "voice": "am_michael"
+    }
+  },
+  "audio": {
+    "d1": {
+      "text": "Nice photo! Who's this?",
+      "voice": "am_michael",
+      "contour": "fall"
+    },
+    "d2": {
+      "text": "This is my husband. His name is Nam.",
+      "voice": "af_heart",
+      "ipa": "ðɪs ɪz maɪ hˈʌsbənd. hɪz nˈeɪm ɪz nˈɑːm."
+    },
+    "d3": {
+      "text": "And who's this?",
+      "voice": "am_michael",
+      "contour": "fall"
+    },
+    "d4": {
+      "text": "This is my daughter. Her name is Mai.",
+      "voice": "af_heart",
+      "ipa": "ðɪs ɪz maɪ dˈɔːɾɚ. hɜː nˈeɪm ɪz mˈaɪ."
+    },
+    "d5": {
+      "text": "And this is your son?",
+      "voice": "am_michael",
+      "contour": "rise"
+    },
+    "d6": {
+      "text": "Yes. His name is Huy.",
+      "voice": "af_heart",
+      "ipa": "jˈɛs. hɪz nˈeɪm ɪz hwˈiː."
+    },
+    "husband": {
+      "text": "husband",
+      "voice": "af_bella",
+      "ipa": "hˈʌzbənd."
+    },
+    "wife": {
+      "text": "wife",
+      "voice": "af_sarah",
+      "ipa": "wˈaɪf."
+    },
+    "son": {
+      "text": "son",
+      "voice": "af_bella",
+      "ipa": "sˈʌn."
+    },
+    "daughter": {
+      "text": "daughter",
+      "voice": "af_bella",
+      "ipa": "dˈɔːɾɚ."
+    },
+    "family": {
+      "text": "family",
+      "voice": "af_bella",
+      "ipa": "fˈæməli."
+    },
+    "whos_this": {
+      "text": "Who's this?",
+      "voice": "am_michael",
+      "contour": "fall"
+    },
+    "this_is_my": {
+      "text": "This is my husband.",
+      "voice": "af_heart"
+    },
+    "this_is_my_wife": {
+      "text": "This is my wife.",
+      "voice": "am_michael"
+    },
+    "his_name": {
+      "text": "His name is Nam.",
+      "voice": "af_heart",
+      "ipa": "hɪz nˈeɪm ɪz nˈɑːm."
+    },
+    "her_name": {
+      "text": "Her name is Mai.",
+      "voice": "af_heart",
+      "ipa": "hɜː nˈeɪm ɪz mˈaɪ."
+    },
+    "my": {
+      "text": "my name",
+      "voice": "af_heart"
+    },
+    "your": {
+      "text": "your name",
+      "voice": "af_heart"
+    },
+    "his": {
+      "text": "his name",
+      "voice": "af_heart"
+    },
+    "her": {
+      "text": "her name",
+      "voice": "af_heart"
+    },
+    "q_son": {
+      "text": "Is this your son?",
+      "voice": "am_michael",
+      "contour": "rise"
+    },
+    "m_daughter": {
+      "text": "This is my daughter. Her name is Mai.",
+      "voice": "af_heart",
+      "ipa": "ðɪs ɪz maɪ dˈɔːɾɚ. hɜː nˈeɪm ɪz mˈaɪ."
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Lan cho Minh xem ảnh",
+          "body": [
+            "Lan cho Minh xem một tấm ảnh gia đình trên điện thoại, và Minh hỏi về từng người. Bạn nghe đoạn hội thoại ba lượt."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Tấm ảnh gia đình, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "d1",
+              "chunks": [
+                {
+                  "en": "Nice photo!",
+                  "vi": "ảnh đẹp quá!"
+                },
+                {
+                  "en": "Who's",
+                  "vi": "ai"
+                },
+                {
+                  "en": "this?",
+                  "vi": "đây?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "chunks": [
+                {
+                  "en": "This is",
+                  "vi": "đây là"
+                },
+                {
+                  "en": "my husband.",
+                  "vi": "chồng tôi."
+                },
+                {
+                  "en": "His name",
+                  "vi": "tên anh ấy"
+                },
+                {
+                  "en": "is Nam.",
+                  "vi": "là Nam."
+                }
+              ]
+            },
+            {
+              "speaker": "minh",
+              "audio": "d3",
+              "chunks": [
+                {
+                  "en": "And",
+                  "vi": "còn"
+                },
+                {
+                  "en": "who's this?",
+                  "vi": "đây là ai?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "chunks": [
+                {
+                  "en": "This is",
+                  "vi": "đây là"
+                },
+                {
+                  "en": "my daughter.",
+                  "vi": "con gái tôi."
+                },
+                {
+                  "en": "Her name",
+                  "vi": "tên con bé"
+                },
+                {
+                  "en": "is Mai.",
+                  "vi": "là Mai."
+                }
+              ]
+            },
+            {
+              "speaker": "minh",
+              "audio": "d5",
+              "chunks": [
+                {
+                  "en": "And this is",
+                  "vi": "còn đây là"
+                },
+                {
+                  "en": "your son?",
+                  "vi": "con trai bạn à?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d6",
+              "chunks": [
+                {
+                  "en": "Yes.",
+                  "vi": "ừ."
+                },
+                {
+                  "en": "His name",
+                  "vi": "tên thằng bé"
+                },
+                {
+                  "en": "is Huy.",
+                  "vi": "là Huy."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Tấm ảnh gia đình, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "d1",
+              "vi": "Ảnh đẹp quá! Đây là ai?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "vi": "Đây là chồng tôi. Anh ấy tên là Nam."
+            },
+            {
+              "speaker": "minh",
+              "audio": "d3",
+              "vi": "Còn đây là ai?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "vi": "Đây là con gái tôi. Con bé tên là Mai."
+            },
+            {
+              "speaker": "minh",
+              "audio": "d5",
+              "vi": "Còn đây là con trai bạn à?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d6",
+              "vi": "Ừ. Thằng bé tên là Huy."
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Tấm ảnh gia đình, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "d1"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2"
+            },
+            {
+              "speaker": "minh",
+              "audio": "d3"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4"
+            },
+            {
+              "speaker": "minh",
+              "audio": "d5"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoc",
+      "title": "Học",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Bốn từ đầu tiên về gia đình",
+          "body": [
+            "{{husband|chồng}} và {{wife|vợ}}; {{son|con trai}} và {{daughter|con gái}}. Cả nhà là {{family|gia đình}}.",
+            "Tiếng Anh không phân biệt anh, em, con, cháu theo tuổi tác như tiếng Việt. Một từ son dùng cho mọi người con trai, dù lớn hay bé."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "This is my…",
+          "body": [
+            "Để giới thiệu một người, bạn dùng This is, như khi nói tên một vật ở tuần 2: {{this_is_my|Đây là chồng tôi.}} {{this_is_my_wife|Đây là vợ tôi.}}",
+            "Câu này dùng được cả khi người ấy đứng ngay cạnh bạn, lẫn khi bạn chỉ vào một tấm ảnh."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "my, your, his, her",
+          "body": [
+            "Bốn từ my, your, his, her đứng trước một danh từ để nói người hay vật ấy là của ai. Bạn nghe chúng đi với name: {{my|tên tôi}}, {{your|tên bạn}}, {{his|tên anh ấy, tên ông ấy}}, {{her|tên cô ấy, tên bà ấy}}.",
+            "Tiếng Việt nói \"chồng tôi\", với \"tôi\" đứng sau. Tiếng Anh đặt my lên trước: my husband.",
+            "Chọn his hay her là theo người có tên ấy, nam hay nữ: {{his_name|Anh ấy tên là Nam.}} {{her_name|Cô ấy tên là Mai.}}"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Who's this?",
+          "body": [
+            "{{whos_this|Đây là ai?}} dùng để hỏi về một người. Who's là dạng gọn của Who is.",
+            "Với đồ vật bạn hỏi What's this?, còn với người bạn hỏi Who's this?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luyen",
+      "title": "Luyện",
+      "steps": [
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn nghĩa của từ ấy.",
+          "audio": "husband",
+          "layout": "row",
+          "options": [
+            {
+              "text": "chồng",
+              "correct": true
+            },
+            {
+              "text": "vợ"
+            },
+            {
+              "text": "con trai"
+            }
+          ],
+          "explain": "husband là chồng.",
+          "review": [
+            "w7-l1/husband"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn nghĩa của từ ấy.",
+          "audio": "daughter",
+          "layout": "row",
+          "options": [
+            {
+              "text": "con trai"
+            },
+            {
+              "text": "con gái",
+              "correct": true
+            },
+            {
+              "text": "vợ"
+            }
+          ],
+          "explain": "daughter là con gái.",
+          "review": [
+            "w7-l1/daughter"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn nghĩa của từ ấy.",
+          "audio": "son",
+          "layout": "row",
+          "options": [
+            {
+              "text": "chồng"
+            },
+            {
+              "text": "con gái"
+            },
+            {
+              "text": "con trai",
+              "correct": true
+            }
+          ],
+          "explain": "son là con trai.",
+          "review": [
+            "w7-l1/son"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Chọn his hay her: This is my daughter. ___ name is Mai.",
+          "layout": "row",
+          "options": [
+            {
+              "text": "His"
+            },
+            {
+              "text": "Her",
+              "correct": true
+            }
+          ],
+          "explain": "Con gái là nữ, nên dùng Her.",
+          "review": [
+            "w7-l1/her-name"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Chọn his hay her: This is my husband. ___ name is Nam.",
+          "layout": "row",
+          "options": [
+            {
+              "text": "His",
+              "correct": true
+            },
+            {
+              "text": "Her"
+            }
+          ],
+          "explain": "Chồng là nam, nên dùng His.",
+          "review": [
+            "w7-l1/his-name"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Chọn his hay her: This is my son. ___ name is Huy.",
+          "layout": "row",
+          "options": [
+            {
+              "text": "His",
+              "correct": true
+            },
+            {
+              "text": "Her"
+            }
+          ],
+          "explain": "Con trai là nam, nên dùng His.",
+          "review": [
+            "w7-l1/his-name"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn chỉ vào một người trong ảnh và muốn biết đó là ai. Bạn hỏi câu nào?",
+          "options": [
+            {
+              "text": "What's this?"
+            },
+            {
+              "text": "Who's this?",
+              "correct": true
+            },
+            {
+              "text": "Where is this?"
+            }
+          ],
+          "explain": "Với người, bạn hỏi Who's this?",
+          "review": [
+            "w7-l1/whos-this"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu hỏi rồi chọn câu đáp hợp với câu ấy.",
+          "audio": "whos_this",
+          "options": [
+            {
+              "text": "This is my husband.",
+              "correct": true
+            },
+            {
+              "text": "It's a phone."
+            },
+            {
+              "text": "I'm at home."
+            }
+          ],
+          "explain": "Who's this? hỏi về một người.",
+          "review": [
+            "w7-l1/whos-this",
+            "w7-l1/this-is-my"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Minh chỉ vào con gái bạn và hỏi. Nghe câu hỏi rồi chọn câu đáp đúng.",
+          "audio": "q_son",
+          "options": [
+            {
+              "text": "Yes, it is."
+            },
+            {
+              "text": "No. This is my daughter.",
+              "correct": true
+            }
+          ],
+          "explain": "Minh hỏi đây có phải con trai bạn không. Đó là con gái bạn.",
+          "review": [
+            "w7-l1/daughter",
+            "w7-l1/son"
+          ]
+        },
+        {
+          "type": "order",
+          "prompt": "Bấm lần lượt các chữ để xếp thành câu \"Đây là con gái tôi.\"",
+          "words": [
+            "my",
+            "daughter",
+            "is",
+            "This"
+          ],
+          "answer": [
+            "This",
+            "is",
+            "my",
+            "daughter"
+          ],
+          "audio": "d4",
+          "gloss": "Đây là con gái tôi.",
+          "review": [
+            "w7-l1/this-is-my"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Bạn giới thiệu người thân thật của mình. Câu mẫu là của Lan, để bạn nghe nhịp của câu."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "one",
+          "prompt": "Giới thiệu một người nam trong gia đình bạn, rồi nói tên người ấy.",
+          "ask": "whos_this",
+          "model": "d2",
+          "say": "This is my [husband / son]. His name is [tên].",
+          "focus": "Nghe xem cuối his có âm /z/, và cuối name có âm /m/ không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "two",
+          "prompt": "Giới thiệu một người nữ trong gia đình bạn, rồi nói tên người ấy.",
+          "model": "m_daughter",
+          "say": "This is my [wife / daughter]. Her name is [tên].",
+          "focus": "Nghe xem bạn dùng her có đúng không, và đầu this có âm /ð/ không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "ask",
+          "prompt": "Chỉ vào một người trong ảnh và hỏi đó là ai.",
+          "model": "whos_this",
+          "say": "Who's this?",
+          "focus": "Nghe xem cuối who's có âm /z/ không.",
+          "check": false
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "this_is_my",
+          "answer": "This is my husband.",
+          "review": [
+            "w7-l1/this-is-my"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "her_name",
+          "answer": "Her name is Mai.",
+          "review": [
+            "w7-l1/her-name"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "whos_this",
+          "answer": "Who's this?",
+          "review": [
+            "w7-l1/whos-this"
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "husband",
+      "en": "husband",
+      "vi": "chồng",
+      "audio": "husband"
+    },
+    {
+      "id": "wife",
+      "en": "wife",
+      "vi": "vợ",
+      "audio": "wife"
+    },
+    {
+      "id": "son",
+      "en": "son",
+      "vi": "con trai",
+      "audio": "son"
+    },
+    {
+      "id": "daughter",
+      "en": "daughter",
+      "vi": "con gái",
+      "audio": "daughter"
+    },
+    {
+      "id": "family",
+      "en": "family",
+      "vi": "gia đình",
+      "audio": "family"
+    },
+    {
+      "id": "this-is-my",
+      "en": "This is my husband.",
+      "vi": "Đây là chồng tôi.",
+      "audio": "this_is_my"
+    },
+    {
+      "id": "his-name",
+      "en": "His name is Nam.",
+      "vi": "Anh ấy tên là Nam.",
+      "audio": "his_name"
+    },
+    {
+      "id": "her-name",
+      "en": "Her name is Mai.",
+      "vi": "Cô ấy tên là Mai.",
+      "audio": "her_name"
+    },
+    {
+      "id": "whos-this",
+      "en": "Who's this?",
+      "vi": "Đây là ai?",
+      "audio": "whos_this"
+    },
+    {
+      "id": "his",
+      "en": "his name",
+      "vi": "tên anh ấy, tên ông ấy (his = của anh ấy)",
+      "audio": "his"
+    },
+    {
+      "id": "her",
+      "en": "her name",
+      "vi": "tên cô ấy, tên bà ấy (her = của cô ấy)",
+      "audio": "her"
+    }
+  ],
+  "canDo": [
+    "Giới thiệu người thân bằng This is my…",
+    "Nói tên một người bằng His name is… hoặc Her name is…",
+    "Hỏi Who's this?"
+  ],
+  "realTask": "Hôm nay, bạn mở một tấm ảnh gia đình trên điện thoại và giới thiệu từng người bằng tiếng Anh, thành tiếng: This is my… His name is… hoặc Her name is… Nếu có dịp, bạn cho một người nói tiếng Anh xem tấm ảnh ấy."
+}

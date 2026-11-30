@@ -1,0 +1,677 @@
+{
+  "id": "w12-l5",
+  "title": "Kiểm tra chặng 1: nghe",
+  "goal": "Bài kiểm tra này có hai mươi mốt câu nghe, chia ba phần: âm, con số, và câu hỏi đáp. Cuối bài, app cho bạn biết bạn đúng bao nhiêu câu ngay lần đầu và phần nào cần ôn thêm. Kết quả chỉ nằm trên máy của bạn.",
+  "speakers": {
+    "doc": {
+      "name": "",
+      "voice": "af_heart"
+    },
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "staff": {
+      "name": "Nhân viên",
+      "voice": "af_jessica"
+    },
+    "minh": {
+      "name": "Minh",
+      "voice": "am_michael"
+    },
+    "anna": {
+      "name": "Anna",
+      "voice": "af_sarah"
+    },
+    "boss": {
+      "name": "Quản lý",
+      "voice": "am_adam"
+    }
+  },
+  "listenNote": "Hai mươi mốt câu nghe, mỗi câu nghe lại bao nhiêu lần cũng được",
+  "audio": {
+    "seat": {
+      "text": "seat",
+      "voice": "af_bella",
+      "ipa": "sˈiːt."
+    },
+    "wet": {
+      "text": "wet",
+      "voice": "af_bella",
+      "ipa": "wˈɛt."
+    },
+    "wet__2": {
+      "text": "wet",
+      "voice": "am_michael",
+      "ipa": "wˈɛt."
+    },
+    "wet__3": {
+      "text": "wet",
+      "voice": "af_sarah",
+      "ipa": "wˈɛt."
+    },
+    "wet__4": {
+      "text": "wet",
+      "voice": "am_adam",
+      "ipa": "wˈɛt."
+    },
+    "bad": {
+      "text": "bad",
+      "voice": "af_bella",
+      "ipa": "bˈæd."
+    },
+    "bad__2": {
+      "text": "bad",
+      "voice": "am_michael",
+      "ipa": "bˈæd."
+    },
+    "bad__3": {
+      "text": "bad",
+      "voice": "af_sarah",
+      "ipa": "bˈæd."
+    },
+    "bad__4": {
+      "text": "bad",
+      "voice": "am_adam",
+      "ipa": "bˈæd."
+    },
+    "bag": {
+      "text": "bag",
+      "voice": "af_bella",
+      "ipa": "bˈæɡ."
+    },
+    "bag__2": {
+      "text": "bag",
+      "voice": "am_michael",
+      "ipa": "bˈæɡ."
+    },
+    "bag__3": {
+      "text": "bag",
+      "voice": "af_sarah",
+      "ipa": "bˈæɡ."
+    },
+    "bag__4": {
+      "text": "bag",
+      "voice": "am_adam",
+      "ipa": "bˈæɡ."
+    },
+    "eyes": {
+      "text": "eyes",
+      "voice": "af_bella",
+      "ipa": "ˈaɪz."
+    },
+    "eyes__2": {
+      "text": "eyes",
+      "voice": "am_michael",
+      "ipa": "ˈaɪz."
+    },
+    "eyes__3": {
+      "text": "eyes",
+      "voice": "af_sarah",
+      "ipa": "ˈaɪz."
+    },
+    "eyes__4": {
+      "text": "eyes",
+      "voice": "am_adam",
+      "ipa": "ˈaɪz."
+    },
+    "n13": {
+      "text": "thirteen",
+      "voice": "am_michael",
+      "ipa": "θˌɜːtˈiːn"
+    },
+    "coffee_q": {
+      "text": "Coffee?",
+      "voice": "af_sarah",
+      "contour": "rise"
+    },
+    "ph": {
+      "text": "My phone number is seven one three, five five five, oh one four two.",
+      "voice": "am_michael"
+    },
+    "tot": {
+      "text": "Your total is fourteen fifty.",
+      "voice": "af_jessica",
+      "ipa": "jʊɹ tˈoʊɾəl ɪz fˌɔːɹtˈiːn fˈɪfti"
+    },
+    "bus": {
+      "text": "The bus is at six forty-five.",
+      "voice": "af_sarah"
+    },
+    "appt": {
+      "text": "Your appointment is on March twenty-first.",
+      "voice": "af_jessica",
+      "ipa": "jʊɹ ɐpˈɔɪntmənt ɪz ˌɔn mˈɑːɹtʃ twˈɛntifˈɜːst"
+    },
+    "dob": {
+      "text": "My date of birth is June fifth, two thousand five.",
+      "voice": "af_heart"
+    },
+    "addr": {
+      "text": "I live at thirteen twenty Pine Street.",
+      "voice": "am_michael",
+      "ipa": "aɪ lˈɪv æt θˌɜːtˈiːn twˈɛnti pˈaɪn stɹˈiːt."
+    },
+    "q_from": {
+      "text": "Where are you from?",
+      "voice": "af_sarah",
+      "contour": "fall"
+    },
+    "q_spell": {
+      "text": "Can you spell that, please?",
+      "voice": "af_jessica",
+      "contour": "rise"
+    },
+    "q_close": {
+      "text": "What time do you close?",
+      "voice": "am_michael",
+      "contour": "fall"
+    },
+    "q_rest": {
+      "text": "Excuse me. Where is the restroom?",
+      "voice": "af_sarah",
+      "contour": "fall",
+      "ipa": "ɛkskjˈuːz mˌiː. wˌɛɹ ɪz ðə ɹˈɛstɹuːm?"
+    },
+    "q_ec": {
+      "text": "Who is your emergency contact?",
+      "voice": "af_jessica",
+      "contour": "fall"
+    },
+    "q_these": {
+      "text": "How much are these?",
+      "voice": "am_michael",
+      "contour": "fall"
+    },
+    "q_do": {
+      "text": "What do you do?",
+      "voice": "am_adam",
+      "contour": "fall"
+    },
+    "s_pharm": {
+      "text": "The pharmacy is on the second floor, across from the elevator.",
+      "voice": "af_jessica",
+      "ipa": "ðə fˈɑːɹməsi ɪz ɔnðə sˈɛkənd flˈɔːɹ, əkɹˌɑːs fɹʌmðɪ ˈɛlɪvˌeɪɾɚ"
+    }
+  },
+  "parts": [
+    {
+      "id": "mo",
+      "title": "Trước khi làm",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Cách làm bài kiểm tra này",
+          "body": [
+            "Bạn làm bài ở một chỗ yên tĩnh, có tai nghe thì tốt. Mỗi câu bạn được nghe lại bao nhiêu lần tuỳ ý, như khi bạn nhờ người đối diện nhắc lại.",
+            "App đếm những câu bạn làm đúng ngay lần chọn đầu tiên. Câu sai vẫn làm lại được, và thẻ từ liên quan được đưa lên đầu lịch ôn.",
+            "Bài này không có đậu hay rớt. Con số cuối bài giúp bạn quyết định ôn gì trước khi sang chặng 2."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "am",
+      "title": "Âm",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Phần này có bảy câu. Mỗi câu bạn nghe một từ hay một câu ngắn, rồi chọn cái bạn vừa nghe."
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "seat",
+          "layout": "row",
+          "options": [
+            {
+              "text": "sit"
+            },
+            {
+              "text": "seat",
+              "correct": true
+            }
+          ],
+          "explain": "seat có âm /iː/ dài.",
+          "review": [
+            "w1-l4/seat",
+            "w1-l4/sit"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "wet",
+          "layout": "row",
+          "options": [
+            {
+              "text": "wet",
+              "correct": true
+            },
+            {
+              "text": "wait"
+            }
+          ],
+          "explain": "wet có âm /ɛ/ ngắn. Wait có âm /eɪ/ trượt.",
+          "review": [
+            "w4-l2/wet",
+            "w4-l2/wait"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một con số rồi chọn số bạn vừa nghe.",
+          "audio": "n13",
+          "layout": "row",
+          "options": [
+            {
+              "text": "13",
+              "correct": true
+            },
+            {
+              "text": "30"
+            }
+          ],
+          "explain": "thirteen nhấn ở teen và có /n/ ở cuối.",
+          "review": [
+            "w3-l2/13-30"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "bad",
+          "layout": "row",
+          "options": [
+            {
+              "text": "bed"
+            },
+            {
+              "text": "bad",
+              "correct": true
+            }
+          ],
+          "explain": "bad có âm /æ/: miệng mở rộng.",
+          "review": [
+            "w9-l2/bad"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "bag",
+          "layout": "row",
+          "options": [
+            {
+              "text": "bag",
+              "correct": true
+            },
+            {
+              "text": "back"
+            }
+          ],
+          "explain": "bag: nguyên âm kéo dài hơn, kết thúc bằng /g/.",
+          "review": [
+            "w10-l4/bag"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "eyes",
+          "layout": "row",
+          "options": [
+            {
+              "text": "ice"
+            },
+            {
+              "text": "eyes",
+              "correct": true
+            }
+          ],
+          "explain": "eyes kết thúc bằng /z/, nguyên âm kéo dài hơn.",
+          "review": [
+            "w7-l4/eyes"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu ngắn rồi chọn: người nói đang kể hay đang hỏi?",
+          "audio": "coffee_q",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Đang kể"
+            },
+            {
+              "text": "Đang hỏi",
+              "correct": true
+            }
+          ],
+          "explain": "Giọng đi lên ở cuối: Coffee?",
+          "review": [
+            "w9-l4/rise"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "so",
+      "title": "Con số",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Phần này có sáu câu. Mỗi câu bạn nghe một câu có con số, rồi gõ con số ấy bằng chữ số."
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe một số điện thoại rồi gõ lại bằng chữ số.",
+          "audio": "ph",
+          "answer": "713-555-0142",
+          "note": "Bạn gõ có dấu gạch hay không đều được.",
+          "review": [
+            "w1-l6/phone-number",
+            "w6-l4/phone"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe tổng tiền rồi gõ lại bằng chữ số.",
+          "audio": "tot",
+          "answer": "14.50",
+          "review": [
+            "w3-l1/your-total",
+            "w3-l3/twelve-fifty"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe giờ xe buýt rồi gõ lại bằng chữ số.",
+          "audio": "bus",
+          "answer": "6:45",
+          "note": "Bạn gõ 7:30 hay 730 đều được.",
+          "review": [
+            "w4-l1/745",
+            "w4-l1/at-745"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe ngày hẹn rồi gõ lại bằng chữ số, tháng trước, ngày sau.",
+          "audio": "appt",
+          "answer": "3/21",
+          "note": "Bạn gõ 3/21 hay 03/21 đều được.",
+          "review": [
+            "w5-l3/on-may-21",
+            "w5-l3/21st"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe một ngày sinh rồi gõ lại theo kiểu MM/DD/YYYY.",
+          "audio": "dob",
+          "answer": "06/05/2005",
+          "note": "Bạn gõ 6/5/2005 hay 06/05/2005 đều được.",
+          "review": [
+            "w5-l5/a-dob",
+            "w5-l4/2005"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe một địa chỉ rồi gõ lại số nhà bằng chữ số.",
+          "audio": "addr",
+          "answer": "1320",
+          "review": [
+            "w6-l1/1408",
+            "w6-l1/i-live-at"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cau",
+      "title": "Câu hỏi đáp",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Phần này có tám câu. Ở bảy câu đầu, bạn nghe một câu hỏi rồi chọn câu đáp hợp với câu hỏi ấy. Ở câu cuối, bạn nghe một câu chỉ đường."
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu hỏi rồi chọn câu đáp.",
+          "audio": "q_from",
+          "options": [
+            {
+              "text": "I'm in the kitchen."
+            },
+            {
+              "text": "I'm from Vietnam.",
+              "correct": true
+            },
+            {
+              "text": "I'm fine, thanks."
+            }
+          ],
+          "explain": "Where are you from? hỏi quê.",
+          "review": [
+            "w1-l5/where-from",
+            "w1-l5/im-from"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu hỏi rồi chọn câu đáp.",
+          "audio": "q_spell",
+          "options": [
+            {
+              "text": "Yes, it is."
+            },
+            {
+              "text": "It's a pen."
+            },
+            {
+              "text": "N-G-U-Y-E-N.",
+              "correct": true
+            }
+          ],
+          "explain": "Can you spell that, please? Người hỏi nhờ bạn đánh vần.",
+          "review": [
+            "w1-l2/spell-that"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu hỏi rồi chọn câu đáp.",
+          "audio": "q_close",
+          "options": [
+            {
+              "text": "We close at nine.",
+              "correct": true
+            },
+            {
+              "text": "It's Monday."
+            },
+            {
+              "text": "It's nine dollars."
+            }
+          ],
+          "explain": "What time do you close? hỏi giờ đóng cửa.",
+          "review": [
+            "w4-l3/q-close",
+            "w4-l3/we-close"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu hỏi rồi chọn câu đáp.",
+          "audio": "q_rest",
+          "options": [
+            {
+              "text": "It's cold today."
+            },
+            {
+              "text": "It's next to the elevator.",
+              "correct": true
+            },
+            {
+              "text": "It's my wallet."
+            }
+          ],
+          "explain": "Where is the restroom? hỏi chỗ.",
+          "review": [
+            "w8-l1/where-is",
+            "w8-l3/next-to"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu hỏi rồi chọn câu đáp.",
+          "audio": "q_ec",
+          "options": [
+            {
+              "text": "My address is 25 Oak Street."
+            },
+            {
+              "text": "I'm a cook."
+            },
+            {
+              "text": "My husband. His name is Nam.",
+              "correct": true
+            }
+          ],
+          "explain": "Who is your emergency contact? hỏi người cần báo tin.",
+          "review": [
+            "w7-l6/who-is",
+            "w7-l6/my-ec"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu hỏi rồi chọn câu đáp.",
+          "audio": "q_these",
+          "options": [
+            {
+              "text": "It's five dollars."
+            },
+            {
+              "text": "They're five dollars each.",
+              "correct": true
+            },
+            {
+              "text": "It's five o'clock."
+            }
+          ],
+          "explain": "Hỏi bằng are these thì đáp bằng They're.",
+          "review": [
+            "w10-l3/how-much-are",
+            "w10-l3/theyre"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu hỏi rồi chọn câu đáp.",
+          "audio": "q_do",
+          "options": [
+            {
+              "text": "I'm tired."
+            },
+            {
+              "text": "I'm at work."
+            },
+            {
+              "text": "I'm a nurse.",
+              "correct": true
+            }
+          ],
+          "explain": "What do you do? hỏi nghề.",
+          "review": [
+            "w11-l1/what-do",
+            "w11-l1/im-a"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu chỉ đường rồi chọn ý đúng.",
+          "audio": "s_pharm",
+          "options": [
+            {
+              "text": "Tầng hai, cạnh thang máy"
+            },
+            {
+              "text": "Tầng hai, đối diện thang máy",
+              "correct": true
+            },
+            {
+              "text": "Tầng một, đối diện thang máy"
+            }
+          ],
+          "explain": "On the second floor, across from the elevator.",
+          "review": [
+            "w8-l3/second-floor",
+            "w8-l3/across-from"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ketqua",
+      "title": "Kết quả",
+      "steps": [
+        {
+          "type": "result",
+          "prompt": "Kết quả phần nghe",
+          "bands": [
+            {
+              "min": 0.85,
+              "body": [
+                "Bạn nghe vững nội dung của chặng 1. Những câu còn sai đã nằm sẵn trong lịch ôn thẻ từ, bạn ôn theo lịch là đủ."
+              ]
+            },
+            {
+              "min": 0.6,
+              "body": [
+                "Bạn nghe được phần lớn nội dung của chặng 1. Bạn xem phần nào có ít câu đúng nhất ở bảng trên, rồi ôn phần ấy trong vài ngày tới song song với việc học tiếp."
+              ]
+            },
+            {
+              "min": 0,
+              "body": [
+                "Nhiều chỗ của chặng 1 còn chưa chắc. Bạn nên dành một tuần ôn lại trước khi sang chặng 2, vì chặng 2 dùng lại toàn bộ con số, giờ, ngày tháng và các mẫu câu hỏi đáp này."
+              ]
+            }
+          ],
+          "body": [
+            "Phần Âm thấp: bạn làm lại các bài phát âm sau: bài 4 tuần 1, bài 2 tuần 3, bài 2 tuần 4, bài 4 tuần 7, bài 2 và bài 4 tuần 9, bài 4 tuần 10.",
+            "Phần Con số thấp: bạn làm lại tuần 3 (giá tiền), tuần 4 (giờ), tuần 5 (ngày tháng) và bài 1 của tuần 6 (số nhà).",
+            "Phần Câu hỏi đáp thấp: bạn nghe lại đoạn hội thoại ở bài 1 của mỗi tuần, mỗi ngày một đoạn.",
+            "Bài tiếp theo kiểm tra đọc và viết."
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [],
+  "canDo": [
+    "Biết mình nghe được tới đâu sau mười hai tuần: âm, con số, câu hỏi đáp.",
+    "Biết phần nào cần ôn trước khi sang chặng 2."
+  ],
+  "realTask": "Hôm nay, bạn xem phần nào trong kết quả thấp nhất, rồi mở lại một bài của phần ấy và làm lại phần Luyện."
+}

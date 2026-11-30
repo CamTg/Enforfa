@@ -1,0 +1,778 @@
+{
+  "id": "w12-l3",
+  "title": "Ôn tuần 5 đến 8",
+  "goal": "Bài này ôn bốn tuần giữa chặng: ngày tháng và ngày sinh, địa chỉ, gọi 911, gia đình, và hỏi đường trong toà nhà.",
+  "speakers": {
+    "doc": {
+      "name": "",
+      "voice": "af_heart"
+    },
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "staff": {
+      "name": "Nhân viên",
+      "voice": "af_jessica"
+    },
+    "minh": {
+      "name": "Minh",
+      "voice": "am_michael"
+    },
+    "dispatcher": {
+      "name": "Tổng đài 911",
+      "voice": "am_adam"
+    }
+  },
+  "listenNote": "Một đoạn hội thoại nghe ba lượt, và mười hai câu ôn",
+  "audio": {
+    "r1": {
+      "text": "Hello. This is my son. His name is Huy.",
+      "voice": "af_heart",
+      "ipa": "həlˈoʊ. ðɪs ɪz maɪ sˈʌn. hɪz nˈeɪm ɪz hwˈiː."
+    },
+    "r2": {
+      "text": "Hi, Huy. How old is he?",
+      "voice": "af_jessica",
+      "contour": "fall",
+      "ipa": "hˈaɪ, hwˈiː. hˌaʊ ˈoʊld ɪz hiː?"
+    },
+    "r3": {
+      "text": "He's six.",
+      "voice": "af_heart"
+    },
+    "r4": {
+      "text": "What's his date of birth?",
+      "voice": "af_jessica",
+      "contour": "fall"
+    },
+    "r5": {
+      "text": "May twelfth, twenty twenty.",
+      "voice": "af_heart"
+    },
+    "r6": {
+      "text": "And your address?",
+      "voice": "af_jessica",
+      "contour": "rise"
+    },
+    "r7": {
+      "text": "Twenty-five Oak Street, Apartment three.",
+      "voice": "af_heart"
+    },
+    "r8": {
+      "text": "Thank you. His class is on the second floor, next to the stairs.",
+      "voice": "af_jessica",
+      "ipa": "θˈæŋk juː. hɪz klˈæs ɪz ɔnðə sˈɛkənd flˈɔːɹ, nˈɛkst tə ðə stˈɛɹz"
+    },
+    "d_0922": {
+      "text": "September twenty-second.",
+      "voice": "am_michael"
+    },
+    "y_1985": {
+      "text": "Nineteen eighty-five.",
+      "voice": "af_heart"
+    },
+    "h_addr": {
+      "text": "I live at three ten Pine Street.",
+      "voice": "am_michael"
+    },
+    "q_911": {
+      "text": "What's the address of your emergency?",
+      "voice": "am_adam",
+      "contour": "fall"
+    },
+    "s_they": {
+      "text": "They're in Vietnam.",
+      "voice": "af_heart"
+    },
+    "s_have": {
+      "text": "I have one sister and two brothers.",
+      "voice": "am_michael"
+    },
+    "s_across": {
+      "text": "It's across from the pharmacy.",
+      "voice": "af_jessica",
+      "ipa": "ɪts əkɹˌɑːs fɹʌmðə fˈɑːɹməsi"
+    },
+    "q_dob": {
+      "text": "What's your date of birth?",
+      "voice": "af_jessica",
+      "contour": "fall"
+    },
+    "a_dob": {
+      "text": "May third, nineteen ninety.",
+      "voice": "af_heart"
+    },
+    "q_addr": {
+      "text": "What's your address?",
+      "voice": "af_jessica",
+      "contour": "fall"
+    },
+    "q_old": {
+      "text": "How old is your son?",
+      "voice": "af_jessica",
+      "contour": "fall"
+    },
+    "m_ask": {
+      "text": "Excuse me. Where is the office?",
+      "voice": "af_heart",
+      "contour": "fall",
+      "ipa": "ɛkskjˈuːz mˌiː. wˌɛɹ ɪz ðɪ ˈɑːfɪs?"
+    },
+    "m_family": {
+      "text": "This is my son. His name is Huy. He's six.",
+      "voice": "af_heart",
+      "ipa": "ðɪs ɪz maɪ sˈʌn. hɪz nˈeɪm ɪz hwˈiː. hiːz sˈɪks."
+    },
+    "m_repeat": {
+      "text": "The second floor, next to the stairs. Thank you.",
+      "voice": "af_heart"
+    },
+    "r8x": {
+      "text": "His class is on the second floor.",
+      "voice": "af_jessica",
+      "ipa": "hɪz klˈæs ɪz ɔnðə sˈɛkənd flˈɔːɹ"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Bốn tuần giữa chặng trong một cuộc trao đổi",
+          "body": [
+            "Lan đưa con trai tới văn phòng trường để đăng ký học. Mọi câu trong đoạn này đều thuộc tuần 5 đến tuần 8. Bạn nghe ba lượt như mọi bài."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Đăng ký cho con ở văn phòng trường, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "lan",
+              "audio": "r1",
+              "chunks": [
+                {
+                  "en": "Hello.",
+                  "vi": "chào chị."
+                },
+                {
+                  "en": "This is",
+                  "vi": "đây là"
+                },
+                {
+                  "en": "my son.",
+                  "vi": "con trai tôi."
+                },
+                {
+                  "en": "His name",
+                  "vi": "tên cháu"
+                },
+                {
+                  "en": "is Huy.",
+                  "vi": "là Huy."
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "r2",
+              "chunks": [
+                {
+                  "en": "Hi, Huy.",
+                  "vi": "chào Huy."
+                },
+                {
+                  "en": "How old",
+                  "vi": "bao nhiêu tuổi"
+                },
+                {
+                  "en": "is he?",
+                  "vi": "cháu?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "r3",
+              "chunks": [
+                {
+                  "en": "He's",
+                  "vi": "cháu"
+                },
+                {
+                  "en": "six.",
+                  "vi": "sáu tuổi."
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "r4",
+              "chunks": [
+                {
+                  "en": "What's",
+                  "vi": "là gì"
+                },
+                {
+                  "en": "his date of birth?",
+                  "vi": "ngày sinh của cháu?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "r5",
+              "chunks": [
+                {
+                  "en": "May twelfth,",
+                  "vi": "ngày 12 tháng Năm,"
+                },
+                {
+                  "en": "twenty twenty.",
+                  "vi": "năm 2020."
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "r6",
+              "chunks": [
+                {
+                  "en": "And",
+                  "vi": "còn"
+                },
+                {
+                  "en": "your address?",
+                  "vi": "địa chỉ của chị?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "r7",
+              "chunks": [
+                {
+                  "en": "Twenty-five Oak Street,",
+                  "vi": "số 25 đường Oak,"
+                },
+                {
+                  "en": "Apartment three.",
+                  "vi": "căn hộ số 3."
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "r8",
+              "chunks": [
+                {
+                  "en": "Thank you.",
+                  "vi": "cảm ơn chị."
+                },
+                {
+                  "en": "His class",
+                  "vi": "lớp của cháu"
+                },
+                {
+                  "en": "is on the second floor,",
+                  "vi": "ở tầng hai,"
+                },
+                {
+                  "en": "next to the stairs.",
+                  "vi": "cạnh cầu thang bộ."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Đăng ký cho con ở văn phòng trường, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "lan",
+              "audio": "r1",
+              "vi": "Chào chị. Đây là con trai tôi. Cháu tên là Huy."
+            },
+            {
+              "speaker": "staff",
+              "audio": "r2",
+              "vi": "Chào Huy. Cháu mấy tuổi rồi chị?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r3",
+              "vi": "Cháu sáu tuổi."
+            },
+            {
+              "speaker": "staff",
+              "audio": "r4",
+              "vi": "Ngày sinh của cháu là gì?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r5",
+              "vi": "Ngày 12 tháng Năm, năm 2020."
+            },
+            {
+              "speaker": "staff",
+              "audio": "r6",
+              "vi": "Còn địa chỉ của chị?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r7",
+              "vi": "Số 25 đường Oak, căn hộ số 3."
+            },
+            {
+              "speaker": "staff",
+              "audio": "r8",
+              "vi": "Cảm ơn chị. Lớp của cháu ở tầng hai, cạnh cầu thang bộ."
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Đăng ký cho con ở văn phòng trường, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "lan",
+              "audio": "r1"
+            },
+            {
+              "speaker": "staff",
+              "audio": "r2"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r3"
+            },
+            {
+              "speaker": "staff",
+              "audio": "r4"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r5"
+            },
+            {
+              "speaker": "staff",
+              "audio": "r6"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r7"
+            },
+            {
+              "speaker": "staff",
+              "audio": "r8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "onlai",
+      "title": "Ôn lại",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Mười hai câu của tuần 5 đến tuần 8",
+          "body": [
+            "App không chấm điểm phần này. Câu nào bạn chọn sai, thẻ từ liên quan được đưa lên đầu lịch ôn."
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe một ngày rồi gõ lại bằng chữ số, tháng trước, ngày sau.",
+          "audio": "d_0922",
+          "answer": "9/22",
+          "note": "Bạn gõ 5/3 hay 05/03 đều được.",
+          "review": [
+            "w5-l3/may-third",
+            "w5-l1/9"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một năm rồi chọn năm đúng.",
+          "tags": true,
+          "audio": "y_1985",
+          "layout": "row",
+          "options": [
+            {
+              "text": "1958"
+            },
+            {
+              "text": "1985",
+              "correct": true
+            },
+            {
+              "text": "1995"
+            }
+          ],
+          "explain": "nineteen eighty-five: 19 rồi 85.",
+          "review": [
+            "w5-l4/1990"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Ngày này viết theo kiểu Mỹ. Đó là ngày nào?",
+          "tag": "07/04/2026",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Ngày 4 tháng 7",
+              "correct": true
+            },
+            {
+              "text": "Ngày 7 tháng 4"
+            }
+          ],
+          "explain": "Tháng đứng trước: 07 là tháng Bảy, 04 là ngày mùng 4.",
+          "review": [
+            "w5-l6/mmddyyyy"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một địa chỉ rồi chọn số nhà đúng.",
+          "tags": true,
+          "audio": "h_addr",
+          "layout": "row",
+          "options": [
+            {
+              "text": "310",
+              "correct": true
+            },
+            {
+              "text": "313"
+            },
+            {
+              "text": "330"
+            }
+          ],
+          "explain": "three ten: 310.",
+          "review": [
+            "w6-l1/125"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Trên phong bì này, phần nào là ZIP code?",
+          "tag": "Mai Tran|1602 Lake Rd, Apt 4|Dallas, TX 75201",
+          "layout": "row",
+          "options": [
+            {
+              "text": "1602"
+            },
+            {
+              "text": "TX"
+            },
+            {
+              "text": "75201",
+              "correct": true
+            }
+          ],
+          "explain": "ZIP code là năm chữ số ở cuối dòng ba.",
+          "review": [
+            "w6-l3/zip-code"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu hỏi của tổng đài 911. Bạn cần nói gì?",
+          "audio": "q_911",
+          "options": [
+            {
+              "text": "Tên của bạn"
+            },
+            {
+              "text": "Địa chỉ nơi xảy ra việc",
+              "correct": true
+            },
+            {
+              "text": "Ngày sinh của bạn"
+            }
+          ],
+          "explain": "What's the address of your emergency? hỏi địa chỉ nơi cần giúp.",
+          "review": [
+            "w6-l5/q-addr"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn gọi 911 và cần thông dịch viên. Bạn nói gì?",
+          "options": [
+            {
+              "text": "Excuse me."
+            },
+            {
+              "text": "Vietnamese, please.",
+              "correct": true
+            },
+            {
+              "text": "I'm from Vietnam."
+            }
+          ],
+          "explain": "Bạn nói tên ngôn ngữ của mình bằng tiếng Anh.",
+          "review": [
+            "w6-l5/vietnamese"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn ý đúng.",
+          "audio": "s_they",
+          "options": [
+            {
+              "text": "Một người ở Việt Nam."
+            },
+            {
+              "text": "Nhiều người ở Việt Nam.",
+              "correct": true
+            },
+            {
+              "text": "Người nói ở Việt Nam."
+            }
+          ],
+          "explain": "They're dùng cho hai người trở lên.",
+          "review": [
+            "w7-l3/theyre"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn ý đúng.",
+          "audio": "s_have",
+          "options": [
+            {
+              "text": "Một chị em gái, hai anh em trai",
+              "correct": true
+            },
+            {
+              "text": "Hai chị em gái, một anh em trai"
+            },
+            {
+              "text": "Một chị em gái, một anh em trai"
+            }
+          ],
+          "explain": "I have one sister and two brothers.",
+          "review": [
+            "w7-l5/i-have-one",
+            "w7-l2/sister"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Theo mẫu đơn này, Huy là gì của người điền đơn?",
+          "tag": "EMERGENCY CONTACT|Name: Huy Tran|Relationship: Brother|Phone: 214-555-0150",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Con trai"
+            },
+            {
+              "text": "Anh hoặc em trai",
+              "correct": true
+            },
+            {
+              "text": "Chồng"
+            }
+          ],
+          "explain": "Ô Relationship ghi Brother.",
+          "review": [
+            "w7-l6/relationship",
+            "w7-l2/brother"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu chỉ đường rồi chọn ý đúng.",
+          "audio": "s_across",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Cạnh nhà thuốc"
+            },
+            {
+              "text": "Đối diện nhà thuốc",
+              "correct": true
+            },
+            {
+              "text": "Trong nhà thuốc"
+            }
+          ],
+          "explain": "across from: đối diện.",
+          "review": [
+            "w8-l3/across-from"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Thang máy có biển này. Bạn làm gì?",
+          "tag": "OUT OF ORDER",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Đi thang máy"
+            },
+            {
+              "text": "Đi cầu thang bộ",
+              "correct": true
+            },
+            {
+              "text": "Kéo cửa"
+            }
+          ],
+          "explain": "OUT OF ORDER: đang hỏng.",
+          "review": [
+            "w8-l5/out-of-order"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Ở ba câu đầu, bạn nói với thông tin thật của mình. Sau đó bạn đáp nhanh trong vai Lan."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "dob",
+          "prompt": "Nói ngày sinh của bạn: tháng, ngày, năm.",
+          "ask": "q_dob",
+          "model": "a_dob",
+          "say": "[tháng] [ngày], [năm sinh của bạn]",
+          "focus": "Nghe xem số thứ tự của ngày có âm cuối không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "addr",
+          "prompt": "Nói trọn địa chỉ của bạn, ngừng sau mỗi phần.",
+          "ask": "q_addr",
+          "model": "r7",
+          "say": "[số nhà] [tên đường], [số căn hộ]. [thành phố], [bang], [ZIP code].",
+          "focus": "Nghe xem một người đang ghi theo có kịp không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "family",
+          "prompt": "Giới thiệu một người trong gia đình bạn bằng ba câu: là ai, tên gì, bao nhiêu tuổi.",
+          "model": "m_family",
+          "say": "This is my […]. [His / Her] name is […]. [He's / She's] […].",
+          "focus": "Nghe xem his với he's, her với she's có khớp nhau không.",
+          "check": false
+        },
+        {
+          "type": "quick",
+          "id": "school",
+          "prompt": "Đáp nhanh",
+          "context": [
+            "Bây giờ bạn tập đáp ngay, trong vai Lan ở văn phòng trường. Ở câu cuối, bạn nhắc lại câu chỉ đường rồi cảm ơn."
+          ],
+          "seconds": 5,
+          "items": [
+            {
+              "ask": "q_old",
+              "model": "r3",
+              "say": "He's six.",
+              "review": [
+                "w7-l3/hes"
+              ]
+            },
+            {
+              "ask": "r4",
+              "model": "r5",
+              "say": "May twelfth, twenty twenty.",
+              "review": [
+                "w5-l5/a-dob"
+              ]
+            },
+            {
+              "ask": "r6",
+              "model": "r7",
+              "say": "Twenty-five Oak Street, Apartment three.",
+              "review": [
+                "w6-l1/q-address"
+              ]
+            },
+            {
+              "ask": "r8",
+              "model": "m_repeat",
+              "say": "The second floor, next to the stairs. Thank you.",
+              "review": [
+                "w8-l3/next-to"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe ngày sinh của Huy rồi gõ lại theo kiểu MM/DD/YYYY.",
+          "audio": "r5",
+          "answer": "05/12/2020",
+          "note": "Bạn gõ 5/12/2020 hay 05/12/2020 đều được.",
+          "review": [
+            "w5-l6/mmddyyyy"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "r3",
+          "answer": "He's six.",
+          "review": [
+            "w7-l3/hes"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "m_ask",
+          "answer": "Excuse me. Where is the office?",
+          "review": [
+            "w8-l1/where-is"
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "his-class",
+      "en": "His class is on the second floor.",
+      "vi": "Lớp của cháu ở tầng hai.",
+      "audio": "r8x"
+    }
+  ],
+  "canDo": [
+    "Theo được một cuộc trao đổi ở văn phòng trường: tên và tuổi của con, ngày sinh, địa chỉ, đường tới phòng.",
+    "Biết những điểm nào của tuần 5 đến tuần 8 còn cần ôn."
+  ],
+  "realTask": "Hôm nay, bạn nói to, không nhìn giấy: ngày sinh của mình, trọn địa chỉ của mình, và tên một người cần báo tin cùng quan hệ của người ấy với bạn. Rồi bạn nhắc lại ba điều cần nói khi gọi 911."
+}

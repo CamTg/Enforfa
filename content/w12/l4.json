@@ -1,0 +1,859 @@
+{
+  "id": "w12-l4",
+  "title": "Ôn tuần 9 đến 11",
+  "goal": "Bài này ôn ba tuần cuối chặng: thời tiết, cảm giác, các ngày trong tuần, hỏi giá và hỏi mua, nghề nghiệp và lời tự giới thiệu. Bài cũng ôn giọng lên xuống và nhịp mạnh nhẹ của câu.",
+  "speakers": {
+    "doc": {
+      "name": "",
+      "voice": "af_heart"
+    },
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "staff": {
+      "name": "Nhân viên",
+      "voice": "af_jessica"
+    },
+    "minh": {
+      "name": "Minh",
+      "voice": "am_michael"
+    },
+    "anna": {
+      "name": "Anna",
+      "voice": "af_sarah"
+    }
+  },
+  "listenNote": "Một đoạn hội thoại nghe ba lượt, và mười bốn câu ôn",
+  "audio": {
+    "r1": {
+      "text": "Hi. Can I help you?",
+      "voice": "af_jessica",
+      "contour": "rise"
+    },
+    "r2": {
+      "text": "Can I have a small coffee, please?",
+      "voice": "af_heart",
+      "contour": "rise"
+    },
+    "r3": {
+      "text": "Sure. Anything else?",
+      "voice": "af_jessica",
+      "contour": "rise"
+    },
+    "r4": {
+      "text": "How much are these donuts?",
+      "voice": "af_heart",
+      "contour": "fall"
+    },
+    "r5": {
+      "text": "They're two dollars each.",
+      "voice": "af_jessica",
+      "ipa": "ðeɪɚ tˈuː dˈɑːlɚz ˈiːtʃ"
+    },
+    "r6": {
+      "text": "Two donuts, please.",
+      "voice": "af_heart"
+    },
+    "r7": {
+      "text": "That's six twenty-five. It's cold today!",
+      "voice": "af_jessica",
+      "ipa": "ðæts sˈɪks twˈɛntifˈaɪv. ɪts kˈoʊld tədˈeɪ"
+    },
+    "r8": {
+      "text": "Yes, it is. I'm cold and tired.",
+      "voice": "af_heart"
+    },
+    "bed": {
+      "text": "bed",
+      "voice": "af_sarah",
+      "ipa": "bˈɛd."
+    },
+    "bed__2": {
+      "text": "bed",
+      "voice": "am_michael",
+      "ipa": "bˈɛd."
+    },
+    "bed__3": {
+      "text": "bed",
+      "voice": "am_adam",
+      "ipa": "bˈɛd."
+    },
+    "hat": {
+      "text": "hat",
+      "voice": "af_bella",
+      "ipa": "hˈæt."
+    },
+    "back": {
+      "text": "back",
+      "voice": "af_bella",
+      "ipa": "bˈæk."
+    },
+    "back__2": {
+      "text": "back",
+      "voice": "am_michael",
+      "ipa": "bˈæk."
+    },
+    "back__3": {
+      "text": "back",
+      "voice": "af_sarah",
+      "ipa": "bˈæk."
+    },
+    "back__4": {
+      "text": "back",
+      "voice": "am_adam",
+      "ipa": "bˈæk."
+    },
+    "s_weather": {
+      "text": "It's sunny and seventy degrees.",
+      "voice": "am_michael"
+    },
+    "s_thirsty": {
+      "text": "She's thirsty.",
+      "voice": "af_heart"
+    },
+    "s_thu": {
+      "text": "See you on Thursday at ten.",
+      "voice": "af_sarah"
+    },
+    "s_q": {
+      "text": "You're hungry?",
+      "voice": "am_michael",
+      "contour": "rise"
+    },
+    "s_those": {
+      "text": "How much are those?",
+      "voice": "af_heart",
+      "contour": "fall"
+    },
+    "s_work": {
+      "text": "I work at a hotel from eight to four.",
+      "voice": "af_sarah"
+    },
+    "q_do": {
+      "text": "What do you do?",
+      "voice": "af_sarah",
+      "contour": "fall"
+    },
+    "s_two": {
+      "text": "I have two jobs.",
+      "voice": "am_michael"
+    },
+    "m_weather": {
+      "text": "It's cold and sunny today.",
+      "voice": "af_heart"
+    },
+    "m_full": {
+      "text": "My name is Lan Nguyen. I'm from Vietnam. I live in Houston. I have a husband and two children. I'm a cook. I work at a restaurant.",
+      "voice": "af_heart",
+      "ipa": "maɪ nˈeɪm ɪz lˈɑːn ŋwˈɪn. aɪm fɹʌm vˌiːətnˈɑːm. aɪ lˈɪv ɪn hjˈuːstən. aɪ hæv ɐ hˈʌsbənd ænd tˈuː tʃˈɪldɹən. aɪm ɐ kˈʊk. aɪ wˈɜːk æɾɚ ɹˈɛstɹɑːnt."
+    },
+    "tell_me": {
+      "text": "Tell me about yourself.",
+      "voice": "af_jessica",
+      "ipa": "tˈɛl mˌiː ɐbˌaʊt jɔːɹsˈɛlf"
+    },
+    "q_weather": {
+      "text": "How's the weather?",
+      "voice": "am_michael",
+      "contour": "fall"
+    },
+    "q_else": {
+      "text": "Anything else?",
+      "voice": "af_jessica",
+      "contour": "rise"
+    },
+    "a_no": {
+      "text": "No, thank you.",
+      "voice": "af_heart"
+    },
+    "q_free": {
+      "text": "Are you free on Sunday?",
+      "voice": "af_sarah",
+      "contour": "rise"
+    },
+    "a_free": {
+      "text": "Yes, I am.",
+      "voice": "af_heart"
+    },
+    "p2": {
+      "text": "They're two dollars each.",
+      "voice": "af_jessica",
+      "ipa": "ðeɪɚ tˈuː dˈɑːlɚz ˈiːtʃ"
+    },
+    "m2": {
+      "text": "Two dollars. I'll take them.",
+      "voice": "af_heart"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Ba tuần cuối chặng trong một cuộc trao đổi",
+          "body": [
+            "Sáng Chủ nhật, Lan ghé tiệm bánh. Mọi câu trong đoạn này đều thuộc tuần 9 đến tuần 11, trừ từ each của tuần 3. Bạn nghe ba lượt như mọi bài."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Sáng Chủ nhật ở tiệm bánh, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "r1",
+              "chunks": [
+                {
+                  "en": "Hi.",
+                  "vi": "chào chị."
+                },
+                {
+                  "en": "Can I help you?",
+                  "vi": "tôi giúp gì được chị?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "r2",
+              "chunks": [
+                {
+                  "en": "Can I have",
+                  "vi": "cho tôi"
+                },
+                {
+                  "en": "a small coffee,",
+                  "vi": "một cà phê cỡ nhỏ,"
+                },
+                {
+                  "en": "please?",
+                  "vi": "được không?"
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "r3",
+              "chunks": [
+                {
+                  "en": "Sure.",
+                  "vi": "vâng."
+                },
+                {
+                  "en": "Anything else?",
+                  "vi": "còn gì nữa không ạ?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "r4",
+              "chunks": [
+                {
+                  "en": "How much",
+                  "vi": "bao nhiêu tiền"
+                },
+                {
+                  "en": "are these donuts?",
+                  "vi": "mấy cái bánh donut này?"
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "r5",
+              "chunks": [
+                {
+                  "en": "They're",
+                  "vi": "chúng giá"
+                },
+                {
+                  "en": "two dollars",
+                  "vi": "hai đô"
+                },
+                {
+                  "en": "each.",
+                  "vi": "một cái."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "r6",
+              "chunks": [
+                {
+                  "en": "Two donuts,",
+                  "vi": "hai cái bánh donut,"
+                },
+                {
+                  "en": "please.",
+                  "vi": "ạ."
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "r7",
+              "chunks": [
+                {
+                  "en": "That's",
+                  "vi": "tất cả là"
+                },
+                {
+                  "en": "six twenty-five.",
+                  "vi": "6 đô 25."
+                },
+                {
+                  "en": "It's cold",
+                  "vi": "trời lạnh"
+                },
+                {
+                  "en": "today!",
+                  "vi": "hôm nay!"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "r8",
+              "chunks": [
+                {
+                  "en": "Yes, it is.",
+                  "vi": "vâng, lạnh thật."
+                },
+                {
+                  "en": "I'm cold",
+                  "vi": "tôi thấy lạnh"
+                },
+                {
+                  "en": "and tired.",
+                  "vi": "và mệt."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Sáng Chủ nhật ở tiệm bánh, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "r1",
+              "vi": "Chào chị. Chị cần gì ạ?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r2",
+              "vi": "Cho tôi một cà phê cỡ nhỏ."
+            },
+            {
+              "speaker": "staff",
+              "audio": "r3",
+              "vi": "Vâng. Chị lấy gì nữa không ạ?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r4",
+              "vi": "Mấy cái bánh donut này bao nhiêu tiền?"
+            },
+            {
+              "speaker": "staff",
+              "audio": "r5",
+              "vi": "Hai đô một cái."
+            },
+            {
+              "speaker": "lan",
+              "audio": "r6",
+              "vi": "Cho tôi hai cái."
+            },
+            {
+              "speaker": "staff",
+              "audio": "r7",
+              "vi": "Tất cả là 6 đô 25. Hôm nay trời lạnh quá!"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r8",
+              "vi": "Vâng, lạnh thật. Tôi vừa lạnh vừa mệt."
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Sáng Chủ nhật ở tiệm bánh, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "r1"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r2"
+            },
+            {
+              "speaker": "staff",
+              "audio": "r3"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r4"
+            },
+            {
+              "speaker": "staff",
+              "audio": "r5"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r6"
+            },
+            {
+              "speaker": "staff",
+              "audio": "r7"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "onlai",
+      "title": "Ôn lại",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Mười bốn câu của tuần 9 đến tuần 11",
+          "body": [
+            "App không chấm điểm phần này. Câu nào bạn chọn sai, thẻ từ liên quan được đưa lên đầu lịch ôn."
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn ý đúng.",
+          "audio": "s_weather",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Nắng, 70 độ",
+              "correct": true
+            },
+            {
+              "text": "Nắng, 17 độ"
+            },
+            {
+              "text": "Mưa, 70 độ"
+            }
+          ],
+          "explain": "It's sunny and seventy degrees.",
+          "review": [
+            "w9-l1/sunny",
+            "w9-l1/its-45"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "bed",
+          "layout": "row",
+          "options": [
+            {
+              "text": "bad"
+            },
+            {
+              "text": "bed",
+              "correct": true
+            }
+          ],
+          "explain": "bed có âm /ɛ/: miệng khép hơn.",
+          "review": [
+            "w9-l2/bad"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn ý đúng.",
+          "audio": "s_thirsty",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Cô ấy đói."
+            },
+            {
+              "text": "Cô ấy khát.",
+              "correct": true
+            },
+            {
+              "text": "Cô ấy mệt."
+            }
+          ],
+          "explain": "She's thirsty.",
+          "review": [
+            "w9-l3/thirsty"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn: đó là câu kể hay câu hỏi?",
+          "audio": "s_q",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Câu kể"
+            },
+            {
+              "text": "Câu hỏi",
+              "correct": true
+            }
+          ],
+          "explain": "Giọng đi lên: You're hungry?",
+          "review": [
+            "w9-l4/rise"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu hẹn rồi chọn ý đúng.",
+          "audio": "s_thu",
+          "options": [
+            {
+              "text": "Thứ Ba, lúc 10 giờ"
+            },
+            {
+              "text": "Thứ Năm, lúc 10 giờ",
+              "correct": true
+            },
+            {
+              "text": "Thứ Năm, lúc 2 giờ"
+            }
+          ],
+          "explain": "See you on Thursday at ten.",
+          "review": [
+            "w9-l5/thursday",
+            "w9-l5/see-you"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn nhìn dự báo rồi trả lời. Ngày nào ấm nhất?",
+          "tag": "Dallas · 3 days|Mon · Rain · 48° / 40°|Tue · Cloudy · 55° / 42°|Wed · Sunny · 66° / 47°",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Monday"
+            },
+            {
+              "text": "Tuesday"
+            },
+            {
+              "text": "Wednesday",
+              "correct": true
+            }
+          ],
+          "explain": "Wed có số cao nhất là 66°.",
+          "review": [
+            "w9-l6/high"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu hỏi. Người hỏi nói về một món hay nhiều món?",
+          "audio": "s_those",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Một món"
+            },
+            {
+              "text": "Nhiều món",
+              "correct": true
+            }
+          ],
+          "explain": "How much are those? Are và those dùng cho nhiều món.",
+          "review": [
+            "w10-l3/these-those"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "hat",
+          "layout": "row",
+          "options": [
+            {
+              "text": "hat",
+              "correct": true
+            },
+            {
+              "text": "hats"
+            }
+          ],
+          "explain": "hat không có /s/ ở cuối.",
+          "review": [
+            "w10-l2/s"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "back",
+          "layout": "row",
+          "options": [
+            {
+              "text": "bag"
+            },
+            {
+              "text": "back",
+              "correct": true
+            }
+          ],
+          "explain": "back: nguyên âm ngắn, kết thúc bằng /k/.",
+          "review": [
+            "w10-l4/bag"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn nhìn hoá đơn rồi trả lời. Khách phải trả bao nhiêu?",
+          "tag": "SUNNY BAKERY|Coffee S   2.25|Donut  2 @ 2.00   4.00|Subtotal   6.25|Tax   0.52|TOTAL   6.77",
+          "tags": true,
+          "layout": "row",
+          "options": [
+            {
+              "text": "$6.25"
+            },
+            {
+              "text": "$6.77",
+              "correct": true
+            },
+            {
+              "text": "$4.00"
+            }
+          ],
+          "explain": "Dòng TOTAL ghi 6.77.",
+          "review": [
+            "w10-l6/total"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu hỏi rồi chọn câu đáp hợp với câu ấy.",
+          "audio": "q_do",
+          "options": [
+            {
+              "text": "I'm a cashier.",
+              "correct": true
+            },
+            {
+              "text": "I'm tired."
+            },
+            {
+              "text": "I work at a hotel."
+            }
+          ],
+          "explain": "What do you do? hỏi nghề.",
+          "review": [
+            "w11-l1/what-do"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn ý đúng.",
+          "audio": "s_work",
+          "options": [
+            {
+              "text": "Làm ở khách sạn, từ 8 giờ tới 4 giờ",
+              "correct": true
+            },
+            {
+              "text": "Làm ở bệnh viện, từ 8 giờ tới 4 giờ"
+            },
+            {
+              "text": "Làm ở khách sạn, từ 4 giờ tới 8 giờ"
+            }
+          ],
+          "explain": "I work at a hotel from eight to four.",
+          "review": [
+            "w11-l3/hotel",
+            "w11-l3/nine-five"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu. Bạn nghe thấy to hay two?",
+          "audio": "s_two",
+          "layout": "row",
+          "options": [
+            {
+              "text": "to"
+            },
+            {
+              "text": "two",
+              "correct": true
+            }
+          ],
+          "explain": "I have two jobs. Two là con số, đọc mạnh.",
+          "review": [
+            "w11-l4/to-two"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Câu nào đúng?",
+          "layout": "row",
+          "options": [
+            {
+              "text": "I'm cook."
+            },
+            {
+              "text": "I'm a cook.",
+              "correct": true
+            },
+            {
+              "text": "I a cook."
+            }
+          ],
+          "explain": "Trước tên nghề cần có a.",
+          "review": [
+            "w11-l1/im-a"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Ở hai câu đầu, bạn nói thật về mình và về hôm nay. Sau đó bạn đáp nhanh trong vai Lan."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "weather",
+          "prompt": "Nói hôm nay trời ở chỗ bạn thế nào.",
+          "ask": "q_weather",
+          "model": "m_weather",
+          "say": "It's […] and […] today.",
+          "focus": "Nghe xem giọng bạn có rơi xuống ở cuối câu không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "full",
+          "prompt": "Tự giới thiệu bằng sáu câu, không nhìn giấy.",
+          "ask": "tell_me",
+          "model": "m_full",
+          "say": "Tên. Quê. Nơi ở. Gia đình. Nghề. Nơi làm.",
+          "focus": "Nghe xem từ mang ý có mạnh, từ nối có nhẹ không.",
+          "check": false
+        },
+        {
+          "type": "quick",
+          "id": "bakery",
+          "prompt": "Đáp nhanh",
+          "context": [
+            "Bây giờ bạn tập đáp ngay, trong vai Lan ở tiệm bánh: gọi một cà phê cỡ nhỏ, nghe giá bánh thì lấy, không mua gì thêm, và Chủ nhật thì rảnh."
+          ],
+          "seconds": 4,
+          "items": [
+            {
+              "ask": "r1",
+              "model": "r2",
+              "say": "Can I have a small coffee, please?",
+              "review": [
+                "w10-l5/can-i-have"
+              ]
+            },
+            {
+              "ask": "p2",
+              "model": "m2",
+              "say": "Two dollars. I'll take them.",
+              "review": [
+                "w10-l3/take-them"
+              ]
+            },
+            {
+              "ask": "q_else",
+              "model": "a_no",
+              "say": "No, thank you.",
+              "review": [
+                "w10-l5/anything-else"
+              ]
+            },
+            {
+              "ask": "q_free",
+              "model": "a_free",
+              "say": "Yes, I am.",
+              "review": [
+                "w9-l5/free"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "r4",
+          "answer": "How much are these donuts?",
+          "review": [
+            "w10-l3/how-much-are"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "r8",
+          "answer": "Yes, it is. I'm cold and tired.",
+          "review": [
+            "w9-l3/tired"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe câu của người bán rồi gõ lại tổng tiền bằng chữ số.",
+          "audio": "r7",
+          "answer": "6.25",
+          "review": [
+            "w10-l5/thats-650"
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "two-each",
+      "en": "They're two dollars each.",
+      "vi": "Hai đô một cái.",
+      "audio": "p2"
+    }
+  ],
+  "canDo": [
+    "Theo được một cuộc trao đổi ở quầy: gọi món, hỏi giá, nghe tổng tiền, nói chuyện thời tiết.",
+    "Biết những điểm nào của tuần 9 đến tuần 11 còn cần ôn."
+  ],
+  "realTask": "Hôm nay, bạn nói lại lời tự giới thiệu sáu câu của mình một lần, không nhìn giấy. Rồi bạn nói thêm ba câu: hôm nay trời thế nào, bạn thấy thế nào, và ngày mai là thứ mấy."
+}

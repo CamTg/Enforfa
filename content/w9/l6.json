@@ -1,0 +1,650 @@
+{
+  "id": "w9-l6",
+  "title": "Đọc dự báo thời tiết trên điện thoại",
+  "goal": "Hết bài này, bạn đọc được màn hình dự báo thời tiết trên điện thoại: nhiệt độ bây giờ, cao nhất và thấp nhất trong ngày, và dự báo cho từng ngày. Bạn cũng ước lượng được độ F nóng lạnh ra sao.",
+  "speakers": {
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "minh": {
+      "name": "Minh",
+      "voice": "am_michael"
+    }
+  },
+  "audio": {
+    "d1": {
+      "text": "How's the weather tomorrow?",
+      "voice": "am_michael",
+      "contour": "fall"
+    },
+    "d2": {
+      "text": "Rain. The high is fifty-two.",
+      "voice": "af_heart"
+    },
+    "d3": {
+      "text": "And on Wednesday?",
+      "voice": "am_michael",
+      "contour": "rise"
+    },
+    "d4": {
+      "text": "Sunny and warm. Seventy degrees!",
+      "voice": "af_heart"
+    },
+    "rain": {
+      "text": "rain",
+      "voice": "af_bella",
+      "ipa": "ɹˈeɪn."
+    },
+    "snow": {
+      "text": "snow",
+      "voice": "af_bella",
+      "ipa": "snˈoʊ."
+    },
+    "high": {
+      "text": "high",
+      "voice": "af_bella",
+      "ipa": "hˈaɪ."
+    },
+    "low": {
+      "text": "low",
+      "voice": "af_bella",
+      "ipa": "lˈoʊ."
+    },
+    "sunny": {
+      "text": "sunny",
+      "voice": "af_bella",
+      "ipa": "sˈʌni."
+    },
+    "cloudy": {
+      "text": "cloudy",
+      "voice": "af_bella",
+      "ipa": "klˈaʊdi."
+    },
+    "the_high": {
+      "text": "The high is fifty-two.",
+      "voice": "af_heart"
+    },
+    "the_low": {
+      "text": "The low is forty-one.",
+      "voice": "af_heart"
+    },
+    "now45": {
+      "text": "It's forty-five degrees and cloudy.",
+      "voice": "af_heart"
+    },
+    "f32": {
+      "text": "thirty-two degrees",
+      "voice": "af_heart"
+    },
+    "f50": {
+      "text": "fifty degrees",
+      "voice": "af_heart"
+    },
+    "f70": {
+      "text": "seventy degrees",
+      "voice": "af_heart"
+    },
+    "f90": {
+      "text": "ninety degrees",
+      "voice": "af_heart"
+    },
+    "fahrenheit": {
+      "text": "Fahrenheit",
+      "voice": "af_heart"
+    },
+    "r1": {
+      "text": "The high is seventy-five.",
+      "voice": "am_michael"
+    },
+    "r2": {
+      "text": "The low is thirty-two.",
+      "voice": "af_heart"
+    },
+    "r3": {
+      "text": "It's sixty degrees and sunny.",
+      "voice": "am_michael"
+    },
+    "m_wed": {
+      "text": "On Wednesday, it's sunny. The high is seventy.",
+      "voice": "af_heart"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Lan xem điện thoại",
+          "body": [
+            "Minh hỏi về thời tiết mấy ngày tới, và Lan đọc từ ứng dụng thời tiết trên điện thoại. Bạn nghe đoạn hội thoại ba lượt."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Mai có mưa không, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "d1",
+              "chunks": [
+                {
+                  "en": "How's",
+                  "vi": "thế nào"
+                },
+                {
+                  "en": "the weather",
+                  "vi": "thời tiết"
+                },
+                {
+                  "en": "tomorrow?",
+                  "vi": "ngày mai?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "chunks": [
+                {
+                  "en": "Rain.",
+                  "vi": "mưa."
+                },
+                {
+                  "en": "The high",
+                  "vi": "nhiệt độ cao nhất"
+                },
+                {
+                  "en": "is fifty-two.",
+                  "vi": "là năm mươi hai."
+                }
+              ]
+            },
+            {
+              "speaker": "minh",
+              "audio": "d3",
+              "chunks": [
+                {
+                  "en": "And",
+                  "vi": "còn"
+                },
+                {
+                  "en": "on Wednesday?",
+                  "vi": "thứ Tư?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "chunks": [
+                {
+                  "en": "Sunny",
+                  "vi": "nắng"
+                },
+                {
+                  "en": "and warm.",
+                  "vi": "và ấm."
+                },
+                {
+                  "en": "Seventy degrees!",
+                  "vi": "bảy mươi độ!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Mai có mưa không, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "d1",
+              "vi": "Ngày mai thời tiết thế nào?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "vi": "Mưa. Cao nhất là năm mươi hai độ."
+            },
+            {
+              "speaker": "minh",
+              "audio": "d3",
+              "vi": "Còn thứ Tư?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "vi": "Nắng và ấm. Bảy mươi độ!"
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Mai có mưa không, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "d1"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2"
+            },
+            {
+              "speaker": "minh",
+              "audio": "d3"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoc",
+      "title": "Học",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Màn hình bây giờ",
+          "body": [
+            "Phần trên cùng của ứng dụng thời tiết cho biết lúc này: [[Houston|45°|Cloudy|H: 52° · L: 41°]]",
+            "Dòng đầu là tên thành phố. Số lớn là nhiệt độ bây giờ. Dưới đó là một từ tả trời: {{sunny}}, {{cloudy}}, {{rain|mưa}}, {{snow|tuyết}}.",
+            "Bạn đọc màn hình này thành một câu: {{now45|Trời bốn mươi lăm độ và nhiều mây.}}"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "H và L",
+          "body": [
+            "H là {{high|cao}}, tức nhiệt độ cao nhất trong ngày, thường vào buổi chiều. L là {{low|thấp}}, tức nhiệt độ thấp nhất, thường vào lúc gần sáng.",
+            "{{the_high|Cao nhất là năm mươi hai độ.}} {{the_low|Thấp nhất là bốn mươi mốt độ.}}",
+            "Con số H cho bạn biết ban ngày nên mặc gì. Con số L cho biết sáng sớm và đêm lạnh tới đâu."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Dự báo theo ngày",
+          "body": [
+            "Phần dưới là dự báo từng ngày, với tên ngày viết tắt mà bạn đã học: [[Houston · 4 days|Mon · Cloudy · 52° / 41°|Tue · Rain · 50° / 44°|Wed · Sunny · 70° / 48°|Thu · Sunny · 75° / 55°]]",
+            "Dòng đầu là tên thành phố. Mỗi dòng sau có tên ngày, trời thế nào, rồi hai con số. Số lớn là cao nhất, số nhỏ là thấp nhất.",
+            "Trên dự báo, người ta viết Rain và Snow, là danh từ. Khi nói thành câu, bạn dùng It's rainy hoặc It's raining; cả hai đều được hiểu."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Độ F nóng lạnh ra sao",
+          "body": [
+            "Mỹ dùng độ {{fahrenheit}}, viết là °F. Bốn mốc đáng nhớ: {{f32}} là nước đóng băng, tức 0 độ C. {{f50}} là trời mát, cần áo khoác. {{f70}} là dễ chịu. {{f90}} là nóng.",
+            "Muốn đổi nhanh sang độ C, bạn lấy số độ F trừ 30 rồi chia đôi. 70 trừ 30 là 40, chia đôi là 20: bảy mươi độ F vào khoảng hai mươi độ C.",
+            "Cách đổi này chỉ gần đúng, sai lệch một hai độ, nhưng đủ để bạn chọn áo."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Cách học: gắn tiếng Anh vào một việc có sẵn",
+          "body": [
+            "Bạn đã xem thời tiết mỗi sáng rồi. Bạn chỉ thêm một bước: đọc to màn hình ấy bằng tiếng Anh. Mỗi ngày con số và từ tả trời đổi khác, nên bạn có một bài tập mới mà không phải soạn.",
+            "Cách này dùng được cho nhiều việc: đọc to giờ trên đồng hồ, giá trên hoá đơn, ngày trên lịch. Một việc đã thành nếp thì kéo theo được việc mới."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luyen",
+      "title": "Luyện",
+      "steps": [
+        {
+          "type": "choose",
+          "prompt": "Bạn nhìn màn hình rồi trả lời. Bây giờ trời bao nhiêu độ?",
+          "tag": "Houston|45°|Cloudy|H: 52° · L: 41°",
+          "tags": true,
+          "layout": "row",
+          "options": [
+            {
+              "text": "41°"
+            },
+            {
+              "text": "45°",
+              "correct": true
+            },
+            {
+              "text": "52°"
+            }
+          ],
+          "explain": "Số lớn ở giữa là nhiệt độ bây giờ: 45°.",
+          "review": [
+            "w9-l1/its-45"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn nhìn màn hình rồi trả lời. Hôm nay nhiệt độ cao nhất là bao nhiêu?",
+          "tag": "Houston|45°|Cloudy|H: 52° · L: 41°",
+          "tags": true,
+          "layout": "row",
+          "options": [
+            {
+              "text": "41°"
+            },
+            {
+              "text": "45°"
+            },
+            {
+              "text": "52°",
+              "correct": true
+            }
+          ],
+          "explain": "H là high, cao nhất: 52°.",
+          "review": [
+            "w9-l6/high"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn nhìn dự báo rồi trả lời. Ngày nào có mưa?",
+          "tag": "Houston · 4 days|Mon · Cloudy · 52° / 41°|Tue · Rain · 50° / 44°|Wed · Sunny · 70° / 48°|Thu · Sunny · 75° / 55°",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Monday"
+            },
+            {
+              "text": "Tuesday",
+              "correct": true
+            },
+            {
+              "text": "Wednesday"
+            }
+          ],
+          "explain": "Dòng Tue ghi Rain.",
+          "review": [
+            "w9-l6/rain",
+            "w9-l5/tuesday"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn nhìn dự báo rồi trả lời. Ngày nào ấm nhất?",
+          "tag": "Houston · 4 days|Mon · Cloudy · 52° / 41°|Tue · Rain · 50° / 44°|Wed · Sunny · 70° / 48°|Thu · Sunny · 75° / 55°",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Tuesday"
+            },
+            {
+              "text": "Wednesday"
+            },
+            {
+              "text": "Thursday",
+              "correct": true
+            }
+          ],
+          "explain": "Thu có số cao nhất là 75°.",
+          "review": [
+            "w9-l6/high",
+            "w9-l5/thursday"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn nhìn dự báo rồi trả lời. Thứ Tư, nhiệt độ thấp nhất là bao nhiêu?",
+          "tag": "Houston · 4 days|Mon · Cloudy · 52° / 41°|Tue · Rain · 50° / 44°|Wed · Sunny · 70° / 48°|Thu · Sunny · 75° / 55°",
+          "tags": true,
+          "layout": "row",
+          "options": [
+            {
+              "text": "48°",
+              "correct": true
+            },
+            {
+              "text": "70°"
+            },
+            {
+              "text": "44°"
+            }
+          ],
+          "explain": "Dòng Wed: 70° là cao nhất, 48° là thấp nhất.",
+          "review": [
+            "w9-l6/low"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nhiệt độ nào là trời rất lạnh, nước đóng băng?",
+          "tags": true,
+          "layout": "row",
+          "options": [
+            {
+              "text": "70°F"
+            },
+            {
+              "text": "32°F",
+              "correct": true
+            },
+            {
+              "text": "90°F"
+            }
+          ],
+          "explain": "32 độ F là 0 độ C.",
+          "review": [
+            "w9-l6/f32"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Dự báo ghi H: 90°. Bạn nên mặc gì?",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Áo khoác dày"
+            },
+            {
+              "text": "Áo cộc tay",
+              "correct": true
+            },
+            {
+              "text": "Áo mưa"
+            }
+          ],
+          "explain": "90 độ F là trời nóng, khoảng 30 độ C.",
+          "review": [
+            "w9-l6/f32"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn ý đúng.",
+          "audio": "r1",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Cao nhất 75°",
+              "correct": true
+            },
+            {
+              "text": "Thấp nhất 75°"
+            },
+            {
+              "text": "Cao nhất 57°"
+            }
+          ],
+          "explain": "The high is seventy-five.",
+          "review": [
+            "w9-l6/high"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn ý đúng.",
+          "audio": "r2",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Cao nhất 32°"
+            },
+            {
+              "text": "Thấp nhất 32°",
+              "correct": true
+            },
+            {
+              "text": "Thấp nhất 23°"
+            }
+          ],
+          "explain": "The low is thirty-two.",
+          "review": [
+            "w9-l6/low"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe một câu rồi gõ lại nhiệt độ bằng chữ số.",
+          "audio": "r3",
+          "answer": "60",
+          "review": [
+            "w9-l1/its-45"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Bạn nghe câu mẫu, thu âm câu của mình, rồi nghe lại và so với mẫu."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "now",
+          "prompt": "Đọc màn hình này thành một câu.",
+          "tag": "Houston|45°|Cloudy|H: 52° · L: 41°",
+          "model": "now45",
+          "say": "It's forty-five degrees and cloudy.",
+          "focus": "Nghe xem cuối degrees có âm /z/ không."
+        },
+        {
+          "type": "speak",
+          "id": "high",
+          "prompt": "Nói nhiệt độ cao nhất của hôm nay theo màn hình này.",
+          "tag": "Houston|45°|Cloudy|H: 52° · L: 41°",
+          "model": "the_high",
+          "say": "The high is fifty-two.",
+          "focus": "Nghe xem giọng bạn có đi xuống ở cuối câu không."
+        },
+        {
+          "type": "speak",
+          "id": "wed",
+          "prompt": "Bạn nhìn dự báo và nói về thứ Tư.",
+          "tag": "Houston · 4 days|Mon · Cloudy · 52° / 41°|Tue · Rain · 50° / 44°|Wed · Sunny · 70° / 48°|Thu · Sunny · 75° / 55°",
+          "model": "m_wed",
+          "say": "On Wednesday, it's sunny. The high is seventy.",
+          "focus": "Nghe xem Wednesday có đúng hai âm tiết không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "mine",
+          "prompt": "Mở ứng dụng thời tiết của bạn và đọc màn hình bây giờ thành một câu.",
+          "model": "now45",
+          "say": "It's [số] degrees and [sunny / cloudy / rainy…].",
+          "focus": "Nghe xem bạn có nói đủ cả con số lẫn từ tả trời không.",
+          "check": false
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "the_high",
+          "answer": "The high is fifty-two.",
+          "review": [
+            "w9-l6/high"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe một từ rồi gõ lại.",
+          "audio": "rain",
+          "answer": "rain",
+          "review": [
+            "w9-l6/rain"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe một câu rồi gõ lại nhiệt độ bằng chữ số.",
+          "audio": "r2",
+          "answer": "32",
+          "review": [
+            "w9-l6/low"
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "high",
+      "en": "The high is fifty-two.",
+      "vi": "Nhiệt độ cao nhất là 52 độ. (H)",
+      "audio": "the_high"
+    },
+    {
+      "id": "low",
+      "en": "The low is forty-one.",
+      "vi": "Nhiệt độ thấp nhất là 41 độ. (L)",
+      "audio": "the_low"
+    },
+    {
+      "id": "rain",
+      "en": "rain",
+      "vi": "mưa",
+      "audio": "rain"
+    },
+    {
+      "id": "snow",
+      "en": "snow",
+      "vi": "tuyết",
+      "audio": "snow"
+    },
+    {
+      "id": "f32",
+      "en": "32°F · 50°F · 70°F · 90°F",
+      "vi": "đóng băng · mát · dễ chịu · nóng",
+      "audio": "f32"
+    },
+    {
+      "id": "now45",
+      "en": "It's forty-five degrees and cloudy.",
+      "vi": "Trời bốn mươi lăm độ và nhiều mây.",
+      "audio": "now45"
+    }
+  ],
+  "canDo": [
+    "Đọc nhiệt độ bây giờ, cao nhất (H) và thấp nhất (L).",
+    "Đọc dự báo theo ngày: Mon, Tue, Wed.",
+    "Ước lượng độ F: 32 là đóng băng, 70 là dễ chịu, 90 là nóng."
+  ],
+  "realTask": "Hôm nay, bạn mở ứng dụng thời tiết trên điện thoại, để ở tiếng Anh và độ F, rồi nói to ba câu: trời bây giờ thế nào, bao nhiêu độ, và ngày mai thế nào. Từ mai, mỗi sáng bạn làm việc này một lần trước khi ra khỏi nhà."
+}

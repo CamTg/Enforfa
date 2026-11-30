@@ -1,0 +1,759 @@
+{
+  "id": "w10-l1",
+  "title": "How much is this?",
+  "goal": "Hết bài này, bạn hỏi được giá một món đồ với How much is this? và How much is that jacket?, hiểu câu đáp It's twenty dollars., và nói được mình lấy món ấy hay không.",
+  "speakers": {
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "staff": {
+      "name": "Nhân viên",
+      "voice": "af_jessica"
+    }
+  },
+  "audio": {
+    "d1": {
+      "text": "Excuse me. How much is this jacket?",
+      "voice": "af_heart",
+      "contour": "fall",
+      "ipa": "ɛkskjˈuːz mˌiː. hˌaʊ mˈʌtʃ ɪz ðɪs dʒˈækɪt?"
+    },
+    "d2": {
+      "text": "It's forty dollars.",
+      "voice": "af_jessica",
+      "ipa": "ɪts fˈɔːɹɾi dˈɑːlɚz"
+    },
+    "d3": {
+      "text": "Forty. And how much is that hat?",
+      "voice": "af_heart",
+      "contour": "fall"
+    },
+    "d4": {
+      "text": "That hat is twelve fifty.",
+      "voice": "af_jessica",
+      "ipa": "ðæt hˈæt ɪz twˈɛlv fˈɪfti"
+    },
+    "d5": {
+      "text": "OK. I'll take the hat.",
+      "voice": "af_heart"
+    },
+    "jacket": {
+      "text": "jacket",
+      "voice": "af_bella",
+      "ipa": "dʒˈækɪt."
+    },
+    "hat": {
+      "text": "hat",
+      "voice": "af_bella",
+      "ipa": "hˈæt."
+    },
+    "shirt": {
+      "text": "shirt",
+      "voice": "af_bella",
+      "ipa": "ʃˈɜːt."
+    },
+    "bag": {
+      "text": "bag",
+      "voice": "af_bella",
+      "ipa": "bˈæɡ."
+    },
+    "this": {
+      "text": "this",
+      "voice": "af_bella",
+      "ipa": "ðˈɪs."
+    },
+    "that": {
+      "text": "that",
+      "voice": "af_bella",
+      "ipa": "ðˈæt."
+    },
+    "umbrella": {
+      "text": "umbrella",
+      "voice": "af_heart"
+    },
+    "how_much_this": {
+      "text": "How much is this?",
+      "voice": "af_heart",
+      "contour": "fall"
+    },
+    "how_much_that": {
+      "text": "How much is that?",
+      "voice": "af_heart",
+      "contour": "fall"
+    },
+    "its_20": {
+      "text": "It's twenty dollars.",
+      "voice": "af_jessica",
+      "ipa": "ɪts twˈɛnti dˈɑːlɚz"
+    },
+    "ill_take_it": {
+      "text": "I'll take it.",
+      "voice": "af_heart"
+    },
+    "no_thanks": {
+      "text": "No, thank you.",
+      "voice": "af_heart"
+    },
+    "this_jacket": {
+      "text": "this jacket",
+      "voice": "af_heart"
+    },
+    "that_hat": {
+      "text": "that hat",
+      "voice": "af_heart"
+    },
+    "a1": {
+      "text": "It's fifteen dollars.",
+      "voice": "af_jessica",
+      "ipa": "ɪts fˌɪftˈiːn dˈɑːlɚz"
+    },
+    "a2": {
+      "text": "It's nine ninety-nine.",
+      "voice": "am_michael"
+    },
+    "a3": {
+      "text": "That bag is thirty dollars.",
+      "voice": "af_jessica",
+      "ipa": "ðæt bˈæɡ ɪz θˈɜːɾi dˈɑːlɚz"
+    },
+    "d1x": {
+      "text": "How much is this jacket?",
+      "voice": "af_heart",
+      "contour": "fall"
+    },
+    "m_ask": {
+      "text": "Excuse me. How much is this?",
+      "voice": "af_heart",
+      "contour": "fall",
+      "ipa": "ɛkskjˈuːz mˌiː. hˌaʊ mˈʌtʃ ɪz ðˈɪs?"
+    },
+    "m_forty": {
+      "text": "Forty. I'll take it.",
+      "voice": "af_heart"
+    },
+    "m_no": {
+      "text": "Eighty. No, thank you.",
+      "voice": "af_heart"
+    },
+    "p80": {
+      "text": "It's eighty dollars.",
+      "voice": "af_jessica",
+      "ipa": "ɪts ˈeɪɾi dˈɑːlɚz"
+    },
+    "p1250": {
+      "text": "It's twelve fifty.",
+      "voice": "af_jessica",
+      "ipa": "ɪts twˈɛlv fˈɪfti"
+    },
+    "m_1250": {
+      "text": "Twelve fifty. I'll take it.",
+      "voice": "af_heart"
+    },
+    "how_much_shirt_that": {
+      "text": "How much is that shirt?",
+      "voice": "af_heart",
+      "contour": "fall"
+    },
+    "c_tt": {
+      "text": "this, that.",
+      "voice": "af_bella",
+      "spell": [
+        "ðˈɪs.",
+        "ðˈæt."
+      ],
+      "gap": 0.35
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Lan đi mua áo",
+          "body": [
+            "Trời trở lạnh nên Lan vào một cửa hàng quần áo. Hai món Lan thích đều không có nhãn giá. Bạn nghe đoạn hội thoại ba lượt."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Ở cửa hàng quần áo, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "lan",
+              "audio": "d1",
+              "chunks": [
+                {
+                  "en": "Excuse me.",
+                  "vi": "xin lỗi chị."
+                },
+                {
+                  "en": "How much",
+                  "vi": "bao nhiêu tiền"
+                },
+                {
+                  "en": "is this jacket?",
+                  "vi": "cái áo khoác này?"
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "d2",
+              "chunks": [
+                {
+                  "en": "It's",
+                  "vi": "nó giá"
+                },
+                {
+                  "en": "forty dollars.",
+                  "vi": "bốn mươi đô."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d3",
+              "chunks": [
+                {
+                  "en": "Forty.",
+                  "vi": "bốn mươi."
+                },
+                {
+                  "en": "And how much",
+                  "vi": "còn bao nhiêu tiền"
+                },
+                {
+                  "en": "is that hat?",
+                  "vi": "cái mũ kia?"
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "d4",
+              "chunks": [
+                {
+                  "en": "That hat",
+                  "vi": "cái mũ kia"
+                },
+                {
+                  "en": "is twelve fifty.",
+                  "vi": "giá 12 đô 50."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d5",
+              "chunks": [
+                {
+                  "en": "OK.",
+                  "vi": "được."
+                },
+                {
+                  "en": "I'll take",
+                  "vi": "tôi lấy"
+                },
+                {
+                  "en": "the hat.",
+                  "vi": "cái mũ."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Ở cửa hàng quần áo, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "lan",
+              "audio": "d1",
+              "vi": "Xin lỗi chị. Cái áo khoác này bao nhiêu tiền?"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d2",
+              "vi": "Bốn mươi đô."
+            },
+            {
+              "speaker": "lan",
+              "audio": "d3",
+              "vi": "Bốn mươi. Còn cái mũ kia bao nhiêu tiền?"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d4",
+              "vi": "Cái mũ kia 12 đô 50."
+            },
+            {
+              "speaker": "lan",
+              "audio": "d5",
+              "vi": "Được. Tôi lấy cái mũ."
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Ở cửa hàng quần áo, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "lan",
+              "audio": "d1"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d2"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d3"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d4"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoc",
+      "title": "Học",
+      "steps": [
+        {
+          "type": "text",
+          "title": "How much is…?",
+          "body": [
+            "Ở tuần 3 bạn đã nghe người thu ngân báo số tiền. Bài này bạn là người hỏi: {{how_much_this|Cái này bao nhiêu tiền?}}",
+            "How much hỏi về số tiền. Sau is là món bạn muốn biết giá. Câu hỏi mở bằng How nên giọng đi xuống ở cuối."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "this và that",
+          "body": [
+            "{{this|này}} chỉ vật ở gần bạn, trong tay hoặc trong tầm với. {{that|kia, đó}} chỉ vật ở xa hơn, bạn phải chỉ tay tới.",
+            "Hai từ này đứng một mình được: {{how_much_this}} {{how_much_that}}",
+            "Chúng cũng đứng trước tên món đồ: {{this_jacket|cái áo khoác này}}, {{that_hat|cái mũ kia}}. Tiếng Việt đặt \"này\" và \"kia\" sau danh từ, tiếng Anh đặt this và that lên trước."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Tên vài món đồ",
+          "body": [
+            "{{jacket|áo khoác}}, {{shirt|áo sơ mi, áo thun}}, {{hat|mũ}}, và hai từ bạn đã biết: {{bag}}, {{umbrella}}.",
+            "Khi chưa biết tên món đồ, bạn chỉ cần cầm nó lên hoặc chỉ vào và hỏi How much is this?"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Câu đáp",
+          "body": [
+            "Người bán đáp bằng It's rồi tới giá: {{its_20|Nó giá hai mươi đô.}} Cách đọc giá bạn đã học ở tuần 3: twelve fifty là 12 đô 50.",
+            "Lan nhắc lại con số để chắc mình nghe đúng: Forty."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Lấy hay không lấy",
+          "body": [
+            "Khi quyết định mua, bạn nói {{ill_take_it|Tôi lấy cái này.}} I'll là dạng gọn của I will.",
+            "Khi không mua, bạn nói {{no_thanks|Không, cảm ơn.}} Ở Mỹ, hỏi giá rồi không mua là chuyện bình thường, bạn không cần giải thích.",
+            "Ở cửa hàng tại Mỹ, giá ghi sẵn và hầu như không ai mặc cả. Chợ trời và bán đồ cũ ở sân nhà, gọi là yard sale, là nơi người ta có trả giá."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luyen",
+      "title": "Luyện",
+      "steps": [
+        {
+          "type": "choose",
+          "prompt": "Bạn đang cầm một cái áo trên tay. Bạn hỏi giá bằng câu nào?",
+          "layout": "row",
+          "options": [
+            {
+              "text": "How much is this?",
+              "correct": true
+            },
+            {
+              "text": "How much is that?"
+            }
+          ],
+          "explain": "Vật ở trong tay thì dùng this.",
+          "review": [
+            "w10-l1/this-that"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Cái túi treo ở trên cao, sau quầy. Bạn hỏi giá bằng câu nào?",
+          "layout": "row",
+          "options": [
+            {
+              "text": "How much is this?"
+            },
+            {
+              "text": "How much is that?",
+              "correct": true
+            }
+          ],
+          "explain": "Vật ở xa, phải chỉ tay tới thì dùng that.",
+          "review": [
+            "w10-l1/this-that"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn nghĩa của từ ấy.",
+          "audio": "jacket",
+          "layout": "row",
+          "options": [
+            {
+              "text": "mũ"
+            },
+            {
+              "text": "áo khoác",
+              "correct": true
+            },
+            {
+              "text": "áo sơ mi"
+            }
+          ],
+          "explain": "jacket là áo khoác.",
+          "review": [
+            "w10-l1/jacket"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn nghĩa của từ ấy.",
+          "audio": "shirt",
+          "layout": "row",
+          "options": [
+            {
+              "text": "áo sơ mi, áo thun",
+              "correct": true
+            },
+            {
+              "text": "mũ"
+            },
+            {
+              "text": "cái túi"
+            }
+          ],
+          "explain": "shirt là áo sơ mi hoặc áo thun.",
+          "review": [
+            "w10-l1/shirt"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu báo giá rồi chọn nhãn đúng.",
+          "tags": true,
+          "audio": "a1",
+          "layout": "row",
+          "options": [
+            {
+              "text": "$15",
+              "correct": true
+            },
+            {
+              "text": "$50"
+            }
+          ],
+          "explain": "fifteen: 15. Có /n/ ở cuối và đuôi dài.",
+          "review": [
+            "w3-l2/13-30"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu báo giá rồi chọn nhãn đúng.",
+          "tags": true,
+          "audio": "a2",
+          "layout": "row",
+          "options": [
+            {
+              "text": "$99.00"
+            },
+            {
+              "text": "$9.90"
+            },
+            {
+              "text": "$9.99",
+              "correct": true
+            }
+          ],
+          "explain": "nine ninety-nine: 9 đô 99.",
+          "review": [
+            "w3-l3/twelve-fifty"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn ý đúng.",
+          "audio": "a3",
+          "options": [
+            {
+              "text": "Cái túi này 30 đô."
+            },
+            {
+              "text": "Cái túi kia 30 đô.",
+              "correct": true
+            },
+            {
+              "text": "Cái túi kia 13 đô."
+            }
+          ],
+          "explain": "That bag is thirty dollars.",
+          "review": [
+            "w10-l1/this-that"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn quyết định mua. Bạn nói câu nào?",
+          "layout": "row",
+          "options": [
+            {
+              "text": "No, thank you."
+            },
+            {
+              "text": "I'll take it.",
+              "correct": true
+            },
+            {
+              "text": "How much is this?"
+            }
+          ],
+          "explain": "I'll take it: tôi lấy cái này.",
+          "review": [
+            "w10-l1/ill-take-it"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu hỏi rồi chọn câu đáp hợp với câu ấy.",
+          "audio": "how_much_this",
+          "options": [
+            {
+              "text": "It's a jacket."
+            },
+            {
+              "text": "It's forty dollars.",
+              "correct": true
+            },
+            {
+              "text": "It's over there."
+            }
+          ],
+          "explain": "How much is this? hỏi giá.",
+          "review": [
+            "w10-l1/how-much"
+          ]
+        },
+        {
+          "type": "order",
+          "prompt": "Bấm lần lượt các chữ để xếp thành câu \"Cái áo khoác này bao nhiêu tiền?\"",
+          "words": [
+            "this",
+            "much",
+            "jacket",
+            "How",
+            "is"
+          ],
+          "answer": [
+            "How",
+            "much",
+            "is",
+            "this",
+            "jacket"
+          ],
+          "audio": "d1x",
+          "gloss": "Cái áo khoác này bao nhiêu tiền?",
+          "review": [
+            "w10-l1/how-much"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Bạn nghe câu mẫu, thu âm câu của mình, rồi nghe lại và so với mẫu."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "ask",
+          "prompt": "Bạn cầm một món đồ không có nhãn giá. Hỏi người bán.",
+          "model": "m_ask",
+          "say": "Excuse me. How much is this?",
+          "focus": "Nghe xem cuối much có âm /tʃ/, và giọng bạn có đi xuống ở cuối câu không."
+        },
+        {
+          "type": "speak",
+          "id": "that",
+          "prompt": "Hỏi giá cái áo sơ mi treo ở xa.",
+          "model": "how_much_shirt_that",
+          "say": "How much is that shirt?",
+          "focus": "Nghe xem đầu that có âm /ð/, và đầu shirt là /ʃ/ không."
+        },
+        {
+          "type": "quick",
+          "id": "decide",
+          "prompt": "Đáp nhanh",
+          "context": [
+            "Bây giờ bạn tập nhắc lại giá rồi quyết định. Bạn có 50 đô. Món nào vừa tiền thì bạn nói I'll take it. Món nào quá tiền thì bạn nói No, thank you."
+          ],
+          "seconds": 4,
+          "items": [
+            {
+              "ask": "d2",
+              "model": "m_forty",
+              "say": "Forty. I'll take it.",
+              "review": [
+                "w10-l1/ill-take-it"
+              ]
+            },
+            {
+              "ask": "p80",
+              "model": "m_no",
+              "say": "Eighty. No, thank you.",
+              "review": [
+                "w10-l1/no-thanks"
+              ]
+            },
+            {
+              "ask": "p1250",
+              "model": "m_1250",
+              "say": "Twelve fifty. I'll take it.",
+              "review": [
+                "w10-l1/ill-take-it"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "how_much_this",
+          "answer": "How much is this?",
+          "review": [
+            "w10-l1/how-much"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "d1x",
+          "answer": "How much is this jacket?",
+          "review": [
+            "w10-l1/jacket"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "ill_take_it",
+          "answer": "I'll take it.",
+          "review": [
+            "w10-l1/ill-take-it"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe câu báo giá rồi gõ lại bằng chữ số.",
+          "audio": "p1250",
+          "answer": "12.50",
+          "review": [
+            "w3-l3/twelve-fifty"
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "how-much",
+      "en": "How much is this?",
+      "vi": "Cái này bao nhiêu tiền?",
+      "audio": "how_much_this"
+    },
+    {
+      "id": "this-that",
+      "en": "this · that",
+      "vi": "này (ở gần) · kia, đó (ở xa)",
+      "audio": "c_tt"
+    },
+    {
+      "id": "jacket",
+      "en": "jacket",
+      "vi": "áo khoác",
+      "audio": "jacket"
+    },
+    {
+      "id": "shirt",
+      "en": "shirt",
+      "vi": "áo sơ mi, áo thun",
+      "audio": "shirt"
+    },
+    {
+      "id": "hat",
+      "en": "hat",
+      "vi": "mũ",
+      "audio": "hat"
+    },
+    {
+      "id": "its-20",
+      "en": "It's twenty dollars.",
+      "vi": "Nó giá hai mươi đô.",
+      "audio": "its_20"
+    },
+    {
+      "id": "ill-take-it",
+      "en": "I'll take it.",
+      "vi": "Tôi lấy cái này.",
+      "audio": "ill_take_it"
+    },
+    {
+      "id": "no-thanks",
+      "en": "No, thank you.",
+      "vi": "Không, cảm ơn.",
+      "audio": "no_thanks"
+    }
+  ],
+  "canDo": [
+    "Hỏi How much is this? và How much is that?",
+    "Dùng this cho vật ở gần, that cho vật ở xa.",
+    "Nói I'll take it. hoặc No, thank you."
+  ],
+  "realTask": "Hôm nay, ở một cửa hàng hay chợ, bạn cầm một món đồ không thấy nhãn giá và hỏi người bán: Excuse me. How much is this? Bạn nghe giá, nhắc lại con số, rồi nói I'll take it. hoặc No, thank you."
+}

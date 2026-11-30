@@ -1,0 +1,626 @@
+{
+  "id": "w11-l4",
+  "title": "Từ nhẹ: a, at, to, from, and",
+  "goal": "Hết bài này, bạn nghe ra năm từ nhỏ a, at, to, from, and khi chúng bị đọc lướt trong câu, và tự đọc được chúng thật nhẹ với âm /ə/.",
+  "speakers": {
+    "doc": {
+      "name": "",
+      "voice": "af_heart"
+    },
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "minh": {
+      "name": "Minh",
+      "voice": "am_michael"
+    }
+  },
+  "listenNote": "Năm từ, mỗi từ nghe hai kiểu: đọc riêng, rồi đọc trong câu",
+  "audio": {
+    "w_a": {
+      "text": "a",
+      "voice": "af_heart",
+      "ipa": "ˈeɪ."
+    },
+    "a_cook": {
+      "text": "a cook",
+      "voice": "af_heart",
+      "ipa": "ɐ kˈʊk."
+    },
+    "w_at": {
+      "text": "at",
+      "voice": "af_heart",
+      "ipa": "ˈæt."
+    },
+    "at_work": {
+      "text": "at work",
+      "voice": "af_heart",
+      "ipa": "ət wˈɜːk."
+    },
+    "w_to": {
+      "text": "to",
+      "voice": "af_heart",
+      "ipa": "tˈuː."
+    },
+    "nine_to_five": {
+      "text": "nine to five",
+      "voice": "af_heart",
+      "ipa": "nˈaɪn tə fˈaɪv."
+    },
+    "w_from": {
+      "text": "from",
+      "voice": "af_heart",
+      "ipa": "fɹˈʌm."
+    },
+    "from_vietnam": {
+      "text": "from Vietnam",
+      "voice": "af_heart",
+      "ipa": "fɹəm viːˌɛtnˈɑːm."
+    },
+    "w_and": {
+      "text": "and",
+      "voice": "af_heart",
+      "ipa": "ˈænd."
+    },
+    "son_and": {
+      "text": "a son and a daughter",
+      "voice": "af_heart",
+      "ipa": "ɐ sˈʌn ən ɐ dˈɔːɾɚ."
+    },
+    "s_at_a": {
+      "text": "I work at a restaurant.",
+      "voice": "af_heart"
+    },
+    "s_from_to": {
+      "text": "I work from nine to five.",
+      "voice": "af_heart"
+    },
+    "s_and": {
+      "text": "I have a son and a daughter.",
+      "voice": "af_heart"
+    },
+    "s_to": {
+      "text": "from Monday to Friday",
+      "voice": "af_heart"
+    },
+    "s_two": {
+      "text": "I have two children.",
+      "voice": "af_heart"
+    },
+    "s_go_to": {
+      "text": "I go to work at seven.",
+      "voice": "af_heart"
+    },
+    "t1": {
+      "text": "I work at a hotel.",
+      "voice": "am_michael"
+    },
+    "t2": {
+      "text": "I work from eight to four.",
+      "voice": "am_michael"
+    },
+    "t3": {
+      "text": "I have two brothers.",
+      "voice": "af_heart"
+    },
+    "t4": {
+      "text": "I go to work at six.",
+      "voice": "am_michael"
+    },
+    "t5": {
+      "text": "a cook and a driver",
+      "voice": "af_heart"
+    },
+    "t6": {
+      "text": "from Tuesday to Sunday",
+      "voice": "am_michael"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Cùng một từ, hai cách đọc",
+          "body": [
+            "Ở bài 2 bạn đã biết từ nối thì đọc nhẹ. Bài này nhìn gần vào năm từ nối hay gặp nhất. Mỗi từ có một dạng mạnh, dùng khi đọc riêng, và một dạng nhẹ, dùng trong câu.",
+            "Với mỗi từ, bạn nghe dạng mạnh rồi nghe nó trong một cụm."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Đọc riêng, rồi đọc trong cụm",
+          "layout": "pairs",
+          "lines": [
+            {
+              "speaker": "doc",
+              "audio": "a_cook",
+              "chunks": [
+                {
+                  "en": "a",
+                  "vi": "đọc riêng",
+                  "audio": "w_a"
+                },
+                {
+                  "en": "a cook",
+                  "vi": "một đầu bếp",
+                  "audio": "a_cook"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "at_work",
+              "chunks": [
+                {
+                  "en": "at",
+                  "vi": "đọc riêng",
+                  "audio": "w_at"
+                },
+                {
+                  "en": "at work",
+                  "vi": "ở chỗ làm",
+                  "audio": "at_work"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "nine_to_five",
+              "chunks": [
+                {
+                  "en": "to",
+                  "vi": "đọc riêng",
+                  "audio": "w_to"
+                },
+                {
+                  "en": "nine to five",
+                  "vi": "chín giờ tới năm giờ",
+                  "audio": "nine_to_five"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "from_vietnam",
+              "chunks": [
+                {
+                  "en": "from",
+                  "vi": "đọc riêng",
+                  "audio": "w_from"
+                },
+                {
+                  "en": "from Vietnam",
+                  "vi": "từ Việt Nam",
+                  "audio": "from_vietnam"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "son_and",
+              "chunks": [
+                {
+                  "en": "and",
+                  "vi": "đọc riêng",
+                  "audio": "w_and"
+                },
+                {
+                  "en": "a son and a daughter",
+                  "vi": "một trai và một gái",
+                  "audio": "son_and"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoc",
+      "title": "Học",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Âm /ə/ làm việc ở đây",
+          "body": [
+            "Ở tuần 1 bạn đã gặp /ə/, âm ngắn và mờ nhất của tiếng Anh, trong các âm tiết không nhấn. Từ nối cũng không được nhấn, nên nguyên âm của chúng cũng thu lại thành /ə/.",
+            "a đọc là /ə/: {{a_cook}}. at đọc là /ət/: {{at_work}}. to đọc là /tə/: {{nine_to_five}}. from đọc là /frəm/: {{from_vietnam}}."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "and còn mất cả âm cuối",
+          "body": [
+            "Trong câu, and thường chỉ còn /ən/, có khi chỉ còn /n/: {{son_and}}",
+            "Vì vậy rock and roll hay được viết đùa là rock 'n' roll. Bạn nghe thấy một tiếng /n/ nhẹ giữa hai danh từ thì đó là and."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "to và two",
+          "body": [
+            "Đọc riêng, to và two giống hệt nhau. Trong câu thì khác: two là con số, mang ý, nên luôn mạnh và rõ: {{s_two}}",
+            "To là từ nối nên nhẹ: {{s_to}} Khi nghe giờ làm, bạn phân biệt nine to five, tức từ chín tới năm, với nine twenty-five nhờ chỗ này."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Hai từ nhẹ đứng liền nhau",
+          "body": [
+            "{{s_at_a}} Hai từ at a dính vào nhau, và âm /t/ ở giữa đọc rất nhanh, nghe gần như \"ơ-đơ\".",
+            "{{s_from_to}} Cả from lẫn to đều nhẹ, và hai con số nổi lên."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Bạn có cần nói như vậy không",
+          "body": [
+            "Nếu bạn đọc rõ từng từ nối, người nghe vẫn hiểu. Điều quan trọng hơn là tai bạn: người bản xứ luôn đọc lướt những từ này, nên bạn cần biết chúng nghe ra sao để không bỏ sót.",
+            "Khi nói, bạn bắt đầu bằng việc làm cho chúng ngắn lại. Âm /ə/ sẽ tự tới."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luyen",
+      "title": "Luyện",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Bắt từ nhẹ",
+          "body": [
+            "Bạn nghe từng câu và chọn câu đúng. Các lựa chọn chỉ khác nhau ở một từ nhỏ."
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn câu bạn vừa nghe.",
+          "audio": "t1",
+          "options": [
+            {
+              "text": "I work at a hotel.",
+              "correct": true
+            },
+            {
+              "text": "I work in a hotel."
+            },
+            {
+              "text": "I work at the hotel."
+            }
+          ],
+          "explain": "at a: hai từ nhẹ dính vào nhau.",
+          "review": [
+            "w11-l4/at-a"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn giờ làm đúng.",
+          "tags": true,
+          "audio": "t2",
+          "layout": "row",
+          "options": [
+            {
+              "text": "8:00 – 4:00",
+              "correct": true
+            },
+            {
+              "text": "8:24"
+            },
+            {
+              "text": "8:00 – 2:04"
+            }
+          ],
+          "explain": "from eight to four: to là từ nối, đọc nhẹ.",
+          "review": [
+            "w11-l4/to-two"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu. Bạn nghe thấy to hay two?",
+          "audio": "t3",
+          "layout": "row",
+          "options": [
+            {
+              "text": "to"
+            },
+            {
+              "text": "two",
+              "correct": true
+            }
+          ],
+          "explain": "I have two brothers. Two là con số, đọc mạnh.",
+          "review": [
+            "w11-l4/to-two"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu. Bạn nghe thấy to hay two?",
+          "audio": "t4",
+          "layout": "row",
+          "options": [
+            {
+              "text": "to",
+              "correct": true
+            },
+            {
+              "text": "two"
+            }
+          ],
+          "explain": "I go to work at six. To là từ nối, đọc nhẹ.",
+          "review": [
+            "w11-l4/to-two"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một cụm rồi chọn cụm bạn vừa nghe.",
+          "audio": "t5",
+          "options": [
+            {
+              "text": "a cook in a diner"
+            },
+            {
+              "text": "a cook and a driver",
+              "correct": true
+            },
+            {
+              "text": "a cook at a diner"
+            }
+          ],
+          "explain": "and chỉ còn là một tiếng /ən/ nhẹ.",
+          "review": [
+            "w11-l4/and"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một cụm rồi chọn ý đúng.",
+          "audio": "t6",
+          "options": [
+            {
+              "text": "Từ thứ Ba tới Chủ nhật",
+              "correct": true
+            },
+            {
+              "text": "Từ thứ Năm tới Chủ nhật"
+            },
+            {
+              "text": "Thứ Ba và Chủ nhật"
+            }
+          ],
+          "explain": "from Tuesday to Sunday.",
+          "review": [
+            "w11-l3/mon-fri"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Trong câu, từ a thường đọc thế nào?",
+          "layout": "row",
+          "options": [
+            {
+              "text": "/eɪ/"
+            },
+            {
+              "text": "/ə/",
+              "correct": true
+            },
+            {
+              "text": "/æ/"
+            }
+          ],
+          "explain": "a là từ nối, đọc là /ə/.",
+          "review": [
+            "w11-l4/schwa"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Trong câu này, and thường đọc thế nào?",
+          "tag": "a son and a daughter",
+          "options": [
+            {
+              "text": "/ænd/, rõ cả ba âm"
+            },
+            {
+              "text": "/ən/, rất nhẹ",
+              "correct": true
+            }
+          ],
+          "explain": "Trong câu, and thu lại thành /ən/.",
+          "review": [
+            "w11-l4/and"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Từ nào trong câu này đọc mạnh?",
+          "tag": "from nine to five",
+          "layout": "row",
+          "options": [
+            {
+              "text": "from"
+            },
+            {
+              "text": "to"
+            },
+            {
+              "text": "nine",
+              "correct": true
+            }
+          ],
+          "explain": "Con số mang ý, nên mạnh. From và to là từ nối.",
+          "review": [
+            "w11-l2/rhythm"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn nghe không ra một từ nhỏ giữa hai từ mạnh. Cách làm hợp lý là gì?",
+          "options": [
+            {
+              "text": "Dừng lại và bỏ cả câu."
+            },
+            {
+              "text": "Bám vào hai từ mạnh để đoán ý.",
+              "correct": true
+            },
+            {
+              "text": "Coi như người nói sai."
+            }
+          ],
+          "explain": "Từ mạnh mang ý của câu. Từ nhẹ thường đoán được.",
+          "review": [
+            "w11-l2/rhythm"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Mỗi câu bạn đọc theo mẫu, thu âm lại, rồi nghe bản thu. Bạn đọc lướt năm từ at, a, from, to, and."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "a",
+          "prompt": "Đọc cả câu, lướt qua at a.",
+          "model": "s_at_a",
+          "say": "I work at a restaurant.",
+          "focus": "Nghe xem at a có ngắn hơn hẳn work và restaurant không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "b",
+          "prompt": "Đọc cả câu, lướt qua from và to.",
+          "model": "s_from_to",
+          "say": "I work from nine to five.",
+          "focus": "Nghe xem to của bạn có nhẹ không, hay đang nghe như two.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "c",
+          "prompt": "Đọc cả câu, lướt qua and.",
+          "model": "s_and",
+          "say": "I have a son and a daughter.",
+          "focus": "Nghe xem and có chỉ còn là một tiếng nhẹ không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "d",
+          "prompt": "Nói giờ làm thật của bạn, hoặc của một người trong nhà.",
+          "model": "s_from_to",
+          "say": "I work from [giờ] to [giờ].",
+          "focus": "Nghe xem hai con số có nổi lên rõ không.",
+          "check": false
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Bạn nghe cả câu và gõ lại đủ mọi từ. Những từ nhẹ là chỗ dễ sót nhất."
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "t1",
+          "answer": "I work at a hotel.",
+          "review": [
+            "w11-l4/at-a"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "s_from_to",
+          "answer": "I work from nine to five.",
+          "review": [
+            "w11-l4/to-two"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "s_and",
+          "answer": "I have a son and a daughter.",
+          "review": [
+            "w11-l4/and"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "t4",
+          "answer": "I go to work at six.",
+          "review": [
+            "w11-l4/to-two"
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "schwa",
+      "en": "a · at · to · from",
+      "vi": "Trong câu đọc nhẹ: /ə/ · /ət/ · /tə/ · /frəm/",
+      "audio": "s_from_to"
+    },
+    {
+      "id": "at-a",
+      "en": "I work at a restaurant.",
+      "vi": "at a dính vào nhau, đọc lướt.",
+      "audio": "s_at_a"
+    },
+    {
+      "id": "to-two",
+      "en": "nine to five · two children",
+      "vi": "to (tới) đọc nhẹ · two (hai) đọc mạnh",
+      "audio": "nine_to_five"
+    },
+    {
+      "id": "and",
+      "en": "a son and a daughter",
+      "vi": "and trong câu chỉ còn /ən/",
+      "audio": "son_and"
+    },
+    {
+      "id": "go-to-work",
+      "en": "I go to work at seven.",
+      "vi": "Tôi đi làm lúc bảy giờ.",
+      "audio": "s_go_to"
+    }
+  ],
+  "canDo": [
+    "Nghe ra a, at, to, from, and khi chúng bị đọc lướt.",
+    "Đọc năm từ ấy nhẹ, với âm /ə/.",
+    "Nghe ra câu có to với câu có two."
+  ],
+  "realTask": "Hôm nay, bạn đọc to ba câu I work at a restaurant. I work from nine to five. I have a son and a daughter. Lần đầu bạn đọc rõ từng từ. Lần hai và lần ba bạn đọc lướt các từ at, a, from, to, and. Bạn thu âm lần ba và nghe lại."
+}

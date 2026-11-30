@@ -1,0 +1,1004 @@
+{
+  "id": "w9-l5",
+  "title": "Bảy ngày trong tuần",
+  "goal": "Hết bài này, bạn nói được tên bảy ngày trong tuần, hỏi đáp được What day is it today?, và hẹn được ngày với on Monday, on Saturday.",
+  "speakers": {
+    "doc": {
+      "name": "",
+      "voice": "af_heart"
+    },
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "boss": {
+      "name": "Quản lý",
+      "voice": "am_adam"
+    },
+    "minh": {
+      "name": "Minh",
+      "voice": "am_michael"
+    }
+  },
+  "audio": {
+    "d1": {
+      "text": "Lan, are you free on Saturday?",
+      "voice": "am_adam",
+      "contour": "rise",
+      "ipa": "lˈɑːn, ɑːɹ juː fɹˈiː ˌɔn sˈæɾɚdˌeɪ?"
+    },
+    "d2": {
+      "text": "No, I'm not. I'm busy on Saturday.",
+      "voice": "af_heart"
+    },
+    "d3": {
+      "text": "And on Sunday?",
+      "voice": "am_adam",
+      "contour": "rise"
+    },
+    "d4": {
+      "text": "Yes, I'm free on Sunday.",
+      "voice": "af_heart"
+    },
+    "d5": {
+      "text": "Good. See you on Sunday at nine.",
+      "voice": "am_adam"
+    },
+    "d6": {
+      "text": "Sunday at nine. OK!",
+      "voice": "af_heart"
+    },
+    "Monday": {
+      "text": "Monday",
+      "voice": "af_bella",
+      "ipa": "mˈʌndeɪ."
+    },
+    "Tuesday": {
+      "text": "Tuesday",
+      "voice": "af_bella",
+      "ipa": "tˈuːzdeɪ."
+    },
+    "Wednesday": {
+      "text": "Wednesday",
+      "voice": "af_bella",
+      "ipa": "wˈɛnzdeɪ."
+    },
+    "Thursday": {
+      "text": "Thursday",
+      "voice": "af_bella",
+      "ipa": "θˈɜːzdeɪ."
+    },
+    "Friday": {
+      "text": "Friday",
+      "voice": "af_bella",
+      "ipa": "fɹˈaɪdeɪ."
+    },
+    "Saturday": {
+      "text": "Saturday",
+      "voice": "af_bella",
+      "ipa": "sˈæɾɚdeɪ."
+    },
+    "Sunday": {
+      "text": "Sunday",
+      "voice": "af_bella",
+      "ipa": "sˈʌndeɪ."
+    },
+    "today": {
+      "text": "today",
+      "voice": "af_bella",
+      "ipa": "tədˈeɪ."
+    },
+    "tomorrow": {
+      "text": "tomorrow",
+      "voice": "af_bella",
+      "ipa": "təmˈɑːɹoʊ."
+    },
+    "busy": {
+      "text": "busy",
+      "voice": "af_bella",
+      "ipa": "bˈɪzi."
+    },
+    "free": {
+      "text": "free",
+      "voice": "af_bella",
+      "ipa": "fɹˈiː."
+    },
+    "week": {
+      "text": "week",
+      "voice": "af_bella",
+      "ipa": "wˈiːk."
+    },
+    "weekend": {
+      "text": "weekend",
+      "voice": "af_bella",
+      "ipa": "wˈiːkɛnd."
+    },
+    "what_day": {
+      "text": "What day is it today?",
+      "voice": "am_adam",
+      "contour": "fall"
+    },
+    "its_tuesday": {
+      "text": "It's Tuesday.",
+      "voice": "af_heart"
+    },
+    "tomorrow_is": {
+      "text": "Tomorrow is Wednesday.",
+      "voice": "af_heart"
+    },
+    "on_monday": {
+      "text": "on Monday",
+      "voice": "af_heart"
+    },
+    "im_busy": {
+      "text": "I'm busy on Saturday.",
+      "voice": "af_heart"
+    },
+    "im_free": {
+      "text": "I'm free on Sunday.",
+      "voice": "af_heart"
+    },
+    "see_you": {
+      "text": "See you on Monday.",
+      "voice": "am_adam"
+    },
+    "at_nine": {
+      "text": "on Sunday at nine",
+      "voice": "am_adam"
+    },
+    "a1": {
+      "text": "It's Thursday.",
+      "voice": "am_michael"
+    },
+    "a2": {
+      "text": "It's Tuesday.",
+      "voice": "am_adam"
+    },
+    "a3": {
+      "text": "I'm busy on Wednesday.",
+      "voice": "af_heart"
+    },
+    "a4": {
+      "text": "See you on Friday at two.",
+      "voice": "am_adam"
+    },
+    "a5": {
+      "text": "I'm free on Monday and Tuesday.",
+      "voice": "am_michael"
+    },
+    "m_days": {
+      "text": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday.",
+      "voice": "af_bella",
+      "spell": [
+        "mˈʌndeɪ.",
+        "tˈuːzdeɪ.",
+        "wˈɛnzdeɪ.",
+        "θˈɜːzdeɪ.",
+        "fɹˈaɪdeɪ.",
+        "sˈæɾɚdeɪ.",
+        "sˈʌndeɪ."
+      ],
+      "gap": 0.25
+    },
+    "m_today": {
+      "text": "It's Tuesday. Tomorrow is Wednesday.",
+      "voice": "af_heart"
+    },
+    "m_repeat": {
+      "text": "Sunday at nine. OK!",
+      "voice": "af_heart"
+    },
+    "q_sat": {
+      "text": "Are you free on Saturday?",
+      "voice": "am_adam",
+      "contour": "rise"
+    },
+    "q_sun": {
+      "text": "Are you free on Sunday?",
+      "voice": "am_adam",
+      "contour": "rise"
+    },
+    "a_no": {
+      "text": "No, I'm not. I'm busy on Saturday.",
+      "voice": "af_heart"
+    },
+    "a_yes": {
+      "text": "Yes, I'm free on Sunday.",
+      "voice": "af_heart"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Người quản lý xếp lịch",
+          "body": [
+            "Ở chỗ làm, người quản lý hỏi Lan có đi làm thêm được vào cuối tuần không. Bạn nghe đoạn hội thoại ba lượt."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Xếp lịch làm việc, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "boss",
+              "audio": "d1",
+              "chunks": [
+                {
+                  "en": "Lan,",
+                  "vi": "Lan ơi,"
+                },
+                {
+                  "en": "are you free",
+                  "vi": "chị có rảnh"
+                },
+                {
+                  "en": "on Saturday?",
+                  "vi": "vào thứ Bảy không?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "chunks": [
+                {
+                  "en": "No, I'm not.",
+                  "vi": "không ạ."
+                },
+                {
+                  "en": "I'm busy",
+                  "vi": "tôi bận"
+                },
+                {
+                  "en": "on Saturday.",
+                  "vi": "vào thứ Bảy."
+                }
+              ]
+            },
+            {
+              "speaker": "boss",
+              "audio": "d3",
+              "chunks": [
+                {
+                  "en": "And",
+                  "vi": "còn"
+                },
+                {
+                  "en": "on Sunday?",
+                  "vi": "Chủ nhật?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "chunks": [
+                {
+                  "en": "Yes,",
+                  "vi": "có,"
+                },
+                {
+                  "en": "I'm free",
+                  "vi": "tôi rảnh"
+                },
+                {
+                  "en": "on Sunday.",
+                  "vi": "vào Chủ nhật."
+                }
+              ]
+            },
+            {
+              "speaker": "boss",
+              "audio": "d5",
+              "chunks": [
+                {
+                  "en": "Good.",
+                  "vi": "tốt."
+                },
+                {
+                  "en": "See you",
+                  "vi": "hẹn gặp chị"
+                },
+                {
+                  "en": "on Sunday",
+                  "vi": "Chủ nhật"
+                },
+                {
+                  "en": "at nine.",
+                  "vi": "lúc chín giờ."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d6",
+              "chunks": [
+                {
+                  "en": "Sunday at nine.",
+                  "vi": "Chủ nhật lúc chín giờ."
+                },
+                {
+                  "en": "OK!",
+                  "vi": "vâng!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Xếp lịch làm việc, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "boss",
+              "audio": "d1",
+              "vi": "Lan ơi, thứ Bảy chị có rảnh không?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "vi": "Không ạ. Thứ Bảy tôi bận."
+            },
+            {
+              "speaker": "boss",
+              "audio": "d3",
+              "vi": "Còn Chủ nhật?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "vi": "Có, Chủ nhật tôi rảnh."
+            },
+            {
+              "speaker": "boss",
+              "audio": "d5",
+              "vi": "Tốt. Hẹn chị Chủ nhật lúc chín giờ."
+            },
+            {
+              "speaker": "lan",
+              "audio": "d6",
+              "vi": "Chủ nhật lúc chín giờ. Vâng!"
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Xếp lịch làm việc, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "boss",
+              "audio": "d1"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2"
+            },
+            {
+              "speaker": "boss",
+              "audio": "d3"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4"
+            },
+            {
+              "speaker": "boss",
+              "audio": "d5"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d6"
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Bảy ngày trong tuần",
+          "layout": "list",
+          "lines": [
+            {
+              "speaker": "doc",
+              "audio": "Monday",
+              "chunks": [
+                {
+                  "en": "Monday",
+                  "vi": "thứ Hai",
+                  "audio": "Monday"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "Tuesday",
+              "chunks": [
+                {
+                  "en": "Tuesday",
+                  "vi": "thứ Ba",
+                  "audio": "Tuesday"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "Wednesday",
+              "chunks": [
+                {
+                  "en": "Wednesday",
+                  "vi": "thứ Tư",
+                  "audio": "Wednesday"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "Thursday",
+              "chunks": [
+                {
+                  "en": "Thursday",
+                  "vi": "thứ Năm",
+                  "audio": "Thursday"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "Friday",
+              "chunks": [
+                {
+                  "en": "Friday",
+                  "vi": "thứ Sáu",
+                  "audio": "Friday"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "Saturday",
+              "chunks": [
+                {
+                  "en": "Saturday",
+                  "vi": "thứ Bảy",
+                  "audio": "Saturday"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "Sunday",
+              "chunks": [
+                {
+                  "en": "Sunday",
+                  "vi": "Chủ nhật",
+                  "audio": "Sunday"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoc",
+      "title": "Học",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Bảy ngày",
+          "body": [
+            "Ở tuần 4 bạn đã đọc chữ viết tắt của các ngày trên biển giờ mở cửa. Đây là tên đầy đủ: {{Monday}}, {{Tuesday}}, {{Wednesday}}, {{Thursday}}, {{Friday}}, {{Saturday}}, {{Sunday}}.",
+            "Tên ngày luôn viết hoa chữ đầu. Cả bảy từ đều nhấn ở âm tiết đầu và kết thúc bằng day.",
+            "Tiếng Việt đếm ngày bằng số: thứ Hai, thứ Ba. Tiếng Anh dùng bảy cái tên riêng, nên bạn cần học thuộc theo thứ tự như một bài vè."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Ba ngày dễ đọc sai",
+          "body": [
+            "{{Wednesday}} viết dài nhưng chỉ đọc hai âm tiết: WENZ-day. Chữ d đầu tiên không đọc.",
+            "{{Tuesday}} bắt đầu bằng /t/, {{Thursday}} bắt đầu bằng /θ/ như three. Hai ngày này hay bị nghe lẫn, nên khi hẹn bạn nhắc lại để chắc."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Hôm nay thứ mấy",
+          "body": [
+            "{{what_day|Hôm nay thứ mấy?}} Câu đáp dùng It's như khi nói giờ: {{its_tuesday|Thứ Ba.}}",
+            "{{today|hôm nay}} và {{tomorrow|ngày mai}}: {{tomorrow_is|Ngày mai là thứ Tư.}}",
+            "Câu What's the date today? của tuần 5 hỏi ngày tháng. Câu What day is it today? hỏi thứ."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "on + tên ngày",
+          "body": [
+            "Trước tên ngày, bạn dùng on: {{on_monday|vào thứ Hai}}. Ở tuần 5 bạn đã dùng on trước ngày tháng: on May third.",
+            "Giờ thì đi với at, tháng đi với in. Khi có cả ngày lẫn giờ, ngày đứng trước: {{at_nine|Chủ nhật lúc chín giờ}}."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "busy và free",
+          "body": [
+            "{{busy|bận}} và {{free|rảnh}}: {{im_busy|Thứ Bảy tôi bận.}} {{im_free|Chủ nhật tôi rảnh.}}",
+            "Free còn một nghĩa nữa là miễn phí, như trên biển FREE PARKING. Trong câu Are you free?, nó nghĩa là rảnh.",
+            "Chữ u trong busy đọc là /ɪ/: BIZ-zy."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Tuần và cuối tuần",
+          "body": [
+            "{{week|tuần}} có bảy ngày. Thứ Bảy và Chủ nhật là {{weekend|cuối tuần}}.",
+            "Trên lịch của Mỹ, tuần thường bắt đầu từ cột Sunday chứ không phải Monday. Khi nhìn lịch, bạn đọc tên cột trước.",
+            "Khi chào ai trước ngày nghỉ, bạn nói {{see_you|Hẹn gặp bạn thứ Hai.}}"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luyen",
+      "title": "Luyện",
+      "steps": [
+        {
+          "type": "choose",
+          "prompt": "Nghe tên một ngày rồi chọn ngày đúng.",
+          "audio": "a1",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Thứ Ba"
+            },
+            {
+              "text": "Thứ Năm",
+              "correct": true
+            },
+            {
+              "text": "Thứ Bảy"
+            }
+          ],
+          "explain": "Thursday là thứ Năm. Từ này bắt đầu bằng /θ/.",
+          "review": [
+            "w9-l5/thursday"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe tên một ngày rồi chọn ngày đúng.",
+          "audio": "a2",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Thứ Ba",
+              "correct": true
+            },
+            {
+              "text": "Thứ Năm"
+            },
+            {
+              "text": "Thứ Tư"
+            }
+          ],
+          "explain": "Tuesday là thứ Ba. Từ này bắt đầu bằng /t/.",
+          "review": [
+            "w9-l5/tuesday"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Hôm nay là Monday. Ngày mai là ngày nào?",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Sunday"
+            },
+            {
+              "text": "Tuesday",
+              "correct": true
+            },
+            {
+              "text": "Wednesday"
+            }
+          ],
+          "explain": "Sau Monday là Tuesday.",
+          "review": [
+            "w9-l5/tuesday",
+            "w9-l5/tomorrow"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Hôm nay là Friday. Ngày mai là ngày nào?",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Thursday"
+            },
+            {
+              "text": "Sunday"
+            },
+            {
+              "text": "Saturday",
+              "correct": true
+            }
+          ],
+          "explain": "Sau Friday là Saturday.",
+          "review": [
+            "w9-l5/saturday"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Hai ngày nào là weekend?",
+          "options": [
+            {
+              "text": "Monday và Tuesday"
+            },
+            {
+              "text": "Saturday và Sunday",
+              "correct": true
+            },
+            {
+              "text": "Friday và Saturday"
+            }
+          ],
+          "explain": "Cuối tuần là thứ Bảy và Chủ nhật.",
+          "review": [
+            "w9-l5/weekend"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Chọn từ đúng: See you ___ Monday.",
+          "layout": "row",
+          "options": [
+            {
+              "text": "in"
+            },
+            {
+              "text": "at"
+            },
+            {
+              "text": "on",
+              "correct": true
+            }
+          ],
+          "explain": "Trước tên ngày dùng on.",
+          "review": [
+            "w9-l5/on-monday"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Chọn từ đúng: See you on Friday ___ two.",
+          "layout": "row",
+          "options": [
+            {
+              "text": "in"
+            },
+            {
+              "text": "at",
+              "correct": true
+            },
+            {
+              "text": "on"
+            }
+          ],
+          "explain": "Trước giờ dùng at.",
+          "review": [
+            "w9-l5/on-monday"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn ý đúng.",
+          "audio": "a3",
+          "options": [
+            {
+              "text": "Lan bận thứ Tư.",
+              "correct": true
+            },
+            {
+              "text": "Lan rảnh thứ Tư."
+            },
+            {
+              "text": "Lan bận thứ Hai."
+            }
+          ],
+          "explain": "I'm busy on Wednesday.",
+          "review": [
+            "w9-l5/busy",
+            "w9-l5/wednesday"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu hẹn rồi chọn ý đúng.",
+          "audio": "a4",
+          "options": [
+            {
+              "text": "Thứ Năm, lúc 2 giờ"
+            },
+            {
+              "text": "Thứ Sáu, lúc 2 giờ",
+              "correct": true
+            },
+            {
+              "text": "Thứ Sáu, lúc 10 giờ"
+            }
+          ],
+          "explain": "See you on Friday at two.",
+          "review": [
+            "w9-l5/see-you",
+            "w9-l5/friday"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn ý đúng.",
+          "audio": "a5",
+          "options": [
+            {
+              "text": "Minh rảnh thứ Hai và thứ Ba.",
+              "correct": true
+            },
+            {
+              "text": "Minh bận thứ Hai và thứ Ba."
+            },
+            {
+              "text": "Minh rảnh thứ Hai và thứ Năm."
+            }
+          ],
+          "explain": "I'm free on Monday and Tuesday.",
+          "review": [
+            "w9-l5/free"
+          ]
+        },
+        {
+          "type": "order",
+          "prompt": "Bấm lần lượt các chữ để xếp thành câu \"Hôm nay thứ mấy?\"",
+          "words": [
+            "is",
+            "today",
+            "What",
+            "it",
+            "day"
+          ],
+          "answer": [
+            "What",
+            "day",
+            "is",
+            "it",
+            "today"
+          ],
+          "audio": "what_day",
+          "gloss": "Hôm nay thứ mấy?",
+          "review": [
+            "w9-l5/what-day"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Bạn nghe câu mẫu, thu âm câu của mình, rồi nghe lại và so với mẫu."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "days",
+          "prompt": "Đọc bảy ngày theo thứ tự, từ thứ Hai tới Chủ nhật.",
+          "model": "m_days",
+          "say": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday",
+          "focus": "Nghe xem Wednesday có đúng hai âm tiết, và Tuesday với Thursday có khác nhau ở âm đầu không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "today",
+          "prompt": "Nói hôm nay là thứ mấy và ngày mai là thứ mấy.",
+          "ask": "what_day",
+          "model": "m_today",
+          "say": "It's [hôm nay]. Tomorrow is [ngày mai].",
+          "focus": "Nghe xem tomorrow có nhấn ở âm tiết giữa không: to-MOR-row.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "mine",
+          "prompt": "Nói một ngày bạn bận và một ngày bạn rảnh.",
+          "model": "im_busy",
+          "say": "I'm busy on […]. I'm free on […].",
+          "focus": "Nghe xem bạn có nói on trước tên ngày không.",
+          "check": false
+        },
+        {
+          "type": "quick",
+          "id": "schedule",
+          "prompt": "Đáp nhanh",
+          "context": [
+            "Bây giờ bạn tập đáp ngay, trong vai Lan: bận thứ Bảy, rảnh Chủ nhật. Ở câu cuối, bạn nhắc lại ngày giờ hẹn."
+          ],
+          "seconds": 4,
+          "items": [
+            {
+              "ask": "q_sat",
+              "model": "a_no",
+              "say": "No, I'm not. I'm busy on Saturday.",
+              "review": [
+                "w9-l5/busy"
+              ]
+            },
+            {
+              "ask": "q_sun",
+              "model": "a_yes",
+              "say": "Yes, I'm free on Sunday.",
+              "review": [
+                "w9-l5/free"
+              ]
+            },
+            {
+              "ask": "d5",
+              "model": "m_repeat",
+              "say": "Sunday at nine. OK!",
+              "review": [
+                "w9-l5/see-you"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe tên một ngày rồi gõ lại.",
+          "audio": "Wednesday",
+          "answer": "Wednesday",
+          "review": [
+            "w9-l5/wednesday"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe tên một ngày rồi gõ lại.",
+          "audio": "Thursday",
+          "answer": "Thursday",
+          "review": [
+            "w9-l5/thursday"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "its_tuesday",
+          "answer": "It's Tuesday.",
+          "review": [
+            "w9-l5/tuesday"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "see_you",
+          "answer": "See you on Monday.",
+          "review": [
+            "w9-l5/see-you"
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "monday",
+      "en": "Monday",
+      "vi": "thứ Hai",
+      "audio": "Monday"
+    },
+    {
+      "id": "tuesday",
+      "en": "Tuesday",
+      "vi": "thứ Ba",
+      "audio": "Tuesday"
+    },
+    {
+      "id": "wednesday",
+      "en": "Wednesday",
+      "vi": "thứ Tư",
+      "audio": "Wednesday"
+    },
+    {
+      "id": "thursday",
+      "en": "Thursday",
+      "vi": "thứ Năm",
+      "audio": "Thursday"
+    },
+    {
+      "id": "friday",
+      "en": "Friday",
+      "vi": "thứ Sáu",
+      "audio": "Friday"
+    },
+    {
+      "id": "saturday",
+      "en": "Saturday",
+      "vi": "thứ Bảy",
+      "audio": "Saturday"
+    },
+    {
+      "id": "sunday",
+      "en": "Sunday",
+      "vi": "Chủ nhật",
+      "audio": "Sunday"
+    },
+    {
+      "id": "what-day",
+      "en": "What day is it today?",
+      "vi": "Hôm nay thứ mấy?",
+      "audio": "what_day"
+    },
+    {
+      "id": "tomorrow",
+      "en": "tomorrow",
+      "vi": "ngày mai",
+      "audio": "tomorrow"
+    },
+    {
+      "id": "on-monday",
+      "en": "on Monday",
+      "vi": "vào thứ Hai",
+      "audio": "on_monday"
+    },
+    {
+      "id": "busy",
+      "en": "I'm busy on Saturday.",
+      "vi": "Thứ Bảy tôi bận.",
+      "audio": "im_busy"
+    },
+    {
+      "id": "free",
+      "en": "I'm free on Sunday.",
+      "vi": "Chủ nhật tôi rảnh.",
+      "audio": "im_free"
+    },
+    {
+      "id": "see-you",
+      "en": "See you on Monday.",
+      "vi": "Hẹn gặp bạn thứ Hai.",
+      "audio": "see_you"
+    },
+    {
+      "id": "weekend",
+      "en": "weekend",
+      "vi": "cuối tuần (thứ Bảy và Chủ nhật)",
+      "audio": "weekend"
+    }
+  ],
+  "canDo": [
+    "Nói tên bảy ngày trong tuần.",
+    "Hỏi và đáp What day is it today?",
+    "Dùng on trước tên ngày: on Monday.",
+    "Nói I'm busy và I'm free."
+  ],
+  "realTask": "Hôm nay, bạn nói to bằng tiếng Anh hôm nay là thứ mấy và ngày mai là thứ mấy. Rồi bạn nói hai câu thật về tuần của mình: một ngày bạn bận, một ngày bạn rảnh. Ví dụ: I'm busy on Monday. I'm free on Sunday."
+}
