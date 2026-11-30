@@ -4,7 +4,7 @@ import { h, icon, sayChip } from "./ui.js";
 import { play, stop, audioUrl, isSlow, setSlow } from "./audio.js";
 import { store } from "./store.js";
 import { addCards, bumpCards } from "./srs.js";
-import { canRecord, startRecording, saveClip, getClip } from "./recorder.js";
+import { canRecord, startRecording, cancelRecording, saveClip, getClip } from "./recorder.js";
 import { startStep, stopStep, markWrong } from "./timing.js";
 import { chime, pop, celebrate, markActive, streak, hasStamp, addStamp } from "./fun.js";
 import { canMachineListen, listenMode, hasConsent, saveConsent, listenOnce } from "./machine-listen.js";
@@ -188,6 +188,9 @@ export function renderLesson(root, lesson, { onExit: exitLesson, next: nextLesso
 
   function show() {
     const { step } = steps[index];
+    // Rời bước cũ: dừng tiếng đang phát và tắt micro nếu đang thu dở.
+    stop();
+    cancelRecording();
     markActive();
     voicePick = Math.floor(Math.random() * 12);
     prefetch(step);
@@ -232,6 +235,8 @@ export function renderLesson(root, lesson, { onExit: exitLesson, next: nextLesso
 
   function finish() {
     finished = true;
+    stop();
+    cancelRecording();
     stopStep();
     addCards(lesson.id, lesson.cards || []);
     store.put("progress", lesson.id, { step: steps.length, total: steps.length, done: true, doneAt: Date.now() });

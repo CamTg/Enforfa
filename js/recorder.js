@@ -43,8 +43,26 @@ export function canRecord() {
   return Boolean(navigator.mediaDevices?.getUserMedia && globalThis.MediaRecorder);
 }
 
+// Lượt thu đang chạy, nếu có. Chỉ một lượt thu chạy tại một thời điểm.
+let active = null;
+
+/**
+ * Dừng lượt thu đang chạy và tắt micro, bỏ bản thu dở. Gọi khi người học rời
+ * bước hay rời bài giữa lúc đang thu, để micro không bị để mở.
+ */
+export function cancelRecording() {
+  if (!active) return;
+  const { rec, stream } = active;
+  active = null;
+  try {
+    if (rec.state !== "inactive") rec.stop();
+  } catch (_) {}
+  stream.getTracks().forEach((t) => t.stop());
+}
+
 /** Bắt đầu thu; trả về hàm dừng, hàm này trả về Blob của bản thu. */
 export async function startRecording() {
+  cancelRecording();
   const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
   const types = ["audio/webm;codecs=opus", "audio/mp4", "audio/webm", "audio/ogg"];
   const mimeType = types.find((t) => MediaRecorder.isTypeSupported?.(t));
@@ -52,11 +70,21 @@ export async function startRecording() {
   const chunks = [];
   rec.ondataavailable = (e) => e.data.size && chunks.push(e.data);
   rec.start();
+  const session = { rec, stream };
+  active = session;
+  const blob = () => new Blob(chunks, { type: rec.mimeType || "audio/webm" });
   return () =>
     new Promise((resolve) => {
+      if (active === session) active = null;
+      // Lượt thu đã bị hủy (người học rời bước): trả về phần đã thu được.
+      if (rec.state === "inactive") {
+        stream.getTracks().forEach((t) => t.stop());
+        resolve(blob());
+        return;
+      }
       rec.onstop = () => {
         stream.getTracks().forEach((t) => t.stop());
-        resolve(new Blob(chunks, { type: rec.mimeType || "audio/webm" }));
+        resolve(blob());
       };
       rec.stop();
     });

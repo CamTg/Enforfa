@@ -50,17 +50,28 @@ export function play(url, button) {
   }
   clear(false);
   return new Promise((resolve) => {
-    current = { url, button, resolve };
+    const mine = { url, button, resolve };
+    current = mine;
     button?.classList.add("is-playing");
     player.src = url;
     player.preservesPitch = true;
     player.playbackRate = slow ? 0.75 : 1;
-    player.play().catch(() => clear());
+    // Lời gọi play() của một tệp bị tệp khác chen vào sẽ báo lỗi muộn; khi ấy
+    // không được xóa trạng thái của tệp đang phát.
+    player.play().catch(() => {
+      if (current === mine) clear();
+    });
   });
 }
 
 export function stop() {
-  player.pause();
+  // Sự kiện pause đến muộn hơn lời gọi này; nếu ngay sau đó một tệp khác được
+  // phát thì sự kiện ấy không được tính cho tệp mới.
+  if (!player.paused) {
+    switching = true;
+    player.pause();
+  }
+  clear(false);
 }
 
 export function isSlow() {
