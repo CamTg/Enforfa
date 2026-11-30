@@ -1,0 +1,829 @@
+{
+  "id": "w4-l5",
+  "title": "Đọc biển giờ mở cửa",
+  "goal": "Hết bài này, bạn đọc được một biển giờ mở cửa, nhận ra tên viết tắt của bảy ngày trong tuần, và hỏi được một nơi có đang mở cửa không.",
+  "speakers": {
+    "doc": {
+      "name": "",
+      "voice": "af_heart"
+    },
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "minh": {
+      "name": "Minh",
+      "voice": "am_michael"
+    }
+  },
+  "listenNote": "Một đoạn hội thoại ngắn nghe ba lượt, và tên bảy ngày trong tuần",
+  "audio": {
+    "d1": {
+      "text": "Is the store open now?",
+      "voice": "am_michael",
+      "contour": "rise"
+    },
+    "d2": {
+      "text": "No. It's closed.",
+      "voice": "af_heart"
+    },
+    "d3": {
+      "text": "Closed? It's nine thirty.",
+      "voice": "am_michael"
+    },
+    "d4": {
+      "text": "It's Sunday. It's open from ten to two.",
+      "voice": "af_heart"
+    },
+    "monday": {
+      "text": "Monday",
+      "voice": "af_bella",
+      "ipa": "mˈʌndeɪ."
+    },
+    "tuesday": {
+      "text": "Tuesday",
+      "voice": "af_bella",
+      "ipa": "tˈuːzdeɪ."
+    },
+    "wednesday": {
+      "text": "Wednesday",
+      "voice": "af_bella",
+      "ipa": "wˈɛnzdeɪ."
+    },
+    "thursday": {
+      "text": "Thursday",
+      "voice": "af_bella",
+      "ipa": "θˈɜːzdeɪ."
+    },
+    "friday": {
+      "text": "Friday",
+      "voice": "af_bella",
+      "ipa": "fɹˈaɪdeɪ."
+    },
+    "saturday": {
+      "text": "Saturday",
+      "voice": "af_bella",
+      "ipa": "sˈæɾɚdeɪ."
+    },
+    "sunday": {
+      "text": "Sunday",
+      "voice": "af_bella",
+      "ipa": "sˈʌndeɪ."
+    },
+    "is_open": {
+      "text": "Is the store open now?",
+      "voice": "am_michael",
+      "contour": "rise"
+    },
+    "its_open": {
+      "text": "It's open.",
+      "voice": "af_heart"
+    },
+    "its_closed": {
+      "text": "It's closed.",
+      "voice": "af_heart"
+    },
+    "mon_fri": {
+      "text": "Monday to Friday",
+      "voice": "af_heart"
+    },
+    "open_10_2": {
+      "text": "It's open from ten to two.",
+      "voice": "af_heart"
+    },
+    "now": {
+      "text": "now",
+      "voice": "af_bella",
+      "ipa": "nˈaʊ."
+    },
+    "q_sat": {
+      "text": "We're open Monday to Friday, from nine to six.",
+      "voice": "am_adam"
+    },
+    "q_sun": {
+      "text": "Sorry, we're closed on Sunday.",
+      "voice": "am_adam"
+    },
+    "q_time": {
+      "text": "What time is it?",
+      "voice": "am_michael",
+      "contour": "fall"
+    },
+    "a_time": {
+      "text": "It's nine thirty.",
+      "voice": "af_heart"
+    },
+    "q_10_2": {
+      "text": "Is it open from ten to two?",
+      "voice": "am_michael",
+      "contour": "rise"
+    },
+    "yes_it_is": {
+      "text": "Yes, it is.",
+      "voice": "af_heart"
+    },
+    "q_when": {
+      "text": "When does it close?",
+      "voice": "am_michael",
+      "contour": "fall"
+    },
+    "m_again": {
+      "text": "Sorry? Can you say that again?",
+      "voice": "af_heart",
+      "contour": "rise"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Cửa hàng chưa mở",
+          "body": [
+            "Sáng Chủ nhật, Minh và Lan tới một cửa hàng. Bạn nghe đoạn hội thoại ba lượt, rồi nghe tên bảy ngày trong tuần.",
+            "Tuần này bạn chỉ cần nhận ra tên các ngày khi đọc biển. Tới tuần 9 bạn sẽ luyện nói các tên này."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Trước cửa hàng, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "d1",
+              "chunks": [
+                {
+                  "en": "Is the store",
+                  "vi": "cửa hàng có"
+                },
+                {
+                  "en": "open",
+                  "vi": "mở cửa"
+                },
+                {
+                  "en": "now?",
+                  "vi": "bây giờ không?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "chunks": [
+                {
+                  "en": "No.",
+                  "vi": "không."
+                },
+                {
+                  "en": "It's closed.",
+                  "vi": "nó đóng cửa rồi."
+                }
+              ]
+            },
+            {
+              "speaker": "minh",
+              "audio": "d3",
+              "chunks": [
+                {
+                  "en": "Closed?",
+                  "vi": "đóng cửa à?"
+                },
+                {
+                  "en": "It's",
+                  "vi": "bây giờ là"
+                },
+                {
+                  "en": "nine thirty.",
+                  "vi": "chín giờ ba mươi mà."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "chunks": [
+                {
+                  "en": "It's Sunday.",
+                  "vi": "hôm nay là Chủ nhật."
+                },
+                {
+                  "en": "It's open",
+                  "vi": "nó mở cửa"
+                },
+                {
+                  "en": "from ten to two.",
+                  "vi": "từ mười giờ tới hai giờ."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Trước cửa hàng, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "d1",
+              "vi": "Bây giờ cửa hàng có mở cửa không?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "vi": "Không. Nó đóng cửa rồi."
+            },
+            {
+              "speaker": "minh",
+              "audio": "d3",
+              "vi": "Đóng cửa à? Chín giờ ba mươi rồi mà."
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "vi": "Hôm nay là Chủ nhật. Nó mở cửa từ mười giờ tới hai giờ."
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Trước cửa hàng, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "d1"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2"
+            },
+            {
+              "speaker": "minh",
+              "audio": "d3"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4"
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Bảy ngày trong tuần",
+          "layout": "list",
+          "lines": [
+            {
+              "speaker": "doc",
+              "audio": "monday",
+              "chunks": [
+                {
+                  "en": "Monday",
+                  "vi": "Mon · thứ Hai · /ˈmʌndeɪ/",
+                  "audio": "monday"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "tuesday",
+              "chunks": [
+                {
+                  "en": "Tuesday",
+                  "vi": "Tue · thứ Ba · /ˈtuːzdeɪ/",
+                  "audio": "tuesday"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "wednesday",
+              "chunks": [
+                {
+                  "en": "Wednesday",
+                  "vi": "Wed · thứ Tư · /ˈwɛnzdeɪ/",
+                  "audio": "wednesday"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "thursday",
+              "chunks": [
+                {
+                  "en": "Thursday",
+                  "vi": "Thu · thứ Năm · /ˈθɜːrzdeɪ/",
+                  "audio": "thursday"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "friday",
+              "chunks": [
+                {
+                  "en": "Friday",
+                  "vi": "Fri · thứ Sáu · /ˈfraɪdeɪ/",
+                  "audio": "friday"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "saturday",
+              "chunks": [
+                {
+                  "en": "Saturday",
+                  "vi": "Sat · thứ Bảy · /ˈsætərdeɪ/",
+                  "audio": "saturday"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "sunday",
+              "chunks": [
+                {
+                  "en": "Sunday",
+                  "vi": "Sun · Chủ nhật · /ˈsʌndeɪ/",
+                  "audio": "sunday"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoc",
+      "title": "Học",
+      "steps": [
+        {
+          "type": "text",
+          "title": "OPEN và CLOSED",
+          "body": [
+            "Trên cửa thường có một trong hai biển: [[OPEN]] là đang mở cửa, [[CLOSED]] là đã đóng cửa.",
+            "Khi nói, bạn dùng It's: {{its_open|Nó đang mở cửa.}} {{its_closed|Nó đóng cửa rồi.}}"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Một biển giờ mở cửa",
+          "body": [
+            "Biển giờ mở cửa ghi ngày ở bên trái và giờ ở bên phải: [[Mon–Fri   9 AM – 6 PM|Sat   10 AM – 4 PM|Sun   CLOSED]]",
+            "Dòng đầu cho biết từ thứ Hai tới thứ Sáu, nơi này mở từ 9 giờ sáng tới 6 giờ chiều. Thứ Bảy mở từ 10 giờ tới 4 giờ. Chủ nhật đóng cửa cả ngày.",
+            "Trên biển, AM và PM thường viết hoa và không có dấu chấm."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Tên ngày viết tắt",
+          "body": [
+            "Trên biển, tên ngày thường chỉ còn ba chữ cái đầu: Mon, Tue, Wed, Thu, Fri, Sat, Sun. Có nơi viết Tues và Thurs.",
+            "Dấu gạch giữa hai ngày đọc là to: Mon–Fri là {{mon_fri|từ thứ Hai tới thứ Sáu}}.",
+            "Tên ngày trong tiếng Anh luôn viết hoa chữ đầu. Lịch ở Mỹ thường bắt đầu tuần bằng Chủ nhật."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Hỏi một nơi có đang mở cửa không",
+          "body": [
+            "{{is_open|Bây giờ cửa hàng có mở cửa không?}} dùng khuôn Is…? bạn đã học ở tuần 2. {{now}} nghĩa là bây giờ.",
+            "Câu trả lời có thể kèm khoảng giờ: {{open_10_2|Nó mở cửa từ mười giờ tới hai giờ.}}"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Cách học: ghi con số xuống ngay",
+          "body": [
+            "Giờ giấc và con số rất dễ quên sau vài phút. Khi nghe một giờ hẹn hay giờ mở cửa, bạn ghi ngay vào điện thoại hoặc một mảnh giấy, rồi đọc lại cho người kia nghe.",
+            "Người kia sẽ sửa nếu bạn ghi sai, và bạn có luôn một ghi chú để xem lại."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luyen",
+      "title": "Luyện",
+      "steps": [
+        {
+          "type": "choose",
+          "prompt": "Bạn nhìn biển rồi trả lời. Thứ Bảy, nơi này đóng cửa lúc mấy giờ?",
+          "tag": "Mon–Fri   9 AM – 6 PM|Sat   10 AM – 4 PM|Sun   CLOSED",
+          "options": [
+            {
+              "text": "6 giờ chiều"
+            },
+            {
+              "text": "4 giờ chiều",
+              "correct": true
+            },
+            {
+              "text": "10 giờ sáng"
+            }
+          ],
+          "explain": "Dòng Sat ghi 10 AM – 4 PM, nên thứ Bảy đóng cửa lúc 4 giờ chiều.",
+          "review": [
+            "w4-l5/sat"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn nhìn biển rồi trả lời. Bây giờ là 5 giờ chiều thứ Tư. Nơi này có mở cửa không?",
+          "tag": "Mon–Fri   9 AM – 6 PM|Sat   10 AM – 4 PM|Sun   CLOSED",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Có",
+              "correct": true
+            },
+            {
+              "text": "Không"
+            }
+          ],
+          "explain": "Wed nằm trong khoảng Mon–Fri, và 5 giờ chiều còn trước 6 PM.",
+          "review": [
+            "w4-l5/wed",
+            "w4-l5/mon-fri"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn nhìn biển rồi trả lời. Bây giờ là 9 giờ 30 sáng thứ Bảy. Nơi này có mở cửa không?",
+          "tag": "Mon–Fri   9 AM – 6 PM|Sat   10 AM – 4 PM|Sun   CLOSED",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Có"
+            },
+            {
+              "text": "Không",
+              "correct": true
+            }
+          ],
+          "explain": "Thứ Bảy nơi này mở lúc 10 AM, nên 9 giờ 30 còn chưa mở.",
+          "review": [
+            "w4-l5/sat"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn nhìn biển rồi trả lời. Ngày nào nơi này đóng cửa cả ngày?",
+          "tag": "Mon–Fri   9 AM – 6 PM|Sat   10 AM – 4 PM|Sun   CLOSED",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Thứ Bảy"
+            },
+            {
+              "text": "Thứ Hai"
+            },
+            {
+              "text": "Chủ nhật",
+              "correct": true
+            }
+          ],
+          "explain": "Dòng Sun ghi CLOSED.",
+          "review": [
+            "w4-l5/sun"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Thu trên biển là ngày nào?",
+          "layout": "row",
+          "options": [
+            {
+              "text": "thứ Ba"
+            },
+            {
+              "text": "thứ Năm",
+              "correct": true
+            },
+            {
+              "text": "thứ Sáu"
+            }
+          ],
+          "explain": "Thu là Thursday, thứ Năm. Tue là Tuesday, thứ Ba.",
+          "review": [
+            "w4-l5/thu",
+            "w4-l5/tue"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một tên ngày rồi chọn cách viết tắt của ngày ấy.",
+          "audio": "tuesday",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Tue",
+              "correct": true
+            },
+            {
+              "text": "Thu"
+            },
+            {
+              "text": "Sat"
+            }
+          ],
+          "explain": "Tuesday viết tắt là Tue.",
+          "review": [
+            "w4-l5/tue"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một tên ngày rồi chọn cách viết tắt của ngày ấy.",
+          "audio": "sunday",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Sat"
+            },
+            {
+              "text": "Sun",
+              "correct": true
+            },
+            {
+              "text": "Mon"
+            }
+          ],
+          "explain": "Sunday viết tắt là Sun.",
+          "review": [
+            "w4-l5/sun"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu của nhân viên rồi chọn biển đúng.",
+          "tags": true,
+          "audio": "q_sat",
+          "options": [
+            {
+              "text": "Mon–Fri   9 AM – 6 PM",
+              "correct": true
+            },
+            {
+              "text": "Mon–Sat   9 AM – 6 PM"
+            },
+            {
+              "text": "Mon–Fri   6 AM – 9 PM"
+            }
+          ],
+          "explain": "Monday to Friday, from nine to six.",
+          "review": [
+            "w4-l5/mon-fri",
+            "w4-l3/from-to"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu của nhân viên. Chủ nhật bạn có tới nơi ấy được không?",
+          "audio": "q_sun",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Được"
+            },
+            {
+              "text": "Không",
+              "correct": true
+            }
+          ],
+          "explain": "We're closed on Sunday: Chủ nhật đóng cửa.",
+          "review": [
+            "w4-l4/were-closed",
+            "w4-l5/sun"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu hỏi. Bạn đang đứng trước biển CLOSED. Bạn đáp thế nào?",
+          "audio": "is_open",
+          "options": [
+            {
+              "text": "Yes, it is."
+            },
+            {
+              "text": "It's nine thirty."
+            },
+            {
+              "text": "No. It's closed.",
+              "correct": true
+            }
+          ],
+          "explain": "Câu hỏi là cửa hàng có mở không, và biển ghi CLOSED.",
+          "review": [
+            "w4-l5/is-open",
+            "w4-l5/its-closed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Bạn nghe câu mẫu, thu âm câu của mình, rồi nghe lại và so với mẫu."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "ask",
+          "prompt": "Hỏi xem bây giờ cửa hàng có mở cửa không.",
+          "model": "is_open",
+          "say": "Is the store open now?",
+          "focus": "Nghe xem giọng bạn có lên ở cuối câu không."
+        },
+        {
+          "type": "speak",
+          "id": "closed",
+          "prompt": "Minh hỏi cửa hàng có mở không. Bạn thấy biển CLOSED.",
+          "tag": "CLOSED",
+          "ask": "d1",
+          "model": "d2",
+          "say": "No. It's closed.",
+          "focus": "Nghe xem cuối closed có đủ /z/ rồi /d/ không."
+        },
+        {
+          "type": "speak",
+          "id": "hours",
+          "prompt": "Đọc dòng này của biển giờ mở cửa thành một câu.",
+          "tag": "Sun   10 AM – 2 PM",
+          "model": "open_10_2",
+          "say": "It's open from ten to two.",
+          "focus": "Nghe xem cuối open và cuối ten có âm /n/ không."
+        },
+        {
+          "type": "quick",
+          "id": "door",
+          "prompt": "Đáp nhanh",
+          "context": [
+            "Bây giờ bạn tập đáp ngay. Bạn và Minh đứng trước một cửa hàng lúc 9 giờ 30 sáng Chủ nhật. Biển ghi CLOSED, và giờ mở cửa của Chủ nhật là 10 AM – 2 PM. Minh hỏi theo thứ tự bất kỳ.",
+            "Có một câu bạn chưa học. Gặp câu không hiểu, bạn nói Sorry? Can you say that again?"
+          ],
+          "seconds": 4,
+          "items": [
+            {
+              "ask": "q_time",
+              "model": "a_time",
+              "say": "It's nine thirty.",
+              "review": [
+                "w4-l1/its-730"
+              ]
+            },
+            {
+              "ask": "is_open",
+              "model": "d2",
+              "say": "No. It's closed.",
+              "review": [
+                "w4-l5/its-closed"
+              ]
+            },
+            {
+              "ask": "q_10_2",
+              "model": "yes_it_is",
+              "say": "Yes, it is.",
+              "review": [
+                "w2-l1/yes-it-is"
+              ]
+            },
+            {
+              "ask": "q_when",
+              "model": "m_again",
+              "say": "Sorry? Can you say that again?",
+              "review": [
+                "w2-l6/say-again"
+              ],
+              "askVi": "Câu này nghĩa là \"Khi nào thì nó đóng cửa?\" Bạn chưa học câu này, nên hỏi lại là cách đáp đúng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "its_closed",
+          "answer": "It's closed.",
+          "review": [
+            "w4-l5/its-closed"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "is_open",
+          "answer": "Is the store open now?",
+          "review": [
+            "w4-l5/is-open"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe một tên ngày rồi gõ ba chữ cái viết tắt của ngày ấy.",
+          "audio": "friday",
+          "answer": "Fri",
+          "review": [
+            "w4-l5/fri"
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "mon",
+      "en": "Monday",
+      "vi": "thứ Hai (viết tắt: Mon) /ˈmʌndeɪ/",
+      "audio": "monday"
+    },
+    {
+      "id": "tue",
+      "en": "Tuesday",
+      "vi": "thứ Ba (viết tắt: Tue) /ˈtuːzdeɪ/",
+      "audio": "tuesday"
+    },
+    {
+      "id": "wed",
+      "en": "Wednesday",
+      "vi": "thứ Tư (viết tắt: Wed) /ˈwɛnzdeɪ/",
+      "audio": "wednesday"
+    },
+    {
+      "id": "thu",
+      "en": "Thursday",
+      "vi": "thứ Năm (viết tắt: Thu) /ˈθɜːrzdeɪ/",
+      "audio": "thursday"
+    },
+    {
+      "id": "fri",
+      "en": "Friday",
+      "vi": "thứ Sáu (viết tắt: Fri) /ˈfraɪdeɪ/",
+      "audio": "friday"
+    },
+    {
+      "id": "sat",
+      "en": "Saturday",
+      "vi": "thứ Bảy (viết tắt: Sat) /ˈsætərdeɪ/",
+      "audio": "saturday"
+    },
+    {
+      "id": "sun",
+      "en": "Sunday",
+      "vi": "Chủ nhật (viết tắt: Sun) /ˈsʌndeɪ/",
+      "audio": "sunday"
+    },
+    {
+      "id": "is-open",
+      "en": "Is the store open now?",
+      "vi": "Bây giờ cửa hàng có mở cửa không?",
+      "audio": "is_open"
+    },
+    {
+      "id": "its-open",
+      "en": "It's open.",
+      "vi": "Nó đang mở cửa.",
+      "audio": "its_open"
+    },
+    {
+      "id": "its-closed",
+      "en": "It's closed.",
+      "vi": "Nó đóng cửa rồi.",
+      "audio": "its_closed"
+    },
+    {
+      "id": "mon-fri",
+      "en": "Monday to Friday",
+      "vi": "từ thứ Hai tới thứ Sáu (Mon–Fri)",
+      "audio": "mon_fri"
+    },
+    {
+      "id": "now",
+      "en": "now",
+      "vi": "bây giờ",
+      "audio": "now"
+    }
+  ],
+  "canDo": [
+    "Đọc một biển giờ mở cửa có Mon–Fri, Sat, Sun.",
+    "Hiểu OPEN và CLOSED.",
+    "Hỏi Is the store open now? và hiểu câu trả lời."
+  ],
+  "realTask": "Hôm nay, bạn tìm biển giờ mở cửa của một nơi bạn hay tới, trên cửa hoặc trên mạng, rồi đọc to từng dòng. Bạn ghi lại giờ đóng cửa của hôm nay."
+}

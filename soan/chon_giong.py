@@ -35,7 +35,7 @@ HOMO={"e":["e","ee"],"b":["b","be","bee"],"c":["c","see","sea"],"d":["d","dee"],
 "see":["see","sea","c"],"your":["your","you're","yore"],"bye":["bye","by","buy"],"hi":["hi","high"],"too":["too","to","two","2"],"june":["june"],"check":["check","cheque"],"feel":["feel"],"seat":["seat"],"meet":["meet","meat"],"right":["right","write"],"son":["son","sun"],"where":["where","wear"],"there":["there","their"],"day":["day"],"call":["call"],"boy":["boy"],"father":["father"],"ok":["ok","okay"]}
 from so import words as _num
 HOMO.update({_num(n):[_num(n),str(n)] for n in range(11,100)})
-HOMO.update({"sale":["sale","sail"],"cents":["cents","sense"],"tax":["tax","tacks"],"cash":["cash","cache"],"of":["of","uv"],"bill":["bill"],"wife":["wife"]})
+HOMO.update({"sale":["sale","sail"],"cents":["cents","sense"],"tax":["tax","tacks"],"cash":["cash","cache"],"of":["of","uv"],"bill":["bill"],"wife":["wife"],"o'clock":["oclock","aclock"]})
 def ok(w,h):
     h=re.sub(r"[^a-z0-9]","",h.lower()); w=re.sub(r"[^a-z0-9]","",w.lower()); return h in HOMO.get(w,[w])
 

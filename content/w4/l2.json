@@ -1,0 +1,1327 @@
+{
+  "id": "w4-l2",
+  "title": "Hai âm /eɪ/ và /ɛ/",
+  "goal": "Hết bài này, bạn nghe ra late với let, wait với wet, và đọc được âm /eɪ/ trong eight, late, wait, today.",
+  "speakers": {
+    "doc": {
+      "name": "",
+      "voice": "af_heart"
+    },
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "minh": {
+      "name": "Minh",
+      "voice": "am_michael"
+    }
+  },
+  "listenNote": "Một đoạn hội thoại ngắn nghe ba lượt, mười hai từ xếp theo hai âm, và sáu cặp từ",
+  "audio": {
+    "d1": {
+      "text": "What time is it?",
+      "voice": "af_heart",
+      "contour": "fall"
+    },
+    "d2": {
+      "text": "It's eight ten.",
+      "voice": "am_michael"
+    },
+    "d3": {
+      "text": "Oh no! I'm late.",
+      "voice": "af_heart"
+    },
+    "d4": {
+      "text": "Wait! Your bag!",
+      "voice": "am_michael"
+    },
+    "d5": {
+      "text": "Thanks. Bye!",
+      "voice": "af_heart"
+    },
+    "eight": {
+      "text": "eight",
+      "voice": "af_bella",
+      "ipa": "ˈeɪt."
+    },
+    "late": {
+      "text": "late",
+      "voice": "af_bella",
+      "ipa": "lˈeɪt."
+    },
+    "wait": {
+      "text": "wait",
+      "voice": "af_bella",
+      "ipa": "wˈeɪt."
+    },
+    "day": {
+      "text": "day",
+      "voice": "af_bella",
+      "ipa": "dˈeɪ."
+    },
+    "today": {
+      "text": "today",
+      "voice": "af_bella",
+      "ipa": "tədˈeɪ."
+    },
+    "sale": {
+      "text": "sale",
+      "voice": "af_bella",
+      "ipa": "sˈeɪl."
+    },
+    "ten": {
+      "text": "ten",
+      "voice": "af_bella",
+      "ipa": "tˈɛn."
+    },
+    "seven": {
+      "text": "seven",
+      "voice": "af_bella",
+      "ipa": "sˈɛvən."
+    },
+    "let": {
+      "text": "let",
+      "voice": "af_bella",
+      "ipa": "lˈɛt."
+    },
+    "wet": {
+      "text": "wet",
+      "voice": "af_bella",
+      "ipa": "wˈɛt."
+    },
+    "when": {
+      "text": "when",
+      "voice": "af_bella",
+      "ipa": "wˈɛn."
+    },
+    "sell": {
+      "text": "sell",
+      "voice": "af_bella",
+      "ipa": "sˈɛl."
+    },
+    "late__2": {
+      "text": "late",
+      "voice": "am_michael",
+      "ipa": "lˈeɪt."
+    },
+    "late__3": {
+      "text": "late",
+      "voice": "af_sarah",
+      "ipa": "lˈeɪt."
+    },
+    "late__4": {
+      "text": "late",
+      "voice": "am_adam",
+      "ipa": "lˈeɪt."
+    },
+    "let__2": {
+      "text": "let",
+      "voice": "am_michael",
+      "ipa": "lˈɛt."
+    },
+    "let__3": {
+      "text": "let",
+      "voice": "af_sarah",
+      "ipa": "lˈɛt."
+    },
+    "let__4": {
+      "text": "let",
+      "voice": "am_adam",
+      "ipa": "lˈɛt."
+    },
+    "p_late": {
+      "text": "late, let, late, let.",
+      "voice": "af_bella",
+      "spell": [
+        "lˈeɪt.",
+        "lˈɛt.",
+        "lˈeɪt.",
+        "lˈɛt."
+      ],
+      "gap": 0.45
+    },
+    "wait__2": {
+      "text": "wait",
+      "voice": "am_michael",
+      "ipa": "wˈeɪt."
+    },
+    "wait__3": {
+      "text": "wait",
+      "voice": "af_sarah",
+      "ipa": "wˈeɪt."
+    },
+    "wait__4": {
+      "text": "wait",
+      "voice": "am_adam",
+      "ipa": "wˈeɪt."
+    },
+    "wet__2": {
+      "text": "wet",
+      "voice": "am_michael",
+      "ipa": "wˈɛt."
+    },
+    "wet__3": {
+      "text": "wet",
+      "voice": "af_sarah",
+      "ipa": "wˈɛt."
+    },
+    "wet__4": {
+      "text": "wet",
+      "voice": "am_adam",
+      "ipa": "wˈɛt."
+    },
+    "p_wait": {
+      "text": "wait, wet, wait, wet.",
+      "voice": "af_bella",
+      "spell": [
+        "wˈeɪt.",
+        "wˈɛt.",
+        "wˈeɪt.",
+        "wˈɛt."
+      ],
+      "gap": 0.45
+    },
+    "pain": {
+      "text": "pain",
+      "voice": "af_bella",
+      "ipa": "pˈeɪn."
+    },
+    "pain__2": {
+      "text": "pain",
+      "voice": "am_michael",
+      "ipa": "pˈeɪn."
+    },
+    "pain__3": {
+      "text": "pain",
+      "voice": "af_sarah",
+      "ipa": "pˈeɪn."
+    },
+    "pain__4": {
+      "text": "pain",
+      "voice": "am_adam",
+      "ipa": "pˈeɪn."
+    },
+    "pen": {
+      "text": "pen",
+      "voice": "af_bella",
+      "ipa": "pˈɛn."
+    },
+    "p_pain": {
+      "text": "pain, pen, pain, pen.",
+      "voice": "af_bella",
+      "spell": [
+        "pˈeɪn.",
+        "pˈɛn.",
+        "pˈeɪn.",
+        "pˈɛn."
+      ],
+      "gap": 0.45
+    },
+    "gate": {
+      "text": "gate",
+      "voice": "af_bella",
+      "ipa": "ɡˈeɪt."
+    },
+    "gate__2": {
+      "text": "gate",
+      "voice": "am_michael",
+      "ipa": "ɡˈeɪt."
+    },
+    "gate__3": {
+      "text": "gate",
+      "voice": "af_sarah",
+      "ipa": "ɡˈeɪt."
+    },
+    "gate__4": {
+      "text": "gate",
+      "voice": "am_adam",
+      "ipa": "ɡˈeɪt."
+    },
+    "get": {
+      "text": "get",
+      "voice": "af_bella",
+      "ipa": "ɡˈɛt."
+    },
+    "get__2": {
+      "text": "get",
+      "voice": "am_michael",
+      "ipa": "ɡˈɛt."
+    },
+    "get__3": {
+      "text": "get",
+      "voice": "af_sarah",
+      "ipa": "ɡˈɛt."
+    },
+    "get__4": {
+      "text": "get",
+      "voice": "am_adam",
+      "ipa": "ɡˈɛt."
+    },
+    "p_gate": {
+      "text": "gate, get, gate, get.",
+      "voice": "af_bella",
+      "spell": [
+        "ɡˈeɪt.",
+        "ɡˈɛt.",
+        "ɡˈeɪt.",
+        "ɡˈɛt."
+      ],
+      "gap": 0.45
+    },
+    "taste": {
+      "text": "taste",
+      "voice": "af_bella",
+      "ipa": "tˈeɪst."
+    },
+    "taste__2": {
+      "text": "taste",
+      "voice": "am_michael",
+      "ipa": "tˈeɪst."
+    },
+    "taste__3": {
+      "text": "taste",
+      "voice": "af_sarah",
+      "ipa": "tˈeɪst."
+    },
+    "taste__4": {
+      "text": "taste",
+      "voice": "am_adam",
+      "ipa": "tˈeɪst."
+    },
+    "test": {
+      "text": "test",
+      "voice": "af_bella",
+      "ipa": "tˈɛst."
+    },
+    "test__2": {
+      "text": "test",
+      "voice": "am_michael",
+      "ipa": "tˈɛst."
+    },
+    "test__3": {
+      "text": "test",
+      "voice": "af_sarah",
+      "ipa": "tˈɛst."
+    },
+    "test__4": {
+      "text": "test",
+      "voice": "am_adam",
+      "ipa": "tˈɛst."
+    },
+    "p_taste": {
+      "text": "taste, test, taste, test.",
+      "voice": "af_bella",
+      "spell": [
+        "tˈeɪst.",
+        "tˈɛst.",
+        "tˈeɪst.",
+        "tˈɛst."
+      ],
+      "gap": 0.45
+    },
+    "p_sale": {
+      "text": "sale, sell, sale, sell.",
+      "voice": "af_bella",
+      "spell": [
+        "sˈeɪl.",
+        "sˈɛl.",
+        "sˈeɪl.",
+        "sˈɛl."
+      ],
+      "gap": 0.45
+    },
+    "im_late": {
+      "text": "I'm late.",
+      "voice": "af_heart"
+    },
+    "wait_excl": {
+      "text": "Wait!",
+      "voice": "am_michael"
+    },
+    "thirty": {
+      "text": "thirty",
+      "voice": "af_bella",
+      "ipa": "θˈɜːɾi."
+    },
+    "thirty__2": {
+      "text": "thirty",
+      "voice": "am_michael",
+      "ipa": "θˈɜːɾi."
+    },
+    "thirty__3": {
+      "text": "thirty",
+      "voice": "af_sarah",
+      "ipa": "θˈɜːɾi."
+    },
+    "thirty__4": {
+      "text": "thirty",
+      "voice": "am_adam",
+      "ipa": "θˈɜːɾi."
+    },
+    "have": {
+      "text": "have",
+      "voice": "af_bella",
+      "ipa": "hˈæv."
+    },
+    "have__2": {
+      "text": "have",
+      "voice": "am_michael",
+      "ipa": "hˈæv."
+    },
+    "have__3": {
+      "text": "have",
+      "voice": "af_sarah",
+      "ipa": "hˈæv."
+    },
+    "have__4": {
+      "text": "have",
+      "voice": "am_adam",
+      "ipa": "hˈæv."
+    },
+    "leave": {
+      "text": "leave",
+      "voice": "af_heart",
+      "ipa": "lˈiːv.",
+      "cut": true
+    },
+    "leave__2": {
+      "text": "leave",
+      "voice": "am_michael",
+      "ipa": "lˈiːv."
+    },
+    "leave__3": {
+      "text": "leave",
+      "voice": "af_sarah",
+      "ipa": "lˈiːv."
+    },
+    "leave__4": {
+      "text": "leave",
+      "voice": "am_adam",
+      "ipa": "lˈiːv."
+    },
+    "she": {
+      "text": "she",
+      "voice": "af_bella",
+      "ipa": "ʃˈiː."
+    },
+    "she__2": {
+      "text": "she",
+      "voice": "am_michael",
+      "ipa": "ʃˈiː."
+    },
+    "she__3": {
+      "text": "she",
+      "voice": "af_sarah",
+      "ipa": "ʃˈiː."
+    },
+    "she__4": {
+      "text": "she",
+      "voice": "am_fenrir",
+      "ipa": "ʃˈiː."
+    },
+    "m_ay": {
+      "text": "eight, late, wait, today.",
+      "voice": "af_heart"
+    },
+    "m_eh": {
+      "text": "ten, seven, let, wet.",
+      "voice": "af_heart"
+    },
+    "m_time": {
+      "text": "It's eight ten.",
+      "voice": "af_heart"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Lan bị trễ",
+          "body": [
+            "Sáng nay Lan lại vội. Bạn nghe đoạn hội thoại ba lượt, rồi nghe mười hai từ xếp theo hai âm và sáu cặp từ. Khi nghe, bạn để ý nguyên âm ở giữa mỗi từ.",
+            "Ở phần các cặp từ, bạn bấm Nghe cả đoạn để nghe từng cặp đọc theo thứ tự A, B, A, B."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Tám giờ mười, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "lan",
+              "audio": "d1",
+              "chunks": [
+                {
+                  "en": "What time",
+                  "vi": "mấy giờ"
+                },
+                {
+                  "en": "is it?",
+                  "vi": "rồi?"
+                }
+              ]
+            },
+            {
+              "speaker": "minh",
+              "audio": "d2",
+              "chunks": [
+                {
+                  "en": "It's",
+                  "vi": "bây giờ là"
+                },
+                {
+                  "en": "eight ten.",
+                  "vi": "tám giờ mười."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d3",
+              "chunks": [
+                {
+                  "en": "Oh no!",
+                  "vi": "ôi không!"
+                },
+                {
+                  "en": "I'm",
+                  "vi": "tôi bị"
+                },
+                {
+                  "en": "late.",
+                  "vi": "trễ rồi."
+                }
+              ]
+            },
+            {
+              "speaker": "minh",
+              "audio": "d4",
+              "chunks": [
+                {
+                  "en": "Wait!",
+                  "vi": "khoan đã!"
+                },
+                {
+                  "en": "Your bag!",
+                  "vi": "túi của bạn này!"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d5",
+              "chunks": [
+                {
+                  "en": "Thanks.",
+                  "vi": "cảm ơn."
+                },
+                {
+                  "en": "Bye!",
+                  "vi": "chào nhé!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Tám giờ mười, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "lan",
+              "audio": "d1",
+              "vi": "Mấy giờ rồi?"
+            },
+            {
+              "speaker": "minh",
+              "audio": "d2",
+              "vi": "Tám giờ mười rồi."
+            },
+            {
+              "speaker": "lan",
+              "audio": "d3",
+              "vi": "Ôi không! Tôi trễ rồi."
+            },
+            {
+              "speaker": "minh",
+              "audio": "d4",
+              "vi": "Khoan đã! Túi của bạn này!"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d5",
+              "vi": "Cảm ơn. Chào nhé!"
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Tám giờ mười, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "lan",
+              "audio": "d1"
+            },
+            {
+              "speaker": "minh",
+              "audio": "d2"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d3"
+            },
+            {
+              "speaker": "minh",
+              "audio": "d4"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d5"
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Âm /eɪ/",
+          "layout": "list",
+          "lines": [
+            {
+              "speaker": "doc",
+              "audio": "eight",
+              "chunks": [
+                {
+                  "en": "eight",
+                  "vi": "/eɪt/ · số tám",
+                  "audio": "eight"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "late",
+              "chunks": [
+                {
+                  "en": "late",
+                  "vi": "/leɪt/ · trễ",
+                  "audio": "late"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "wait",
+              "chunks": [
+                {
+                  "en": "wait",
+                  "vi": "/weɪt/ · đợi",
+                  "audio": "wait"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "day",
+              "chunks": [
+                {
+                  "en": "day",
+                  "vi": "/deɪ/ · ngày",
+                  "audio": "day"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "today",
+              "chunks": [
+                {
+                  "en": "today",
+                  "vi": "/təˈdeɪ/ · hôm nay",
+                  "audio": "today"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "sale",
+              "chunks": [
+                {
+                  "en": "sale",
+                  "vi": "/seɪl/ · đợt giảm giá",
+                  "audio": "sale"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Âm /ɛ/",
+          "layout": "list",
+          "lines": [
+            {
+              "speaker": "doc",
+              "audio": "ten",
+              "chunks": [
+                {
+                  "en": "ten",
+                  "vi": "/tɛn/ · số mười",
+                  "audio": "ten"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "seven",
+              "chunks": [
+                {
+                  "en": "seven",
+                  "vi": "/ˈsɛvən/ · số bảy",
+                  "audio": "seven"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "let",
+              "chunks": [
+                {
+                  "en": "let",
+                  "vi": "/lɛt/ · để cho",
+                  "audio": "let"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "wet",
+              "chunks": [
+                {
+                  "en": "wet",
+                  "vi": "/wɛt/ · ướt",
+                  "audio": "wet"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "when",
+              "chunks": [
+                {
+                  "en": "when",
+                  "vi": "/wɛn/ · khi nào",
+                  "audio": "when"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "sell",
+              "chunks": [
+                {
+                  "en": "sell",
+                  "vi": "/sɛl/ · bán",
+                  "audio": "sell"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Sáu cặp từ",
+          "layout": "pairs",
+          "lines": [
+            {
+              "speaker": "doc",
+              "audio": "p_late",
+              "chunks": [
+                {
+                  "en": "late",
+                  "vi": "/eɪ/",
+                  "audio": "late"
+                },
+                {
+                  "en": "let",
+                  "vi": "/ɛ/",
+                  "audio": "let"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_wait",
+              "chunks": [
+                {
+                  "en": "wait",
+                  "vi": "/eɪ/",
+                  "audio": "wait"
+                },
+                {
+                  "en": "wet",
+                  "vi": "/ɛ/",
+                  "audio": "wet"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_pain",
+              "chunks": [
+                {
+                  "en": "pain",
+                  "vi": "/eɪ/",
+                  "audio": "pain"
+                },
+                {
+                  "en": "pen",
+                  "vi": "/ɛ/",
+                  "audio": "pen"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_gate",
+              "chunks": [
+                {
+                  "en": "gate",
+                  "vi": "/eɪ/",
+                  "audio": "gate"
+                },
+                {
+                  "en": "get",
+                  "vi": "/ɛ/",
+                  "audio": "get"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_taste",
+              "chunks": [
+                {
+                  "en": "taste",
+                  "vi": "/eɪ/",
+                  "audio": "taste"
+                },
+                {
+                  "en": "test",
+                  "vi": "/ɛ/",
+                  "audio": "test"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_sale",
+              "chunks": [
+                {
+                  "en": "sale",
+                  "vi": "/eɪ/",
+                  "audio": "sale"
+                },
+                {
+                  "en": "sell",
+                  "vi": "/ɛ/",
+                  "audio": "sell"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoc",
+      "title": "Học",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Vì sao cặp âm này đáng luyện",
+          "body": [
+            "Nhiều từ chỉ khác nhau ở hai âm này: {{p_late}} {{p_wait}}",
+            "Người Việt hay đọc cả hai thành một âm e ngắn, nên late nghe thành let, và người nghe phải đoán."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Âm /ɛ/",
+          "body": [
+            "/ɛ/ là một âm ngắn, miệng mở vừa và đứng yên từ đầu tới cuối: {{ten}}, {{seven}}, {{let}}, {{wet}}.",
+            "Âm này gần với âm e của tiếng Việt, nên bạn đọc không khó."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Âm /eɪ/",
+          "body": [
+            "/eɪ/ có hai phần đọc liền nhau. Miệng bắt đầu ở vị trí gần /ɛ/ rồi khép dần lại và lưỡi nâng lên, về phía âm /ɪ/: {{eight}}, {{late}}, {{wait}}, {{day}}.",
+            "Âm này dài hơn /ɛ/. Bạn đặt một ngón tay dưới cằm khi đọc late: cằm đi lên trong lúc đọc nguyên âm. Với let, cằm đứng yên."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Nhìn chữ để đoán âm",
+          "body": [
+            "/eɪ/ thường viết bằng chữ a có chữ e ở cuối từ, như {{late}}, {{gate}}, {{sale}}; bằng ai, như {{wait}}, {{pain}}; hoặc bằng ay, như {{day}}, {{today}}. {{eight}} là một cách viết ít gặp.",
+            "/ɛ/ thường viết bằng một chữ e đứng giữa hai phụ âm: {{let}}, {{pen}}, {{test}}.",
+            "Tên của chữ cái A cũng chính là âm /eɪ/."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Hai câu để dùng ngay",
+          "body": [
+            "{{im_late|Tôi trễ rồi.}} là câu bạn nói khi đến muộn. Khuôn câu là I'm cộng với một từ tả tình trạng của mình.",
+            "{{wait_excl|Khoan đã!}} dùng để gọi ai dừng lại một chút."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luyen",
+      "title": "Luyện",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Ôn tai, rồi tới /eɪ/ và /ɛ/",
+          "body": [
+            "Bốn câu đầu ôn lại các cặp của ba tuần trước. Sau đó là các cặp từ của bài này.",
+            "Mỗi lần mở một câu, bạn nghe một giọng đọc khác nhau."
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một số rồi chọn số bạn vừa nghe.",
+          "audio": "thirty",
+          "layout": "row",
+          "options": [
+            {
+              "text": "13"
+            },
+            {
+              "text": "30",
+              "correct": true
+            }
+          ],
+          "explain": "thirty là 30: đuôi ngắn, không có /n/.",
+          "review": [
+            "w3-l2/13-30"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "have",
+          "layout": "row",
+          "options": [
+            {
+              "text": "half"
+            },
+            {
+              "text": "have",
+              "correct": true
+            }
+          ],
+          "explain": "have kết thúc bằng /v/: có rung, và nguyên âm dài hơn.",
+          "review": [
+            "w3-l4/half"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "leave",
+          "layout": "row",
+          "options": [
+            {
+              "text": "leave",
+              "correct": true
+            },
+            {
+              "text": "live"
+            }
+          ],
+          "explain": "leave có âm /iː/ dài.",
+          "review": [
+            "w1-l4/leave"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "she",
+          "layout": "row",
+          "options": [
+            {
+              "text": "see"
+            },
+            {
+              "text": "she",
+              "correct": true
+            }
+          ],
+          "explain": "she bắt đầu bằng /ʃ/.",
+          "review": [
+            "w2-l4/she"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "late",
+          "layout": "row",
+          "options": [
+            {
+              "text": "late",
+              "correct": true
+            },
+            {
+              "text": "let"
+            }
+          ],
+          "explain": "late có âm /eɪ/: dài, và miệng khép dần lại.",
+          "review": [
+            "w4-l2/late"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "let",
+          "layout": "row",
+          "options": [
+            {
+              "text": "late"
+            },
+            {
+              "text": "let",
+              "correct": true
+            }
+          ],
+          "explain": "let có âm /ɛ/: ngắn, và miệng đứng yên.",
+          "review": [
+            "w4-l2/let"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "wet",
+          "layout": "row",
+          "options": [
+            {
+              "text": "wait"
+            },
+            {
+              "text": "wet",
+              "correct": true
+            }
+          ],
+          "explain": "wet có âm /ɛ/: ngắn, và miệng đứng yên.",
+          "review": [
+            "w4-l2/wet"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "wait",
+          "layout": "row",
+          "options": [
+            {
+              "text": "wait",
+              "correct": true
+            },
+            {
+              "text": "wet"
+            }
+          ],
+          "explain": "wait có âm /eɪ/: dài, và miệng khép dần lại.",
+          "review": [
+            "w4-l2/wait"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "pain",
+          "layout": "row",
+          "options": [
+            {
+              "text": "pain",
+              "correct": true
+            },
+            {
+              "text": "pen"
+            }
+          ],
+          "explain": "pain có âm /eɪ/: dài, và miệng khép dần lại.",
+          "review": [
+            "w2-l1/pen"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "get",
+          "layout": "row",
+          "options": [
+            {
+              "text": "gate"
+            },
+            {
+              "text": "get",
+              "correct": true
+            }
+          ],
+          "explain": "get có âm /ɛ/: ngắn, và miệng đứng yên.",
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "taste",
+          "layout": "row",
+          "options": [
+            {
+              "text": "taste",
+              "correct": true
+            },
+            {
+              "text": "test"
+            }
+          ],
+          "explain": "taste có âm /eɪ/: dài, và miệng khép dần lại.",
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "sell",
+          "layout": "row",
+          "options": [
+            {
+              "text": "sale"
+            },
+            {
+              "text": "sell",
+              "correct": true
+            }
+          ],
+          "explain": "sell có âm /ɛ/: ngắn, và miệng đứng yên.",
+          "review": [
+            "w3-l6/sale"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe hai từ. Hai từ giống nhau hay khác nhau?",
+          "audio": [
+            "wait",
+            "wet"
+          ],
+          "layout": "row",
+          "options": [
+            {
+              "text": "Giống"
+            },
+            {
+              "text": "Khác",
+              "correct": true
+            }
+          ],
+          "explain": "Từ đầu là wait, từ sau là wet.",
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe hai từ. Hai từ giống nhau hay khác nhau?",
+          "audio": [
+            "late",
+            "late"
+          ],
+          "layout": "row",
+          "options": [
+            {
+              "text": "Giống",
+              "correct": true
+            },
+            {
+              "text": "Khác"
+            }
+          ],
+          "explain": "Cả hai lần đều là late.",
+          "vary": true
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Bạn đọc từng nhóm từ theo mẫu, thu âm lại, rồi nghe bản thu. Mỗi nhóm có một điểm cần chú ý khi nghe lại."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "ay",
+          "prompt": "Đọc nhóm từ có âm /eɪ/.",
+          "model": "m_ay",
+          "say": "eight, late, wait, today",
+          "focus": "Nghe xem nguyên âm của bạn có hai phần, phần sau khép lại, hay chỉ là một âm e ngắn.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "eh",
+          "prompt": "Đọc nhóm từ có âm /ɛ/.",
+          "model": "m_eh",
+          "say": "ten, seven, let, wet",
+          "focus": "Nghe xem các nguyên âm này có ngắn và gọn không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "time",
+          "prompt": "Nói giờ: tám giờ mười. Câu này có cả hai âm.",
+          "tag": "8:10",
+          "model": "m_time",
+          "say": "It's eight ten.",
+          "focus": "Nghe xem eight và ten của bạn có hai nguyên âm khác nhau không."
+        },
+        {
+          "type": "speak",
+          "id": "late",
+          "prompt": "Nói rằng bạn bị trễ.",
+          "model": "im_late",
+          "say": "I'm late.",
+          "focus": "Nghe xem late có âm /eɪ/ dài và âm /t/ ở cuối không."
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe một từ rồi gõ lại.",
+          "audio": "late",
+          "answer": "late",
+          "review": [
+            "w4-l2/late"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe một từ rồi gõ lại.",
+          "audio": "wait",
+          "answer": "wait",
+          "review": [
+            "w4-l2/wait"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe một từ rồi gõ lại.",
+          "audio": "let",
+          "answer": "let",
+          "review": [
+            "w4-l2/let"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "im_late",
+          "answer": "I'm late.",
+          "review": [
+            "w4-l2/im-late"
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "late",
+      "en": "late",
+      "vi": "trễ, muộn /leɪt/",
+      "audio": "late"
+    },
+    {
+      "id": "wait",
+      "en": "wait",
+      "vi": "đợi /weɪt/",
+      "audio": "wait"
+    },
+    {
+      "id": "let",
+      "en": "let",
+      "vi": "để cho /lɛt/",
+      "audio": "let"
+    },
+    {
+      "id": "wet",
+      "en": "wet",
+      "vi": "ướt /wɛt/",
+      "audio": "wet"
+    },
+    {
+      "id": "today",
+      "en": "today",
+      "vi": "hôm nay /təˈdeɪ/",
+      "audio": "today"
+    },
+    {
+      "id": "day",
+      "en": "day",
+      "vi": "ngày /deɪ/",
+      "audio": "day"
+    },
+    {
+      "id": "im-late",
+      "en": "I'm late.",
+      "vi": "Tôi trễ rồi.",
+      "audio": "im_late"
+    },
+    {
+      "id": "wait-excl",
+      "en": "Wait!",
+      "vi": "Khoan đã!",
+      "audio": "wait_excl"
+    }
+  ],
+  "canDo": [
+    "Nghe ra late với let, wait với wet.",
+    "Đọc âm /eɪ/ có hai phần trong eight, late, today.",
+    "Nói được I'm late. và Wait!"
+  ],
+  "realTask": "Hôm nay, bạn tìm quanh mình năm từ tiếng Anh có chữ a đi với e cuối từ, như late, sale, name, hoặc có ai, ay, như wait, day. Bạn đọc to từng từ và để ý miệng mình khép dần lại ở âm /eɪ/."
+}

@@ -25,3 +25,9 @@ def price(dollars, cents):
     if cents == 0: return f"{words(dollars)} dollars"
     if dollars == 0: return f"{words(cents)} cents"
     return f"{words(dollars)} {'oh ' if cents < 10 else ''}{words(cents)}"
+
+
+def clock(hour, minute=0):
+    """Cách đọc giờ kiểu đồng hồ số: (7, 0) thành seven o'clock, (7, 30) thành seven thirty, (7, 5) thành seven oh five."""
+    if minute == 0: return f"{words(hour)} o'clock"
+    return f"{words(hour)} {'oh ' if minute < 10 else ''}{words(minute)}"

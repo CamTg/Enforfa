@@ -132,6 +132,50 @@
       "stage": 1,
       "number": 3,
       "goal": "Hết tuần 3, bạn đếm được tới 100, nghe ra giá tiền và tổng tiền ở quầy, trả tiền và nhận tiền thối bằng tiếng Anh, và đọc đủ âm /f/ cuối từ."
+    },
+    {
+      "id": "w4",
+      "title": "Tuần 4: Giờ và giờ mở cửa",
+      "lessons": [
+        {
+          "id": "w4-l1",
+          "title": "Mấy giờ rồi?",
+          "file": "content/w4/l1.json"
+        },
+        {
+          "id": "w4-l2",
+          "title": "Hai âm /eɪ/ và /ɛ/",
+          "file": "content/w4/l2.json"
+        },
+        {
+          "id": "w4-l3",
+          "title": "Mấy giờ mở cửa?",
+          "file": "content/w4/l3.json"
+        },
+        {
+          "id": "w4-l4",
+          "title": "Seven fifteen hay seven fifty?",
+          "file": "content/w4/l4.json"
+        },
+        {
+          "id": "w4-l5",
+          "title": "Đọc biển giờ mở cửa",
+          "file": "content/w4/l5.json"
+        },
+        {
+          "id": "w4-l6",
+          "title": "Ôn bốn tuần: nghe và đọc",
+          "file": "content/w4/l6.json"
+        },
+        {
+          "id": "w4-l7",
+          "title": "Ôn bốn tuần: nói và tự đánh giá",
+          "file": "content/w4/l7.json"
+        }
+      ],
+      "stage": 1,
+      "number": 4,
+      "goal": "Hết tuần 4, bạn hỏi giờ và nói giờ được, hỏi được một nơi mở cửa và đóng cửa lúc mấy giờ, đọc được biển giờ mở cửa, và đã ôn lại cả bốn tuần đầu."
     }
   ],
   "totalWeeks": 50,

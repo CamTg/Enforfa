@@ -1,0 +1,1021 @@
+{
+  "id": "w4-l6",
+  "title": "Ôn bốn tuần: nghe và đọc",
+  "goal": "Bài này không có nội dung mới. Bạn nghe một đoạn hội thoại gom cả bốn tuần, rồi làm hai mươi câu ôn. Câu nào sai, thẻ từ liên quan được đưa lên đầu lịch ôn.",
+  "speakers": {
+    "doc": {
+      "name": "",
+      "voice": "af_heart"
+    },
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "staff": {
+      "name": "Nhân viên",
+      "voice": "af_jessica"
+    },
+    "minh": {
+      "name": "Minh",
+      "voice": "am_michael"
+    }
+  },
+  "listenNote": "Một đoạn hội thoại ở phòng khám nghe ba lượt, và hai mươi câu ôn",
+  "audio": {
+    "r1": {
+      "text": "Hi. Do you have an appointment?",
+      "voice": "af_jessica",
+      "contour": "rise"
+    },
+    "r2": {
+      "text": "Yes, I do. It's at ten fifteen.",
+      "voice": "af_heart",
+      "ipa": "jˈɛs, aɪ dˈuː. ɪts æt tˈɛn fˌɪftˈiːn."
+    },
+    "r3": {
+      "text": "Can I have your last name, please?",
+      "voice": "af_jessica",
+      "contour": "rise"
+    },
+    "r4": {
+      "text": "Nguyen. N, G, U, Y, E, N.",
+      "voice": "af_bella",
+      "spell": [
+        "ŋwˈɪn.",
+        "ˈɛn.",
+        "dʒˈiː.",
+        "jˈuː.",
+        "wˈaɪ.",
+        "iː.",
+        "ˈɛn."
+      ],
+      "gap": 0.4
+    },
+    "r5": {
+      "text": "Thank you. Your total is twenty dollars. Cash or card?",
+      "voice": "af_jessica"
+    },
+    "r6": {
+      "text": "Card, please.",
+      "voice": "af_heart"
+    },
+    "r7": {
+      "text": "Thank you. Please sit. The doctor is late today.",
+      "voice": "af_jessica",
+      "ipa": "θˈæŋk juː. plˈiːz sˈɪt. ðə dˈɑːktɚɹ ɪz lˈeɪt tədˈeɪ"
+    },
+    "r8": {
+      "text": "OK. Thank you.",
+      "voice": "af_heart"
+    },
+    "q_dang": {
+      "text": "D, A, N, G.",
+      "voice": "am_michael",
+      "spell": [
+        "dˈiː.",
+        "ˈeɪ.",
+        "ˈɛn.",
+        "dʒˈiː."
+      ],
+      "gap": 0.5
+    },
+    "q_phone": {
+      "text": "346-555-0129",
+      "voice": "am_michael",
+      "spell": [
+        "θɹˈiː fˈɔːɹ sˈɪks,",
+        "fˈaɪv fˈaɪv fˈaɪv,",
+        "ˈoʊ wˈʌn tˈuː nˈaɪn."
+      ],
+      "gap": 0.5
+    },
+    "live": {
+      "text": "live",
+      "voice": "af_heart",
+      "ipa": "lˈɪv.",
+      "cut": true
+    },
+    "bag": {
+      "text": "bag",
+      "voice": "af_bella",
+      "ipa": "bˈæɡ."
+    },
+    "bag__2": {
+      "text": "bag",
+      "voice": "am_michael",
+      "ipa": "bˈæɡ."
+    },
+    "bag__3": {
+      "text": "bag",
+      "voice": "af_sarah",
+      "ipa": "bˈæɡ."
+    },
+    "bag__4": {
+      "text": "bag",
+      "voice": "am_adam",
+      "ipa": "bˈæɡ."
+    },
+    "chip": {
+      "text": "chip",
+      "voice": "af_bella",
+      "ipa": "tʃˈɪp.",
+      "cut": true
+    },
+    "chip__2": {
+      "text": "chip",
+      "voice": "am_michael",
+      "ipa": "tʃˈɪp."
+    },
+    "chip__3": {
+      "text": "chip",
+      "voice": "am_adam",
+      "ipa": "tʃˈɪp."
+    },
+    "chip__4": {
+      "text": "chip",
+      "voice": "af_heart",
+      "ipa": "tʃˈɪp.",
+      "cut": true
+    },
+    "fourteen": {
+      "text": "fourteen",
+      "voice": "af_bella",
+      "ipa": "fˌɔːɹtˈiːn."
+    },
+    "fourteen__2": {
+      "text": "fourteen",
+      "voice": "am_michael",
+      "ipa": "fˌɔːɹtˈiːn."
+    },
+    "fourteen__3": {
+      "text": "fourteen",
+      "voice": "af_sarah",
+      "ipa": "fˌɔːɹtˈiːn."
+    },
+    "fourteen__4": {
+      "text": "fourteen",
+      "voice": "am_adam",
+      "ipa": "fˌɔːɹtˈiːn."
+    },
+    "safe": {
+      "text": "safe",
+      "voice": "af_bella",
+      "ipa": "sˈeɪf."
+    },
+    "safe__2": {
+      "text": "safe",
+      "voice": "af_sarah",
+      "ipa": "sˈeɪf."
+    },
+    "safe__3": {
+      "text": "safe",
+      "voice": "af_heart",
+      "ipa": "sˈeɪf."
+    },
+    "safe__4": {
+      "text": "safe",
+      "voice": "am_michael",
+      "ipa": "sˈeɪf.",
+      "cut": true
+    },
+    "late": {
+      "text": "late",
+      "voice": "af_bella",
+      "ipa": "lˈeɪt."
+    },
+    "late__2": {
+      "text": "late",
+      "voice": "am_michael",
+      "ipa": "lˈeɪt."
+    },
+    "late__3": {
+      "text": "late",
+      "voice": "af_sarah",
+      "ipa": "lˈeɪt."
+    },
+    "late__4": {
+      "text": "late",
+      "voice": "am_adam",
+      "ipa": "lˈeɪt."
+    },
+    "q_from": {
+      "text": "Where are you from?",
+      "voice": "am_michael",
+      "contour": "fall"
+    },
+    "q_pen": {
+      "text": "Do you have a pen?",
+      "voice": "am_michael",
+      "contour": "rise"
+    },
+    "p999": {
+      "text": "nine ninety-nine",
+      "voice": "af_jessica"
+    },
+    "cash_or_card": {
+      "text": "Cash or card?",
+      "voice": "af_jessica"
+    },
+    "s640": {
+      "text": "It's six forty.",
+      "voice": "am_michael"
+    },
+    "q_close": {
+      "text": "What time do you close?",
+      "voice": "af_heart",
+      "contour": "fall"
+    },
+    "w_again": {
+      "text": "Can you say that again?",
+      "voice": "af_heart",
+      "contour": "rise"
+    },
+    "w_1750": {
+      "text": "Your total is seventeen fifty.",
+      "voice": "af_jessica",
+      "ipa": "jʊɹ tˈoʊɾəl ɪz sˈɛvəntˌiːn fˈɪfti"
+    },
+    "w_813": {
+      "text": "It's eight thirteen.",
+      "voice": "am_michael",
+      "ipa": "ɪts ˈeɪt θˌɜːtˈiːn."
+    },
+    "w_late": {
+      "text": "The doctor is late today.",
+      "voice": "af_jessica",
+      "ipa": "ðə dˈɑːktɚɹ ɪz lˈeɪt tədˈeɪ"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Bốn tuần trong một cuộc trao đổi",
+          "body": [
+            "Lan tới phòng khám. Ở quầy tiếp đón, Lan dùng lại những gì đã học trong bốn tuần: trả lời có hẹn hay không, nói giờ hẹn, đánh vần họ, và trả tiền. Bạn nghe đoạn hội thoại ba lượt.",
+            "Có một câu ghép từ những từ bạn đã biết: The doctor is late today."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Ở phòng khám, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "r1",
+              "chunks": [
+                {
+                  "en": "Hi.",
+                  "vi": "chào chị."
+                },
+                {
+                  "en": "Do you have",
+                  "vi": "chị có"
+                },
+                {
+                  "en": "an appointment?",
+                  "vi": "hẹn trước không?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "r2",
+              "chunks": [
+                {
+                  "en": "Yes,",
+                  "vi": "có,"
+                },
+                {
+                  "en": "I do.",
+                  "vi": "tôi có."
+                },
+                {
+                  "en": "It's",
+                  "vi": "hẹn"
+                },
+                {
+                  "en": "at ten fifteen.",
+                  "vi": "lúc mười giờ mười lăm."
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "r3",
+              "chunks": [
+                {
+                  "en": "Can I have",
+                  "vi": "cho tôi xin"
+                },
+                {
+                  "en": "your last name,",
+                  "vi": "họ của chị,"
+                },
+                {
+                  "en": "please?",
+                  "vi": "được không?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "r4",
+              "chunks": [
+                {
+                  "en": "Nguyen.",
+                  "vi": "Nguyễn."
+                },
+                {
+                  "en": "N, G, U, Y, E, N.",
+                  "vi": "N, G, U, Y, E, N."
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "r5",
+              "chunks": [
+                {
+                  "en": "Thank you.",
+                  "vi": "cảm ơn chị."
+                },
+                {
+                  "en": "Your total",
+                  "vi": "tổng cộng của chị"
+                },
+                {
+                  "en": "is",
+                  "vi": "là"
+                },
+                {
+                  "en": "twenty dollars.",
+                  "vi": "hai mươi đô."
+                },
+                {
+                  "en": "Cash",
+                  "vi": "tiền mặt"
+                },
+                {
+                  "en": "or card?",
+                  "vi": "hay thẻ?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "r6",
+              "chunks": [
+                {
+                  "en": "Card,",
+                  "vi": "thẻ"
+                },
+                {
+                  "en": "please.",
+                  "vi": "ạ."
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "r7",
+              "chunks": [
+                {
+                  "en": "Thank you.",
+                  "vi": "cảm ơn chị."
+                },
+                {
+                  "en": "Please sit.",
+                  "vi": "mời chị ngồi."
+                },
+                {
+                  "en": "The doctor",
+                  "vi": "bác sĩ"
+                },
+                {
+                  "en": "is late",
+                  "vi": "tới trễ"
+                },
+                {
+                  "en": "today.",
+                  "vi": "hôm nay."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "r8",
+              "chunks": [
+                {
+                  "en": "OK.",
+                  "vi": "vâng."
+                },
+                {
+                  "en": "Thank you.",
+                  "vi": "cảm ơn chị."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Ở phòng khám, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "r1",
+              "vi": "Chào chị. Chị có hẹn trước không?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r2",
+              "vi": "Có. Hẹn lúc mười giờ mười lăm."
+            },
+            {
+              "speaker": "staff",
+              "audio": "r3",
+              "vi": "Chị cho tôi xin họ của chị được không?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r4",
+              "vi": "Nguyễn. N, G, U, Y, E, N."
+            },
+            {
+              "speaker": "staff",
+              "audio": "r5",
+              "vi": "Cảm ơn chị. Tổng cộng là hai mươi đô. Chị trả tiền mặt hay thẻ?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r6",
+              "vi": "Thẻ ạ."
+            },
+            {
+              "speaker": "staff",
+              "audio": "r7",
+              "vi": "Cảm ơn chị. Mời chị ngồi. Hôm nay bác sĩ tới trễ."
+            },
+            {
+              "speaker": "lan",
+              "audio": "r8",
+              "vi": "Vâng. Cảm ơn chị."
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Ở phòng khám, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "r1"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r2"
+            },
+            {
+              "speaker": "staff",
+              "audio": "r3"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r4"
+            },
+            {
+              "speaker": "staff",
+              "audio": "r5"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r6"
+            },
+            {
+              "speaker": "staff",
+              "audio": "r7"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "on12",
+      "title": "Ôn tuần 1 và 2",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Mười câu của tuần 1 và tuần 2",
+          "body": [
+            "App không chấm điểm phần này. Bạn làm thong thả, và nghe lại bao nhiêu lần cũng được."
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một họ được đánh vần rồi chọn cách viết đúng.",
+          "audio": "q_dang",
+          "layout": "row",
+          "options": [
+            {
+              "text": "DENG"
+            },
+            {
+              "text": "DANG",
+              "correct": true
+            },
+            {
+              "text": "TANG"
+            }
+          ],
+          "explain": "D, A, N, G. Chữ A đọc là /eɪ/, chữ E đọc là /iː/.",
+          "review": [
+            "w1-l2/a",
+            "w1-l2/d"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một số điện thoại rồi chọn số đúng.",
+          "audio": "q_phone",
+          "options": [
+            {
+              "text": "346-555-0192"
+            },
+            {
+              "text": "364-555-0129"
+            },
+            {
+              "text": "346-555-0129",
+              "correct": true
+            }
+          ],
+          "explain": "three four six, five five five, oh one two nine.",
+          "review": [
+            "w1-l6/oh",
+            "w1-l6/phone-number"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "live",
+          "layout": "row",
+          "options": [
+            {
+              "text": "leave"
+            },
+            {
+              "text": "live",
+              "correct": true
+            }
+          ],
+          "explain": "live có âm /ɪ/ ngắn.",
+          "review": [
+            "w1-l4/live"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu hỏi rồi chọn câu đáp hợp với câu ấy.",
+          "audio": "q_from",
+          "options": [
+            {
+              "text": "I'm from Vietnam.",
+              "correct": true
+            },
+            {
+              "text": "I'm at work."
+            },
+            {
+              "text": "Yes, I am."
+            }
+          ],
+          "explain": "Where are you from? hỏi bạn là người nước nào, quê ở đâu.",
+          "review": [
+            "w1-l5/where-from",
+            "w1-l5/im-from"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Chọn a hay an trước từ ID.",
+          "layout": "row",
+          "options": [
+            {
+              "text": "a"
+            },
+            {
+              "text": "an",
+              "correct": true
+            }
+          ],
+          "explain": "ID bắt đầu bằng một nguyên âm khi đọc: an ID.",
+          "review": [
+            "w2-l1/id"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu hỏi rồi chọn câu đáp hợp với câu ấy.",
+          "audio": "q_pen",
+          "layout": "row",
+          "options": [
+            {
+              "text": "No, it isn't."
+            },
+            {
+              "text": "No, I don't.",
+              "correct": true
+            }
+          ],
+          "explain": "Câu hỏi mở bằng Do, nên câu đáp dùng do.",
+          "review": [
+            "w2-l3/no-i-dont"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "bag",
+          "layout": "row",
+          "options": [
+            {
+              "text": "bag",
+              "correct": true
+            },
+            {
+              "text": "back"
+            }
+          ],
+          "explain": "bag có nguyên âm dài hơn và kết thúc bằng /ɡ/.",
+          "review": [
+            "w2-l2/bag"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "chip",
+          "layout": "row",
+          "options": [
+            {
+              "text": "ship"
+            },
+            {
+              "text": "chip",
+              "correct": true
+            }
+          ],
+          "explain": "chip bắt đầu bằng /tʃ/, có một cú chặn ở đầu.",
+          "review": [
+            "w2-l4/chair"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Chọn in hay at: ___ work.",
+          "layout": "row",
+          "options": [
+            {
+              "text": "in"
+            },
+            {
+              "text": "at",
+              "correct": true
+            }
+          ],
+          "explain": "at work là cụm học thuộc: ở chỗ làm.",
+          "review": [
+            "w2-l5/at-work"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn nghe rõ từ \"copay\" mà không biết nghĩa. Bạn hỏi câu nào?",
+          "options": [
+            {
+              "text": "Can you say that again?"
+            },
+            {
+              "text": "How do you say this in English?"
+            },
+            {
+              "text": "What does copay mean?",
+              "correct": true
+            }
+          ],
+          "explain": "What does … mean? hỏi nghĩa của một từ bạn vừa nghe.",
+          "review": [
+            "w2-l6/what-does-mean"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "on34",
+      "title": "Ôn tuần 3 và 4",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Mười câu của tuần 3 và tuần 4",
+          "body": [
+            "Phần này ôn số, giá tiền và giờ."
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một số rồi chọn số bạn vừa nghe.",
+          "audio": "fourteen",
+          "layout": "row",
+          "options": [
+            {
+              "text": "14",
+              "correct": true
+            },
+            {
+              "text": "40"
+            }
+          ],
+          "explain": "fourteen là 14: có âm /n/ ở cuối và đuôi dài.",
+          "review": [
+            "w3-l2/13-30",
+            "w3-l1/14"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một giá tiền rồi chọn nhãn đúng.",
+          "tags": true,
+          "audio": "p999",
+          "layout": "row",
+          "options": [
+            {
+              "text": "$19.99"
+            },
+            {
+              "text": "$9.99",
+              "correct": true
+            },
+            {
+              "text": "$9.90"
+            }
+          ],
+          "explain": "nine ninety-nine: 9 đô và 99 xu.",
+          "review": [
+            "w3-l3/twelve-fifty"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "safe",
+          "layout": "row",
+          "options": [
+            {
+              "text": "safe",
+              "correct": true
+            },
+            {
+              "text": "save"
+            }
+          ],
+          "explain": "safe kết thúc bằng /f/: chỉ có hơi, không rung.",
+          "review": [
+            "w3-l4/half"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu hỏi của người thu ngân rồi chọn câu đáp hợp với câu ấy.",
+          "audio": "cash_or_card",
+          "options": [
+            {
+              "text": "Yes, I do."
+            },
+            {
+              "text": "Card, please.",
+              "correct": true
+            },
+            {
+              "text": "It's ten fifteen."
+            }
+          ],
+          "explain": "Cash or card? hỏi bạn trả bằng tiền mặt hay thẻ.",
+          "review": [
+            "w3-l5/cash-or-card"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Một cái túi giá $30 có thêm nhãn này. Chưa tính thuế, bạn trả bao nhiêu?",
+          "tag": "50% OFF",
+          "tags": true,
+          "layout": "row",
+          "options": [
+            {
+              "text": "$15",
+              "correct": true
+            },
+            {
+              "text": "$25"
+            },
+            {
+              "text": "$30"
+            }
+          ],
+          "explain": "Giảm 50 phần trăm là giảm một nửa: 30 đô còn 15 đô.",
+          "review": [
+            "w3-l6/fifty-percent-off"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu nói giờ rồi chọn đồng hồ đúng.",
+          "tags": true,
+          "audio": "s640",
+          "layout": "row",
+          "options": [
+            {
+              "text": "6:14"
+            },
+            {
+              "text": "6:40",
+              "correct": true
+            }
+          ],
+          "explain": "six forty: forty có đuôi ngắn, không có /n/.",
+          "review": [
+            "w4-l4/715-750"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "late",
+          "layout": "row",
+          "options": [
+            {
+              "text": "late",
+              "correct": true
+            },
+            {
+              "text": "let"
+            }
+          ],
+          "explain": "late có âm /eɪ/: dài, và miệng khép dần lại.",
+          "review": [
+            "w4-l2/late"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Chín giờ tối viết thế nào?",
+          "layout": "row",
+          "options": [
+            {
+              "text": "9 a.m."
+            },
+            {
+              "text": "9 p.m.",
+              "correct": true
+            },
+            {
+              "text": "21 p.m."
+            }
+          ],
+          "explain": "Buổi chiều và tối đi với p.m.",
+          "review": [
+            "w4-l3/pm"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn nhìn biển rồi trả lời. Bây giờ là 2 giờ chiều thứ Bảy. Nơi này có mở cửa không?",
+          "tag": "Mon–Fri   8 AM – 5 PM|Sat   9 AM – 12 PM|Sun   CLOSED",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Có"
+            },
+            {
+              "text": "Không",
+              "correct": true
+            }
+          ],
+          "explain": "Thứ Bảy nơi này chỉ mở tới 12 PM, tức là mười hai giờ trưa.",
+          "review": [
+            "w4-l5/sat",
+            "w4-l3/noon"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu hỏi rồi chọn câu đáp hợp với câu ấy.",
+          "audio": "q_close",
+          "options": [
+            {
+              "text": "It's five o'clock."
+            },
+            {
+              "text": "We close at five.",
+              "correct": true
+            },
+            {
+              "text": "It's five dollars."
+            }
+          ],
+          "explain": "Câu hỏi về giờ đóng cửa, nên câu đáp là We close at rồi tới giờ.",
+          "review": [
+            "w4-l3/q-close",
+            "w4-l3/we-close"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "w_again",
+          "answer": "Can you say that again?",
+          "review": [
+            "w2-l6/say-again"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe tổng tiền rồi gõ lại bằng chữ số.",
+          "audio": "w_1750",
+          "answer": "17.50",
+          "review": [
+            "w3-l3/twelve-fifty",
+            "w3-l2/13-30"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe rồi gõ lại giờ bằng chữ số.",
+          "audio": "w_813",
+          "answer": "8:13",
+          "note": "Bạn gõ 7:30 hay 730 đều được.",
+          "review": [
+            "w4-l4/715-750"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "w_late",
+          "answer": "The doctor is late today.",
+          "review": [
+            "w4-l2/late",
+            "w4-l2/today"
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "doctor-late",
+      "en": "The doctor is late today.",
+      "vi": "Hôm nay bác sĩ tới trễ.",
+      "audio": "w_late"
+    },
+    {
+      "id": "at-1015",
+      "en": "It's at ten fifteen.",
+      "vi": "Hẹn lúc mười giờ mười lăm.",
+      "audio": "r2"
+    }
+  ],
+  "canDo": [
+    "Theo được một cuộc trao đổi ngắn ở quầy tiếp đón: tên, giờ hẹn, tiền.",
+    "Biết những điểm nào của bốn tuần đầu còn cần ôn."
+  ],
+  "realTask": "Hôm nay, bạn mở mục thẻ từ và ôn hết các thẻ đang tới hạn. Sau đó bạn chọn một bài trong bốn tuần mà bạn thấy khó nhất, và làm lại phần Luyện của bài ấy."
+}

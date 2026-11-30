@@ -1,0 +1,709 @@
+{
+  "id": "w4-l3",
+  "title": "Mấy giờ mở cửa?",
+  "goal": "Hết bài này, bạn hỏi được một nơi mở cửa và đóng cửa lúc mấy giờ, hiểu a.m. và p.m., và nghe ra giờ trong câu trả lời.",
+  "speakers": {
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "staff": {
+      "name": "Nhân viên",
+      "voice": "af_jessica"
+    }
+  },
+  "audio": {
+    "d1": {
+      "text": "Hi. What time do you open?",
+      "voice": "af_heart",
+      "contour": "fall"
+    },
+    "d2": {
+      "text": "We open at nine a.m.",
+      "voice": "af_jessica",
+      "ipa": "wiː ˈoʊpən æt nˈaɪn ˌeɪ ˈɛm"
+    },
+    "d3": {
+      "text": "And what time do you close?",
+      "voice": "af_heart",
+      "contour": "fall"
+    },
+    "d4": {
+      "text": "We close at five p.m.",
+      "voice": "af_jessica",
+      "ipa": "wiː klˈoʊz æt fˈaɪv pˌiː ˈɛm"
+    },
+    "d5": {
+      "text": "Nine to five. Thank you.",
+      "voice": "af_heart"
+    },
+    "d6": {
+      "text": "You're welcome.",
+      "voice": "af_jessica",
+      "ipa": "jʊɹ wˈɛlkəm"
+    },
+    "q_open": {
+      "text": "What time do you open?",
+      "voice": "af_heart",
+      "contour": "fall"
+    },
+    "q_close": {
+      "text": "What time do you close?",
+      "voice": "af_heart",
+      "contour": "fall"
+    },
+    "we_open": {
+      "text": "We open at nine.",
+      "voice": "af_jessica",
+      "ipa": "wiː ˈoʊpən æt nˈaɪn"
+    },
+    "we_close": {
+      "text": "We close at five.",
+      "voice": "af_jessica",
+      "ipa": "wiː klˈoʊz æt fˈaɪv"
+    },
+    "am": {
+      "text": "a.m.",
+      "voice": "af_heart",
+      "ipa": "ˌeɪ ˈɛm."
+    },
+    "pm": {
+      "text": "p.m.",
+      "voice": "af_heart",
+      "ipa": "pˌiː ˈɛm."
+    },
+    "nine_am": {
+      "text": "nine a.m.",
+      "voice": "af_heart",
+      "ipa": "nˈaɪn ˌeɪ ˈɛm."
+    },
+    "five_pm": {
+      "text": "five p.m.",
+      "voice": "af_heart",
+      "ipa": "fˈaɪv pˌiː ˈɛm."
+    },
+    "from_to": {
+      "text": "from nine to five",
+      "voice": "af_heart"
+    },
+    "were_open": {
+      "text": "We're open from nine to five.",
+      "voice": "af_jessica",
+      "ipa": "wɪɹ ˈoʊpən fɹʌm nˈaɪn tə fˈaɪv"
+    },
+    "welcome": {
+      "text": "You're welcome.",
+      "voice": "af_jessica",
+      "ipa": "jʊɹ wˈɛlkəm"
+    },
+    "noon": {
+      "text": "noon",
+      "voice": "af_bella",
+      "ipa": "nˈuːn."
+    },
+    "open": {
+      "text": "open",
+      "voice": "af_bella",
+      "ipa": "ˈoʊpən."
+    },
+    "close": {
+      "text": "close",
+      "voice": "af_bella",
+      "ipa": "klˈoʊz."
+    },
+    "c830": {
+      "text": "We close at eight thirty p.m.",
+      "voice": "af_jessica",
+      "ipa": "wiː klˈoʊz æt ˈeɪt θˈɜːɾi pˌiː ˈɛm"
+    },
+    "o7": {
+      "text": "We open at seven a.m.",
+      "voice": "af_jessica",
+      "ipa": "wiː ˈoʊpən æt sˈɛvən ˌeɪ ˈɛm"
+    },
+    "open106": {
+      "text": "We're open from ten to six.",
+      "voice": "af_jessica",
+      "ipa": "wɪɹ ˈoʊpən fɹʌm tˈɛn tə sˈɪks"
+    },
+    "c_noon": {
+      "text": "We close at noon today.",
+      "voice": "af_jessica",
+      "ipa": "wiː klˈoʊz æt nˈuːn tədˈeɪ"
+    },
+    "m_echo": {
+      "text": "Nine to five. Thank you.",
+      "voice": "af_heart"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Lan gọi điện hỏi giờ",
+          "body": [
+            "Lan cần mua thuốc nên gọi tới hiệu thuốc để hỏi giờ mở cửa. Bạn nghe đoạn hội thoại ba lượt."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Gọi tới hiệu thuốc, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "lan",
+              "audio": "d1",
+              "chunks": [
+                {
+                  "en": "Hi.",
+                  "vi": "chào chị."
+                },
+                {
+                  "en": "What time",
+                  "vi": "mấy giờ"
+                },
+                {
+                  "en": "do you open?",
+                  "vi": "bên chị mở cửa?"
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "d2",
+              "chunks": [
+                {
+                  "en": "We open",
+                  "vi": "chúng tôi mở cửa"
+                },
+                {
+                  "en": "at nine a.m.",
+                  "vi": "lúc chín giờ sáng."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d3",
+              "chunks": [
+                {
+                  "en": "And",
+                  "vi": "còn"
+                },
+                {
+                  "en": "what time",
+                  "vi": "mấy giờ"
+                },
+                {
+                  "en": "do you close?",
+                  "vi": "bên chị đóng cửa?"
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "d4",
+              "chunks": [
+                {
+                  "en": "We close",
+                  "vi": "chúng tôi đóng cửa"
+                },
+                {
+                  "en": "at five p.m.",
+                  "vi": "lúc năm giờ chiều."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d5",
+              "chunks": [
+                {
+                  "en": "Nine to five.",
+                  "vi": "chín giờ tới năm giờ."
+                },
+                {
+                  "en": "Thank you.",
+                  "vi": "cảm ơn chị."
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "d6",
+              "chunks": [
+                {
+                  "en": "You're welcome.",
+                  "vi": "không có gì."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Gọi tới hiệu thuốc, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "lan",
+              "audio": "d1",
+              "vi": "Chào chị. Bên chị mấy giờ mở cửa?"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d2",
+              "vi": "Chúng tôi mở cửa lúc chín giờ sáng."
+            },
+            {
+              "speaker": "lan",
+              "audio": "d3",
+              "vi": "Còn mấy giờ thì đóng cửa?"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d4",
+              "vi": "Chúng tôi đóng cửa lúc năm giờ chiều."
+            },
+            {
+              "speaker": "lan",
+              "audio": "d5",
+              "vi": "Chín giờ tới năm giờ. Cảm ơn chị."
+            },
+            {
+              "speaker": "staff",
+              "audio": "d6",
+              "vi": "Không có gì."
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Gọi tới hiệu thuốc, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "lan",
+              "audio": "d1"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d2"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d3"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d4"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d5"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoc",
+      "title": "Học",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Hỏi giờ mở cửa và đóng cửa",
+          "body": [
+            "{{open}} là mở cửa, {{close}} là đóng cửa. Bạn hỏi {{q_open|Bên chị mấy giờ mở cửa?}} và {{q_close|Bên chị mấy giờ đóng cửa?}}",
+            "Chữ you ở đây chỉ cả cửa hàng. Người trả lời dùng we, nghĩa là chúng tôi: {{we_open|Chúng tôi mở cửa lúc chín giờ.}} {{we_close|Chúng tôi đóng cửa lúc năm giờ.}}",
+            "Chữ s trong close đọc là /z/."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "a.m. và p.m.",
+          "body": [
+            "Ở Mỹ người ta dùng đồng hồ 12 giờ, nên phải nói rõ buổi nào. {{am}} đi với giờ từ nửa đêm tới trước trưa. {{pm}} đi với giờ từ trưa tới trước nửa đêm.",
+            "Hai từ này đọc như tên hai chữ cái: {{nine_am|chín giờ sáng}}, {{five_pm|năm giờ chiều}}.",
+            "Bảy giờ tối, mà ở Việt Nam hay viết là 19:00, ở đây là 7 p.m."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "noon",
+          "body": [
+            "Mười hai giờ trưa là 12 p.m., và thường được gọi là {{noon}}. Mười hai giờ đêm là 12 a.m., gọi là midnight.",
+            "Hai mốc này dễ lẫn, nên khi cần chắc chắn bạn nói noon hoặc midnight."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "at và giờ",
+          "body": [
+            "Trước một giờ cụ thể, bạn dùng at: at nine, at five p.m. Bạn đã gặp cụm này ở bài 1 với It's at seven forty-five."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "from … to …",
+          "body": [
+            "Để nói cả khoảng giờ mở cửa, người ta dùng from … to …: {{from_to|từ chín giờ tới năm giờ}}.",
+            "Câu đầy đủ là {{were_open|Chúng tôi mở cửa từ chín giờ tới năm giờ.}} Ở đây open là một từ tả tình trạng, nghĩa là đang mở."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "You're welcome.",
+          "body": [
+            "Khi được cảm ơn, người ta đáp {{welcome|Không có gì.}}"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luyen",
+      "title": "Luyện",
+      "steps": [
+        {
+          "type": "choose",
+          "prompt": "Nghe câu trả lời rồi chọn giờ đóng cửa.",
+          "tags": true,
+          "audio": "c830",
+          "layout": "row",
+          "options": [
+            {
+              "text": "8:30 AM"
+            },
+            {
+              "text": "8:30 PM",
+              "correct": true
+            },
+            {
+              "text": "8:13 PM"
+            }
+          ],
+          "explain": "eight thirty p.m.: 8 giờ 30 tối.",
+          "review": [
+            "w4-l3/pm",
+            "w4-l1/730"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu trả lời rồi chọn giờ mở cửa.",
+          "tags": true,
+          "audio": "o7",
+          "layout": "row",
+          "options": [
+            {
+              "text": "7 AM",
+              "correct": true
+            },
+            {
+              "text": "7 PM"
+            },
+            {
+              "text": "11 AM"
+            }
+          ],
+          "explain": "seven a.m.: 7 giờ sáng.",
+          "review": [
+            "w4-l3/am"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu trả lời rồi chọn biển đúng.",
+          "tags": true,
+          "audio": "open106",
+          "options": [
+            {
+              "text": "10 AM – 4 PM"
+            },
+            {
+              "text": "6 AM – 10 PM"
+            },
+            {
+              "text": "10 AM – 6 PM",
+              "correct": true
+            }
+          ],
+          "explain": "from ten to six: từ 10 giờ tới 6 giờ.",
+          "review": [
+            "w4-l3/from-to"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bảy giờ tối viết thế nào?",
+          "layout": "row",
+          "options": [
+            {
+              "text": "7 a.m."
+            },
+            {
+              "text": "7 p.m.",
+              "correct": true
+            },
+            {
+              "text": "19 p.m."
+            }
+          ],
+          "explain": "Buổi chiều và tối đi với p.m. Đồng hồ 12 giờ không có số 19.",
+          "review": [
+            "w4-l3/pm"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Noon là mấy giờ?",
+          "options": [
+            {
+              "text": "12 p.m., giữa trưa",
+              "correct": true
+            },
+            {
+              "text": "12 a.m., nửa đêm"
+            },
+            {
+              "text": "9 a.m."
+            }
+          ],
+          "explain": "noon là mười hai giờ trưa.",
+          "review": [
+            "w4-l3/noon"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu của nhân viên. Hôm nay nơi ấy đóng cửa lúc mấy giờ?",
+          "audio": "c_noon",
+          "options": [
+            {
+              "text": "Chín giờ tối"
+            },
+            {
+              "text": "Mười hai giờ đêm"
+            },
+            {
+              "text": "Mười hai giờ trưa",
+              "correct": true
+            }
+          ],
+          "explain": "We close at noon today: hôm nay đóng cửa lúc mười hai giờ trưa.",
+          "review": [
+            "w4-l3/noon",
+            "w4-l2/today"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu hỏi rồi chọn câu đáp hợp với câu ấy.",
+          "audio": "q_close",
+          "options": [
+            {
+              "text": "It's five dollars."
+            },
+            {
+              "text": "We close at five.",
+              "correct": true
+            },
+            {
+              "text": "Yes, I do."
+            }
+          ],
+          "explain": "Câu hỏi về giờ đóng cửa, nên câu đáp là We close at rồi tới giờ.",
+          "review": [
+            "w4-l3/q-close"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn muốn biết thư viện mở cửa lúc mấy giờ. Bạn hỏi câu nào?",
+          "options": [
+            {
+              "text": "What time do you open?",
+              "correct": true
+            },
+            {
+              "text": "What time is it?"
+            },
+            {
+              "text": "Do you have a bag?"
+            }
+          ],
+          "explain": "What time do you open? hỏi giờ mở cửa. What time is it? hỏi bây giờ là mấy giờ.",
+          "review": [
+            "w4-l3/q-open"
+          ]
+        },
+        {
+          "type": "order",
+          "prompt": "Bấm lần lượt các chữ để xếp thành câu \"Bên chị mấy giờ đóng cửa?\"",
+          "words": [
+            "do",
+            "close",
+            "What",
+            "you",
+            "time"
+          ],
+          "answer": [
+            "What",
+            "time",
+            "do",
+            "you",
+            "close"
+          ],
+          "audio": "q_close",
+          "gloss": "Bên chị mấy giờ đóng cửa?",
+          "review": [
+            "w4-l3/q-close"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Bạn đóng vai người gọi điện. Bạn nghe câu mẫu, thu âm câu của mình, rồi nghe lại và so với mẫu."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "open",
+          "prompt": "Hỏi giờ mở cửa.",
+          "model": "q_open",
+          "say": "What time do you open?",
+          "focus": "Nghe xem cuối open có âm /n/, và giọng bạn có xuống ở cuối câu không."
+        },
+        {
+          "type": "speak",
+          "id": "close",
+          "prompt": "Hỏi giờ đóng cửa.",
+          "model": "q_close",
+          "say": "What time do you close?",
+          "focus": "Nghe xem cuối close có âm /z/ không."
+        },
+        {
+          "type": "speak",
+          "id": "echo",
+          "prompt": "Nhân viên nói giờ đóng cửa. Bạn nhắc lại cả khoảng giờ rồi cảm ơn.",
+          "ask": "d4",
+          "model": "m_echo",
+          "say": "Nine to five. Thank you.",
+          "focus": "Nghe xem cuối nine có /n/, và cuối five có /v/ không."
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe giờ đóng cửa rồi gõ lại bằng chữ số.",
+          "audio": "c830",
+          "answer": "8:30",
+          "note": "Bạn gõ 7:30 hay 730 đều được.",
+          "review": [
+            "w4-l1/730"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "q_close",
+          "answer": "What time do you close?",
+          "review": [
+            "w4-l3/q-close"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "we_open",
+          "answer": "We open at nine.",
+          "review": [
+            "w4-l3/we-open"
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "q-open",
+      "en": "What time do you open?",
+      "vi": "Bên bạn mấy giờ mở cửa?",
+      "audio": "q_open"
+    },
+    {
+      "id": "q-close",
+      "en": "What time do you close?",
+      "vi": "Bên bạn mấy giờ đóng cửa?",
+      "audio": "q_close"
+    },
+    {
+      "id": "we-open",
+      "en": "We open at nine.",
+      "vi": "Chúng tôi mở cửa lúc chín giờ.",
+      "audio": "we_open"
+    },
+    {
+      "id": "we-close",
+      "en": "We close at five.",
+      "vi": "Chúng tôi đóng cửa lúc năm giờ.",
+      "audio": "we_close"
+    },
+    {
+      "id": "am",
+      "en": "a.m.",
+      "vi": "buổi sáng (từ nửa đêm tới trước trưa)",
+      "audio": "am"
+    },
+    {
+      "id": "pm",
+      "en": "p.m.",
+      "vi": "buổi chiều, tối (từ trưa tới trước nửa đêm)",
+      "audio": "pm"
+    },
+    {
+      "id": "noon",
+      "en": "noon",
+      "vi": "mười hai giờ trưa",
+      "audio": "noon"
+    },
+    {
+      "id": "from-to",
+      "en": "from nine to five",
+      "vi": "từ chín giờ tới năm giờ",
+      "audio": "from_to"
+    },
+    {
+      "id": "welcome",
+      "en": "You're welcome.",
+      "vi": "Không có gì.",
+      "audio": "welcome"
+    }
+  ],
+  "canDo": [
+    "Hỏi What time do you open? và What time do you close?",
+    "Hiểu a.m. là buổi sáng, p.m. là buổi chiều và tối.",
+    "Hiểu from nine to five."
+  ],
+  "realTask": "Hôm nay, bạn gọi điện hoặc ghé một cửa hàng, hiệu thuốc hay thư viện gần nhà và hỏi What time do you close? Bạn nhắc lại giờ họ nói để kiểm tra, rồi cảm ơn."
+}

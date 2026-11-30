@@ -779,7 +779,7 @@ export function renderLesson(root, lesson, { onExit: exitLesson, next: nextLesso
         autocomplete: "off",
         autocorrect: "off",
         autocapitalize: step.mode === "letters" ? "characters" : step.mode === "field" ? "words" : step.mode === "number" ? "off" : "sentences",
-        inputmode: step.mode === "number" ? "decimal" : null,
+        inputmode: step.mode === "number" ? (step.answer.includes(":") ? "numeric" : "decimal") : null,
         spellcheck: "false",
         enterkeyhint: "done",
         "aria-label": step.label || (step.mode === "number" ? "Số bạn gõ" : "Câu bạn gõ"),
@@ -847,7 +847,9 @@ export function renderLesson(root, lesson, { onExit: exitLesson, next: nextLesso
         }
         if (step.mode === "number") {
           // Một con số hay một giá tiền gõ bằng chữ số: 12.50, $12.50 và 12,50 đều được.
-          const num = (t) => Number.parseFloat(t.replace(",", ".").replace(/[^0-9.]/g, ""));
+          // Giờ như 7:30 thì chỉ so các chữ số, nên 7:30, 7.30 và 730 đều được.
+          const num = (t) =>
+            step.answer.includes(":") ? t.replace(/\D/g, "").replace(/^0+/, "") : Number.parseFloat(t.replace(",", ".").replace(/[^0-9.]/g, ""));
           if (num(typed) === num(step.answer)) return right();
           wrong(step);
           feedback.className = "feedback is-wrong";
