@@ -99,7 +99,15 @@ Với từ dùng để dạy phát âm, luôn ghi thêm trường `ipa` trong ph
 
 ## Dữ liệu và quyền riêng tư
 
-Tiến độ, thẻ từ và ghi chú lưu trong trình duyệt của người học. Bản thu âm cũng chỉ nằm trên máy người học và không được gửi đi đâu. Mọi việc đọc và ghi dữ liệu đi qua `js/store.js`; khi có tài khoản và đồng bộ, chỉ cần nối thêm ở đó.
+Tiến độ, thẻ từ và ghi chú lưu trong trình duyệt của người học. Bản thu âm cũng chỉ nằm trên máy người học và không được gửi đi đâu. Mọi việc đọc và ghi dữ liệu đi qua `js/store.js`.
+
+## Tài khoản và lưu tiến trình online
+
+App có thể nối với một dự án Supabase để người học đăng nhập bằng email và mật khẩu, và giữ tiến trình trên tài khoản. Phần này tắt khi `js/config.js` còn trống. Cách bật từng bước nằm ở [supabase/HUONG-DAN.md](supabase/HUONG-DAN.md).
+
+- `js/account.js` lo đăng nhập và đồng bộ. App vẫn ghi vào máy trước; khi có mạng và đã đăng nhập, app tải bản ghi mới về gộp rồi gửi phần còn chờ lên. Mô-đun gọi thẳng Auth và Data API của Supabase bằng `fetch`, không dùng thư viện ngoài.
+- `supabase/schema.sql` tạo bảng `records` và quy tắc bảo mật theo dòng.
+- `.github/workflows/giu-supabase-thuc.yml` gọi dự án mỗi ngày để gói miễn phí không tạm dừng dự án.
 
 ## Giấy phép
 

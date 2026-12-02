@@ -7,7 +7,7 @@
 // Mỗi lần đổi danh sách tệp dưới đây, tăng số phiên bản để máy người học
 // xóa bộ nhớ cũ.
 
-const VERSION = "enforfa-v18";
+const VERSION = "enforfa-v19";
 const SHELL = [
   "./",
   "index.html",
@@ -18,7 +18,9 @@ const SHELL = [
   "icon.svg",
   "icons/icon-192.png",
   "icons/apple-touch-icon.png",
+  "js/account.js",
   "js/audio.js",
+  "js/config.js",
   "js/fun.js",
   "js/lesson.js",
   "js/machine-listen.js",

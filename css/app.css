@@ -608,3 +608,12 @@ body.has-tabs { padding-bottom: calc(68px + env(safe-area-inset-bottom, 0px)); }
 .option-tag { text-align: center; }
 .option-tag .price-tag { border-color: currentColor; background: transparent; color: inherit; }
 .step-text a, .step-goal a { color: var(--action); font-weight: 600; }
+
+/* Tài khoản */
+.account { margin-bottom: 8px; }
+.account-form { margin-top: 12px; }
+.account-form .btn { margin-bottom: 10px; }
+.account .btn-wide { margin-bottom: 10px; }
+.account-more { margin: 4px 0 12px; }
+.account-more summary { min-height: 44px; display: flex; align-items: center; color: var(--action); font-weight: 600; cursor: pointer; }
+.home-head-link { display: block; margin-top: 4px; font-size: 0.9375rem; }

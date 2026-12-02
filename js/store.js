@@ -102,21 +102,59 @@ export const store = {
   /**
    * Gộp bản ghi từ máy chủ. Quy tắc mặc định: bản sửa sau cùng thắng.
    * Riêng tiến độ bài học thì lấy chỗ học xa nhất.
+   * Khi bản trên máy thắng, hoặc bản gộp khác bản của máy chủ, bản ghi vẫn
+   * ở trạng thái chờ gửi để lần đồng bộ sau đưa lên.
    */
-  merge(collection, remote) {
+  merge(collection, remote, { silent = false } = {}) {
     const local = coll(collection)[remote.id];
     let winner = remote;
+    let upload = false;
     if (local) {
       if (collection === "progress") {
         winner = { ...remote, ...local };
         winner.done = Boolean(local.done || remote.done);
         winner.step = Math.max(local.step || 0, remote.step || 0);
+        winner.deleted = Boolean(local.deleted && remote.deleted);
         winner.updatedAt = Math.max(local.updatedAt, remote.updatedAt);
+        upload = winner.done !== Boolean(remote.done) || winner.step !== (remote.step || 0) || local.updatedAt > remote.updatedAt;
       } else if (local.updatedAt > remote.updatedAt) {
         winner = local;
+        upload = true;
       }
     }
-    coll(collection)[remote.id] = { ...winner, syncedAt: Date.now() };
+    coll(collection)[remote.id] = { ...winner, syncedAt: upload ? null : Date.now() };
+    if (!silent) save();
+  },
+
+  /** Gộp nhiều bản ghi từ máy chủ rồi lưu một lần. items: [{collection, record}]. */
+  mergeMany(items) {
+    for (const { collection, record } of items) this.merge(collection, record, { silent: true });
+    if (items.length) save();
+  },
+
+  /** Đánh dấu đã gửi, trừ khi bản ghi vừa được sửa tiếp trong lúc gửi. */
+  markSynced(items) {
+    const now = Date.now();
+    for (const { collection, id, updatedAt } of items) {
+      const rec = coll(collection)[id];
+      if (rec && rec.updatedAt === updatedAt) rec.syncedAt = now;
+    }
+    if (items.length) save();
+  },
+
+  /** Thông tin đồng bộ của máy này: tài khoản đang giữ dữ liệu và mốc đã tải về. */
+  get sync() {
+    return state.sync || {};
+  },
+
+  setSync(fields) {
+    state.sync = { ...(state.sync || {}), ...fields };
+    save();
+  },
+
+  /** Xóa dữ liệu học trên máy này (dùng khi đăng xuất hoặc đổi tài khoản). */
+  reset() {
+    state = { ...emptyState(), deviceId: state.deviceId };
     save();
   },
 
