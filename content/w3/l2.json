@@ -1,0 +1,1426 @@
+{
+  "id": "w3-l2",
+  "title": "Thirteen hay thirty?",
+  "goal": "Hết bài này, bạn đếm được các số tròn chục tới 100, nghe ra thirteen với thirty, và hỏi lại được khi chưa chắc.",
+  "speakers": {
+    "doc": {
+      "name": "",
+      "voice": "af_heart"
+    },
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "staff": {
+      "name": "Nhân viên",
+      "voice": "af_jessica"
+    }
+  },
+  "listenNote": "Một đoạn hội thoại ngắn nghe ba lượt, chín số tròn chục và bảy cặp số dễ lẫn",
+  "audio": {
+    "d1": {
+      "text": "Your total is fifteen dollars.",
+      "voice": "af_jessica"
+    },
+    "d2": {
+      "text": "Sorry? Fifteen or fifty?",
+      "voice": "af_heart",
+      "ipa": "sˈɑːɹi? fˌɪftˈiːn ɔːɹ fˈɪfti?"
+    },
+    "d3": {
+      "text": "Fifteen. One five.",
+      "voice": "af_jessica",
+      "ipa": "fˌɪftˈiːn. wˈʌn fˈaɪv"
+    },
+    "d4": {
+      "text": "OK. Thank you.",
+      "voice": "af_heart"
+    },
+    "twenty": {
+      "text": "twenty",
+      "voice": "af_bella",
+      "ipa": "twˈɛnti."
+    },
+    "twenty__2": {
+      "text": "twenty",
+      "voice": "am_michael",
+      "ipa": "twˈɛnti."
+    },
+    "twenty__3": {
+      "text": "twenty",
+      "voice": "af_sarah",
+      "ipa": "twˈɛnti."
+    },
+    "twenty__4": {
+      "text": "twenty",
+      "voice": "am_adam",
+      "ipa": "twˈɛnti."
+    },
+    "thirty": {
+      "text": "thirty",
+      "voice": "af_bella",
+      "ipa": "θˈɜːɾi."
+    },
+    "thirty__2": {
+      "text": "thirty",
+      "voice": "am_michael",
+      "ipa": "θˈɜːɾi."
+    },
+    "thirty__3": {
+      "text": "thirty",
+      "voice": "af_sarah",
+      "ipa": "θˈɜːɾi."
+    },
+    "thirty__4": {
+      "text": "thirty",
+      "voice": "am_adam",
+      "ipa": "θˈɜːɾi."
+    },
+    "forty": {
+      "text": "forty",
+      "voice": "af_bella",
+      "ipa": "fˈɔːɹɾi."
+    },
+    "forty__2": {
+      "text": "forty",
+      "voice": "am_michael",
+      "ipa": "fˈɔːɹɾi."
+    },
+    "forty__3": {
+      "text": "forty",
+      "voice": "af_sarah",
+      "ipa": "fˈɔːɹɾi."
+    },
+    "forty__4": {
+      "text": "forty",
+      "voice": "am_adam",
+      "ipa": "fˈɔːɹɾi."
+    },
+    "fifty": {
+      "text": "fifty",
+      "voice": "af_bella",
+      "ipa": "fˈɪfti."
+    },
+    "fifty__2": {
+      "text": "fifty",
+      "voice": "am_michael",
+      "ipa": "fˈɪfti."
+    },
+    "fifty__3": {
+      "text": "fifty",
+      "voice": "af_sarah",
+      "ipa": "fˈɪfti."
+    },
+    "fifty__4": {
+      "text": "fifty",
+      "voice": "am_adam",
+      "ipa": "fˈɪfti."
+    },
+    "sixty": {
+      "text": "sixty",
+      "voice": "af_bella",
+      "ipa": "sˈɪksti."
+    },
+    "sixty__2": {
+      "text": "sixty",
+      "voice": "am_michael",
+      "ipa": "sˈɪksti."
+    },
+    "sixty__3": {
+      "text": "sixty",
+      "voice": "am_adam",
+      "ipa": "sˈɪksti."
+    },
+    "sixty__4": {
+      "text": "sixty",
+      "voice": "af_heart",
+      "ipa": "sˈɪksti."
+    },
+    "seventy": {
+      "text": "seventy",
+      "voice": "af_bella",
+      "ipa": "sˈɛvənti."
+    },
+    "seventy__2": {
+      "text": "seventy",
+      "voice": "am_michael",
+      "ipa": "sˈɛvənti."
+    },
+    "seventy__3": {
+      "text": "seventy",
+      "voice": "af_sarah",
+      "ipa": "sˈɛvənti."
+    },
+    "seventy__4": {
+      "text": "seventy",
+      "voice": "am_adam",
+      "ipa": "sˈɛvənti."
+    },
+    "eighty": {
+      "text": "eighty",
+      "voice": "af_bella",
+      "ipa": "ˈeɪɾi."
+    },
+    "eighty__2": {
+      "text": "eighty",
+      "voice": "am_michael",
+      "ipa": "ˈeɪɾi."
+    },
+    "eighty__3": {
+      "text": "eighty",
+      "voice": "am_adam",
+      "ipa": "ˈeɪɾi."
+    },
+    "eighty__4": {
+      "text": "eighty",
+      "voice": "af_heart",
+      "ipa": "ˈeɪɾi."
+    },
+    "ninety": {
+      "text": "ninety",
+      "voice": "af_bella",
+      "ipa": "nˈaɪnti."
+    },
+    "ninety__2": {
+      "text": "ninety",
+      "voice": "am_michael",
+      "ipa": "nˈaɪnti."
+    },
+    "ninety__3": {
+      "text": "ninety",
+      "voice": "af_sarah",
+      "ipa": "nˈaɪnti."
+    },
+    "ninety__4": {
+      "text": "ninety",
+      "voice": "am_adam",
+      "ipa": "nˈaɪnti."
+    },
+    "thirteen": {
+      "text": "thirteen",
+      "voice": "af_bella",
+      "ipa": "θˌɜːtˈiːn."
+    },
+    "thirteen__2": {
+      "text": "thirteen",
+      "voice": "am_michael",
+      "ipa": "θˌɜːtˈiːn."
+    },
+    "thirteen__3": {
+      "text": "thirteen",
+      "voice": "af_sarah",
+      "ipa": "θˌɜːtˈiːn."
+    },
+    "thirteen__4": {
+      "text": "thirteen",
+      "voice": "am_adam",
+      "ipa": "θˌɜːtˈiːn."
+    },
+    "fourteen": {
+      "text": "fourteen",
+      "voice": "af_bella",
+      "ipa": "fˌɔːɹtˈiːn."
+    },
+    "fourteen__2": {
+      "text": "fourteen",
+      "voice": "am_michael",
+      "ipa": "fˌɔːɹtˈiːn."
+    },
+    "fourteen__3": {
+      "text": "fourteen",
+      "voice": "af_sarah",
+      "ipa": "fˌɔːɹtˈiːn."
+    },
+    "fourteen__4": {
+      "text": "fourteen",
+      "voice": "am_adam",
+      "ipa": "fˌɔːɹtˈiːn."
+    },
+    "fifteen": {
+      "text": "fifteen",
+      "voice": "af_bella",
+      "ipa": "fˌɪftˈiːn."
+    },
+    "fifteen__2": {
+      "text": "fifteen",
+      "voice": "am_michael",
+      "ipa": "fˌɪftˈiːn."
+    },
+    "fifteen__3": {
+      "text": "fifteen",
+      "voice": "af_sarah",
+      "ipa": "fˌɪftˈiːn."
+    },
+    "fifteen__4": {
+      "text": "fifteen",
+      "voice": "am_adam",
+      "ipa": "fˌɪftˈiːn."
+    },
+    "sixteen": {
+      "text": "sixteen",
+      "voice": "af_bella",
+      "ipa": "sˌɪkstˈiːn."
+    },
+    "sixteen__2": {
+      "text": "sixteen",
+      "voice": "am_michael",
+      "ipa": "sˌɪkstˈiːn."
+    },
+    "sixteen__3": {
+      "text": "sixteen",
+      "voice": "af_sarah",
+      "ipa": "sˌɪkstˈiːn."
+    },
+    "sixteen__4": {
+      "text": "sixteen",
+      "voice": "am_adam",
+      "ipa": "sˌɪkstˈiːn."
+    },
+    "seventeen": {
+      "text": "seventeen",
+      "voice": "af_bella",
+      "ipa": "sˌɛvəntˈiːn."
+    },
+    "seventeen__2": {
+      "text": "seventeen",
+      "voice": "am_michael",
+      "ipa": "sˌɛvəntˈiːn."
+    },
+    "seventeen__3": {
+      "text": "seventeen",
+      "voice": "af_sarah",
+      "ipa": "sˌɛvəntˈiːn."
+    },
+    "seventeen__4": {
+      "text": "seventeen",
+      "voice": "am_adam",
+      "ipa": "sˌɛvəntˈiːn."
+    },
+    "eighteen": {
+      "text": "eighteen",
+      "voice": "af_bella",
+      "ipa": "ˌeɪtˈiːn."
+    },
+    "eighteen__2": {
+      "text": "eighteen",
+      "voice": "am_michael",
+      "ipa": "ˌeɪtˈiːn."
+    },
+    "eighteen__3": {
+      "text": "eighteen",
+      "voice": "af_sarah",
+      "ipa": "ˌeɪtˈiːn."
+    },
+    "eighteen__4": {
+      "text": "eighteen",
+      "voice": "am_adam",
+      "ipa": "ˌeɪtˈiːn."
+    },
+    "nineteen": {
+      "text": "nineteen",
+      "voice": "af_bella",
+      "ipa": "nˌaɪntˈiːn."
+    },
+    "nineteen__2": {
+      "text": "nineteen",
+      "voice": "am_michael",
+      "ipa": "nˌaɪntˈiːn."
+    },
+    "nineteen__3": {
+      "text": "nineteen",
+      "voice": "af_sarah",
+      "ipa": "nˌaɪntˈiːn."
+    },
+    "nineteen__4": {
+      "text": "nineteen",
+      "voice": "am_adam",
+      "ipa": "nˌaɪntˈiːn."
+    },
+    "one_hundred": {
+      "text": "one hundred",
+      "voice": "af_bella",
+      "ipa": "wˈʌn hˈʌndɹəd"
+    },
+    "p_thirteen": {
+      "text": "thirteen, thirty, thirteen, thirty.",
+      "voice": "af_bella",
+      "spell": [
+        "θˌɜːtˈiːn.",
+        "θˈɜːɾi.",
+        "θˌɜːtˈiːn.",
+        "θˈɜːɾi."
+      ],
+      "gap": 0.45
+    },
+    "p_fourteen": {
+      "text": "fourteen, forty, fourteen, forty.",
+      "voice": "af_bella",
+      "spell": [
+        "fˌɔːɹtˈiːn.",
+        "fˈɔːɹɾi.",
+        "fˌɔːɹtˈiːn.",
+        "fˈɔːɹɾi."
+      ],
+      "gap": 0.45
+    },
+    "p_fifteen": {
+      "text": "fifteen, fifty, fifteen, fifty.",
+      "voice": "af_bella",
+      "spell": [
+        "fˌɪftˈiːn.",
+        "fˈɪfti.",
+        "fˌɪftˈiːn.",
+        "fˈɪfti."
+      ],
+      "gap": 0.45
+    },
+    "p_sixteen": {
+      "text": "sixteen, sixty, sixteen, sixty.",
+      "voice": "af_bella",
+      "spell": [
+        "sˌɪkstˈiːn.",
+        "sˈɪksti.",
+        "sˌɪkstˈiːn.",
+        "sˈɪksti."
+      ],
+      "gap": 0.45
+    },
+    "p_seventeen": {
+      "text": "seventeen, seventy, seventeen, seventy.",
+      "voice": "af_bella",
+      "spell": [
+        "sˌɛvəntˈiːn.",
+        "sˈɛvənti.",
+        "sˌɛvəntˈiːn.",
+        "sˈɛvənti."
+      ],
+      "gap": 0.45
+    },
+    "p_eighteen": {
+      "text": "eighteen, eighty, eighteen, eighty.",
+      "voice": "af_bella",
+      "spell": [
+        "ˌeɪtˈiːn.",
+        "ˈeɪɾi.",
+        "ˌeɪtˈiːn.",
+        "ˈeɪɾi."
+      ],
+      "gap": 0.45
+    },
+    "p_nineteen": {
+      "text": "nineteen, ninety, nineteen, ninety.",
+      "voice": "af_bella",
+      "spell": [
+        "nˌaɪntˈiːn.",
+        "nˈaɪnti.",
+        "nˌaɪntˈiːn.",
+        "nˈaɪnti."
+      ],
+      "gap": 0.45
+    },
+    "one_five_q": {
+      "text": "One five or five zero?",
+      "voice": "af_heart"
+    },
+    "sit": {
+      "text": "sit",
+      "voice": "af_bella",
+      "ipa": "sˈɪt."
+    },
+    "sit__2": {
+      "text": "sit",
+      "voice": "am_michael",
+      "ipa": "sˈɪt."
+    },
+    "sit__3": {
+      "text": "sit",
+      "voice": "af_sarah",
+      "ipa": "sˈɪt."
+    },
+    "sit__4": {
+      "text": "sit",
+      "voice": "am_adam",
+      "ipa": "sˈɪt."
+    },
+    "bet": {
+      "text": "bet",
+      "voice": "af_sarah",
+      "ipa": "bˈɛt."
+    },
+    "bet__2": {
+      "text": "bet",
+      "voice": "am_michael",
+      "ipa": "bˈɛt."
+    },
+    "chip": {
+      "text": "chip",
+      "voice": "af_bella",
+      "ipa": "tʃˈɪp.",
+      "cut": true
+    },
+    "chip__2": {
+      "text": "chip",
+      "voice": "am_michael",
+      "ipa": "tʃˈɪp."
+    },
+    "chip__3": {
+      "text": "chip",
+      "voice": "am_adam",
+      "ipa": "tʃˈɪp."
+    },
+    "chip__4": {
+      "text": "chip",
+      "voice": "af_heart",
+      "ipa": "tʃˈɪp.",
+      "cut": true
+    },
+    "three": {
+      "text": "three",
+      "voice": "af_heart",
+      "ipa": "θɹˈiː.",
+      "cut": true
+    },
+    "t40": {
+      "text": "Your total is forty dollars.",
+      "voice": "af_jessica"
+    },
+    "t13": {
+      "text": "Your total is thirteen dollars.",
+      "voice": "af_jessica"
+    },
+    "m_tens": {
+      "text": "twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred.",
+      "voice": "af_bella",
+      "spell": [
+        "twˈɛnti.",
+        "θˈɜːɾi.",
+        "fˈɔːɹɾi.",
+        "fˈɪfti.",
+        "sˈɪksti.",
+        "sˈɛvənti.",
+        "ˈeɪɾi.",
+        "nˈaɪnti.",
+        "wˈʌn hˈʌndɹəd."
+      ],
+      "gap": 0.3
+    },
+    "m_ask": {
+      "text": "Sorry? Fifteen or fifty?",
+      "voice": "af_heart",
+      "ipa": "sˈɑːɹi? fˌɪftˈiːn ɔːɹ fˈɪfti?"
+    },
+    "w_ask": {
+      "text": "Fifteen or fifty?",
+      "voice": "af_heart",
+      "ipa": "fˌɪftˈiːn ɔːɹ fˈɪfti?"
+    },
+    "one_five": {
+      "text": "One five.",
+      "voice": "af_jessica",
+      "ipa": "wˈʌn fˈaɪv"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Mười lăm hay năm mươi",
+          "body": [
+            "Ở quầy tính tiền, Lan nghe chưa rõ tổng tiền nên hỏi lại. Bạn nghe đoạn hội thoại ba lượt, rồi nghe các số tròn chục và bảy cặp số dễ lẫn.",
+            "Ở phần các cặp số, bạn bấm Nghe cả đoạn để nghe từng cặp đọc theo thứ tự A, B, A, B. Bạn cũng bấm được vào từng số để nghe riêng."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Mười lăm hay năm mươi, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "d1",
+              "chunks": [
+                {
+                  "en": "Your total",
+                  "vi": "tổng cộng của chị"
+                },
+                {
+                  "en": "is",
+                  "vi": "là"
+                },
+                {
+                  "en": "fifteen dollars.",
+                  "vi": "mười lăm đô."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "chunks": [
+                {
+                  "en": "Sorry?",
+                  "vi": "chị nói gì cơ?"
+                },
+                {
+                  "en": "Fifteen",
+                  "vi": "mười lăm"
+                },
+                {
+                  "en": "or",
+                  "vi": "hay"
+                },
+                {
+                  "en": "fifty?",
+                  "vi": "năm mươi?"
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "d3",
+              "chunks": [
+                {
+                  "en": "Fifteen.",
+                  "vi": "mười lăm."
+                },
+                {
+                  "en": "One five.",
+                  "vi": "một, năm."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "chunks": [
+                {
+                  "en": "OK.",
+                  "vi": "vâng."
+                },
+                {
+                  "en": "Thank you.",
+                  "vi": "cảm ơn chị."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Mười lăm hay năm mươi, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "d1",
+              "vi": "Tổng cộng của chị là mười lăm đô."
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "vi": "Chị nói gì cơ? Mười lăm hay năm mươi?"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d3",
+              "vi": "Mười lăm. Một, năm."
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "vi": "Vâng. Cảm ơn chị."
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Mười lăm hay năm mươi, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "d1"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d3"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4"
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Các số tròn chục",
+          "layout": "grid",
+          "lines": [
+            {
+              "speaker": "doc",
+              "audio": "twenty",
+              "chunks": [
+                {
+                  "en": "twenty",
+                  "vi": "20 · /ˈtwɛnti/",
+                  "audio": "twenty"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "thirty",
+              "chunks": [
+                {
+                  "en": "thirty",
+                  "vi": "30 · /ˈθɜːrti/",
+                  "audio": "thirty"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "forty",
+              "chunks": [
+                {
+                  "en": "forty",
+                  "vi": "40 · /ˈfɔːrti/",
+                  "audio": "forty"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "fifty",
+              "chunks": [
+                {
+                  "en": "fifty",
+                  "vi": "50 · /ˈfɪfti/",
+                  "audio": "fifty"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "sixty",
+              "chunks": [
+                {
+                  "en": "sixty",
+                  "vi": "60 · /ˈsɪksti/",
+                  "audio": "sixty"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "seventy",
+              "chunks": [
+                {
+                  "en": "seventy",
+                  "vi": "70 · /ˈsɛvənti/",
+                  "audio": "seventy"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "eighty",
+              "chunks": [
+                {
+                  "en": "eighty",
+                  "vi": "80 · /ˈeɪti/",
+                  "audio": "eighty"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "ninety",
+              "chunks": [
+                {
+                  "en": "ninety",
+                  "vi": "90 · /ˈnaɪnti/",
+                  "audio": "ninety"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "one_hundred",
+              "chunks": [
+                {
+                  "en": "one hundred",
+                  "vi": "100 · /wʌn ˈhʌndrəd/",
+                  "audio": "one_hundred"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Bảy cặp số dễ lẫn",
+          "layout": "pairs",
+          "lines": [
+            {
+              "speaker": "doc",
+              "audio": "p_thirteen",
+              "chunks": [
+                {
+                  "en": "thirteen",
+                  "vi": "13",
+                  "audio": "thirteen"
+                },
+                {
+                  "en": "thirty",
+                  "vi": "30",
+                  "audio": "thirty"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_fourteen",
+              "chunks": [
+                {
+                  "en": "fourteen",
+                  "vi": "14",
+                  "audio": "fourteen"
+                },
+                {
+                  "en": "forty",
+                  "vi": "40",
+                  "audio": "forty"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_fifteen",
+              "chunks": [
+                {
+                  "en": "fifteen",
+                  "vi": "15",
+                  "audio": "fifteen"
+                },
+                {
+                  "en": "fifty",
+                  "vi": "50",
+                  "audio": "fifty"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_sixteen",
+              "chunks": [
+                {
+                  "en": "sixteen",
+                  "vi": "16",
+                  "audio": "sixteen"
+                },
+                {
+                  "en": "sixty",
+                  "vi": "60",
+                  "audio": "sixty"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_seventeen",
+              "chunks": [
+                {
+                  "en": "seventeen",
+                  "vi": "17",
+                  "audio": "seventeen"
+                },
+                {
+                  "en": "seventy",
+                  "vi": "70",
+                  "audio": "seventy"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_eighteen",
+              "chunks": [
+                {
+                  "en": "eighteen",
+                  "vi": "18",
+                  "audio": "eighteen"
+                },
+                {
+                  "en": "eighty",
+                  "vi": "80",
+                  "audio": "eighty"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_nineteen",
+              "chunks": [
+                {
+                  "en": "nineteen",
+                  "vi": "19",
+                  "audio": "nineteen"
+                },
+                {
+                  "en": "ninety",
+                  "vi": "90",
+                  "audio": "ninety"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoc",
+      "title": "Học",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Vì sao cặp này đáng luyện",
+          "body": [
+            "{{fifteen}} và {{fifty}} nghe gần giống nhau, mà nghe nhầm thì 15 đô thành 50 đô.",
+            "Chính người nói tiếng Anh cũng hay phải hỏi lại những cặp số này, nên hỏi lại là chuyện bình thường."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Các số tròn chục",
+          "body": [
+            "Số tròn chục kết thúc bằng ty: {{twenty}}, {{thirty}}, {{forty}}, {{fifty}}, {{sixty}}, {{seventy}}, {{eighty}}, {{ninety}}. Một trăm là {{one_hundred}}.",
+            "Về chữ viết, forty không có chữ u, dù four và fourteen có."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "teen dài, ty ngắn",
+          "body": [
+            "Đuôi teen đọc dài và có âm /n/ ở cuối: {{thirteen}}. Đuôi ty đọc ngắn, nhẹ, và không có /n/: {{thirty}}.",
+            "Bạn nghe liền từng cặp: {{p_thirteen}} {{p_fifteen}} {{p_eighteen}}"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Chỗ nhấn",
+          "body": [
+            "Số tròn chục luôn nhấn ở âm tiết đầu: THIR-ty, FIF-ty. Số có teen, khi đứng riêng, nhấn ở teen: thir-TEEN, fif-TEEN.",
+            "Trong một câu dài, người nói có lúc nhấn số có teen ở âm tiết đầu. Vì vậy khi nghe, bạn dựa trước hết vào âm /n/ cuối và độ dài của đuôi."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Chữ t đọc rất nhẹ",
+          "body": [
+            "Nhiều người Mỹ đọc chữ t trong {{thirty}}, {{forty}}, {{eighty}} rất nhẹ, gần như /d/. Ngoài đời bạn cũng sẽ gặp người đọc twenty gần như không có chữ t thứ hai.",
+            "Bạn chỉ cần nhận ra điều này khi nghe, chưa cần đọc theo."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Hỏi lại",
+          "body": [
+            "Khi chưa chắc, bạn hỏi lại bằng cách nêu cả hai số: {{d2|Chị nói gì cơ? Mười lăm hay năm mươi?}}",
+            "Người kia thường đáp bằng cách đọc từng chữ số: {{d3|Mười lăm. Một, năm.}} Bạn cũng tự hỏi theo cách ấy được: {{one_five_q|Một năm hay năm không?}}"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luyen",
+      "title": "Luyện",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Ôn tai, rồi tới các cặp số",
+          "body": [
+            "Bốn câu đầu ôn lại những cặp từ của tuần 1 và tuần 2. Sau đó là các cặp số của bài này.",
+            "Mỗi lần mở một câu, bạn nghe một giọng đọc khác nhau, giọng nam hoặc giọng nữ."
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "sit",
+          "layout": "row",
+          "options": [
+            {
+              "text": "seat"
+            },
+            {
+              "text": "sit",
+              "correct": true
+            }
+          ],
+          "explain": "sit có âm /ɪ/ ngắn.",
+          "review": [
+            "w1-l4/sit"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "bet",
+          "layout": "row",
+          "options": [
+            {
+              "text": "bed"
+            },
+            {
+              "text": "bet",
+              "correct": true
+            }
+          ],
+          "explain": "bet có nguyên âm ngắn hơn và kết thúc bằng /t/.",
+          "review": [
+            "w2-l2/bed"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "chip",
+          "layout": "row",
+          "options": [
+            {
+              "text": "ship"
+            },
+            {
+              "text": "chip",
+              "correct": true
+            }
+          ],
+          "explain": "chip bắt đầu bằng /tʃ/, có một cú chặn ở đầu.",
+          "review": [
+            "w2-l4/she"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "three",
+          "layout": "row",
+          "options": [
+            {
+              "text": "three",
+              "correct": true
+            },
+            {
+              "text": "tree"
+            }
+          ],
+          "explain": "three có âm /θ/: đầu lưỡi giữa hai hàm răng.",
+          "review": [
+            "w1-l6/3"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một số rồi chọn số bạn vừa nghe.",
+          "audio": "thirty",
+          "layout": "row",
+          "options": [
+            {
+              "text": "13"
+            },
+            {
+              "text": "30",
+              "correct": true
+            }
+          ],
+          "explain": "thirty là 30: đuôi ngắn, không có /n/.",
+          "review": [
+            "w3-l2/30",
+            "w3-l2/13-30"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một số rồi chọn số bạn vừa nghe.",
+          "audio": "fourteen",
+          "layout": "row",
+          "options": [
+            {
+              "text": "14",
+              "correct": true
+            },
+            {
+              "text": "40"
+            }
+          ],
+          "explain": "fourteen là 14: có âm /n/ ở cuối và đuôi dài.",
+          "review": [
+            "w3-l1/14",
+            "w3-l2/13-30"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một số rồi chọn số bạn vừa nghe.",
+          "audio": "fifteen",
+          "layout": "row",
+          "options": [
+            {
+              "text": "15",
+              "correct": true
+            },
+            {
+              "text": "50"
+            }
+          ],
+          "explain": "fifteen là 15: có âm /n/ ở cuối và đuôi dài.",
+          "review": [
+            "w3-l1/15",
+            "w3-l2/13-30"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một số rồi chọn số bạn vừa nghe.",
+          "audio": "sixty",
+          "layout": "row",
+          "options": [
+            {
+              "text": "16"
+            },
+            {
+              "text": "60",
+              "correct": true
+            }
+          ],
+          "explain": "sixty là 60: đuôi ngắn, không có /n/.",
+          "review": [
+            "w3-l2/60",
+            "w3-l2/13-30"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một số rồi chọn số bạn vừa nghe.",
+          "audio": "seventeen",
+          "layout": "row",
+          "options": [
+            {
+              "text": "17",
+              "correct": true
+            },
+            {
+              "text": "70"
+            }
+          ],
+          "explain": "seventeen là 17: có âm /n/ ở cuối và đuôi dài.",
+          "review": [
+            "w3-l1/17",
+            "w3-l2/13-30"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một số rồi chọn số bạn vừa nghe.",
+          "audio": "eighty",
+          "layout": "row",
+          "options": [
+            {
+              "text": "18"
+            },
+            {
+              "text": "80",
+              "correct": true
+            }
+          ],
+          "explain": "eighty là 80: đuôi ngắn, không có /n/.",
+          "review": [
+            "w3-l2/80",
+            "w3-l2/13-30"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một số rồi chọn số bạn vừa nghe.",
+          "audio": "ninety",
+          "layout": "row",
+          "options": [
+            {
+              "text": "19"
+            },
+            {
+              "text": "90",
+              "correct": true
+            }
+          ],
+          "explain": "ninety là 90: đuôi ngắn, không có /n/.",
+          "review": [
+            "w3-l2/90",
+            "w3-l2/13-30"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe hai số. Hai số giống nhau hay khác nhau?",
+          "audio": [
+            "fifteen",
+            "fifty"
+          ],
+          "layout": "row",
+          "options": [
+            {
+              "text": "Giống"
+            },
+            {
+              "text": "Khác",
+              "correct": true
+            }
+          ],
+          "explain": "Số đầu là fifteen (15), số sau là fifty (50).",
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe người thu ngân rồi chọn tổng tiền.",
+          "tags": true,
+          "audio": "t40",
+          "layout": "row",
+          "options": [
+            {
+              "text": "$14"
+            },
+            {
+              "text": "$40",
+              "correct": true
+            }
+          ],
+          "explain": "Your total is forty dollars: 40 đô.",
+          "review": [
+            "w3-l2/40"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe người thu ngân rồi chọn tổng tiền.",
+          "tags": true,
+          "audio": "t13",
+          "layout": "row",
+          "options": [
+            {
+              "text": "$13",
+              "correct": true
+            },
+            {
+              "text": "$30"
+            }
+          ],
+          "explain": "Your total is thirteen dollars: 13 đô. Bạn nghe được âm /n/ trước dollars.",
+          "review": [
+            "w3-l1/13"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Bạn đọc theo mẫu, thu âm lại, rồi nghe bản thu. Với các cặp số, bạn đọc số có teen dài và rõ âm /n/, số có ty ngắn và gọn."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "tens",
+          "prompt": "Đọc các số tròn chục.",
+          "model": "m_tens",
+          "say": "twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred",
+          "focus": "Nghe xem mỗi số tròn chục có nhấn ở âm tiết đầu không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "p13",
+          "prompt": "Đọc cặp thirteen và thirty.",
+          "model": "p_thirteen",
+          "say": "thirteen, thirty, thirteen, thirty",
+          "focus": "Nghe xem số có teen có âm /n/ ở cuối và dài hơn số có ty không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "p15",
+          "prompt": "Đọc cặp fifteen và fifty.",
+          "model": "p_fifteen",
+          "say": "fifteen, fifty, fifteen, fifty",
+          "focus": "Nghe xem số có teen có âm /n/ ở cuối và dài hơn số có ty không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "p18",
+          "prompt": "Đọc cặp eighteen và eighty.",
+          "model": "p_eighteen",
+          "say": "eighteen, eighty, eighteen, eighty",
+          "focus": "Nghe xem số có teen có âm /n/ ở cuối và dài hơn số có ty không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "ask",
+          "prompt": "Người thu ngân báo tổng tiền mà bạn nghe chưa rõ. Bạn hỏi lại.",
+          "ask": "d1",
+          "model": "m_ask",
+          "say": "Sorry? Fifteen or fifty?",
+          "focus": "Nghe xem hai số trong câu của bạn có khác nhau rõ không."
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe một số rồi gõ lại bằng chữ số.",
+          "audio": "forty",
+          "answer": "40",
+          "review": [
+            "w3-l2/40"
+          ],
+          "vary": true
+        },
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe một số rồi gõ lại bằng chữ số.",
+          "audio": "sixteen",
+          "answer": "16",
+          "review": [
+            "w3-l1/16"
+          ],
+          "vary": true
+        },
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe một số rồi gõ lại bằng chữ số.",
+          "audio": "ninety",
+          "answer": "90",
+          "review": [
+            "w3-l2/90"
+          ],
+          "vary": true
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "w_ask",
+          "answer": "Fifteen or fifty?",
+          "review": [
+            "w3-l2/fifteen-or-fifty"
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "30",
+      "en": "thirty",
+      "vi": "30 /ˈθɜːrti/",
+      "audio": "thirty"
+    },
+    {
+      "id": "40",
+      "en": "forty",
+      "vi": "40 /ˈfɔːrti/",
+      "audio": "forty"
+    },
+    {
+      "id": "50",
+      "en": "fifty",
+      "vi": "50 /ˈfɪfti/",
+      "audio": "fifty"
+    },
+    {
+      "id": "60",
+      "en": "sixty",
+      "vi": "60 /ˈsɪksti/",
+      "audio": "sixty"
+    },
+    {
+      "id": "70",
+      "en": "seventy",
+      "vi": "70 /ˈsɛvənti/",
+      "audio": "seventy"
+    },
+    {
+      "id": "80",
+      "en": "eighty",
+      "vi": "80 /ˈeɪti/",
+      "audio": "eighty"
+    },
+    {
+      "id": "90",
+      "en": "ninety",
+      "vi": "90 /ˈnaɪnti/",
+      "audio": "ninety"
+    },
+    {
+      "id": "100",
+      "en": "one hundred",
+      "vi": "100 /wʌn ˈhʌndrəd/",
+      "audio": "one_hundred"
+    },
+    {
+      "id": "13-30",
+      "en": "thirteen, thirty",
+      "vi": "13 và 30: teen dài, có /n/ cuối; ty ngắn",
+      "audio": "p_thirteen"
+    },
+    {
+      "id": "fifteen-or-fifty",
+      "en": "Fifteen or fifty?",
+      "vi": "Mười lăm hay năm mươi? (hỏi lại)",
+      "audio": "w_ask"
+    },
+    {
+      "id": "one-five",
+      "en": "One five.",
+      "vi": "Một, năm. (đọc từng chữ số của 15)",
+      "audio": "one_five"
+    }
+  ],
+  "canDo": [
+    "Đếm các số tròn chục từ 20 đến 100.",
+    "Nghe ra thirteen với thirty, fifteen với fifty.",
+    "Hỏi lại khi chưa chắc: Fifteen or fifty?"
+  ],
+  "realTask": "Hôm nay, mỗi lần nghe một con số có teen hoặc ty, như giá tiền, số phòng hay số xe buýt, bạn nhẩm lại xem đó là số nào. Nếu chưa chắc, bạn hỏi lại bằng câu vừa học, như Fifteen or fifty?"
+}

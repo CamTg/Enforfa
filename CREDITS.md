@@ -23,6 +23,13 @@ Tuần 2 dùng chúng như sau:
 - Bài 2 và bài 4 (phát âm) do Enforfa soạn. Cách luyện nghe với nhiều giọng đọc dựa trên các nghiên cứu về luyện nghe nhiều giọng (Uchihara, Karas và Thomson, 2025, Studies in Second Language Acquisition).
 - Phần tự đánh giá và bài điền chỗ trống ở bài 7 làm như tuần 1.
 
+Tuần 3 dùng chúng như sau:
+
+- Các đoạn hội thoại ở quầy tính tiền, các bài về số, giá tiền, nhãn giá và âm /f/ cuối từ do Enforfa soạn. Cách luyện các cặp số như thirteen và thirty với nhiều giọng đọc làm như bài phát âm của tuần 2.
+- Mục Nghe thêm ở bài 7 của ba tuần đầu dẫn tới các bài 1 đến 5 và bài 23 của Let's Learn English, Level 1. App chỉ đặt liên kết tới trang của VOA, không chép nội dung.
+- Mức thuế bán hàng 8,25 phần trăm ở Houston trong bài 6 và bài 7 là mức cao nhất mà luật Texas cho phép (6,25 phần trăm của bang cộng 2 phần trăm của địa phương), theo Texas Comptroller of Public Accounts.
+- Phần tự đánh giá và bài điền chỗ trống ở bài 7 làm như tuần 1.
+
 Danh sách tài liệu:
 
 - **Let's Learn English, Level 1**, Voice of America Learning English. Nội dung do VOA tự sản xuất thuộc phạm vi công cộng; tư liệu của bên thứ ba (như của Associated Press) thì không. Ghi nguồn: Voice of America (VOA). https://learningenglish.voanews.com/p/6021.html

@@ -58,16 +58,23 @@ export function renderLesson(root, lesson, { onExit: exitLesson, next: nextLesso
 
   // Đổi chuỗi có {{mã}} thành câu có cụm tiếng Anh bấm nghe được.
   // {{mã|nghĩa}} thêm một dòng nghĩa tiếng Việt nhỏ ngay dưới cụm ấy.
+  // [[$3.99]] vẽ một nhãn giá; [chữ](https://…) là đường dẫn mở ở thẻ mới.
   function richText(str) {
     const out = [];
     let last = 0;
-    for (const m of str.matchAll(/\{\{(\w+)(?:\|([^}]+))?\}\}/g)) {
+    for (const m of str.matchAll(/\{\{(\w+)(?:\|([^}]+))?\}\}|\[\[([^\]]+)\]\]|\[([^\]]+)\]\((https:\/\/[^)\s]+)\)/g)) {
       out.push(str.slice(last, m.index));
-      out.push(sayChip(text(m[1]), sound(m[1]), "", m[2] || ""));
+      if (m[1]) out.push(sayChip(text(m[1]), sound(m[1]), "", m[2] || ""));
+      else if (m[3]) out.push(priceTag(m[3]));
+      else out.push(h("a", { href: m[5], target: "_blank", rel: "noopener" }, m[4]));
       last = m.index + m[0].length;
     }
     out.push(str.slice(last));
     return out;
+  }
+  // Một nhãn giá như trên kệ hàng. Nhiều dòng thì cách nhau bằng dấu gạch đứng.
+  function priceTag(label, big = false) {
+    return h("span", { class: `price-tag${big ? " is-big" : ""}`, lang: "en" }, ...label.split("|").map((line) => h("span", {}, line.trim())));
   }
 
   const main = h("main", { class: "lesson-body", id: "main", tabindex: "-1" });
@@ -433,7 +440,7 @@ export function renderLesson(root, lesson, { onExit: exitLesson, next: nextLesso
             chooseEl,
           };
         }
-        chooseEl = h("button", { class: "option", type: "button", lang: "en", onclick: choose }, opt.text);
+        chooseEl = h("button", { class: `option${step.tags ? " option-tag" : ""}`, type: "button", lang: "en", onclick: choose }, step.tags ? priceTag(opt.text) : opt.text);
         return { node: chooseEl, chooseEl };
       });
       const optionEls = options.map((o) => o.chooseEl);
@@ -441,6 +448,7 @@ export function renderLesson(root, lesson, { onExit: exitLesson, next: nextLesso
         "section",
         { class: "step step-choose" },
         h("h1", {}, step.prompt),
+        step.tag && h("p", { class: "tag-row" }, priceTag(step.tag, true)),
         step.audio &&
           h(
             "button",
@@ -582,6 +590,7 @@ export function renderLesson(root, lesson, { onExit: exitLesson, next: nextLesso
         "section",
         { class: "step step-speak" },
         h("h1", {}, step.prompt),
+        step.tag && h("p", { class: "tag-row" }, priceTag(step.tag, true)),
         h("p", { class: "say-target", lang: "en" }, step.say),
         step.focus && h("p", { class: "say-focus" }, h("strong", {}, "Khi nghe lại bản thu: "), step.focus),
         h(
@@ -769,10 +778,11 @@ export function renderLesson(root, lesson, { onExit: exitLesson, next: nextLesso
         lang: "en",
         autocomplete: "off",
         autocorrect: "off",
-        autocapitalize: step.mode === "letters" ? "characters" : step.mode === "field" ? "words" : "sentences",
+        autocapitalize: step.mode === "letters" ? "characters" : step.mode === "field" ? "words" : step.mode === "number" ? "off" : "sentences",
+        inputmode: step.mode === "number" ? "decimal" : null,
         spellcheck: "false",
         enterkeyhint: "done",
-        "aria-label": step.label || "Câu bạn gõ",
+        "aria-label": step.label || (step.mode === "number" ? "Số bạn gõ" : "Câu bạn gõ"),
       });
       const feedback = h("div", { class: "feedback", role: "status" });
       const check = h("button", { class: "btn btn-secondary btn-wide", type: "button" }, "Kiểm tra");
@@ -835,6 +845,19 @@ export function renderLesson(root, lesson, { onExit: exitLesson, next: nextLesso
           );
           return;
         }
+        if (step.mode === "number") {
+          // Một con số hay một giá tiền gõ bằng chữ số: 12.50, $12.50 và 12,50 đều được.
+          const num = (t) => Number.parseFloat(t.replace(",", ".").replace(/[^0-9.]/g, ""));
+          if (num(typed) === num(step.answer)) return right();
+          wrong(step);
+          feedback.className = "feedback is-wrong";
+          feedback.replaceChildren(
+            h("p", {}, "Chưa đúng. Số đúng là:"),
+            h("p", { class: "write-answer", lang: "en" }, step.answer),
+            h("p", {}, "Bạn nghe lại rồi gõ thêm lần nữa nếu muốn.")
+          );
+          return;
+        }
         if (step.mode === "field") {
           // Ô trên mẫu đơn. Có đáp án thì so đáp án; không có thì người học ghi thông tin của mình.
           if (!step.answer) return right(step.done || "Đã điền.");
@@ -844,9 +867,14 @@ export function renderLesson(root, lesson, { onExit: exitLesson, next: nextLesso
           feedback.replaceChildren(h("p", {}, step.hint || "Chưa đúng. Ô này cần ghi:"), h("p", { class: "write-answer", lang: "en" }, step.answer));
           return;
         }
-        const expected = words(step.answer);
+        // Một chữ của câu đúng có thể thành hai chữ sau khi bỏ dấu (như $12.50),
+        // nên nhớ mỗi chữ đã bỏ dấu thuộc về chữ nào của câu đúng.
+        const answerTokens = step.answer.split(/\s+/);
+        const owner = [];
+        const expected = answerTokens.flatMap((w, i) => words(w).map((x) => (owner.push(i), x)));
         const got = words(typed);
-        const missed = missedWords(expected, got);
+        const missedFlat = missedWords(expected, got);
+        const missed = new Set([...missedFlat].map((k) => owner[k]));
         if (missed.size === 0 && got.length === expected.length) {
           feedback.className = "feedback is-right";
           feedback.replaceChildren(h("p", {}, "Đúng rồi."));
@@ -856,7 +884,7 @@ export function renderLesson(root, lesson, { onExit: exitLesson, next: nextLesso
         }
         wrong(step);
         feedback.className = "feedback is-wrong";
-        const shown = step.answer.split(/\s+/).map((w, i) =>
+        const shown = answerTokens.map((w, i) =>
           h("span", { class: missed.has(i) ? "diff-miss" : null }, w)
         );
         feedback.replaceChildren(
@@ -884,6 +912,7 @@ export function renderLesson(root, lesson, { onExit: exitLesson, next: nextLesso
             icon("play"),
             h("span", {}, "Nghe")
           ),
+        step.tag && h("p", { class: "tag-row" }, priceTag(step.tag, true)),
         step.mode === "intro" && h("p", { class: "hint" }, "Ví dụ: ", h("span", { lang: "en" }, step.example)),
         step.note && h("p", { class: "hint" }, step.note),
         step.mode === "field" ? h("label", { class: "form-field" }, h("span", { class: "form-label", lang: "en" }, step.label), input) : input,
@@ -1114,8 +1143,9 @@ const LIMIT_NOTE =
 function machineCheck(step) {
   // Tách câu mẫu thành từng chữ; phần trong ngoặc vuông như [tên bạn] không đem so.
   const tokens = step.say.match(/\[[^\]]*\][.,!?]?|\S+/g) || [];
-  const targets = tokens.map((t, i) => ({ text: t, i, skip: t.startsWith("["), norm: normalize(t) })).filter((t) => t.norm || t.skip);
-  const compared = targets.filter((t) => !t.skip);
+  // Mỗi chữ đem so nhớ nó thuộc chữ nào của câu mẫu: "$12.50" là một chữ trên
+  // màn hình nhưng là hai chữ khi so.
+  const compared = tokens.flatMap((t, i) => (t.startsWith("[") ? [] : words(t).map((norm) => ({ i, norm }))));
 
   const box = h("div", { class: "machine" });
   const button = h("button", { class: "btn btn-outline btn-wide", type: "button" }, icon("mic"), "Nói lại cho máy nghe");
@@ -1145,7 +1175,9 @@ function machineCheck(step) {
       const alts = await listenOnce(mode);
       if (!alts.length) throw "no-speech";
       const { alt, missed } = bestMatch(alts);
-      const heardIdx = new Set(compared.filter((_, k) => !missed.has(k)).map((t) => t.i));
+      // Một chữ của câu mẫu chỉ được tô khi máy nghe ra mọi phần của nó.
+      const lost = new Set(compared.filter((_, k) => missed.has(k)).map((t) => t.i));
+      const heardIdx = new Set(compared.map((t) => t.i).filter((i) => !lost.has(i)));
       const line = tokens.map((t, i) =>
         h("span", { class: t.startsWith("[") ? "machine-skip" : heardIdx.has(i) ? "machine-heard" : null }, t)
       );

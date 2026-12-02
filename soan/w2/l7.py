@@ -100,6 +100,11 @@ L.part("tongket", "Tổng kết", [
      "body": ["Bạn chọn một việc muốn làm được bằng tiếng Anh trong tuần tới, rồi gõ vào ô dưới đây.",
               "Bạn cũng chọn một chỗ học và một giờ học cố định mỗi ngày, như sau bữa tối ở bàn ăn hay trên xe buýt đi làm, và ghi luôn vào ô. Học cùng một giờ mỗi ngày thì dễ giữ đều hơn."],
      "label": "Mục tiêu và giờ học của bạn cho tuần sau", "placeholder": "Ví dụ: hỏi giá một món đồ bằng tiếng Anh; học lúc 8 giờ tối ở bàn ăn"},
+    text("Nghe thêm",
+         "Nếu còn thời gian, bạn xem hai bài của loạt Let's Learn English do VOA Learning English làm. Bài 4 hỏi tên đồ vật, bài 5 hỏi một người đang ở đâu: "
+         "[Lesson 4: What Is It?](https://learningenglish.voanews.com/a/lets-learn-english-lesson-4/3168920.html), "
+         "[Lesson 5: Where Are You?](https://learningenglish.voanews.com/a/lets-learn-english-lesson-5-where-are-you/3168971.html)",
+         "Hai bài ấy có những từ bạn chưa học. Bạn chỉ cần nghe ra các câu What is it? và Where are you? cùng câu trả lời. Liên kết mở trang của VOA và cần có mạng."),
 ])
 
 for id, en, vi, a in [("my", "my", "của tôi", "my"), ("in-my-bag", "It's in my bag.", "Nó ở trong túi tôi.", "in_my_bag"), ("see-you", "See you at home!", "Hẹn gặp bạn ở nhà!", "see_you")]:

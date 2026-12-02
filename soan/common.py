@@ -153,8 +153,13 @@ def text(title, *body):
     if title: d = {"type": "text", "title": title, "body": list(body)}
     return d
 
-def choose(prompt, options, correct, audio=None, explain=None, review=None, row=False, vary=False):
+def choose(prompt, options, correct, audio=None, explain=None, review=None, row=False, vary=False, tag=None, tags=False, at=None):
+    """at: đưa lựa chọn đúng tới vị trí này, để đáp án không luôn nằm đầu. tag: một nhãn giá hiện dưới câu hỏi. tags=True: mỗi lựa chọn vẽ thành một nhãn giá."""
+    if at is not None:
+        options = list(options); right = options.pop(correct); options.insert(at, right); correct = at
     d = {"type": "choose", "prompt": prompt}
+    if tag: d["tag"] = tag
+    if tags: d["tags"] = True
     if audio: d["audio"] = audio
     if row: d["layout"] = "row"
     d["options"] = [({"text": o, "correct": True} if i == correct else {"text": o}) for i, o in enumerate(options)]
@@ -176,8 +181,9 @@ def order(prompt, words, answer, audio, gloss, review=None):
     if review: d["review"] = review
     return d
 
-def speak(id, prompt, model, say, ask=None, focus=None, check=None):
+def speak(id, prompt, model, say, ask=None, focus=None, check=None, tag=None):
     d = {"type": "speak", "id": id, "prompt": prompt}
+    if tag: d["tag"] = tag
     if ask: d["ask"] = ask
     d["model"] = model; d["say"] = say
     if focus: d["focus"] = focus
@@ -186,6 +192,14 @@ def speak(id, prompt, model, say, ask=None, focus=None, check=None):
 
 def dictation(audio, answer, prompt="Nghe câu dưới đây rồi gõ lại.", review=None, vary=False):
     d = {"type": "write", "mode": "dictation", "prompt": prompt, "audio": audio, "answer": answer}
+    if review: d["review"] = review
+    if vary: d["vary"] = True
+    return d
+
+def number(audio, answer, prompt="Nghe rồi gõ lại bằng chữ số.", review=None, vary=False, note=None):
+    """Nghe một con số hay một giá tiền rồi gõ bằng chữ số. 12.50, $12.50 đều được."""
+    d = {"type": "write", "mode": "number", "prompt": prompt, "audio": audio, "answer": answer}
+    if note: d["note"] = note
     if review: d["review"] = review
     if vary: d["vary"] = True
     return d

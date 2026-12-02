@@ -1,0 +1,878 @@
+{
+  "id": "w3-l1",
+  "title": "Tổng cộng bao nhiêu?",
+  "goal": "Hết bài này, bạn đếm được từ 11 đến 20, nghe ra tổng tiền người thu ngân đọc, và đáp được lời chào của họ.",
+  "speakers": {
+    "doc": {
+      "name": "",
+      "voice": "af_heart"
+    },
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "staff": {
+      "name": "Nhân viên",
+      "voice": "af_jessica"
+    }
+  },
+  "listenNote": "Một đoạn hội thoại ở quầy tính tiền nghe ba lượt, và mười số từ 11 đến 20",
+  "audio": {
+    "d1": {
+      "text": "Hi. Do you have a bag?",
+      "voice": "af_jessica",
+      "contour": "rise"
+    },
+    "d2": {
+      "text": "Yes, I do.",
+      "voice": "af_heart"
+    },
+    "d3": {
+      "text": "Your total is twelve dollars.",
+      "voice": "af_jessica"
+    },
+    "d4": {
+      "text": "Twelve dollars. Here you go.",
+      "voice": "af_heart"
+    },
+    "d5": {
+      "text": "Thank you. Have a nice day!",
+      "voice": "af_jessica"
+    },
+    "d6": {
+      "text": "Thanks. You, too.",
+      "voice": "af_heart"
+    },
+    "eleven": {
+      "text": "eleven",
+      "voice": "af_bella",
+      "ipa": "ᵻlˈɛvən."
+    },
+    "twelve": {
+      "text": "twelve",
+      "voice": "af_bella",
+      "ipa": "twˈɛlv."
+    },
+    "thirteen": {
+      "text": "thirteen",
+      "voice": "af_bella",
+      "ipa": "θˌɜːtˈiːn."
+    },
+    "fourteen": {
+      "text": "fourteen",
+      "voice": "af_bella",
+      "ipa": "fˌɔːɹtˈiːn."
+    },
+    "fifteen": {
+      "text": "fifteen",
+      "voice": "af_bella",
+      "ipa": "fˌɪftˈiːn."
+    },
+    "sixteen": {
+      "text": "sixteen",
+      "voice": "af_bella",
+      "ipa": "sˌɪkstˈiːn."
+    },
+    "seventeen": {
+      "text": "seventeen",
+      "voice": "af_bella",
+      "ipa": "sˌɛvəntˈiːn."
+    },
+    "eighteen": {
+      "text": "eighteen",
+      "voice": "af_bella",
+      "ipa": "ˌeɪtˈiːn."
+    },
+    "nineteen": {
+      "text": "nineteen",
+      "voice": "af_bella",
+      "ipa": "nˌaɪntˈiːn."
+    },
+    "twenty": {
+      "text": "twenty",
+      "voice": "af_bella",
+      "ipa": "twˈɛnti."
+    },
+    "your_total": {
+      "text": "Your total is…",
+      "voice": "af_jessica",
+      "ipa": "jʊɹ tˈoʊɾəl ɪz"
+    },
+    "dollars": {
+      "text": "dollars",
+      "voice": "af_bella",
+      "ipa": "dˈɑːlɚz."
+    },
+    "twelve_dollars": {
+      "text": "twelve dollars",
+      "voice": "af_heart"
+    },
+    "nice_day": {
+      "text": "Have a nice day!",
+      "voice": "af_jessica"
+    },
+    "you_too": {
+      "text": "You, too.",
+      "voice": "af_heart"
+    },
+    "t14": {
+      "text": "Your total is fourteen dollars.",
+      "voice": "af_jessica"
+    },
+    "t19": {
+      "text": "Your total is nineteen dollars.",
+      "voice": "af_jessica"
+    },
+    "m_count": {
+      "text": "eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, twenty.",
+      "voice": "af_bella",
+      "spell": [
+        "ᵻlˈɛvən.",
+        "twˈɛlv.",
+        "θˌɜːtˈiːn.",
+        "fˌɔːɹtˈiːn.",
+        "fˌɪftˈiːn.",
+        "sˌɪkstˈiːn.",
+        "sˌɛvəntˈiːn.",
+        "ˌeɪtˈiːn.",
+        "nˌaɪntˈiːn.",
+        "twˈɛnti."
+      ],
+      "gap": 0.3
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Ở quầy tính tiền",
+          "body": [
+            "Lan mua hàng xong và ra quầy tính tiền. Bạn nghe đoạn hội thoại ba lượt như mọi bài: lượt đầu có nghĩa của từng cụm, lượt hai có bản dịch cả câu, lượt ba chỉ có tiếng.",
+            "Sau đoạn hội thoại, bạn nghe mười số từ 11 đến 20."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Ở quầy tính tiền, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "d1",
+              "chunks": [
+                {
+                  "en": "Hi.",
+                  "vi": "chào chị."
+                },
+                {
+                  "en": "Do you have",
+                  "vi": "chị có"
+                },
+                {
+                  "en": "a bag?",
+                  "vi": "túi không?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "chunks": [
+                {
+                  "en": "Yes,",
+                  "vi": "có,"
+                },
+                {
+                  "en": "I do.",
+                  "vi": "tôi có."
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "d3",
+              "chunks": [
+                {
+                  "en": "Your total",
+                  "vi": "tổng cộng của chị"
+                },
+                {
+                  "en": "is",
+                  "vi": "là"
+                },
+                {
+                  "en": "twelve dollars.",
+                  "vi": "mười hai đô."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "chunks": [
+                {
+                  "en": "Twelve dollars.",
+                  "vi": "mười hai đô."
+                },
+                {
+                  "en": "Here you go.",
+                  "vi": "tiền đây ạ."
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "d5",
+              "chunks": [
+                {
+                  "en": "Thank you.",
+                  "vi": "cảm ơn chị."
+                },
+                {
+                  "en": "Have",
+                  "vi": "chúc chị có"
+                },
+                {
+                  "en": "a nice day!",
+                  "vi": "một ngày tốt lành!"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d6",
+              "chunks": [
+                {
+                  "en": "Thanks.",
+                  "vi": "cảm ơn."
+                },
+                {
+                  "en": "You, too.",
+                  "vi": "chị cũng vậy nhé."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Ở quầy tính tiền, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "d1",
+              "vi": "Chào chị. Chị có túi không?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "vi": "Có."
+            },
+            {
+              "speaker": "staff",
+              "audio": "d3",
+              "vi": "Tổng cộng của chị là mười hai đô."
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "vi": "Mười hai đô. Tiền đây ạ."
+            },
+            {
+              "speaker": "staff",
+              "audio": "d5",
+              "vi": "Cảm ơn chị. Chúc chị một ngày tốt lành!"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d6",
+              "vi": "Cảm ơn. Chị cũng vậy nhé."
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Ở quầy tính tiền, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "d1"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d3"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d5"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d6"
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Các số từ 11 đến 20",
+          "layout": "grid",
+          "lines": [
+            {
+              "speaker": "doc",
+              "audio": "eleven",
+              "chunks": [
+                {
+                  "en": "eleven",
+                  "vi": "11 · /ɪˈlɛvən/",
+                  "audio": "eleven"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "twelve",
+              "chunks": [
+                {
+                  "en": "twelve",
+                  "vi": "12 · /twɛlv/",
+                  "audio": "twelve"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "thirteen",
+              "chunks": [
+                {
+                  "en": "thirteen",
+                  "vi": "13 · /ˌθɜːrˈtiːn/",
+                  "audio": "thirteen"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "fourteen",
+              "chunks": [
+                {
+                  "en": "fourteen",
+                  "vi": "14 · /ˌfɔːrˈtiːn/",
+                  "audio": "fourteen"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "fifteen",
+              "chunks": [
+                {
+                  "en": "fifteen",
+                  "vi": "15 · /ˌfɪfˈtiːn/",
+                  "audio": "fifteen"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "sixteen",
+              "chunks": [
+                {
+                  "en": "sixteen",
+                  "vi": "16 · /ˌsɪksˈtiːn/",
+                  "audio": "sixteen"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "seventeen",
+              "chunks": [
+                {
+                  "en": "seventeen",
+                  "vi": "17 · /ˌsɛvənˈtiːn/",
+                  "audio": "seventeen"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "eighteen",
+              "chunks": [
+                {
+                  "en": "eighteen",
+                  "vi": "18 · /ˌeɪˈtiːn/",
+                  "audio": "eighteen"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "nineteen",
+              "chunks": [
+                {
+                  "en": "nineteen",
+                  "vi": "19 · /ˌnaɪnˈtiːn/",
+                  "audio": "nineteen"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "twenty",
+              "chunks": [
+                {
+                  "en": "twenty",
+                  "vi": "20 · /ˈtwɛnti/",
+                  "audio": "twenty"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoc",
+      "title": "Học",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Your total is…",
+          "body": [
+            "{{your_total|Tổng cộng của bạn là…}} là câu người thu ngân nói khi báo số tiền bạn phải trả. Sau cụm này là một con số: {{d3|Tổng cộng của chị là mười hai đô.}}",
+            "total nghĩa là tổng cộng. Tuần này bạn học cả cụm Your total is, chưa cần tách từng chữ."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Các số từ 11 đến 20",
+          "body": [
+            "{{eleven}} và {{twelve}} có tên riêng. Từ {{thirteen}} đến {{nineteen}}, số nào cũng kết thúc bằng teen. {{twenty}} là hai mươi.",
+            "Bạn bấm nghe lần lượt: {{eleven}}, {{twelve}}, {{thirteen}}, {{fourteen}}, {{fifteen}}, {{sixteen}}, {{seventeen}}, {{eighteen}}, {{nineteen}}, {{twenty}}."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Ba số viết khác đi",
+          "body": [
+            "Phần lớn các số có teen là số gốc thêm teen: four thành {{fourteen}}, six thành {{sixteen}}.",
+            "Ba số viết khác số gốc một chút: three thành {{thirteen}}, five thành {{fifteen}}, và eight thành {{eighteen}}, chỉ có một chữ t."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Đuôi teen",
+          "body": [
+            "Đuôi teen đọc dài, có âm /iː/ như trong eat ở tuần 1, và kết thúc bằng âm /n/. Bạn đọc đủ âm /n/ ấy: {{fourteen}}, {{sixteen}}.",
+            "Bài 2 sẽ cho thấy vì sao âm /n/ này quan trọng."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "dollars",
+          "body": [
+            "{{dollars|đô la}} là đơn vị tiền của Mỹ. Một đô là one dollar. Từ hai đô trở lên, bạn thêm s, và s ấy đọc là /z/ như trong keys ở tuần 2: {{twelve_dollars|mười hai đô}}."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Nhắc lại số tiền",
+          "body": [
+            "Trước khi đưa tiền, Lan nhắc lại số tiền: {{d4|Mười hai đô. Tiền đây ạ.}}",
+            "Nhắc lại như vậy thì bạn biết ngay mình nghe đúng chưa: nếu bạn nghe sai, người thu ngân sẽ sửa. Câu Here you go bạn đã học ở tuần 2."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Chào khi ra về",
+          "body": [
+            "Ở cửa hàng, người thu ngân thường chào {{nice_day|Chúc bạn một ngày tốt lành!}} Bạn đáp {{you_too|Bạn cũng vậy nhé.}}"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luyen",
+      "title": "Luyện",
+      "steps": [
+        {
+          "type": "choose",
+          "prompt": "Nghe một số rồi chọn số bạn vừa nghe.",
+          "audio": "twelve",
+          "layout": "row",
+          "options": [
+            {
+              "text": "12",
+              "correct": true
+            },
+            {
+              "text": "20"
+            }
+          ],
+          "explain": "twelve là 12, còn twenty là 20.",
+          "review": [
+            "w3-l1/12"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một số rồi chọn số bạn vừa nghe.",
+          "audio": "twenty",
+          "layout": "row",
+          "options": [
+            {
+              "text": "12"
+            },
+            {
+              "text": "20",
+              "correct": true
+            }
+          ],
+          "explain": "twenty là 20, còn twelve là 12.",
+          "review": [
+            "w3-l1/20"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một số rồi chọn số bạn vừa nghe.",
+          "audio": "eleven",
+          "layout": "row",
+          "options": [
+            {
+              "text": "7"
+            },
+            {
+              "text": "11",
+              "correct": true
+            }
+          ],
+          "explain": "eleven là 11, còn seven là 7.",
+          "review": [
+            "w3-l1/11"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một số rồi chọn số bạn vừa nghe.",
+          "audio": "fifteen",
+          "layout": "row",
+          "options": [
+            {
+              "text": "5"
+            },
+            {
+              "text": "15",
+              "correct": true
+            },
+            {
+              "text": "16"
+            }
+          ],
+          "explain": "fifteen là 15: five đổi thành fif rồi thêm teen.",
+          "review": [
+            "w3-l1/15"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một số rồi chọn số bạn vừa nghe.",
+          "audio": "eighteen",
+          "layout": "row",
+          "options": [
+            {
+              "text": "8"
+            },
+            {
+              "text": "18",
+              "correct": true
+            },
+            {
+              "text": "19"
+            }
+          ],
+          "explain": "eighteen là 18.",
+          "review": [
+            "w3-l1/18"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe người thu ngân rồi chọn tổng tiền.",
+          "tags": true,
+          "audio": "t14",
+          "layout": "row",
+          "options": [
+            {
+              "text": "$4"
+            },
+            {
+              "text": "$14",
+              "correct": true
+            },
+            {
+              "text": "$15"
+            }
+          ],
+          "explain": "Your total is fourteen dollars: 14 đô.",
+          "review": [
+            "w3-l1/14",
+            "w3-l1/your-total"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe người thu ngân rồi chọn tổng tiền.",
+          "tags": true,
+          "audio": "t19",
+          "layout": "row",
+          "options": [
+            {
+              "text": "$9"
+            },
+            {
+              "text": "$16"
+            },
+            {
+              "text": "$19",
+              "correct": true
+            }
+          ],
+          "explain": "Your total is nineteen dollars: 19 đô.",
+          "review": [
+            "w3-l1/19",
+            "w3-l1/your-total"
+          ]
+        },
+        {
+          "type": "order",
+          "prompt": "Bấm lần lượt các chữ để xếp thành câu \"Tổng cộng của bạn là mười hai đô\".",
+          "words": [
+            "total",
+            "Your",
+            "dollars",
+            "twelve",
+            "is"
+          ],
+          "answer": [
+            "Your",
+            "total",
+            "is",
+            "twelve",
+            "dollars"
+          ],
+          "audio": "d3",
+          "gloss": "Tổng cộng của bạn là mười hai đô.",
+          "review": [
+            "w3-l1/your-total"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Người thu ngân chào bạn. Nghe rồi chọn câu đáp phù hợp.",
+          "audio": "nice_day",
+          "options": [
+            {
+              "text": "Thanks. You, too.",
+              "correct": true
+            },
+            {
+              "text": "Yes, I do."
+            },
+            {
+              "text": "Here you go."
+            }
+          ],
+          "explain": "Have a nice day! là lời chúc khi chia tay. Bạn cảm ơn rồi chúc lại: You, too.",
+          "review": [
+            "w3-l1/nice-day",
+            "w3-l1/you-too"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Ở phần này, bạn nghe câu mẫu, thu âm câu của mình, rồi nghe lại và so với mẫu. Mỗi câu có một điểm cần chú ý khi nghe lại bản thu."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "count",
+          "prompt": "Đếm từ 11 đến 20.",
+          "model": "m_count",
+          "say": "eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, twenty",
+          "focus": "Nghe xem các số có teen có âm /n/ ở cuối không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "pay",
+          "prompt": "Người thu ngân báo tổng tiền. Bạn nhắc lại số tiền rồi đưa tiền.",
+          "ask": "d3",
+          "model": "d4",
+          "say": "Twelve dollars. Here you go.",
+          "focus": "Nghe xem cuối dollars có âm /z/ không."
+        },
+        {
+          "type": "speak",
+          "id": "bye",
+          "prompt": "Người thu ngân chúc bạn một ngày tốt lành. Bạn đáp lại.",
+          "ask": "nice_day",
+          "model": "d6",
+          "say": "Thanks. You, too.",
+          "focus": "Nghe xem cuối Thanks có tiếng xì không."
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe tổng tiền rồi gõ lại bằng chữ số.",
+          "audio": "t14",
+          "answer": "14",
+          "note": "Bạn gõ 14 hay $14 đều được.",
+          "review": [
+            "w3-l1/14"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe tổng tiền rồi gõ lại bằng chữ số.",
+          "audio": "t19",
+          "answer": "19",
+          "review": [
+            "w3-l1/19"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "d3",
+          "answer": "Your total is twelve dollars.",
+          "review": [
+            "w3-l1/your-total",
+            "w3-l1/dollars"
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "11",
+      "en": "eleven",
+      "vi": "11 /ɪˈlɛvən/",
+      "audio": "eleven"
+    },
+    {
+      "id": "12",
+      "en": "twelve",
+      "vi": "12 /twɛlv/",
+      "audio": "twelve"
+    },
+    {
+      "id": "13",
+      "en": "thirteen",
+      "vi": "13 /ˌθɜːrˈtiːn/",
+      "audio": "thirteen"
+    },
+    {
+      "id": "14",
+      "en": "fourteen",
+      "vi": "14 /ˌfɔːrˈtiːn/",
+      "audio": "fourteen"
+    },
+    {
+      "id": "15",
+      "en": "fifteen",
+      "vi": "15 /ˌfɪfˈtiːn/",
+      "audio": "fifteen"
+    },
+    {
+      "id": "16",
+      "en": "sixteen",
+      "vi": "16 /ˌsɪksˈtiːn/",
+      "audio": "sixteen"
+    },
+    {
+      "id": "17",
+      "en": "seventeen",
+      "vi": "17 /ˌsɛvənˈtiːn/",
+      "audio": "seventeen"
+    },
+    {
+      "id": "18",
+      "en": "eighteen",
+      "vi": "18 /ˌeɪˈtiːn/",
+      "audio": "eighteen"
+    },
+    {
+      "id": "19",
+      "en": "nineteen",
+      "vi": "19 /ˌnaɪnˈtiːn/",
+      "audio": "nineteen"
+    },
+    {
+      "id": "20",
+      "en": "twenty",
+      "vi": "20 /ˈtwɛnti/",
+      "audio": "twenty"
+    },
+    {
+      "id": "your-total",
+      "en": "Your total is…",
+      "vi": "Tổng cộng của bạn là…",
+      "audio": "your_total"
+    },
+    {
+      "id": "dollars",
+      "en": "dollars",
+      "vi": "đô la",
+      "audio": "dollars"
+    },
+    {
+      "id": "nice-day",
+      "en": "Have a nice day!",
+      "vi": "Chúc bạn một ngày tốt lành!",
+      "audio": "nice_day"
+    },
+    {
+      "id": "you-too",
+      "en": "You, too.",
+      "vi": "Bạn cũng vậy nhé.",
+      "audio": "you_too"
+    }
+  ],
+  "canDo": [
+    "Đếm từ 11 đến 20.",
+    "Nghe ra tổng tiền khi người thu ngân nói Your total is…",
+    "Đáp Thanks. You, too. khi được chúc Have a nice day!"
+  ],
+  "realTask": "Lần tới đứng ở quầy tính tiền, bạn nghe người thu ngân đọc tổng tiền trước rồi mới nhìn màn hình, và xem mình nghe ra được phần nào."
+}

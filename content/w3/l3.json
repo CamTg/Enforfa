@@ -1,0 +1,772 @@
+{
+  "id": "w3-l3",
+  "title": "Twelve fifty",
+  "goal": "Hết bài này, bạn đếm được mọi số từ 21 đến 99 và nghe ra một giá tiền có cả đô lẫn xu.",
+  "speakers": {
+    "doc": {
+      "name": "",
+      "voice": "af_heart"
+    },
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "staff": {
+      "name": "Nhân viên",
+      "voice": "af_jessica"
+    }
+  },
+  "listenNote": "Một đoạn hội thoại ở quầy tính tiền nghe ba lượt, và tám số ghép làm mẫu",
+  "audio": {
+    "d1": {
+      "text": "Your total is twenty-four ninety-nine.",
+      "voice": "af_jessica"
+    },
+    "d2": {
+      "text": "Sorry? Can you say that again?",
+      "voice": "af_heart",
+      "contour": "rise"
+    },
+    "d3": {
+      "text": "Twenty-four ninety-nine. Twenty-four dollars and ninety-nine cents.",
+      "voice": "af_jessica"
+    },
+    "d4": {
+      "text": "OK. Here you go.",
+      "voice": "af_heart"
+    },
+    "n21": {
+      "text": "twenty-one",
+      "voice": "af_bella"
+    },
+    "n35": {
+      "text": "thirty-five",
+      "voice": "af_bella"
+    },
+    "n42": {
+      "text": "forty-two",
+      "voice": "af_bella"
+    },
+    "n47": {
+      "text": "forty-seven",
+      "voice": "af_bella"
+    },
+    "n58": {
+      "text": "fifty-eight",
+      "voice": "af_bella"
+    },
+    "n63": {
+      "text": "sixty-three",
+      "voice": "af_bella"
+    },
+    "n76": {
+      "text": "seventy-six",
+      "voice": "af_bella"
+    },
+    "n99": {
+      "text": "ninety-nine",
+      "voice": "af_bella"
+    },
+    "p1250": {
+      "text": "twelve fifty",
+      "voice": "af_jessica"
+    },
+    "p599": {
+      "text": "five ninety-nine",
+      "voice": "af_jessica"
+    },
+    "p2499": {
+      "text": "twenty-four ninety-nine",
+      "voice": "af_jessica"
+    },
+    "p075": {
+      "text": "seventy-five cents",
+      "voice": "af_jessica"
+    },
+    "p305": {
+      "text": "three oh five",
+      "voice": "af_jessica"
+    },
+    "p350": {
+      "text": "three fifty",
+      "voice": "af_jessica"
+    },
+    "p20": {
+      "text": "twenty dollars",
+      "voice": "af_jessica"
+    },
+    "p875": {
+      "text": "eight seventy-five",
+      "voice": "af_jessica"
+    },
+    "p3015": {
+      "text": "thirty fifteen",
+      "voice": "af_jessica"
+    },
+    "full1250": {
+      "text": "twelve dollars and fifty cents",
+      "voice": "af_jessica"
+    },
+    "cents": {
+      "text": "cents",
+      "voice": "af_bella",
+      "ipa": "sˈɛnts."
+    },
+    "m1250": {
+      "text": "twelve fifty",
+      "voice": "af_heart"
+    },
+    "m599": {
+      "text": "five ninety-nine",
+      "voice": "af_heart"
+    },
+    "m2499": {
+      "text": "twenty-four ninety-nine",
+      "voice": "af_heart"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Giá có đô và xu",
+          "body": [
+            "Lần này tổng tiền của Lan có cả đô lẫn xu, và Lan nhờ người thu ngân nói lại. Bạn nghe đoạn hội thoại ba lượt, rồi nghe tám số ghép làm mẫu."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Hai mươi bốn đô chín mươi chín, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "d1",
+              "chunks": [
+                {
+                  "en": "Your total",
+                  "vi": "tổng cộng của chị"
+                },
+                {
+                  "en": "is",
+                  "vi": "là"
+                },
+                {
+                  "en": "twenty-four ninety-nine.",
+                  "vi": "24 đô 99."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "chunks": [
+                {
+                  "en": "Sorry?",
+                  "vi": "chị nói gì cơ?"
+                },
+                {
+                  "en": "Can you",
+                  "vi": "chị có thể"
+                },
+                {
+                  "en": "say that",
+                  "vi": "nói câu đó"
+                },
+                {
+                  "en": "again?",
+                  "vi": "lần nữa không?"
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "d3",
+              "chunks": [
+                {
+                  "en": "Twenty-four ninety-nine.",
+                  "vi": "24 đô 99."
+                },
+                {
+                  "en": "Twenty-four dollars",
+                  "vi": "hai mươi bốn đô"
+                },
+                {
+                  "en": "and",
+                  "vi": "và"
+                },
+                {
+                  "en": "ninety-nine cents.",
+                  "vi": "chín mươi chín xu."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "chunks": [
+                {
+                  "en": "OK.",
+                  "vi": "vâng."
+                },
+                {
+                  "en": "Here you go.",
+                  "vi": "tiền đây ạ."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Hai mươi bốn đô chín mươi chín, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "d1",
+              "vi": "Tổng cộng của chị là 24 đô 99."
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "vi": "Chị nói gì cơ? Chị nói lại được không?"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d3",
+              "vi": "24 đô 99. Hai mươi bốn đô và chín mươi chín xu."
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "vi": "Vâng. Tiền đây ạ."
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Hai mươi bốn đô chín mươi chín, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "d1"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d3"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4"
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Tám số ghép",
+          "layout": "grid",
+          "lines": [
+            {
+              "speaker": "doc",
+              "audio": "n21",
+              "chunks": [
+                {
+                  "en": "twenty-one",
+                  "vi": "21",
+                  "audio": "n21"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "n35",
+              "chunks": [
+                {
+                  "en": "thirty-five",
+                  "vi": "35",
+                  "audio": "n35"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "n42",
+              "chunks": [
+                {
+                  "en": "forty-two",
+                  "vi": "42",
+                  "audio": "n42"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "n47",
+              "chunks": [
+                {
+                  "en": "forty-seven",
+                  "vi": "47",
+                  "audio": "n47"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "n58",
+              "chunks": [
+                {
+                  "en": "fifty-eight",
+                  "vi": "58",
+                  "audio": "n58"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "n63",
+              "chunks": [
+                {
+                  "en": "sixty-three",
+                  "vi": "63",
+                  "audio": "n63"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "n76",
+              "chunks": [
+                {
+                  "en": "seventy-six",
+                  "vi": "76",
+                  "audio": "n76"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "n99",
+              "chunks": [
+                {
+                  "en": "ninety-nine",
+                  "vi": "99",
+                  "audio": "n99"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoc",
+      "title": "Học",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Số ghép",
+          "body": [
+            "Từ 21 đến 99, bạn nói số chục rồi số đơn vị: {{n21|21}}, {{n35|35}}, {{n99|99}}. Khi viết bằng chữ, giữa hai phần có gạch nối.",
+            "Bạn đã biết tám số tròn chục và chín số đầu, nên bạn đếm được mọi số tới 99."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Giá tiền đọc gọn",
+          "body": [
+            "Ở quầy, giá tiền thường được đọc gọn thành hai số: số đầu là đô, số sau là xu. [[$12.50]] đọc là {{p1250|12 đô 50}}.",
+            "[[$5.99]] đọc là {{p599}}. [[$24.99]] đọc là {{p2499}}."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Cách đọc đủ",
+          "body": [
+            "Cách đọc đủ có thêm dollars và cents: {{full1250|mười hai đô và năm mươi xu}}.",
+            "Người thu ngân hay đọc đủ khi bạn hỏi lại, như trong đoạn hội thoại: {{d3}}"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "cents",
+          "body": [
+            "{{cents|xu}} là đơn vị nhỏ của tiền Mỹ: 100 xu bằng 1 đô. Giá dưới 1 đô chỉ đọc số xu: [[$0.75]] là {{p075|bảy mươi lăm xu}}.",
+            "cents kết thúc bằng ba phụ âm liền nhau: /n/, /t/ và /s/. Bạn đọc đủ tiếng xì ở cuối."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Số xu nhỏ hơn 10",
+          "body": [
+            "Khi số xu nhỏ hơn 10, người ta đọc số 0 là oh, như trong số điện thoại ở tuần 1: [[$3.05]] là {{p305}}.",
+            "Bạn so với [[$3.50]], đọc là {{p350}}."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Giá chẵn",
+          "body": [
+            "Giá không có xu thì đọc số đô rồi thêm dollars: [[$20]] là {{p20|hai mươi đô}}."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luyen",
+      "title": "Luyện",
+      "steps": [
+        {
+          "type": "choose",
+          "prompt": "Nghe một số rồi chọn số bạn vừa nghe.",
+          "audio": "n47",
+          "layout": "row",
+          "options": [
+            {
+              "text": "47",
+              "correct": true
+            },
+            {
+              "text": "74"
+            }
+          ],
+          "explain": "forty-seven: số chục forty đứng trước, rồi tới seven.",
+          "review": [
+            "w3-l2/40",
+            "w3-l3/21"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một số rồi chọn số bạn vừa nghe.",
+          "audio": "n63",
+          "layout": "row",
+          "options": [
+            {
+              "text": "36"
+            },
+            {
+              "text": "63",
+              "correct": true
+            }
+          ],
+          "explain": "sixty-three: số chục sixty đứng trước, rồi tới three.",
+          "review": [
+            "w3-l2/60",
+            "w3-l3/21"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một số rồi chọn số bạn vừa nghe.",
+          "audio": "n58",
+          "layout": "row",
+          "options": [
+            {
+              "text": "58",
+              "correct": true
+            },
+            {
+              "text": "85"
+            }
+          ],
+          "explain": "fifty-eight: số chục fifty đứng trước, rồi tới eight.",
+          "review": [
+            "w3-l2/50",
+            "w3-l3/21"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một giá tiền rồi chọn nhãn đúng.",
+          "tags": true,
+          "audio": "p1250",
+          "layout": "row",
+          "options": [
+            {
+              "text": "$12.15"
+            },
+            {
+              "text": "$12.50",
+              "correct": true
+            },
+            {
+              "text": "$20.50"
+            }
+          ],
+          "explain": "twelve fifty: 12 đô và 50 xu.",
+          "review": [
+            "w3-l3/twelve-fifty",
+            "w3-l2/13-30"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một giá tiền rồi chọn nhãn đúng.",
+          "tags": true,
+          "audio": "p599",
+          "layout": "row",
+          "options": [
+            {
+              "text": "$9.59"
+            },
+            {
+              "text": "$5.99",
+              "correct": true
+            }
+          ],
+          "explain": "five ninety-nine: 5 đô và 99 xu.",
+          "review": [
+            "w3-l3/99"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một giá tiền rồi chọn nhãn đúng.",
+          "tags": true,
+          "audio": "p075",
+          "layout": "row",
+          "options": [
+            {
+              "text": "$0.75",
+              "correct": true
+            },
+            {
+              "text": "$75"
+            }
+          ],
+          "explain": "seventy-five cents: có chữ cents, nên đây là 75 xu.",
+          "review": [
+            "w3-l3/75-cents",
+            "w3-l3/cents"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một giá tiền rồi chọn nhãn đúng.",
+          "tags": true,
+          "audio": "p350",
+          "layout": "row",
+          "options": [
+            {
+              "text": "$3.05"
+            },
+            {
+              "text": "$3.50",
+              "correct": true
+            }
+          ],
+          "explain": "three fifty là $3.50. Còn $3.05 đọc là three oh five.",
+          "review": [
+            "w3-l3/oh-five"
+          ]
+        },
+        {
+          "type": "order",
+          "prompt": "Bấm lần lượt các chữ để xếp thành cách đọc đủ của giá $12.50.",
+          "words": [
+            "cents",
+            "twelve",
+            "and",
+            "fifty",
+            "dollars"
+          ],
+          "answer": [
+            "twelve",
+            "dollars",
+            "and",
+            "fifty",
+            "cents"
+          ],
+          "audio": "full1250",
+          "gloss": "mười hai đô và năm mươi xu",
+          "review": [
+            "w3-l3/full"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nhãn này đọc gọn thế nào?",
+          "tag": "$8.25",
+          "options": [
+            {
+              "text": "eighty-two five"
+            },
+            {
+              "text": "eight two five"
+            },
+            {
+              "text": "eight twenty-five",
+              "correct": true
+            }
+          ],
+          "explain": "Số đô đọc trước, rồi tới số xu: eight twenty-five.",
+          "review": [
+            "w3-l3/twelve-fifty"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Bạn nhìn nhãn giá, nghe câu mẫu, rồi thu âm cách đọc gọn của mình. Sau đó bạn nghe lại và so với mẫu."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "p1",
+          "prompt": "Đọc giá trên nhãn theo cách đọc gọn.",
+          "tag": "$12.50",
+          "model": "m1250",
+          "say": "twelve fifty",
+          "focus": "Nghe xem số xu của bạn là fifty, đuôi ngắn, hay đã thành fifteen."
+        },
+        {
+          "type": "speak",
+          "id": "p2",
+          "prompt": "Đọc giá trên nhãn theo cách đọc gọn.",
+          "tag": "$5.99",
+          "model": "m599",
+          "say": "five ninety-nine",
+          "focus": "Nghe xem bạn có đọc đủ âm /v/ cuối five và âm /n/ cuối nine không."
+        },
+        {
+          "type": "speak",
+          "id": "p3",
+          "prompt": "Đọc giá trên nhãn theo cách đọc gọn.",
+          "tag": "$24.99",
+          "model": "m2499",
+          "say": "twenty-four ninety-nine",
+          "focus": "Nghe xem bạn có đọc thành hai số rõ ràng, twenty-four rồi ninety-nine, không."
+        },
+        {
+          "type": "speak",
+          "id": "again",
+          "prompt": "Người thu ngân báo tổng tiền mà bạn nghe chưa kịp. Bạn nhờ nói lại.",
+          "ask": "d1",
+          "model": "d2",
+          "say": "Sorry? Can you say that again?",
+          "focus": "Nghe xem giọng bạn có lên ở cuối câu không."
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe một giá tiền rồi gõ lại bằng chữ số.",
+          "audio": "p875",
+          "answer": "8.75",
+          "note": "Bạn gõ 8.75 hay $8.75 đều được.",
+          "review": [
+            "w3-l3/twelve-fifty"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe một giá tiền rồi gõ lại bằng chữ số.",
+          "audio": "p1250",
+          "answer": "12.50",
+          "review": [
+            "w3-l3/twelve-fifty"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe một giá tiền rồi gõ lại bằng chữ số.",
+          "audio": "p3015",
+          "answer": "30.15",
+          "review": [
+            "w3-l2/13-30"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe cách đọc đủ của một giá tiền rồi gõ lại bằng chữ.",
+          "audio": "full1250",
+          "answer": "twelve dollars and fifty cents",
+          "review": [
+            "w3-l3/full",
+            "w3-l3/cents"
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "21",
+      "en": "twenty-one",
+      "vi": "21",
+      "audio": "n21"
+    },
+    {
+      "id": "35",
+      "en": "thirty-five",
+      "vi": "35",
+      "audio": "n35"
+    },
+    {
+      "id": "99",
+      "en": "ninety-nine",
+      "vi": "99",
+      "audio": "n99"
+    },
+    {
+      "id": "cents",
+      "en": "cents",
+      "vi": "xu (100 xu bằng 1 đô)",
+      "audio": "cents"
+    },
+    {
+      "id": "twelve-fifty",
+      "en": "twelve fifty",
+      "vi": "$12.50 (cách đọc gọn)",
+      "audio": "p1250"
+    },
+    {
+      "id": "full",
+      "en": "twelve dollars and fifty cents",
+      "vi": "$12.50 (cách đọc đủ)",
+      "audio": "full1250"
+    },
+    {
+      "id": "75-cents",
+      "en": "seventy-five cents",
+      "vi": "$0.75",
+      "audio": "p075"
+    },
+    {
+      "id": "oh-five",
+      "en": "three oh five",
+      "vi": "$3.05",
+      "audio": "p305"
+    }
+  ],
+  "canDo": [
+    "Đếm các số từ 21 đến 99.",
+    "Nghe ra giá tiền đọc gọn, như twelve fifty là $12.50.",
+    "Hiểu cách đọc đủ: twelve dollars and fifty cents."
+  ],
+  "realTask": "Hôm nay, bạn lấy một hóa đơn cũ hoặc đứng trước một kệ hàng, rồi đọc to năm giá tiền theo cách đọc gọn, như twelve fifty."
+}

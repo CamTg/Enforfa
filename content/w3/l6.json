@@ -1,0 +1,642 @@
+{
+  "id": "w3-l6",
+  "title": "Đọc nhãn giá",
+  "goal": "Hết bài này, bạn đọc được sáu kiểu nhãn giá hay gặp, hiểu vì sao số tiền ở quầy cao hơn giá trên nhãn, và có ba cách kiểm tra lại một con số vừa nghe.",
+  "speakers": {
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "staff": {
+      "name": "Nhân viên",
+      "voice": "af_jessica"
+    }
+  },
+  "audio": {
+    "d1": {
+      "text": "Your total is ten eighty-three.",
+      "voice": "af_jessica"
+    },
+    "d2": {
+      "text": "Ten eighty-three?",
+      "voice": "af_heart",
+      "contour": "rise"
+    },
+    "d3": {
+      "text": "Yes. Ten dollars, plus tax.",
+      "voice": "af_jessica"
+    },
+    "d4": {
+      "text": "Oh, OK. Thank you.",
+      "voice": "af_heart"
+    },
+    "p399": {
+      "text": "three ninety-nine",
+      "voice": "af_heart"
+    },
+    "each149": {
+      "text": "one forty-nine each",
+      "voice": "af_heart"
+    },
+    "two_for_five": {
+      "text": "two for five dollars",
+      "voice": "af_heart"
+    },
+    "fifty_percent_off": {
+      "text": "fifty percent off",
+      "voice": "af_heart"
+    },
+    "fifteen_percent_off": {
+      "text": "fifteen percent off",
+      "voice": "af_heart",
+      "ipa": "fˌɪftˈiːn pɚsˈɛnt ˈɔf"
+    },
+    "plus_tax": {
+      "text": "plus tax",
+      "voice": "af_heart"
+    },
+    "write_down": {
+      "text": "Can you write it down?",
+      "voice": "af_heart",
+      "contour": "rise"
+    },
+    "echo": {
+      "text": "Ten eighty-three?",
+      "voice": "af_heart",
+      "contour": "rise"
+    },
+    "each": {
+      "text": "each",
+      "voice": "af_bella",
+      "ipa": "ˈiːtʃ.",
+      "cut": true
+    },
+    "sale": {
+      "text": "sale",
+      "voice": "af_bella",
+      "ipa": "sˈeɪl."
+    },
+    "tax": {
+      "text": "tax",
+      "voice": "af_bella",
+      "ipa": "tˈæks."
+    },
+    "percent": {
+      "text": "percent",
+      "voice": "af_bella",
+      "ipa": "pɚsˈɛnt."
+    },
+    "t1083": {
+      "text": "Your total is ten eighty-three.",
+      "voice": "af_jessica"
+    },
+    "ten_plus_tax": {
+      "text": "Ten dollars, plus tax.",
+      "voice": "af_jessica"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Giá trên nhãn và giá ở quầy",
+          "body": [
+            "Lan mua một món có nhãn ghi 10 đô, nhưng ở quầy người thu ngân báo một số khác. Bạn nghe đoạn hội thoại ba lượt."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Cộng thêm thuế, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "d1",
+              "chunks": [
+                {
+                  "en": "Your total",
+                  "vi": "tổng cộng của chị"
+                },
+                {
+                  "en": "is",
+                  "vi": "là"
+                },
+                {
+                  "en": "ten eighty-three.",
+                  "vi": "10 đô 83."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "chunks": [
+                {
+                  "en": "Ten eighty-three?",
+                  "vi": "10 đô 83 ạ?"
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "d3",
+              "chunks": [
+                {
+                  "en": "Yes.",
+                  "vi": "vâng."
+                },
+                {
+                  "en": "Ten dollars,",
+                  "vi": "mười đô,"
+                },
+                {
+                  "en": "plus tax.",
+                  "vi": "cộng thêm thuế."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "chunks": [
+                {
+                  "en": "Oh, OK.",
+                  "vi": "à, tôi hiểu rồi."
+                },
+                {
+                  "en": "Thank you.",
+                  "vi": "cảm ơn chị."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Cộng thêm thuế, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "d1",
+              "vi": "Tổng cộng của chị là 10 đô 83."
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "vi": "10 đô 83 ạ?"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d3",
+              "vi": "Vâng. Mười đô, cộng thêm thuế."
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "vi": "À, tôi hiểu rồi. Cảm ơn chị."
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Cộng thêm thuế, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "d1"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d3"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoc",
+      "title": "Học",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Vì sao ở quầy lại cao hơn",
+          "body": [
+            "Ở phần lớn nước Mỹ, giá trên nhãn chưa gồm thuế bán hàng. Tới quầy, máy mới cộng thuế vào. {{tax}} là thuế, và {{plus_tax|cộng thêm thuế}} nghĩa là giá ấy chưa gồm thuế.",
+            "Mức thuế mỗi nơi một khác. Ở Houston, nơi Lan sống, thuế là 8,25 phần trăm, nên món 10 đô thành 10 đô 83.",
+            "Vì vậy khi thấy tổng tiền cao hơn nhãn một chút, bạn biết đó là thuế."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Nhãn giá thường",
+          "body": [
+            "Nhãn giá ghi số đô, dấu chấm, rồi số xu: [[$3.99]] đọc là {{p399}}.",
+            "Nhiều giá kết thúc bằng 99 xu. Khi nhẩm, bạn cứ coi $3.99 là 4 đô."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "each",
+          "body": [
+            "{{each}} nghĩa là mỗi cái. Nhãn [[$1.49|each]] đọc là {{each149|mỗi cái 1 đô 49}}. Mua hai cái thì bạn trả hai lần giá ấy."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "2 for $5",
+          "body": [
+            "Nhãn [[2 for $5]] đọc là {{two_for_five|hai cái năm đô}}: mua hai cái thì tổng cộng là 5 đô."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "SALE và 50% OFF",
+          "body": [
+            "[[SALE]] cho biết món ấy đang giảm giá: {{sale}}.",
+            "[[50% OFF]] đọc là {{fifty_percent_off|giảm năm mươi phần trăm}}. {{percent}} là phần trăm. Giảm 50 phần trăm chính là half off bạn học ở bài 4.",
+            "Với những nhãn này, bạn nghe kỹ số đứng trước percent: {{fifty_percent_off}} khác xa {{fifteen_percent_off|giảm mười lăm phần trăm}}."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Ba cách kiểm tra một con số",
+          "body": [
+            "Cách thứ nhất là nhắc lại con số với giọng lên ở cuối, như Lan: {{echo}} Nếu bạn nghe đúng, người kia nói Yes. Nếu sai, họ sẽ đọc lại.",
+            "Cách thứ hai là nhìn màn hình ở quầy. Tổng tiền gần như luôn hiện trên đó, và bạn so số mình nghe với số mình thấy.",
+            "Cách thứ ba là nhờ viết ra, bằng câu bạn học ở tuần 2: {{write_down|Chị viết ra giúp tôi được không?}}"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luyen",
+      "title": "Luyện",
+      "steps": [
+        {
+          "type": "choose",
+          "prompt": "Nhãn này nghĩa là gì?",
+          "tag": "$1.49|each",
+          "options": [
+            {
+              "text": "Hai cái giá 1 đô 49."
+            },
+            {
+              "text": "Mỗi cái giá 1 đô 49.",
+              "correct": true
+            },
+            {
+              "text": "Giảm 1 đô 49."
+            }
+          ],
+          "explain": "each nghĩa là mỗi cái.",
+          "review": [
+            "w3-l6/each"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn mua hai cái theo nhãn này. Chưa tính thuế, bạn trả bao nhiêu?",
+          "tag": "$1.49|each",
+          "tags": true,
+          "layout": "row",
+          "options": [
+            {
+              "text": "$1.49"
+            },
+            {
+              "text": "$3.49"
+            },
+            {
+              "text": "$2.98",
+              "correct": true
+            }
+          ],
+          "explain": "Mỗi cái 1.49, hai cái là 2.98.",
+          "review": [
+            "w3-l6/each"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nhãn này nghĩa là gì?",
+          "tag": "2 for $5",
+          "options": [
+            {
+              "text": "Mua hai cái thì tổng cộng 5 đô.",
+              "correct": true
+            },
+            {
+              "text": "Mỗi cái 5 đô."
+            },
+            {
+              "text": "Mua hai cái thì giảm 5 đô."
+            }
+          ],
+          "explain": "2 for $5: hai cái, tổng cộng 5 đô.",
+          "review": [
+            "w3-l6/two-for-five"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Một cái áo giá $20 có thêm nhãn này. Chưa tính thuế, bạn trả bao nhiêu?",
+          "tag": "50% OFF",
+          "tags": true,
+          "layout": "row",
+          "options": [
+            {
+              "text": "$15"
+            },
+            {
+              "text": "$10",
+              "correct": true
+            },
+            {
+              "text": "$19.50"
+            }
+          ],
+          "explain": "Giảm 50 phần trăm là giảm một nửa: 20 đô còn 10 đô.",
+          "review": [
+            "w3-l6/fifty-percent-off",
+            "w3-l4/half-off"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe rồi chọn nhãn đúng.",
+          "tags": true,
+          "audio": "fifty_percent_off",
+          "layout": "row",
+          "options": [
+            {
+              "text": "15% OFF"
+            },
+            {
+              "text": "50% OFF",
+              "correct": true
+            }
+          ],
+          "explain": "fifty percent off: fifty có đuôi ngắn, không có /n/.",
+          "review": [
+            "w3-l6/fifty-percent-off",
+            "w3-l2/13-30"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe rồi chọn nhãn đúng.",
+          "tags": true,
+          "audio": "each149",
+          "layout": "row",
+          "options": [
+            {
+              "text": "$1.49 each",
+              "correct": true
+            },
+            {
+              "text": "$1.94 each"
+            },
+            {
+              "text": "$149"
+            }
+          ],
+          "explain": "one forty-nine each: mỗi cái 1 đô 49.",
+          "review": [
+            "w3-l6/each"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu của người thu ngân. Câu ấy nghĩa là gì?",
+          "audio": "ten_plus_tax",
+          "options": [
+            {
+              "text": "Mười đô, đã gồm thuế."
+            },
+            {
+              "text": "Giảm mười đô."
+            },
+            {
+              "text": "Mười đô, chưa gồm thuế.",
+              "correct": true
+            }
+          ],
+          "explain": "plus tax: cộng thêm thuế, tức là giá ấy chưa gồm thuế.",
+          "review": [
+            "w3-l6/plus-tax",
+            "w3-l6/tax"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nhãn ghi $10 mà ở quầy báo $10.83. Lý do dễ gặp nhất là gì?",
+          "options": [
+            {
+              "text": "Món ấy đã hết giảm giá."
+            },
+            {
+              "text": "Quầy đã cộng thêm thuế.",
+              "correct": true
+            },
+            {
+              "text": "Bạn đã lấy hai cái."
+            }
+          ],
+          "explain": "Giá trên nhãn thường chưa gồm thuế bán hàng.",
+          "review": [
+            "w3-l6/tax"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn nghe được \"ten eighty-three\" mà chưa chắc. Bạn nói gì để kiểm tra lại?",
+          "options": [
+            {
+              "text": "Yes, I do."
+            },
+            {
+              "text": "You, too."
+            },
+            {
+              "text": "Ten eighty-three?",
+              "correct": true
+            }
+          ],
+          "explain": "Bạn nhắc lại con số với giọng lên ở cuối.",
+          "review": [
+            "w3-l6/echo"
+          ]
+        },
+        {
+          "type": "order",
+          "prompt": "Bấm lần lượt các chữ để xếp thành câu \"Chị viết ra giúp tôi được không?\"",
+          "words": [
+            "write",
+            "down",
+            "Can",
+            "it",
+            "you"
+          ],
+          "answer": [
+            "Can",
+            "you",
+            "write",
+            "it",
+            "down"
+          ],
+          "audio": "write_down",
+          "gloss": "Chị viết ra giúp tôi được không?",
+          "review": [
+            "w2-l6/write-down"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Bạn nghe câu mẫu, thu âm câu của mình, rồi nghe lại và so với mẫu."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "echo",
+          "prompt": "Người thu ngân báo tổng tiền. Bạn nhắc lại con số để kiểm tra.",
+          "ask": "d1",
+          "model": "echo",
+          "say": "Ten eighty-three?",
+          "focus": "Nghe xem giọng bạn có lên ở cuối không."
+        },
+        {
+          "type": "speak",
+          "id": "each",
+          "prompt": "Đọc nhãn giá này.",
+          "tag": "$1.49|each",
+          "model": "each149",
+          "say": "one forty-nine each",
+          "focus": "Nghe xem cuối each có âm /tʃ/ không."
+        },
+        {
+          "type": "speak",
+          "id": "off",
+          "prompt": "Đọc nhãn giảm giá này.",
+          "tag": "50% OFF",
+          "model": "fifty_percent_off",
+          "say": "fifty percent off",
+          "focus": "Nghe xem cuối off có âm /f/, và cuối percent có âm /t/ không."
+        },
+        {
+          "type": "speak",
+          "id": "write",
+          "prompt": "Bạn vẫn chưa chắc con số. Bạn nhờ người thu ngân viết ra.",
+          "model": "write_down",
+          "say": "Can you write it down?",
+          "focus": "Nghe xem write it down có nối liền nhau không."
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe tổng tiền rồi gõ lại bằng chữ số.",
+          "audio": "t1083",
+          "answer": "10.83",
+          "review": [
+            "w3-l3/twelve-fifty"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe một cụm từ rồi gõ lại.",
+          "audio": "plus_tax",
+          "answer": "plus tax",
+          "review": [
+            "w3-l6/plus-tax"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe một cụm từ rồi gõ lại.",
+          "audio": "fifty_percent_off",
+          "answer": "fifty percent off",
+          "review": [
+            "w3-l6/fifty-percent-off"
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "each",
+      "en": "each",
+      "vi": "mỗi cái",
+      "audio": "each"
+    },
+    {
+      "id": "two-for-five",
+      "en": "two for five dollars",
+      "vi": "hai cái năm đô (nhãn 2 for $5)",
+      "audio": "two_for_five"
+    },
+    {
+      "id": "sale",
+      "en": "sale",
+      "vi": "đợt giảm giá; đang giảm giá",
+      "audio": "sale"
+    },
+    {
+      "id": "fifty-percent-off",
+      "en": "fifty percent off",
+      "vi": "giảm 50 phần trăm",
+      "audio": "fifty_percent_off"
+    },
+    {
+      "id": "tax",
+      "en": "tax",
+      "vi": "thuế",
+      "audio": "tax"
+    },
+    {
+      "id": "plus-tax",
+      "en": "plus tax",
+      "vi": "cộng thêm thuế (giá chưa gồm thuế)",
+      "audio": "plus_tax"
+    },
+    {
+      "id": "echo",
+      "en": "Ten eighty-three?",
+      "vi": "10 đô 83 ạ? (nhắc lại con số để kiểm tra)",
+      "audio": "echo"
+    }
+  ],
+  "canDo": [
+    "Đọc được nhãn có each, 2 for $5, SALE, 50% OFF.",
+    "Hiểu plus tax: giá trên nhãn chưa gồm thuế.",
+    "Kiểm tra lại một con số bằng cách nhắc lại với giọng lên."
+  ],
+  "realTask": "Lần tới vào cửa hàng, bạn tìm ba nhãn giá có chữ each, SALE hoặc OFF và đọc to từng nhãn. Ở quầy, bạn nhìn màn hình khi người thu ngân đọc tổng tiền, rồi so số mình nghe với số mình thấy."
+}

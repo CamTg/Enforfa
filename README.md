@@ -57,6 +57,8 @@ python soan/soan.py w2
 
 Trong `soan/` còn có `common.py` (khung soạn và các kiểu bước), `ipa.json` (phiên âm các từ đứng riêng), `giong.json` (giọng đọc đã chọn cho từng từ, do `chon_giong.py` tạo) và `ten.json` (phiên âm những câu có tên riêng). Soạn một tuần mới thì chép thư mục `soan/w2` làm mẫu.
 
+Từ tuần 3 có thêm `so.py` (số đếm và cách đọc giá tiền bằng chữ) và mấy kiểu trình bày cho bài về tiền. Trong chữ của bài, `[[$12.50]]` vẽ một nhãn giá (dấu `|` xuống dòng trong nhãn) và `[chữ](https://…)` tạo một liên kết mở trang ngoài. Bước `choose` nhận `tag` (một nhãn giá lớn dưới câu hỏi), `tags` (mỗi lựa chọn là một nhãn giá) và `at` (vị trí của đáp án đúng). Bước `speak` cũng nhận `tag`. Hàm `number` tạo bước nghe rồi gõ lại một số tiền bằng chữ số. Chạy `chon_giong.py` sau khi thêm từ đứng riêng mới, rồi chạy lại `soan.py`.
+
 Các bước dưới đây áp dụng cho cả hai cách.
 
 1. Viết hoặc sửa tệp `content/<tuần>/<bài>.json`, theo mẫu `content/w1/l1.json`. Trong lời giảng, `{{mã}}` sẽ thành một cụm tiếng Anh bấm nghe được, với `mã` là một mục trong phần `audio` của bài.

@@ -882,6 +882,14 @@
           ],
           "label": "Mục tiêu của bạn cho tuần sau",
           "placeholder": "Ví dụ: tự đánh vần tên mình khi gọi điện đặt lịch khám"
+        },
+        {
+          "type": "text",
+          "title": "Nghe thêm",
+          "body": [
+            "Nếu còn thời gian, bạn xem ba bài đầu của loạt Let's Learn English do VOA Learning English làm. Trong đó các nhân vật chào nhau, giới thiệu tên và đánh vần tên: [Lesson 1: Welcome!](https://learningenglish.voanews.com/a/lets-learn-english-lesson-one/3111026.html), [Lesson 2: Hello, I'm Anna!](https://learningenglish.voanews.com/a/lets-learn-english-lesson-2-hello/3113733.html), [Lesson 3: I'm Here!](https://learningenglish.voanews.com/a/lets-learn-english-lesson-3-i-am-here/3126527.html)",
+            "Các bài ấy có những từ bạn chưa học. Bạn chỉ cần nghe ra lời chào, tên người và các con số. Liên kết mở trang của VOA và cần có mạng."
+          ]
         }
       ]
     }
