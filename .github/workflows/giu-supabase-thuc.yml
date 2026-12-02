@@ -1,0 +1,35 @@
+# Gói miễn phí của Supabase tạm dừng dự án sau khoảng một tuần ít hoạt động.
+# Lịch này gọi một truy vấn nhỏ mỗi ngày để dự án luôn có hoạt động.
+# Địa chỉ và khóa công khai được đọc từ js/config.js; khi hai dòng ấy còn
+# trống thì lịch không làm gì.
+#
+# GitHub tự tắt các lịch chạy của một kho không có thay đổi nào trong 60
+# ngày và gửi email báo trước. Khi nhận email ấy, bấm Enable workflow trong
+# tab Actions, hoặc đẩy một thay đổi bất kỳ lên kho.
+name: Giữ Supabase hoạt động
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Gọi hàm ping của dự án
+        run: |
+          url=$(sed -n 's/^export const SUPABASE_URL = "\(.*\)";$/\1/p' js/config.js)
+          key=$(sed -n 's/^export const SUPABASE_KEY = "\(.*\)";$/\1/p' js/config.js)
+          if [ -z "$url" ] || [ -z "$key" ]; then
+            echo "js/config.js chưa có địa chỉ và khóa Supabase. Bỏ qua."
+            exit 0
+          fi
+          curl --fail-with-body --silent --show-error --max-time 60 \
+            -X POST "${url%/}/rest/v1/rpc/ping" \
+            -H "apikey: $key" -H "Content-Type: application/json" -d '{}'

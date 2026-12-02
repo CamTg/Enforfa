@@ -8,6 +8,7 @@ import { cancelRecording } from "./recorder.js";
 import { renderLesson } from "./lesson.js";
 import { stopStep, exportData } from "./timing.js";
 import { renderMap } from "./map.js";
+import { account, accountEnabled, explain } from "./account.js";
 import { chime, markActive, streak, soundOn, setSoundOn, hasStamp, addStamp, stampCount } from "./fun.js";
 
 const root = document.getElementById("app");
@@ -191,7 +192,12 @@ function renderWelcome() {
     body.focus({ preventScroll: true });
   }
   root.replaceChildren(
-    h("header", { class: "home-head" }, h("p", { class: "brand" }, "Enforfa")),
+    h(
+      "header",
+      { class: "home-head" },
+      h("p", { class: "brand" }, "Enforfa"),
+      accountEnabled && !account.user && h("a", { class: "home-head-link", href: "#/cua-ban" }, "Đã có tài khoản? Đăng nhập")
+    ),
     body,
     h("footer", { class: "lesson-foot" }, skip, nextBtn)
   );
@@ -539,6 +545,8 @@ function renderLearner() {
       { class: "about", id: "main" },
       h("h1", {}, "Việc học của bạn"),
       learnerStats(),
+      accountEnabled && h("h2", {}, "Tài khoản"),
+      accountEnabled && accountBlock(),
       h("h2", {}, "Cài đặt"),
       soundToggle(),
       h("h2", {}, "Số liệu học thử"),
@@ -565,7 +573,9 @@ function renderAbout() {
       h("h1", {}, "Enforfa là gì"),
       h("p", {}, "Enforfa là chương trình tự học tiếng Anh miễn phí, phi lợi nhuận, dành cho người lớn nói tiếng Việt. Chương trình giúp bạn nghe, nói, đọc, viết đủ để giao tiếp và làm việc với người nói tiếng Anh: từ chào hỏi, đánh vần tên, tới đi khám, làm giấy tờ và đi làm."),
       h("h2", {}, "Dữ liệu và quyền riêng tư"),
-      h("p", {}, "Tiến độ, thẻ từ và ghi chú được lưu ngay trên điện thoại hay máy tính bạn đang dùng. App chưa có tài khoản, nên đổi máy hoặc xóa dữ liệu trình duyệt thì những thứ này sẽ mất."),
+      h("p", {}, "Tiến độ, thẻ từ và ghi chú được lưu ngay trên điện thoại hay máy tính bạn đang dùng. Khi chưa đăng nhập, đổi máy hoặc xóa dữ liệu trình duyệt thì những thứ này sẽ mất."),
+      accountEnabled &&
+        h("p", {}, "Khi bạn tạo tài khoản và đăng nhập ở trang Của bạn, tiến độ, thẻ từ, ghi chú, mục tiêu và kết quả các bài kiểm tra được gửi lên máy chủ của Supabase, gắn với địa chỉ email của bạn, để bạn mở lại được trên máy khác. Chỉ bạn đọc được những dữ liệu này qua app; người quản trị chương trình xem được chúng trong trang quản trị. Muốn xóa tài khoản và dữ liệu, bạn báo cho người phụ trách lớp."),
       h("p", {}, "Bản thu giọng của bạn chỉ nằm trên máy này. App không gửi bản thu đi đâu."),
       h("p", {}, "Ở phần Nói, nút Cho máy nghe thử dùng bộ nhận dạng giọng nói của trình duyệt để đổi câu bạn nói thành chữ. Để làm việc này, câu bạn nói được gửi tới dịch vụ nhận dạng của Google hoặc Apple, nên app hỏi ý bạn trước lần dùng đầu tiên. Nút này không bắt buộc, và app không lưu câu ấy."),
       h("p", {}, "Số liệu học thử (thời gian ở mỗi bước, số lần chọn sai) cũng chỉ nằm trên máy, và chỉ được gửi đi khi bạn tự bấm nút Xuất số liệu học thử ở trang Của bạn."),
@@ -583,6 +593,127 @@ function renderAbout() {
       h("p", {}, h("a", { href: "https://github.com/CamTg/Enforfa" }, "Mã nguồn của Enforfa trên GitHub"))
     )
   );
+}
+
+// Khối tài khoản ở trang Của bạn: đăng nhập, tạo tài khoản, xem trạng thái
+// đồng bộ, đổi mật khẩu và đăng xuất.
+function accountBlock() {
+  const box = h("div", { class: "account" });
+  const field = (label, input) => h("label", { class: "form-field" }, h("span", { class: "form-label", lang: "vi" }, label), input);
+  const when = (ms) => new Date(ms).toLocaleTimeString("vi-VN", { hour: "2-digit", minute: "2-digit" });
+
+  function signedOut(note) {
+    const email = h("input", { class: "write-input", type: "email", autocomplete: "email", autocapitalize: "none", spellcheck: "false", inputmode: "email" });
+    const password = h("input", { class: "write-input", type: "password", autocomplete: "current-password", minlength: "8" });
+    const status = h("p", { class: "hint", role: "status" }, note || "");
+    const signIn = h("button", { class: "btn btn-primary btn-wide", type: "submit" }, "Đăng nhập");
+    const signUp = h("button", { class: "btn btn-secondary btn-wide", type: "button" }, "Tạo tài khoản mới");
+    const busy = (on) => [signIn, signUp].forEach((b) => (b.disabled = on));
+    const read = () => {
+      const e = email.value.trim().toLowerCase();
+      if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(e)) return (status.textContent = "Bạn gõ địa chỉ email của mình, ví dụ ten@gmail.com."), null;
+      if (password.value.length < 8) return (status.textContent = "Mật khẩu cần ít nhất 8 ký tự."), null;
+      return { e, p: password.value };
+    };
+    const run = async (kind) => {
+      const v = read();
+      if (!v) return;
+      busy(true);
+      status.textContent = kind === "in" ? "Đang đăng nhập…" : "Đang tạo tài khoản…";
+      try {
+        if (kind === "in") await account.signIn(v.e, v.p);
+        else if (!(await account.signUp(v.e, v.p))) {
+          status.textContent = "Tài khoản đã được tạo nhưng cần xác nhận qua email trước khi đăng nhập. Bạn mở hộp thư và bấm vào đường dẫn trong thư.";
+          busy(false);
+          return;
+        }
+        route();
+      } catch (err) {
+        status.textContent = explain(err);
+        busy(false);
+      }
+    };
+    const form = h("form", { class: "account-form", novalidate: true }, field("Email", email), field("Mật khẩu (ít nhất 8 ký tự)", password), signIn, signUp, status);
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      run("in");
+    });
+    signUp.addEventListener("click", () => run("up"));
+    const hasLocal = store.list("progress").length > 0;
+    box.replaceChildren(
+      ...[
+        h("p", {}, "Đăng nhập để tiến trình học được giữ trên tài khoản. Bạn đổi máy hay xóa dữ liệu trình duyệt thì chỉ cần đăng nhập lại."),
+        hasLocal && h("p", { class: "hint" }, "Những gì bạn đã học trên máy này sẽ được đưa lên tài khoản khi bạn đăng nhập."),
+        form,
+        h("p", { class: "hint" }, "Quên mật khẩu thì bạn báo cho người phụ trách lớp để được đặt lại."),
+      ].filter(Boolean)
+    );
+  }
+
+  function signedIn() {
+    const line = h("p", { class: "hint", role: "status" });
+    const paint = () => {
+      const { state, at, error } = account.status;
+      const waiting = account.waiting;
+      if (state === "syncing") line.textContent = "Đang lưu lên tài khoản…";
+      else if (error === "offline") line.textContent = `Chưa có mạng. ${waiting} mục đang chờ, app sẽ tự gửi khi có mạng.`;
+      else if (error) line.textContent = "Chưa lưu được lên tài khoản. App sẽ tự thử lại; tiến trình vẫn còn trên máy này.";
+      else if (waiting) line.textContent = `${waiting} mục đang chờ gửi lên tài khoản.`;
+      else line.textContent = at ? `Đã lưu lên tài khoản lúc ${when(at)}.` : "Tiến trình của bạn được lưu lên tài khoản.";
+    };
+    const syncBtn = h("button", { class: "btn btn-secondary btn-wide", type: "button" }, "Lưu lên tài khoản ngay");
+    syncBtn.addEventListener("click", () => account.syncNow());
+
+    const pwInput = h("input", { class: "write-input", type: "password", autocomplete: "new-password", minlength: "8" });
+    const pwStatus = h("p", { class: "hint", role: "status" });
+    const pwForm = h("form", { class: "account-form", novalidate: true }, field("Mật khẩu mới (ít nhất 8 ký tự)", pwInput), h("button", { class: "btn btn-secondary btn-wide", type: "submit" }, "Đổi mật khẩu"), pwStatus);
+    pwForm.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      if (pwInput.value.length < 8) return void (pwStatus.textContent = "Mật khẩu cần ít nhất 8 ký tự.");
+      pwStatus.textContent = "Đang đổi…";
+      try {
+        await account.changePassword(pwInput.value);
+        pwInput.value = "";
+        pwStatus.textContent = "Đã đổi mật khẩu.";
+      } catch (err) {
+        pwStatus.textContent = explain(err);
+      }
+    });
+
+    const outStatus = h("p", { class: "hint", role: "status" });
+    const outBtn = h("button", { class: "btn btn-quiet btn-wide", type: "button" }, "Đăng xuất");
+    let force = false;
+    outBtn.addEventListener("click", async () => {
+      outBtn.disabled = true;
+      outStatus.textContent = "Đang lưu lần cuối rồi đăng xuất…";
+      const done = await account.signOut({ force });
+      if (done) return route();
+      force = true;
+      outBtn.disabled = false;
+      outBtn.textContent = "Vẫn đăng xuất và bỏ phần chưa lưu";
+      outStatus.textContent = "Còn phần chưa lưu được lên tài khoản, có thể vì chưa có mạng. Nếu đăng xuất bây giờ, phần ấy sẽ mất. Bạn nên chờ có mạng rồi đăng xuất.";
+    });
+
+    box.replaceChildren(
+      h("p", {}, "Bạn đang đăng nhập bằng ", h("strong", {}, account.user.email), "."),
+      line,
+      syncBtn,
+      h("details", { class: "account-more" }, h("summary", {}, "Đổi mật khẩu"), pwForm),
+      outBtn,
+      h("p", { class: "hint" }, "Khi đăng xuất, tiến trình trên máy này được xóa đi; nó vẫn nằm trên tài khoản và hiện lại khi bạn đăng nhập. Bản thu giọng thì chỉ nằm trên máy, không theo tài khoản."),
+      outStatus
+    );
+    paint();
+    const off = account.subscribe(() => {
+      if (!box.isConnected) return off();
+      if (!account.user) return signedOut("Phiên đăng nhập đã hết hạn. Bạn đăng nhập lại; tiến trình trên máy này vẫn còn.");
+      paint();
+    });
+  }
+
+  if (account.user) signedIn();
+  else signedOut(account.status.error === "expired" ? "Phiên đăng nhập đã hết hạn. Bạn đăng nhập lại; tiến trình trên máy này vẫn còn." : "");
+  return box;
 }
 
 function soundToggle() {
