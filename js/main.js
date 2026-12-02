@@ -3,7 +3,8 @@
 import { h, icon, sayChip } from "./ui.js";
 import { store } from "./store.js";
 import { dueCards, grade } from "./srs.js";
-import { play, audioUrl } from "./audio.js";
+import { play, stop, audioUrl } from "./audio.js";
+import { cancelRecording } from "./recorder.js";
 import { renderLesson } from "./lesson.js";
 import { stopStep, exportData } from "./timing.js";
 import { renderMap } from "./map.js";
@@ -626,6 +627,9 @@ function exportBlock() {
 async function route() {
   // Rời bài bằng nút quay lại của trình duyệt cũng phải dừng tính giờ.
   stopStep();
+  // Tiếng đang phát và micro đang thu của trang cũ không theo sang trang mới.
+  stop();
+  cancelRecording();
   const hash = location.hash || "#/";
   try {
     if (hash.startsWith("#/bai/")) {
