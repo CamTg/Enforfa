@@ -1,0 +1,575 @@
+{
+  "id": "w9-l4",
+  "title": "Giọng xuống ở cuối câu kể",
+  "goal": "Hết bài này, bạn nghe ra một câu là câu kể hay câu hỏi nhờ giọng lên hay xuống ở cuối, và tự nói được câu kể với giọng đi xuống rõ ở từ cuối.",
+  "speakers": {
+    "doc": {
+      "name": "",
+      "voice": "af_heart"
+    },
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "minh": {
+      "name": "Minh",
+      "voice": "am_michael"
+    }
+  },
+  "listenNote": "Bốn cặp câu: cùng một câu, một lần giọng xuống, một lần giọng lên",
+  "audio": {
+    "cold_f": {
+      "text": "It's cold.",
+      "voice": "af_heart",
+      "contour": "fall"
+    },
+    "cold_r": {
+      "text": "It's cold?",
+      "voice": "af_heart",
+      "contour": "rise"
+    },
+    "tired_f": {
+      "text": "You're tired.",
+      "voice": "af_heart",
+      "contour": "fall"
+    },
+    "tired_r": {
+      "text": "You're tired?",
+      "voice": "af_heart",
+      "contour": "rise"
+    },
+    "monday_f": {
+      "text": "It's Monday.",
+      "voice": "af_heart",
+      "contour": "fall"
+    },
+    "monday_r": {
+      "text": "It's Monday?",
+      "voice": "af_heart",
+      "contour": "rise"
+    },
+    "sick_f": {
+      "text": "He's sick.",
+      "voice": "af_heart",
+      "contour": "fall"
+    },
+    "sick_r": {
+      "text": "He's sick?",
+      "voice": "af_heart",
+      "contour": "rise"
+    },
+    "q_yn": {
+      "text": "Is it cold?",
+      "voice": "am_michael",
+      "contour": "rise"
+    },
+    "q_wh": {
+      "text": "How's the weather?",
+      "voice": "am_michael",
+      "contour": "fall"
+    },
+    "a_long": {
+      "text": "It's cold and windy today.",
+      "voice": "af_heart",
+      "contour": "fall"
+    },
+    "list": {
+      "text": "It's cold, windy, and rainy.",
+      "voice": "af_heart"
+    },
+    "t1": {
+      "text": "She's hungry.",
+      "voice": "am_michael",
+      "contour": "fall"
+    },
+    "t2": {
+      "text": "She's hungry?",
+      "voice": "am_michael",
+      "contour": "rise"
+    },
+    "t3": {
+      "text": "It's sunny?",
+      "voice": "af_heart",
+      "contour": "rise"
+    },
+    "t4": {
+      "text": "It's forty degrees.",
+      "voice": "am_michael",
+      "contour": "fall"
+    },
+    "t5": {
+      "text": "You're OK?",
+      "voice": "af_heart",
+      "contour": "rise"
+    },
+    "t6": {
+      "text": "Where's the exit?",
+      "voice": "af_heart",
+      "contour": "fall"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Cùng một câu, hai ý",
+          "body": [
+            "Tiếng Việt dùng thanh điệu để phân biệt từ, như \"ma\" với \"má\". Tiếng Anh dùng độ cao của giọng cho việc khác: cho biết cả câu là câu kể hay câu hỏi.",
+            "Bạn nghe bốn cặp câu. Trong mỗi cặp, chữ giống hệt nhau. Lần đầu giọng đi xuống, đó là câu kể. Lần sau giọng đi lên, đó là câu hỏi."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Giọng xuống, rồi giọng lên",
+          "layout": "pairs",
+          "lines": [
+            {
+              "speaker": "doc",
+              "audio": "cold_f",
+              "chunks": [
+                {
+                  "en": "It's cold.",
+                  "vi": "Trời lạnh.",
+                  "audio": "cold_f"
+                },
+                {
+                  "en": "It's cold?",
+                  "vi": "Trời lạnh à?",
+                  "audio": "cold_r"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "tired_f",
+              "chunks": [
+                {
+                  "en": "You're tired.",
+                  "vi": "Bạn mệt.",
+                  "audio": "tired_f"
+                },
+                {
+                  "en": "You're tired?",
+                  "vi": "Bạn mệt à?",
+                  "audio": "tired_r"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "monday_f",
+              "chunks": [
+                {
+                  "en": "It's Monday.",
+                  "vi": "Hôm nay thứ Hai.",
+                  "audio": "monday_f"
+                },
+                {
+                  "en": "It's Monday?",
+                  "vi": "Hôm nay thứ Hai à?",
+                  "audio": "monday_r"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "sick_f",
+              "chunks": [
+                {
+                  "en": "He's sick.",
+                  "vi": "Anh ấy ốm.",
+                  "audio": "sick_f"
+                },
+                {
+                  "en": "He's sick?",
+                  "vi": "Anh ấy ốm à?",
+                  "audio": "sick_r"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoc",
+      "title": "Học",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Câu kể: giọng đi xuống",
+          "body": [
+            "Ở câu kể, giọng lên cao nhất ở từ quan trọng cuối cùng rồi rơi xuống: {{cold_f}} {{sick_f}}",
+            "Giọng rơi xuống báo cho người nghe biết bạn đã nói xong và chắc chắn về điều mình nói."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Vì sao người Việt cần tập điều này",
+          "body": [
+            "Trong tiếng Việt, mỗi tiếng giữ thanh điệu riêng của nó, nên cuối câu không nhất thiết đi xuống. Khi nói tiếng Anh, nhiều người Việt giữ giọng ngang hoặc hơi lên ở cuối câu kể.",
+            "Người bản xứ nghe giọng ngang ấy như là bạn chưa nói xong, hoặc chưa chắc, và họ chờ bạn nói tiếp."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Câu hỏi có hoặc không: giọng đi lên",
+          "body": [
+            "{{q_yn}} Câu hỏi mà câu đáp là yes hoặc no thì giọng đi lên ở cuối.",
+            "Trong lời nói hằng ngày, người ta còn hỏi bằng cách giữ nguyên câu kể và chỉ đưa giọng lên: {{cold_r}} Lúc đó giọng là dấu hiệu duy nhất cho biết đó là câu hỏi."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Câu hỏi có từ để hỏi: giọng đi xuống",
+          "body": [
+            "{{q_wh}} Câu hỏi mở bằng What, Where, When, Who, How thì giọng đi xuống như câu kể. Từ để hỏi ở đầu câu đã cho biết đó là câu hỏi rồi.",
+            "Bạn đã nói theo cách này từ tuần 1 với What's your name? và Where are you from?"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Câu dài hơn",
+          "body": [
+            "Dù câu dài bao nhiêu, giọng chỉ rơi một lần, ở từ quan trọng cuối cùng: {{a_long}}",
+            "Khi kể một dãy, giọng hơi lên ở từng mục và chỉ rơi ở mục cuối: {{list}}"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luyen",
+      "title": "Luyện",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Kể hay hỏi",
+          "body": [
+            "Ở phần này bạn không nhìn thấy dấu câu. Bạn chỉ dựa vào giọng ở cuối câu để chọn."
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn: đó là câu kể hay câu hỏi?",
+          "audio": "cold_f",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Câu kể",
+              "correct": true
+            },
+            {
+              "text": "Câu hỏi"
+            }
+          ],
+          "explain": "Giọng đi xuống: It's cold.",
+          "review": [
+            "w9-l4/fall"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn: đó là câu kể hay câu hỏi?",
+          "audio": "tired_r",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Câu kể"
+            },
+            {
+              "text": "Câu hỏi",
+              "correct": true
+            }
+          ],
+          "explain": "Giọng đi lên: You're tired?",
+          "review": [
+            "w9-l4/rise"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn: đó là câu kể hay câu hỏi?",
+          "audio": "t2",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Câu kể"
+            },
+            {
+              "text": "Câu hỏi",
+              "correct": true
+            }
+          ],
+          "explain": "Giọng đi lên: She's hungry?",
+          "review": [
+            "w9-l4/rise"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn: đó là câu kể hay câu hỏi?",
+          "audio": "t1",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Câu kể",
+              "correct": true
+            },
+            {
+              "text": "Câu hỏi"
+            }
+          ],
+          "explain": "Giọng đi xuống: She's hungry.",
+          "review": [
+            "w9-l4/fall"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn: đó là câu kể hay câu hỏi?",
+          "audio": "t3",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Câu kể"
+            },
+            {
+              "text": "Câu hỏi",
+              "correct": true
+            }
+          ],
+          "explain": "Giọng đi lên: It's sunny?",
+          "review": [
+            "w9-l4/rise"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn: đó là câu kể hay câu hỏi?",
+          "audio": "t4",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Câu kể",
+              "correct": true
+            },
+            {
+              "text": "Câu hỏi"
+            }
+          ],
+          "explain": "Giọng đi xuống: It's forty degrees.",
+          "review": [
+            "w9-l4/fall"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn: đó là câu kể hay câu hỏi?",
+          "audio": "t5",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Câu kể"
+            },
+            {
+              "text": "Câu hỏi",
+              "correct": true
+            }
+          ],
+          "explain": "Giọng đi lên: You're OK?",
+          "review": [
+            "w9-l4/rise"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu này. Giọng ở cuối câu đi lên hay đi xuống?",
+          "audio": "t6",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Đi lên"
+            },
+            {
+              "text": "Đi xuống",
+              "correct": true
+            }
+          ],
+          "explain": "Câu hỏi mở bằng Where thì giọng đi xuống.",
+          "review": [
+            "w9-l4/wh"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Câu nào có giọng đi lên ở cuối?",
+          "options": [
+            {
+              "text": "What time is it?"
+            },
+            {
+              "text": "Is it nine o'clock?",
+              "correct": true
+            },
+            {
+              "text": "It's nine o'clock."
+            }
+          ],
+          "explain": "Chỉ câu hỏi có hoặc không mới có giọng đi lên.",
+          "review": [
+            "w9-l4/rise"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn nói I'm tired với giọng ngang ở cuối. Người nghe dễ hiểu thế nào?",
+          "options": [
+            {
+              "text": "Bạn đã nói xong."
+            },
+            {
+              "text": "Bạn còn định nói tiếp.",
+              "correct": true
+            },
+            {
+              "text": "Bạn đang hỏi họ."
+            }
+          ],
+          "explain": "Giọng không rơi xuống thì người nghe chờ bạn nói tiếp.",
+          "review": [
+            "w9-l4/fall"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Mỗi câu bạn đọc theo mẫu, thu âm lại, rồi nghe bản thu. Bạn có thể đưa tay lên xuống theo giọng trong lúc đọc; cách này giúp nhiều người."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "f1",
+          "prompt": "Đọc câu kể với giọng đi xuống.",
+          "model": "cold_f",
+          "say": "It's cold. ↘",
+          "focus": "Nghe xem giọng bạn có rơi hẳn xuống ở cold không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "r1",
+          "prompt": "Đọc cùng câu ấy như một câu hỏi, với giọng đi lên.",
+          "model": "cold_r",
+          "say": "It's cold? ↗",
+          "focus": "Nghe xem hai bản thu của bạn có khác nhau rõ không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "f2",
+          "prompt": "Đọc một câu kể dài hơn. Giọng chỉ rơi một lần, ở cuối.",
+          "model": "a_long",
+          "say": "It's cold and windy today. ↘",
+          "focus": "Nghe xem bạn có giữ giọng cho tới today rồi mới rơi không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "r2",
+          "prompt": "Đọc một câu hỏi có hoặc không.",
+          "model": "q_yn",
+          "say": "Is it cold? ↗",
+          "focus": "Nghe xem giọng bạn có đi lên ở cold không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "wh",
+          "prompt": "Đọc một câu hỏi có từ để hỏi. Giọng đi xuống.",
+          "model": "q_wh",
+          "say": "How's the weather? ↘",
+          "focus": "Nghe xem giọng bạn có đi xuống ở weather không.",
+          "check": false
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Bạn nghe rồi gõ lại, và tự đặt dấu chấm hoặc dấu hỏi theo giọng bạn nghe được. App không chấm dấu câu, nên bạn tự so với đáp án."
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "tired_r",
+          "answer": "You're tired?",
+          "review": [
+            "w9-l4/rise"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "monday_f",
+          "answer": "It's Monday.",
+          "review": [
+            "w9-l4/fall"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "sick_r",
+          "answer": "He's sick?",
+          "review": [
+            "w9-l4/rise"
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "fall",
+      "en": "It's cold. ↘",
+      "vi": "Câu kể: giọng đi xuống ở cuối.",
+      "audio": "cold_f"
+    },
+    {
+      "id": "rise",
+      "en": "It's cold? ↗ · Is it cold? ↗",
+      "vi": "Câu hỏi có hoặc không: giọng đi lên ở cuối.",
+      "audio": "cold_r"
+    },
+    {
+      "id": "wh",
+      "en": "How's the weather? ↘",
+      "vi": "Câu hỏi có từ để hỏi: giọng đi xuống.",
+      "audio": "q_wh"
+    }
+  ],
+  "canDo": [
+    "Nghe ra câu kể và câu hỏi nhờ giọng cuối câu.",
+    "Nói câu kể với giọng đi xuống.",
+    "Nói câu hỏi có hoặc không với giọng đi lên."
+  ],
+  "realTask": "Hôm nay, bạn nói ba câu kể It's cold. I'm tired. It's Monday. và để giọng rơi hẳn xuống ở từ cuối. Rồi bạn nói ba câu hỏi Is it cold? Are you tired? Is it Monday? với giọng đi lên. Bạn thu âm cả sáu câu và nghe lại."
+}

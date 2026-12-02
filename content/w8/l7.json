@@ -1,0 +1,614 @@
+{
+  "id": "w8-l7",
+  "title": "Ôn tuần 5 đến 8: nói, và thử ngoài đời",
+  "goal": "Bài này không thêm khuôn câu mới. Bạn nghe một cuộc gọi dùng lại bốn tuần vừa qua, thu âm phần của mình, đáp nhanh hai lượt, rồi tự đánh giá cả tám tuần đầu.",
+  "speakers": {
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "minh": {
+      "name": "Minh",
+      "voice": "am_michael"
+    },
+    "staff": {
+      "name": "Nhân viên",
+      "voice": "af_jessica"
+    },
+    "boss": {
+      "name": "Quản lý",
+      "voice": "am_adam"
+    }
+  },
+  "listenNote": "Một cuộc gọi điện nghe ba lượt",
+  "audio": {
+    "r1": {
+      "text": "Hi, Lan. I'm at your building. Where's your apartment?",
+      "voice": "am_michael",
+      "contour": "fall",
+      "ipa": "hˈaɪ, lˈɑːn. aɪm æt jʊɹ bˈɪldɪŋ. wˌɛɹz jʊɹ ɐpˈɑːɹtmənt?"
+    },
+    "r2": {
+      "text": "It's on the first floor, next to the stairs.",
+      "voice": "af_heart"
+    },
+    "r3": {
+      "text": "Next to the stairs. OK. Is your family at home?",
+      "voice": "am_michael",
+      "contour": "rise"
+    },
+    "r4": {
+      "text": "Yes. My husband and my son are here.",
+      "voice": "af_heart"
+    },
+    "r5": {
+      "text": "Is your son six or seven?",
+      "voice": "am_michael"
+    },
+    "r6": {
+      "text": "He's six. His birthday is in May.",
+      "voice": "af_heart"
+    },
+    "q_dob": {
+      "text": "What's your date of birth?",
+      "voice": "af_jessica",
+      "contour": "fall"
+    },
+    "a_dob": {
+      "text": "May third, nineteen ninety.",
+      "voice": "af_heart"
+    },
+    "q_addr": {
+      "text": "What's your address?",
+      "voice": "af_jessica",
+      "contour": "fall"
+    },
+    "a_addr": {
+      "text": "Twenty-five Oak Street, Apartment three.",
+      "voice": "af_heart"
+    },
+    "q_ec": {
+      "text": "Who is your emergency contact?",
+      "voice": "af_jessica",
+      "contour": "fall"
+    },
+    "a_ec": {
+      "text": "My husband. His name is Nam.",
+      "voice": "af_heart",
+      "ipa": "maɪ hˈʌsbənd. hɪz nˈeɪm ɪz nˈɑːm."
+    },
+    "q_ins": {
+      "text": "Do you have insurance?",
+      "voice": "af_jessica",
+      "contour": "rise"
+    },
+    "m_again": {
+      "text": "Sorry? Can you say that again?",
+      "voice": "af_heart",
+      "contour": "rise"
+    },
+    "m_ask": {
+      "text": "Excuse me. Where is the restroom?",
+      "voice": "af_heart",
+      "contour": "fall",
+      "ipa": "ɛkskjˈuːz mˌiː. wˌɛɹ ɪz ðə ɹˈɛstɹuːm?"
+    },
+    "d1": {
+      "text": "It's on the second floor.",
+      "voice": "am_adam"
+    },
+    "d2": {
+      "text": "It's over there, on the left.",
+      "voice": "af_jessica",
+      "ipa": "ɪts ˌoʊvɚ ðˈɛɹ, ɔnðə lˈɛft"
+    },
+    "d3": {
+      "text": "It's across from the elevator.",
+      "voice": "am_adam"
+    },
+    "d4": {
+      "text": "It's past the lobby, down the hall.",
+      "voice": "am_adam"
+    },
+    "m1": {
+      "text": "The second floor. Thank you.",
+      "voice": "af_heart"
+    },
+    "m2": {
+      "text": "On the left. Thank you.",
+      "voice": "af_heart"
+    },
+    "m3": {
+      "text": "Across from the elevator. Thank you.",
+      "voice": "af_heart"
+    },
+    "m_family": {
+      "text": "This is my husband. His name is Nam. He's from Vietnam.",
+      "voice": "af_heart",
+      "ipa": "ðɪs ɪz maɪ hˈʌsbənd. hɪz nˈeɪm ɪz nˈɑːm. hiːz fɹʌm vˌiːətnˈɑːm."
+    },
+    "q_apt": {
+      "text": "Where's your apartment?",
+      "voice": "am_michael",
+      "contour": "fall"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Một cuộc gọi",
+          "body": [
+            "Minh tới thăm nhà Lan và gọi điện từ dưới sảnh. Cuộc gọi này dùng lại các khuôn câu của tuần 5 đến tuần 8. Bạn nghe ba lượt như mọi bài.",
+            "Có một từ ghép từ điều bạn đã biết: building là toà nhà."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Minh tới thăm, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "r1",
+              "chunks": [
+                {
+                  "en": "Hi, Lan.",
+                  "vi": "chào Lan."
+                },
+                {
+                  "en": "I'm at",
+                  "vi": "tôi đang ở"
+                },
+                {
+                  "en": "your building.",
+                  "vi": "toà nhà của bạn."
+                },
+                {
+                  "en": "Where's",
+                  "vi": "ở đâu"
+                },
+                {
+                  "en": "your apartment?",
+                  "vi": "căn hộ của bạn?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "r2",
+              "chunks": [
+                {
+                  "en": "It's",
+                  "vi": "nó ở"
+                },
+                {
+                  "en": "on the first floor,",
+                  "vi": "tầng một,"
+                },
+                {
+                  "en": "next to",
+                  "vi": "cạnh"
+                },
+                {
+                  "en": "the stairs.",
+                  "vi": "cầu thang bộ."
+                }
+              ]
+            },
+            {
+              "speaker": "minh",
+              "audio": "r3",
+              "chunks": [
+                {
+                  "en": "Next to the stairs.",
+                  "vi": "cạnh cầu thang bộ."
+                },
+                {
+                  "en": "OK.",
+                  "vi": "được rồi."
+                },
+                {
+                  "en": "Is your family",
+                  "vi": "gia đình bạn có"
+                },
+                {
+                  "en": "at home?",
+                  "vi": "ở nhà không?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "r4",
+              "chunks": [
+                {
+                  "en": "Yes.",
+                  "vi": "có."
+                },
+                {
+                  "en": "My husband",
+                  "vi": "chồng tôi"
+                },
+                {
+                  "en": "and my son",
+                  "vi": "và con trai tôi"
+                },
+                {
+                  "en": "are here.",
+                  "vi": "đang ở đây."
+                }
+              ]
+            },
+            {
+              "speaker": "minh",
+              "audio": "r5",
+              "chunks": [
+                {
+                  "en": "Is your son",
+                  "vi": "con trai bạn"
+                },
+                {
+                  "en": "six",
+                  "vi": "sáu"
+                },
+                {
+                  "en": "or seven?",
+                  "vi": "hay bảy tuổi?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "r6",
+              "chunks": [
+                {
+                  "en": "He's six.",
+                  "vi": "thằng bé sáu tuổi."
+                },
+                {
+                  "en": "His birthday",
+                  "vi": "sinh nhật thằng bé"
+                },
+                {
+                  "en": "is in May.",
+                  "vi": "vào tháng Năm."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Minh tới thăm, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "r1",
+              "vi": "Chào Lan. Tôi tới toà nhà của bạn rồi. Căn hộ của bạn ở đâu?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r2",
+              "vi": "Ở tầng một, cạnh cầu thang bộ."
+            },
+            {
+              "speaker": "minh",
+              "audio": "r3",
+              "vi": "Cạnh cầu thang bộ. Được rồi. Cả nhà bạn có ở nhà không?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r4",
+              "vi": "Có. Chồng tôi và con trai tôi đang ở đây."
+            },
+            {
+              "speaker": "minh",
+              "audio": "r5",
+              "vi": "Con trai bạn sáu hay bảy tuổi?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r6",
+              "vi": "Thằng bé sáu tuổi. Sinh nhật thằng bé vào tháng Năm."
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Minh tới thăm, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "r1"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r2"
+            },
+            {
+              "speaker": "minh",
+              "audio": "r3"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r4"
+            },
+            {
+              "speaker": "minh",
+              "audio": "r5"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Phần này có ba câu thu âm và hai lượt đáp nhanh. Ở ba câu thu âm, bạn nói về mình và người thân thật của mình."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "dob",
+          "prompt": "Nhân viên hỏi ngày sinh của bạn. Bạn trả lời: tháng, ngày, năm.",
+          "ask": "q_dob",
+          "model": "a_dob",
+          "say": "[tháng] [ngày], [năm sinh của bạn]",
+          "focus": "Nghe xem số thứ tự của ngày có âm cuối không, và năm có tách thành hai cặp số không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "family",
+          "prompt": "Giới thiệu một người trong gia đình bạn bằng ba câu: người ấy là ai, tên gì, từ đâu tới.",
+          "model": "m_family",
+          "say": "This is my […]. [His / Her] name is […]. [He's / She's] from […].",
+          "focus": "Nghe xem bạn dùng his với he's, her với she's có khớp nhau không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "ask",
+          "prompt": "Hỏi một nhân viên xem nhà vệ sinh ở đâu.",
+          "model": "m_ask",
+          "say": "Excuse me. Where is the restroom?",
+          "focus": "Nghe xem Where is the có đọc liền thành một hơi không."
+        },
+        {
+          "type": "quick",
+          "id": "desk",
+          "prompt": "Đáp nhanh",
+          "context": [
+            "Lượt một: bạn ở quầy tiếp đón, trong vai Lan. Ngày sinh 3 tháng 5 năm 1990, địa chỉ số 25 đường Oak, căn hộ số 3, người cần báo tin là chồng, tên Nam.",
+            "Có một câu bạn chưa học. Gặp câu không hiểu, bạn nói Sorry? Can you say that again?"
+          ],
+          "seconds": 4,
+          "items": [
+            {
+              "ask": "q_dob",
+              "model": "a_dob",
+              "say": "May third, nineteen ninety.",
+              "review": [
+                "w5-l5/a-dob"
+              ]
+            },
+            {
+              "ask": "q_addr",
+              "model": "a_addr",
+              "say": "Twenty-five Oak Street, Apartment three.",
+              "review": [
+                "w6-l1/q-address"
+              ]
+            },
+            {
+              "ask": "q_ec",
+              "model": "a_ec",
+              "say": "My husband. His name is Nam.",
+              "review": [
+                "w7-l6/who-is"
+              ]
+            },
+            {
+              "ask": "q_ins",
+              "model": "m_again",
+              "say": "Sorry? Can you say that again?",
+              "review": [
+                "w2-l6/say-again"
+              ],
+              "askVi": "Câu này nghĩa là \"Chị có bảo hiểm không?\" Bạn chưa học câu này, nên hỏi lại là cách đáp đúng."
+            }
+          ]
+        },
+        {
+          "type": "quick",
+          "id": "way",
+          "prompt": "Đáp nhanh",
+          "context": [
+            "Lượt hai: bạn vừa hỏi đường. Bạn nghe câu chỉ đường, nhắc lại phần chính rồi cảm ơn.",
+            "Câu cuối có những từ bạn chưa học. Khi không nhắc lại được, bạn cũng nói Sorry? Can you say that again?"
+          ],
+          "seconds": 5,
+          "items": [
+            {
+              "ask": "d1",
+              "model": "m1",
+              "say": "The second floor. Thank you.",
+              "review": [
+                "w8-l3/second-floor"
+              ]
+            },
+            {
+              "ask": "d2",
+              "model": "m2",
+              "say": "On the left. Thank you.",
+              "review": [
+                "w8-l1/on-left"
+              ]
+            },
+            {
+              "ask": "d3",
+              "model": "m3",
+              "say": "Across from the elevator. Thank you.",
+              "review": [
+                "w8-l3/across-from"
+              ]
+            },
+            {
+              "ask": "d4",
+              "model": "m_again",
+              "say": "Sorry? Can you say that again?",
+              "review": [
+                "w2-l6/say-again"
+              ],
+              "askVi": "Câu này nghĩa là \"Đi qua sảnh, cuối hành lang.\" Bạn chưa học những từ này, nên hỏi lại là cách đáp đúng."
+            }
+          ]
+        },
+        {
+          "type": "compare",
+          "prompt": "So với tuần 5",
+          "first": "w5-l5/dob",
+          "latest": "w8-l7/dob",
+          "firstLabel": "Bản thu ở tuần 5: ngày sinh của bạn",
+          "latestLabel": "Bản thu hôm nay",
+          "body": [
+            "Bạn nghe bản thu ngày sinh ở tuần 5, rồi nghe bản vừa thu. Để ý xem hôm nay bạn nói có nhanh và chắc hơn không, và âm cuối của số thứ tự có rõ hơn không."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "cloze",
+          "id": "visit",
+          "prompt": "Nghe lại cuộc gọi rồi gõ những chữ còn trống.",
+          "review": [
+            "w8-l3/next-to",
+            "w7-l3/hes"
+          ],
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "r1",
+              "text": "Hi, Lan. I'm at your building. [[2:Where's]] your [[1:apartment]]?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r2",
+              "text": "It's on the [[1:first]] floor, [[2:next]] to the stairs."
+            },
+            {
+              "speaker": "minh",
+              "audio": "r3",
+              "text": "Next to the [[1:stairs]]. OK. Is your [[2:family]] at home?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r4",
+              "text": "Yes. My [[1:husband]] and my [[2:son]] are here."
+            },
+            {
+              "speaker": "minh",
+              "audio": "r5",
+              "text": "Is your son [[1:six]] or [[2:seven]]?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r6",
+              "text": "[[2:He's]] six. His [[1:birthday]] is in May."
+            }
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "intro",
+          "prompt": "Gõ một câu thật về nhà bạn: căn hộ hay phòng của bạn ở tầng mấy.",
+          "example": "My apartment is on the second floor.",
+          "pattern": "^(my [a-z ]+ is|it'?s|it is|i live) on the (first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|[0-9]+(st|nd|rd|th)) floor$",
+          "patternOk": "Đúng khuôn rồi: on the, số thứ tự, rồi floor.",
+          "patternHelp": "Bạn dùng on the, một số thứ tự như first, second, third, rồi floor. Ví dụ:"
+        }
+      ]
+    },
+    {
+      "id": "tongket",
+      "title": "Tổng kết",
+      "steps": [
+        {
+          "type": "checklist",
+          "id": "month2",
+          "prompt": "Tuần 5 đến tuần 8: bạn đánh dấu những việc đã làm được",
+          "note": "Không ai chấm phần này. Việc nào chưa đánh dấu được, bạn ôn lại tuần có việc ấy trước khi học tiếp.",
+          "items": [
+            "Tôi nói được ngày sinh của mình và điền được ô MM/DD/YYYY.",
+            "Tôi nói và viết được trọn địa chỉ của mình.",
+            "Tôi biết ba điều cần nói khi gọi 911.",
+            "Tôi giới thiệu được người trong gia đình, nói tên và tuổi của họ.",
+            "Tôi điền được phần Emergency contact.",
+            "Tôi hỏi được đường tới nhà vệ sinh, thang máy, lối ra.",
+            "Tôi hiểu được on the left, next to, across from, on the second floor.",
+            "Tôi đọc được EXIT, PUSH, PULL, OUT OF ORDER."
+          ]
+        },
+        {
+          "type": "goal",
+          "key": "w8",
+          "week": 8,
+          "showGoal": "w7",
+          "prompt": "Mục tiêu tuần sau",
+          "body": [
+            "Bạn đã học xong tám tuần. Bạn chọn một việc muốn làm được bằng tiếng Anh trong tuần tới, rồi gõ vào ô dưới đây.",
+            "Tuần sau học cách nói về thời tiết, các ngày trong tuần, và nói mình thấy thế nào: mệt, đói, ốm."
+          ],
+          "label": "Mục tiêu và giờ học của bạn cho tuần sau",
+          "placeholder": "Ví dụ: nói được một câu về thời tiết với hàng xóm; học lúc 8 giờ tối ở bàn ăn"
+        },
+        {
+          "type": "text",
+          "title": "Nghe thêm",
+          "body": [
+            "Nếu còn thời gian, bạn xem hai bài của VOA Learning English có cùng chủ đề hỏi đường và nơi chốn: [Lesson 6: Where Is the Gym?](https://learningenglish.voanews.com/a/lets-learn-english-lesson-6-where-is-the-gym/3225958.html), [Lesson 11: This Is My Neighborhood](https://learningenglish.voanews.com/a/lets-learn-english-lesson-11-this-is-my-neighborhood/3293986.html)",
+            "Bạn nghe để nhận ra Where is…?, next to và across from. Liên kết mở trang của VOA và cần có mạng."
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "where-apartment",
+      "en": "Where's your apartment?",
+      "vi": "Căn hộ của bạn ở đâu?",
+      "audio": "q_apt"
+    },
+    {
+      "id": "first-floor",
+      "en": "It's on the first floor, next to the stairs.",
+      "vi": "Nó ở tầng một, cạnh cầu thang bộ.",
+      "audio": "r2"
+    }
+  ],
+  "canDo": [
+    "Trả lời liền mạch các câu hỏi ở quầy tiếp đón: ngày sinh, địa chỉ, người cần báo tin.",
+    "Hỏi đường, nhắc lại câu chỉ đường và cảm ơn.",
+    "Biết mình đã làm được gì sau tám tuần."
+  ],
+  "realTask": "Tuần này, bạn làm trọn một việc ngoài đời bằng tiếng Anh, từ đầu tới cuối: hỏi đường tới một nơi trong toà nhà, nghe câu chỉ đường, nhắc lại, cảm ơn, rồi đi tới đúng nơi ấy. Về nhà, bạn ghi lại câu mình đã hỏi và câu mình đã nghe được."
+}

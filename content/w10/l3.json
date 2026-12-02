@@ -1,0 +1,858 @@
+{
+  "id": "w10-l3",
+  "title": "How much are these?",
+  "goal": "Hết bài này, bạn hỏi được giá của nhiều món cùng lúc với How much are these? và How much are those shoes?, hiểu câu đáp They're thirty dollars., và hỏi được cỡ lớn hơn hay nhỏ hơn.",
+  "speakers": {
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "staff": {
+      "name": "Nhân viên",
+      "voice": "af_jessica"
+    }
+  },
+  "audio": {
+    "d1": {
+      "text": "Excuse me. How much are these shoes?",
+      "voice": "af_heart",
+      "contour": "fall",
+      "ipa": "ɛkskjˈuːz mˌiː. hˌaʊ mˈʌtʃ ɑːɹ ðiːz ʃˈuːz?"
+    },
+    "d2": {
+      "text": "They're thirty dollars.",
+      "voice": "af_jessica",
+      "ipa": "ðeɪɚ θˈɜːɾi dˈɑːlɚz"
+    },
+    "d3": {
+      "text": "And those? The black shoes.",
+      "voice": "af_heart",
+      "contour": "rise"
+    },
+    "d4": {
+      "text": "Those are on sale. They're twenty-five.",
+      "voice": "af_jessica",
+      "ipa": "ðoʊz ɑːɹ ˌɔn sˈeɪl. ðeɪɚ twˈɛntifˈaɪv"
+    },
+    "d5": {
+      "text": "Do you have a size seven?",
+      "voice": "af_heart",
+      "contour": "rise"
+    },
+    "d6": {
+      "text": "Yes, we do. Here you go.",
+      "voice": "af_jessica",
+      "ipa": "jˈɛs, wiː dˈuː. hˈɪɹ juː ɡˈoʊ"
+    },
+    "d7": {
+      "text": "Thank you. I'll take them.",
+      "voice": "af_heart"
+    },
+    "these": {
+      "text": "these",
+      "voice": "af_bella",
+      "ipa": "ðˈiːz."
+    },
+    "those": {
+      "text": "those",
+      "voice": "af_bella",
+      "ipa": "ðˈoʊz."
+    },
+    "this": {
+      "text": "this",
+      "voice": "af_bella",
+      "ipa": "ðˈɪs."
+    },
+    "shoes": {
+      "text": "shoes",
+      "voice": "af_bella",
+      "ipa": "ʃˈuːz."
+    },
+    "socks": {
+      "text": "socks",
+      "voice": "af_bella",
+      "ipa": "sˈɑːks."
+    },
+    "glasses": {
+      "text": "glasses",
+      "voice": "af_bella",
+      "ipa": "ɡlˈæsᵻz."
+    },
+    "size": {
+      "text": "size",
+      "voice": "af_bella",
+      "ipa": "sˈaɪz."
+    },
+    "small": {
+      "text": "small",
+      "voice": "af_bella",
+      "ipa": "smˈɔːl."
+    },
+    "medium": {
+      "text": "medium",
+      "voice": "af_bella",
+      "ipa": "mˈiːdiəm."
+    },
+    "large": {
+      "text": "large",
+      "voice": "af_bella",
+      "ipa": "lˈɑːɹdʒ."
+    },
+    "how_much_these": {
+      "text": "How much are these?",
+      "voice": "af_heart",
+      "contour": "fall"
+    },
+    "how_much_those": {
+      "text": "How much are those?",
+      "voice": "af_heart",
+      "contour": "fall"
+    },
+    "theyre_30": {
+      "text": "They're thirty dollars.",
+      "voice": "af_jessica",
+      "ipa": "ðeɪɚ θˈɜːɾi dˈɑːlɚz"
+    },
+    "its_30": {
+      "text": "It's thirty dollars.",
+      "voice": "af_jessica",
+      "ipa": "ɪts θˈɜːɾi dˈɑːlɚz"
+    },
+    "ill_take_them": {
+      "text": "I'll take them.",
+      "voice": "af_heart"
+    },
+    "ill_take_it": {
+      "text": "I'll take it.",
+      "voice": "af_heart"
+    },
+    "size_q": {
+      "text": "Do you have a size seven?",
+      "voice": "af_heart",
+      "contour": "rise"
+    },
+    "large_q": {
+      "text": "Do you have a large?",
+      "voice": "af_heart",
+      "contour": "rise"
+    },
+    "these_shoes": {
+      "text": "these shoes",
+      "voice": "af_heart"
+    },
+    "those_shoes": {
+      "text": "those shoes",
+      "voice": "af_heart"
+    },
+    "on_sale": {
+      "text": "on sale",
+      "voice": "af_jessica"
+    },
+    "a1": {
+      "text": "They're fifteen dollars.",
+      "voice": "af_jessica",
+      "ipa": "ðeɪɚ fˌɪftˈiːn dˈɑːlɚz"
+    },
+    "a2": {
+      "text": "It's fifty dollars.",
+      "voice": "am_michael"
+    },
+    "q1": {
+      "text": "How much is this?",
+      "voice": "af_heart",
+      "contour": "fall"
+    },
+    "d1x": {
+      "text": "How much are these shoes?",
+      "voice": "af_heart",
+      "contour": "fall"
+    },
+    "m_ask": {
+      "text": "Excuse me. How much are these?",
+      "voice": "af_heart",
+      "contour": "fall",
+      "ipa": "ɛkskjˈuːz mˌiː. hˌaʊ mˈʌtʃ ɑːɹ ðˈiːz?"
+    },
+    "m_30": {
+      "text": "Thirty. I'll take them.",
+      "voice": "af_heart"
+    },
+    "m_20": {
+      "text": "Twenty. I'll take it.",
+      "voice": "af_heart"
+    },
+    "p20": {
+      "text": "It's twenty dollars.",
+      "voice": "af_jessica",
+      "ipa": "ɪts twˈɛnti dˈɑːlɚz"
+    },
+    "p15": {
+      "text": "They're fifteen dollars.",
+      "voice": "af_jessica",
+      "ipa": "ðeɪɚ fˌɪftˈiːn dˈɑːlɚz"
+    },
+    "m_15": {
+      "text": "Fifteen. I'll take them.",
+      "voice": "af_heart",
+      "ipa": "fˌɪftˈiːn. aɪl tˈeɪk ðˌɛm."
+    },
+    "c_tt": {
+      "text": "these, those.",
+      "voice": "af_bella",
+      "spell": [
+        "ðˈiːz.",
+        "ðˈoʊz."
+      ],
+      "gap": 0.35
+    },
+    "c_sml": {
+      "text": "small, medium, large.",
+      "voice": "af_heart"
+    },
+    "c_pairs": {
+      "text": "shoes, socks, glasses.",
+      "voice": "af_heart"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Lan mua giày",
+          "body": [
+            "Lan sang quầy giày của cùng cửa hàng ấy. Bạn nghe đoạn hội thoại ba lượt."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Mua giày, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "lan",
+              "audio": "d1",
+              "chunks": [
+                {
+                  "en": "Excuse me.",
+                  "vi": "xin lỗi chị."
+                },
+                {
+                  "en": "How much",
+                  "vi": "bao nhiêu tiền"
+                },
+                {
+                  "en": "are these shoes?",
+                  "vi": "đôi giày này?"
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "d2",
+              "chunks": [
+                {
+                  "en": "They're",
+                  "vi": "chúng giá"
+                },
+                {
+                  "en": "thirty dollars.",
+                  "vi": "ba mươi đô."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d3",
+              "chunks": [
+                {
+                  "en": "And those?",
+                  "vi": "còn đôi kia?"
+                },
+                {
+                  "en": "The black shoes.",
+                  "vi": "đôi giày đen."
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "d4",
+              "chunks": [
+                {
+                  "en": "Those",
+                  "vi": "đôi kia"
+                },
+                {
+                  "en": "are on sale.",
+                  "vi": "đang giảm giá."
+                },
+                {
+                  "en": "They're",
+                  "vi": "chúng giá"
+                },
+                {
+                  "en": "twenty-five.",
+                  "vi": "hai mươi lăm đô."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d5",
+              "chunks": [
+                {
+                  "en": "Do you have",
+                  "vi": "chị có"
+                },
+                {
+                  "en": "a size seven?",
+                  "vi": "cỡ số bảy không?"
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "d6",
+              "chunks": [
+                {
+                  "en": "Yes, we do.",
+                  "vi": "có ạ."
+                },
+                {
+                  "en": "Here you go.",
+                  "vi": "của chị đây."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d7",
+              "chunks": [
+                {
+                  "en": "Thank you.",
+                  "vi": "cảm ơn chị."
+                },
+                {
+                  "en": "I'll take",
+                  "vi": "tôi lấy"
+                },
+                {
+                  "en": "them.",
+                  "vi": "chúng."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Mua giày, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "lan",
+              "audio": "d1",
+              "vi": "Xin lỗi chị. Đôi giày này bao nhiêu tiền?"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d2",
+              "vi": "Ba mươi đô."
+            },
+            {
+              "speaker": "lan",
+              "audio": "d3",
+              "vi": "Còn đôi kia? Đôi giày đen ấy."
+            },
+            {
+              "speaker": "staff",
+              "audio": "d4",
+              "vi": "Đôi kia đang giảm giá. Hai mươi lăm đô."
+            },
+            {
+              "speaker": "lan",
+              "audio": "d5",
+              "vi": "Chị có cỡ số bảy không?"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d6",
+              "vi": "Có ạ. Của chị đây."
+            },
+            {
+              "speaker": "lan",
+              "audio": "d7",
+              "vi": "Cảm ơn chị. Tôi lấy đôi này."
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Mua giày, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "lan",
+              "audio": "d1"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d2"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d3"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d4"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d5"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d6"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoc",
+      "title": "Học",
+      "steps": [
+        {
+          "type": "text",
+          "title": "these và those",
+          "body": [
+            "This và that dùng cho một vật. Khi có từ hai vật trở lên, this đổi thành {{these|những cái này}}, còn that đổi thành {{those|những cái kia}}.",
+            "{{these_shoes|đôi giày này}} ở gần bạn. {{those_shoes|đôi giày kia}} ở xa hơn.",
+            "This và these khác nhau ở cả hai âm: this có /ɪ/ ngắn và /s/ ở cuối, these có /iː/ dài và /z/ ở cuối. Đây là cặp leave và live của tuần 1 gặp cặp /s/ và /z/ của tuần 7."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "is đổi thành are",
+          "body": [
+            "Với một món: How much is this? Với nhiều món: {{how_much_these|Những cái này bao nhiêu tiền?}} {{how_much_those|Những cái kia bao nhiêu tiền?}}",
+            "Câu đáp cũng đổi theo. Một món: {{its_30|Nó giá ba mươi đô.}} Nhiều món: {{theyre_30|Chúng giá ba mươi đô.}}",
+            "They're là they are mà bạn đã học ở tuần 7, khi nói về người. Với đồ vật, số nhiều cũng dùng they."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Những thứ luôn ở số nhiều",
+          "body": [
+            "Một số món trong tiếng Anh luôn là số nhiều vì chúng có hai phần: {{shoes|giày}}, {{socks|tất}}, {{glasses|kính mắt}}. Từ pants, tức quần dài, cũng vậy.",
+            "Tiếng Việt nói \"một đôi giày\" và coi đó là một món. Tiếng Anh vẫn hỏi How much are these shoes?"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "it và them",
+          "body": [
+            "Mua một món: {{ill_take_it|Tôi lấy cái này.}} Mua nhiều món, hoặc một đôi: {{ill_take_them|Tôi lấy chúng.}}"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Hỏi cỡ",
+          "body": [
+            "{{size|cỡ}} của giày là một con số: {{size_q|Chị có cỡ số bảy không?}} Cỡ giày ở Mỹ khác cỡ ở Việt Nam, nên lần đầu bạn nên thử.",
+            "Quần áo có ba cỡ chính, viết tắt trên nhãn là S, M, L: {{small|nhỏ}}, {{medium|vừa}}, {{large|lớn}}. Bạn hỏi {{large_q|Chị có cỡ lớn không?}}",
+            "{{on_sale|đang giảm giá}} là cụm bạn đã gặp trên nhãn SALE ở tuần 3."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luyen",
+      "title": "Luyện",
+      "steps": [
+        {
+          "type": "choose",
+          "prompt": "Bạn cầm một đôi tất trên tay. Bạn hỏi giá bằng câu nào?",
+          "options": [
+            {
+              "text": "How much is this?"
+            },
+            {
+              "text": "How much are these?",
+              "correct": true
+            },
+            {
+              "text": "How much are those?"
+            }
+          ],
+          "explain": "Tất là số nhiều và đang ở gần: these.",
+          "review": [
+            "w10-l3/these-those"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Mấy cái kính treo ở trên tường, phía xa. Bạn hỏi giá bằng câu nào?",
+          "options": [
+            {
+              "text": "How much is that?"
+            },
+            {
+              "text": "How much are these?"
+            },
+            {
+              "text": "How much are those?",
+              "correct": true
+            }
+          ],
+          "explain": "Nhiều vật ở xa: those.",
+          "review": [
+            "w10-l3/these-those"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Chọn is hay are: How much ___ this hat?",
+          "layout": "row",
+          "options": [
+            {
+              "text": "is",
+              "correct": true
+            },
+            {
+              "text": "are"
+            }
+          ],
+          "explain": "Một cái mũ: is.",
+          "review": [
+            "w10-l1/how-much"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Chọn is hay are: How much ___ these shoes?",
+          "layout": "row",
+          "options": [
+            {
+              "text": "is"
+            },
+            {
+              "text": "are",
+              "correct": true
+            }
+          ],
+          "explain": "Giày là số nhiều: are.",
+          "review": [
+            "w10-l3/how-much-are"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "these",
+          "layout": "row",
+          "options": [
+            {
+              "text": "this"
+            },
+            {
+              "text": "these",
+              "correct": true
+            }
+          ],
+          "explain": "these có /iː/ dài và /z/ ở cuối.",
+          "review": [
+            "w10-l3/these-those"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "this",
+          "layout": "row",
+          "options": [
+            {
+              "text": "this",
+              "correct": true
+            },
+            {
+              "text": "these"
+            }
+          ],
+          "explain": "this có /ɪ/ ngắn và /s/ ở cuối.",
+          "review": [
+            "w10-l3/these-those"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu báo giá. Người bán nói về một món hay nhiều món?",
+          "audio": "a1",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Một món"
+            },
+            {
+              "text": "Nhiều món",
+              "correct": true
+            }
+          ],
+          "explain": "They're fifteen dollars. They're dùng cho nhiều món.",
+          "review": [
+            "w10-l3/theyre"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu báo giá. Người bán nói về một món hay nhiều món?",
+          "audio": "a2",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Một món",
+              "correct": true
+            },
+            {
+              "text": "Nhiều món"
+            }
+          ],
+          "explain": "It's fifty dollars. It's dùng cho một món.",
+          "review": [
+            "w10-l1/its-20"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu hỏi rồi chọn câu đáp hợp với câu ấy.",
+          "audio": "q1",
+          "layout": "row",
+          "options": [
+            {
+              "text": "They're ten dollars."
+            },
+            {
+              "text": "It's ten dollars.",
+              "correct": true
+            }
+          ],
+          "explain": "Câu hỏi dùng is this, nên câu đáp dùng It's.",
+          "review": [
+            "w10-l1/how-much"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Áo này hơi chật. Bạn hỏi câu nào?",
+          "options": [
+            {
+              "text": "Do you have a small?"
+            },
+            {
+              "text": "Do you have a large?",
+              "correct": true
+            },
+            {
+              "text": "How much is this?"
+            }
+          ],
+          "explain": "Bạn cần cỡ lớn hơn: a large.",
+          "review": [
+            "w10-l3/size"
+          ]
+        },
+        {
+          "type": "order",
+          "prompt": "Bấm lần lượt các chữ để xếp thành câu \"Đôi giày này bao nhiêu tiền?\"",
+          "words": [
+            "these",
+            "How",
+            "shoes",
+            "are",
+            "much"
+          ],
+          "answer": [
+            "How",
+            "much",
+            "are",
+            "these",
+            "shoes"
+          ],
+          "audio": "d1x",
+          "gloss": "Đôi giày này bao nhiêu tiền?",
+          "review": [
+            "w10-l3/how-much-are"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Bạn nghe câu mẫu, thu âm câu của mình, rồi nghe lại và so với mẫu."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "ask",
+          "prompt": "Bạn cầm một đôi giày. Hỏi giá.",
+          "model": "m_ask",
+          "say": "Excuse me. How much are these?",
+          "focus": "Nghe xem these có /iː/ dài và /z/ ở cuối không."
+        },
+        {
+          "type": "speak",
+          "id": "size",
+          "prompt": "Hỏi xem cửa hàng có cỡ của bạn không. Bạn nói cỡ giày hoặc cỡ áo thật của mình.",
+          "model": "size_q",
+          "say": "Do you have a size [số]? hoặc Do you have a [small / medium / large]?",
+          "focus": "Nghe xem giọng bạn có đi lên ở cuối câu không.",
+          "check": false
+        },
+        {
+          "type": "quick",
+          "id": "it_them",
+          "prompt": "Đáp nhanh",
+          "context": [
+            "Bây giờ bạn tập nhắc lại giá rồi nói mình lấy. Nếu người bán nói It's, bạn đáp I'll take it. Nếu người bán nói They're, bạn đáp I'll take them."
+          ],
+          "seconds": 4,
+          "items": [
+            {
+              "ask": "theyre_30",
+              "model": "m_30",
+              "say": "Thirty. I'll take them.",
+              "review": [
+                "w10-l3/take-them"
+              ]
+            },
+            {
+              "ask": "p20",
+              "model": "m_20",
+              "say": "Twenty. I'll take it.",
+              "review": [
+                "w10-l1/ill-take-it"
+              ]
+            },
+            {
+              "ask": "p15",
+              "model": "m_15",
+              "say": "Fifteen. I'll take them.",
+              "review": [
+                "w10-l3/take-them"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "how_much_these",
+          "answer": "How much are these?",
+          "review": [
+            "w10-l3/how-much-are"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "theyre_30",
+          "answer": "They're thirty dollars.",
+          "review": [
+            "w10-l3/theyre"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "ill_take_them",
+          "answer": "I'll take them.",
+          "review": [
+            "w10-l3/take-them"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "size_q",
+          "answer": "Do you have a size seven?",
+          "review": [
+            "w10-l3/size"
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "these-those",
+      "en": "these · those",
+      "vi": "những cái này (ở gần) · những cái kia (ở xa)",
+      "audio": "c_tt"
+    },
+    {
+      "id": "how-much-are",
+      "en": "How much are these?",
+      "vi": "Những cái này bao nhiêu tiền?",
+      "audio": "how_much_these"
+    },
+    {
+      "id": "theyre",
+      "en": "They're thirty dollars.",
+      "vi": "Chúng giá ba mươi đô.",
+      "audio": "theyre_30"
+    },
+    {
+      "id": "take-them",
+      "en": "I'll take them.",
+      "vi": "Tôi lấy chúng.",
+      "audio": "ill_take_them"
+    },
+    {
+      "id": "size",
+      "en": "Do you have a size seven?",
+      "vi": "Bạn có cỡ số bảy không?",
+      "audio": "size_q"
+    },
+    {
+      "id": "sml",
+      "en": "small · medium · large",
+      "vi": "nhỏ · vừa · lớn (S, M, L)",
+      "audio": "c_sml"
+    },
+    {
+      "id": "shoes",
+      "en": "shoes · socks · glasses",
+      "vi": "giày · tất · kính mắt (luôn ở số nhiều)",
+      "audio": "c_pairs"
+    }
+  ],
+  "canDo": [
+    "Dùng these cho nhiều vật ở gần, those cho nhiều vật ở xa.",
+    "Hỏi How much are these? và hiểu They're…",
+    "Chọn đúng is hay are."
+  ],
+  "realTask": "Hôm nay, ở một cửa hàng, bạn hỏi giá một thứ đi theo đôi hoặc theo bộ, như giày, tất, kính: Excuse me. How much are these? Nếu ở nhà, bạn cầm lần lượt một món rồi hai món và hỏi to: How much is this? How much are these?"
+}

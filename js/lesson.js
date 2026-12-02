@@ -54,7 +54,26 @@ export function renderLesson(root, lesson, { onExit: exitLesson, next: nextLesso
   const wrong = (step) => {
     markWrong();
     if (step?.review) bumpCards(step.review);
+    tally(step, "missed");
   };
+  // Bài có bước "result" (bài kiểm tra) thì nhớ câu nào đã làm xong và câu nào
+  // từng làm sai, để bước ấy đếm số câu đúng ngay lần đầu. Lưu trên máy, nên
+  // người học dừng giữa chừng rồi mở lại vẫn còn.
+  const hasResult = steps.some(({ step }) => step.type === "result");
+  const test = { solved: new Set(), missed: new Set() };
+  if (hasResult && saved && !saved.done) {
+    const t = store.get("test", lesson.id);
+    (t?.solved || []).forEach((k) => test.solved.add(k));
+    (t?.missed || []).forEach((k) => test.missed.add(k));
+  }
+  function tally(step, kind) {
+    if (!hasResult) return;
+    const k = steps.findIndex((s) => s.step === step);
+    if (k < 0 || test[kind].has(k)) return;
+    test[kind].add(k);
+    store.put("test", lesson.id, { solved: [...test.solved], missed: [...test.missed] });
+  }
+  const solve = (step) => tally(step, "solved");
 
   // Đổi chuỗi có {{mã}} thành câu có cụm tiếng Anh bấm nghe được.
   // {{mã|nghĩa}} thêm một dòng nghĩa tiếng Việt nhỏ ngay dưới cụm ấy.
@@ -415,6 +434,7 @@ export function renderLesson(root, lesson, { onExit: exitLesson, next: nextLesso
             optionEls.forEach((el) => (el.disabled = true));
             chooseEl.classList.add("is-right");
             chime();
+            solve(step);
             pop(chooseEl.closest(".option") || chooseEl);
             feedback.className = "feedback is-right";
             feedback.textContent = `Đúng rồi. ${step.explain || ""}`.trim();
@@ -481,6 +501,7 @@ export function renderLesson(root, lesson, { onExit: exitLesson, next: nextLesso
             tiles.forEach((t) => (t.disabled = true));
             answerLine.classList.add("is-right");
             chime();
+            solve(step);
             pop(answerLine);
             feedback.className = "feedback is-right";
             feedback.textContent = step.audio ? "Đúng rồi. Bấm vào câu dưới đây để nghe lại." : "Đúng rồi.";
@@ -779,7 +800,7 @@ export function renderLesson(root, lesson, { onExit: exitLesson, next: nextLesso
         autocomplete: "off",
         autocorrect: "off",
         autocapitalize: step.mode === "letters" ? "characters" : step.mode === "field" ? "words" : step.mode === "number" ? "off" : "sentences",
-        inputmode: step.mode === "number" ? "decimal" : null,
+        inputmode: step.mode === "number" ? (/[:\/-]/.test(step.answer) ? "text" : "decimal") : null,
         spellcheck: "false",
         enterkeyhint: "done",
         "aria-label": step.label || (step.mode === "number" ? "Số bạn gõ" : "Câu bạn gõ"),
@@ -830,6 +851,7 @@ export function renderLesson(root, lesson, { onExit: exitLesson, next: nextLesso
           feedback.className = "feedback is-right";
           feedback.replaceChildren(h("p", {}, msg));
           chime();
+          solve(step);
           pop(input);
         };
         if (step.mode === "letters") {
@@ -847,7 +869,10 @@ export function renderLesson(root, lesson, { onExit: exitLesson, next: nextLesso
         }
         if (step.mode === "number") {
           // Một con số hay một giá tiền gõ bằng chữ số: 12.50, $12.50 và 12,50 đều được.
-          const num = (t) => Number.parseFloat(t.replace(",", ".").replace(/[^0-9.]/g, ""));
+          // Giờ như 7:30 và số điện thoại như 713-555-0142 thì chỉ so các chữ số, nên 7:30, 7.30 và 730 đều được.
+          // Ngày tháng như 05/03/1990: so từng phần, nên 5/3/1990 cũng được.
+          const num = (t) =>
+            step.answer.includes("/") ? (t.match(/\d+/g) || []).map(Number).join("/") : /[:-]/.test(step.answer) ? t.replace(/\D/g, "").replace(/^0+/, "") : Number.parseFloat(t.replace(",", ".").replace(/[^0-9.]/g, ""));
           if (num(typed) === num(step.answer)) return right();
           wrong(step);
           feedback.className = "feedback is-wrong";
@@ -879,6 +904,7 @@ export function renderLesson(root, lesson, { onExit: exitLesson, next: nextLesso
           feedback.className = "feedback is-right";
           feedback.replaceChildren(h("p", {}, "Đúng rồi."));
           chime();
+          solve(step);
           pop(input);
           return;
         }
@@ -982,6 +1008,7 @@ export function renderLesson(root, lesson, { onExit: exitLesson, next: nextLesso
           feedback.className = "feedback is-right";
           feedback.replaceChildren(h("p", {}, "Đúng hết rồi."));
           chime();
+          solve(step);
           pop(body);
         } else {
           wrong(step);
@@ -1034,6 +1061,37 @@ export function renderLesson(root, lesson, { onExit: exitLesson, next: nextLesso
         h("h1", {}, step.prompt),
         step.note && h("p", { class: "hint" }, step.note),
         h("ul", { class: "check-list" }, ...items.map((it) => it.node))
+      );
+    },
+
+    // Kết quả bài kiểm tra: đếm những câu đứng trước bước này mà người học làm
+    // đúng ngay lần đầu, chia theo từng phần của bài. Câu bỏ qua tính là chưa đúng.
+    result(step) {
+      const SCORED = { choose: 1, order: 1, cloze: 1 };
+      const scored = steps
+        .map((s, k) => ({ ...s, k }))
+        .filter(({ step: st, k }) => k < index && (SCORED[st.type] || (st.type === "write" && st.mode !== "intro")));
+      const ok = ({ k }) => test.solved.has(k) && !test.missed.has(k);
+      const right = scored.filter(ok).length;
+      const total = scored.length;
+      const groups = lesson.parts
+        .map((part, partIndex) => {
+          const mine = scored.filter((s) => s.partIndex === partIndex);
+          return mine.length ? { title: part.title, right: mine.filter(ok).length, total: mine.length } : null;
+        })
+        .filter(Boolean);
+      const band = (step.bands || []).find((b) => total && right / total >= b.min);
+      store.put("test", lesson.id, { solved: [...test.solved], missed: [...test.missed], right, total });
+      return h(
+        "section",
+        { class: "step step-result" },
+        h("h1", {}, step.prompt),
+        h("p", { class: "result-score" }, `${right} / ${total}`),
+        h("p", { class: "hint" }, "Số câu bạn làm đúng ngay lần đầu. Câu bỏ qua tính là chưa đúng."),
+        groups.length > 1 &&
+          h("ul", { class: "result-parts" }, ...groups.map((g) => h("li", {}, h("span", {}, g.title), h("strong", {}, `${g.right} / ${g.total}`)))),
+        ...(band?.body || []).map((p) => h("p", {}, ...richText(p))),
+        ...(step.body || []).map((p) => h("p", {}, ...richText(p)))
       );
     },
 

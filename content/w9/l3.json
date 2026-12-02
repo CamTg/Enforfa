@@ -1,0 +1,792 @@
+{
+  "id": "w9-l3",
+  "title": "I'm tired. I'm hungry.",
+  "goal": "Hết bài này, bạn nói được mình đang thấy thế nào với I'm tired, hungry, thirsty, sick, hỏi được Are you OK?, và biết I'm cold khác It's cold ở đâu.",
+  "speakers": {
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "minh": {
+      "name": "Minh",
+      "voice": "am_michael"
+    }
+  },
+  "audio": {
+    "d1": {
+      "text": "Hi, Lan. How are you today?",
+      "voice": "am_michael",
+      "contour": "fall",
+      "ipa": "hˈaɪ, lˈɑːn. hˌaʊ ɑːɹ juː tədˈeɪ?"
+    },
+    "d2": {
+      "text": "I'm tired. And I'm cold.",
+      "voice": "af_heart"
+    },
+    "d3": {
+      "text": "Are you sick?",
+      "voice": "am_michael",
+      "contour": "rise"
+    },
+    "d4": {
+      "text": "No, I'm not. I'm hungry!",
+      "voice": "af_heart"
+    },
+    "d5": {
+      "text": "Me too. Let's eat.",
+      "voice": "am_michael"
+    },
+    "tired": {
+      "text": "tired",
+      "voice": "af_bella",
+      "ipa": "tˈaɪɚd."
+    },
+    "hungry": {
+      "text": "hungry",
+      "voice": "af_bella",
+      "ipa": "hˈʌŋɡɹi."
+    },
+    "thirsty": {
+      "text": "thirsty",
+      "voice": "af_bella",
+      "ipa": "θˈɜːsti."
+    },
+    "sick": {
+      "text": "sick",
+      "voice": "af_bella",
+      "ipa": "sˈɪk."
+    },
+    "happy": {
+      "text": "happy",
+      "voice": "af_bella",
+      "ipa": "hˈæpi."
+    },
+    "sad": {
+      "text": "sad",
+      "voice": "af_bella",
+      "ipa": "sˈæd."
+    },
+    "im_tired": {
+      "text": "I'm tired.",
+      "voice": "af_heart"
+    },
+    "im_hungry": {
+      "text": "I'm hungry.",
+      "voice": "af_heart"
+    },
+    "im_thirsty": {
+      "text": "I'm thirsty.",
+      "voice": "am_michael"
+    },
+    "im_sick": {
+      "text": "I'm sick today.",
+      "voice": "af_heart"
+    },
+    "im_fine": {
+      "text": "I'm fine.",
+      "voice": "am_michael"
+    },
+    "im_ok": {
+      "text": "I'm OK.",
+      "voice": "af_heart"
+    },
+    "are_you_ok": {
+      "text": "Are you OK?",
+      "voice": "am_michael",
+      "contour": "rise"
+    },
+    "im_cold": {
+      "text": "I'm cold.",
+      "voice": "af_heart"
+    },
+    "its_cold": {
+      "text": "It's cold.",
+      "voice": "af_heart"
+    },
+    "me_too": {
+      "text": "Me too.",
+      "voice": "am_michael"
+    },
+    "hes_sick": {
+      "text": "He's sick.",
+      "voice": "af_heart"
+    },
+    "shes_tired": {
+      "text": "She's tired.",
+      "voice": "af_heart"
+    },
+    "no_im_not": {
+      "text": "No, I'm not.",
+      "voice": "af_heart"
+    },
+    "yes_i_am": {
+      "text": "Yes, I am.",
+      "voice": "af_heart"
+    },
+    "a1": {
+      "text": "I'm thirsty.",
+      "voice": "af_heart"
+    },
+    "a2": {
+      "text": "She's sick today.",
+      "voice": "am_michael"
+    },
+    "a3": {
+      "text": "I'm not hungry. I'm tired.",
+      "voice": "af_heart"
+    },
+    "q_tired": {
+      "text": "Are you tired?",
+      "voice": "am_michael",
+      "contour": "rise"
+    },
+    "son_sick": {
+      "text": "My son is sick today.",
+      "voice": "af_heart"
+    },
+    "m_real": {
+      "text": "I'm tired and hungry.",
+      "voice": "af_heart"
+    },
+    "q_how": {
+      "text": "How are you today?",
+      "voice": "am_michael",
+      "contour": "fall"
+    },
+    "q_sick": {
+      "text": "Are you sick?",
+      "voice": "am_michael",
+      "contour": "rise"
+    },
+    "q_hungry": {
+      "text": "Are you hungry?",
+      "voice": "am_michael",
+      "contour": "rise"
+    },
+    "a_yes_hungry": {
+      "text": "Yes, I am.",
+      "voice": "af_heart"
+    },
+    "lets_eat": {
+      "text": "Let's eat.",
+      "voice": "am_michael"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Lan không được khoẻ",
+          "body": [
+            "Giờ nghỉ trưa ở chỗ làm, Minh thấy Lan có vẻ mệt. Bạn nghe đoạn hội thoại ba lượt."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Giờ nghỉ trưa, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "d1",
+              "chunks": [
+                {
+                  "en": "Hi, Lan.",
+                  "vi": "chào Lan."
+                },
+                {
+                  "en": "How are you",
+                  "vi": "bạn thế nào"
+                },
+                {
+                  "en": "today?",
+                  "vi": "hôm nay?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "chunks": [
+                {
+                  "en": "I'm tired.",
+                  "vi": "tôi mệt."
+                },
+                {
+                  "en": "And",
+                  "vi": "và"
+                },
+                {
+                  "en": "I'm cold.",
+                  "vi": "tôi lạnh."
+                }
+              ]
+            },
+            {
+              "speaker": "minh",
+              "audio": "d3",
+              "chunks": [
+                {
+                  "en": "Are you",
+                  "vi": "bạn có"
+                },
+                {
+                  "en": "sick?",
+                  "vi": "ốm không?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "chunks": [
+                {
+                  "en": "No, I'm not.",
+                  "vi": "không."
+                },
+                {
+                  "en": "I'm hungry!",
+                  "vi": "tôi đói!"
+                }
+              ]
+            },
+            {
+              "speaker": "minh",
+              "audio": "d5",
+              "chunks": [
+                {
+                  "en": "Me too.",
+                  "vi": "tôi cũng vậy."
+                },
+                {
+                  "en": "Let's eat.",
+                  "vi": "mình đi ăn đi."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Giờ nghỉ trưa, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "d1",
+              "vi": "Chào Lan. Hôm nay bạn thế nào?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "vi": "Tôi mệt. Và tôi thấy lạnh."
+            },
+            {
+              "speaker": "minh",
+              "audio": "d3",
+              "vi": "Bạn ốm à?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "vi": "Không. Tôi đói!"
+            },
+            {
+              "speaker": "minh",
+              "audio": "d5",
+              "vi": "Tôi cũng vậy. Mình đi ăn đi."
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Giờ nghỉ trưa, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "d1"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2"
+            },
+            {
+              "speaker": "minh",
+              "audio": "d3"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4"
+            },
+            {
+              "speaker": "minh",
+              "audio": "d5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoc",
+      "title": "Học",
+      "steps": [
+        {
+          "type": "text",
+          "title": "I'm + một từ tả mình",
+          "body": [
+            "Bạn đã dùng I'm để nói tên và nơi ở. Cũng khuôn ấy dùng để nói mình đang thấy thế nào: {{im_tired|Tôi mệt.}} {{im_hungry|Tôi đói.}} {{im_thirsty|Tôi khát.}} {{im_sick|Hôm nay tôi ốm.}}",
+            "Tiếng Việt nói \"tôi mệt\" không cần động từ. Tiếng Anh luôn cần am, ở đây gọn lại thành 'm."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Sáu từ tả mình",
+          "body": [
+            "{{tired|mệt}}, {{hungry|đói}}, {{thirsty|khát}}, {{sick|ốm}}, {{happy|vui}}, {{sad|buồn}}.",
+            "Hungry và thirsty đều nhấn ở âm tiết đầu. Thirsty bắt đầu bằng âm /θ/ của three."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "I'm cold và It's cold",
+          "body": [
+            "{{its_cold|Trời lạnh.}} nói về thời tiết. {{im_cold|Tôi thấy lạnh.}} nói về chính bạn. Trong một căn phòng bật máy lạnh, bạn nói I'm cold dù ngoài trời đang nóng.",
+            "Hot cũng vậy: It's hot là trời nóng, I'm hot là tôi thấy nóng."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "How are you? và câu trả lời thật",
+          "body": [
+            "Ở tuần 1, bạn đáp How are you? bằng Good, thanks. Với người lạ, đó vẫn là câu đáp đúng, vì câu hỏi ấy chỉ là lời chào.",
+            "Với người quen, bạn có thể đáp thật: {{im_fine|Tôi ổn.}} {{im_ok|Tôi tạm ổn.}} {{im_tired|Tôi mệt.}}",
+            "Khi thấy ai có vẻ không khoẻ, bạn hỏi {{are_you_ok|Bạn có sao không?}}"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Hỏi và đáp ngắn",
+          "body": [
+            "Câu hỏi đảo Are lên đầu, như Are you at home? ở tuần 2. Câu đáp ngắn là {{yes_i_am|Có.}} hoặc {{no_im_not|Không.}}",
+            "Khi mình cũng thấy giống người kia, bạn nói {{me_too|Tôi cũng vậy.}}"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Nói về người khác",
+          "body": [
+            "Với he và she của tuần 7, bạn nói được về người nhà: {{hes_sick|Thằng bé (anh ấy) bị ốm.}} {{shes_tired|Con bé (cô ấy) mệt.}}",
+            "Câu My son is sick today là câu bạn sẽ cần khi gọi tới trường xin cho con nghỉ."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luyen",
+      "title": "Luyện",
+      "steps": [
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn nghĩa của từ ấy.",
+          "audio": "hungry",
+          "layout": "row",
+          "options": [
+            {
+              "text": "đói",
+              "correct": true
+            },
+            {
+              "text": "khát"
+            },
+            {
+              "text": "mệt"
+            }
+          ],
+          "explain": "hungry là đói.",
+          "review": [
+            "w9-l3/hungry"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn nghĩa của từ ấy.",
+          "audio": "tired",
+          "layout": "row",
+          "options": [
+            {
+              "text": "ốm"
+            },
+            {
+              "text": "mệt",
+              "correct": true
+            },
+            {
+              "text": "buồn"
+            }
+          ],
+          "explain": "tired là mệt.",
+          "review": [
+            "w9-l3/tired"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn ý đúng.",
+          "audio": "a1",
+          "options": [
+            {
+              "text": "Người nói đang đói."
+            },
+            {
+              "text": "Người nói đang mệt."
+            },
+            {
+              "text": "Người nói đang khát.",
+              "correct": true
+            }
+          ],
+          "explain": "I'm thirsty.",
+          "review": [
+            "w9-l3/thirsty"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn ý đúng.",
+          "audio": "a2",
+          "options": [
+            {
+              "text": "Một người nữ bị ốm.",
+              "correct": true
+            },
+            {
+              "text": "Một người nam bị ốm."
+            },
+            {
+              "text": "Người nói bị ốm."
+            }
+          ],
+          "explain": "She's sick today.",
+          "review": [
+            "w9-l3/sick",
+            "w7-l3/shes"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn ý đúng.",
+          "audio": "a3",
+          "options": [
+            {
+              "text": "Người nói đói và mệt."
+            },
+            {
+              "text": "Người nói mệt, không đói.",
+              "correct": true
+            },
+            {
+              "text": "Người nói đói, không mệt."
+            }
+          ],
+          "explain": "I'm not hungry. I'm tired.",
+          "review": [
+            "w9-l3/tired",
+            "w9-l3/hungry"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Phòng bật máy lạnh quá mạnh. Bạn nói câu nào?",
+          "options": [
+            {
+              "text": "It's cold today."
+            },
+            {
+              "text": "I'm cold.",
+              "correct": true
+            },
+            {
+              "text": "I'm a cold."
+            }
+          ],
+          "explain": "Bạn nói về cảm giác của mình: I'm cold.",
+          "review": [
+            "w9-l3/im-cold"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn nhìn ra ngoài trời đang có tuyết. Bạn nói câu nào?",
+          "layout": "row",
+          "options": [
+            {
+              "text": "It's cold.",
+              "correct": true
+            },
+            {
+              "text": "I'm cold."
+            },
+            {
+              "text": "He's cold."
+            }
+          ],
+          "explain": "Bạn nói về thời tiết: It's cold.",
+          "review": [
+            "w9-l1/its-cold"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn không mệt. Nghe câu hỏi rồi chọn câu đáp đúng.",
+          "audio": "q_tired",
+          "layout": "row",
+          "options": [
+            {
+              "text": "No, it isn't."
+            },
+            {
+              "text": "No, I don't."
+            },
+            {
+              "text": "No, I'm not.",
+              "correct": true
+            }
+          ],
+          "explain": "Câu hỏi mở bằng Are you, nên bạn đáp No, I'm not.",
+          "review": [
+            "w9-l3/are-you-ok"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Một đồng nghiệp trông rất mệt. Bạn hỏi câu nào?",
+          "layout": "row",
+          "options": [
+            {
+              "text": "How old are you?"
+            },
+            {
+              "text": "Are you OK?",
+              "correct": true
+            },
+            {
+              "text": "Where are you?"
+            }
+          ],
+          "explain": "Are you OK? hỏi người kia có sao không.",
+          "review": [
+            "w9-l3/are-you-ok"
+          ]
+        },
+        {
+          "type": "order",
+          "prompt": "Bấm lần lượt các chữ để xếp thành câu \"Hôm nay con trai tôi bị ốm.\"",
+          "words": [
+            "sick",
+            "son",
+            "today",
+            "My",
+            "is"
+          ],
+          "answer": [
+            "My",
+            "son",
+            "is",
+            "sick",
+            "today"
+          ],
+          "audio": "son_sick",
+          "gloss": "Hôm nay con trai tôi bị ốm.",
+          "review": [
+            "w9-l3/sick"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Ở câu đầu, bạn nói thật về mình lúc này. Sau đó bạn đáp nhanh trong vai Lan."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "real",
+          "prompt": "Minh hỏi hôm nay bạn thế nào. Bạn trả lời thật bằng một hoặc hai từ tả.",
+          "ask": "q_how",
+          "model": "m_real",
+          "say": "I'm [fine / OK / tired / hungry / happy…].",
+          "focus": "Nghe xem I'm có âm /m/ ở cuối không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "sick",
+          "prompt": "Nói rằng hôm nay con trai bạn bị ốm.",
+          "model": "son_sick",
+          "say": "My son is sick today.",
+          "focus": "Nghe xem cuối sick có âm /k/ không."
+        },
+        {
+          "type": "speak",
+          "id": "ok",
+          "prompt": "Bạn thấy một người có vẻ không khoẻ. Hỏi xem họ có sao không.",
+          "model": "are_you_ok",
+          "say": "Are you OK?",
+          "focus": "Nghe xem giọng bạn có đi lên ở cuối câu không."
+        },
+        {
+          "type": "quick",
+          "id": "lunch",
+          "prompt": "Đáp nhanh",
+          "context": [
+            "Bây giờ bạn tập đáp ngay, trong vai Lan lúc nghỉ trưa: mệt, đói, không ốm."
+          ],
+          "seconds": 4,
+          "items": [
+            {
+              "ask": "q_how",
+              "model": "im_tired",
+              "say": "I'm tired.",
+              "review": [
+                "w9-l3/tired"
+              ]
+            },
+            {
+              "ask": "q_sick",
+              "model": "no_im_not",
+              "say": "No, I'm not.",
+              "review": [
+                "w9-l3/are-you-ok"
+              ]
+            },
+            {
+              "ask": "q_hungry",
+              "model": "a_yes_hungry",
+              "say": "Yes, I am.",
+              "review": [
+                "w9-l3/hungry"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "im_tired",
+          "answer": "I'm tired.",
+          "review": [
+            "w9-l3/tired"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "im_hungry",
+          "answer": "I'm hungry.",
+          "review": [
+            "w9-l3/hungry"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "are_you_ok",
+          "answer": "Are you OK?",
+          "review": [
+            "w9-l3/are-you-ok"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "son_sick",
+          "answer": "My son is sick today.",
+          "review": [
+            "w9-l3/sick"
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "tired",
+      "en": "I'm tired.",
+      "vi": "Tôi mệt.",
+      "audio": "im_tired"
+    },
+    {
+      "id": "hungry",
+      "en": "I'm hungry.",
+      "vi": "Tôi đói.",
+      "audio": "im_hungry"
+    },
+    {
+      "id": "thirsty",
+      "en": "I'm thirsty.",
+      "vi": "Tôi khát.",
+      "audio": "im_thirsty"
+    },
+    {
+      "id": "sick",
+      "en": "I'm sick today.",
+      "vi": "Hôm nay tôi ốm.",
+      "audio": "im_sick"
+    },
+    {
+      "id": "im-fine",
+      "en": "I'm fine. · I'm OK.",
+      "vi": "Tôi ổn. · Tôi tạm ổn.",
+      "audio": "im_fine"
+    },
+    {
+      "id": "im-cold",
+      "en": "I'm cold.",
+      "vi": "Tôi thấy lạnh. (It's cold. = Trời lạnh.)",
+      "audio": "im_cold"
+    },
+    {
+      "id": "are-you-ok",
+      "en": "Are you OK?",
+      "vi": "Bạn có sao không?",
+      "audio": "are_you_ok"
+    },
+    {
+      "id": "me-too",
+      "en": "Me too.",
+      "vi": "Tôi cũng vậy.",
+      "audio": "me_too"
+    },
+    {
+      "id": "lets-eat",
+      "en": "Let's eat.",
+      "vi": "Mình đi ăn đi.",
+      "audio": "lets_eat"
+    }
+  ],
+  "canDo": [
+    "Nói I'm tired. I'm hungry. I'm thirsty. I'm sick.",
+    "Hỏi Are you OK? và đáp lại.",
+    "Dùng đúng I'm cold và It's cold."
+  ],
+  "realTask": "Hôm nay, vào ba lúc khác nhau trong ngày, bạn tự hỏi How are you? và trả lời thật bằng một câu tiếng Anh, thành tiếng: I'm tired. I'm hungry. I'm fine. Nếu một người nói tiếng Anh hỏi How are you?, bạn thử đáp bằng một câu thật thay cho I'm fine."
+}

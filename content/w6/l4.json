@@ -1,0 +1,807 @@
+{
+  "id": "w6-l4",
+  "title": "Ngắt đúng nhóm khi đọc số",
+  "goal": "Hết bài này, bạn đọc được địa chỉ và số điện thoại thành từng nhóm có chỗ ngừng, để người nghe ghi kịp, và nghe ra các nhóm số người khác đọc.",
+  "speakers": {
+    "doc": {
+      "name": "",
+      "voice": "af_heart"
+    },
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "staff": {
+      "name": "Nhân viên",
+      "voice": "af_jessica"
+    }
+  },
+  "listenNote": "Một đoạn hội thoại ngắn nghe ba lượt, và ba dãy số đọc theo nhóm",
+  "audio": {
+    "d1": {
+      "text": "What's your phone number?",
+      "voice": "af_jessica",
+      "contour": "fall"
+    },
+    "d2": {
+      "text": "Seven one three, five five five, oh one four two.",
+      "voice": "af_bella",
+      "spell": [
+        "sˈɛvən wˈʌn θɹˈiː,",
+        "fˈaɪv fˈaɪv fˈaɪv,",
+        "ˈoʊ wˈʌn fˈɔːɹ tˈuː."
+      ],
+      "gap": 0.4
+    },
+    "d3": {
+      "text": "And your address?",
+      "voice": "af_jessica",
+      "contour": "rise"
+    },
+    "d4": {
+      "text": "Twenty-five Oak Street, Apartment three.",
+      "voice": "af_heart"
+    },
+    "d5": {
+      "text": "Sorry. Can you say that slowly, please?",
+      "voice": "af_jessica",
+      "contour": "rise"
+    },
+    "d6": {
+      "text": "Twenty-five. Oak Street. Apartment three.",
+      "voice": "af_heart",
+      "spell": [
+        "twˈɛnti fˈaɪv.",
+        "ˈoʊk stɹˈiːt.",
+        "əpˈɑːɹtmənt θɹˈiː."
+      ],
+      "gap": 0.45
+    },
+    "phone": {
+      "text": "Seven one three, five five five, oh one four two.",
+      "voice": "af_bella",
+      "spell": [
+        "sˈɛvən wˈʌn θɹˈiː,",
+        "fˈaɪv fˈaɪv fˈaɪv,",
+        "ˈoʊ wˈʌn fˈɔːɹ tˈuː."
+      ],
+      "gap": 0.4
+    },
+    "zip": {
+      "text": "Seven seven oh, three six.",
+      "voice": "af_bella",
+      "spell": [
+        "sˈɛvən sˈɛvən ˈoʊ,",
+        "θɹˈiː sˈɪks."
+      ],
+      "gap": 0.3
+    },
+    "addr": {
+      "text": "Twenty-five. Oak Street. Apartment three.",
+      "voice": "af_heart",
+      "spell": [
+        "twˈɛnti fˈaɪv.",
+        "ˈoʊk stɹˈiːt.",
+        "əpˈɑːɹtmənt θɹˈiː."
+      ],
+      "gap": 0.45
+    },
+    "fast": {
+      "text": "Seven one three five five five oh one four two.",
+      "voice": "am_michael"
+    },
+    "slowly": {
+      "text": "Can you say that slowly, please?",
+      "voice": "af_heart",
+      "contour": "rise"
+    },
+    "slowly_word": {
+      "text": "slowly",
+      "voice": "af_heart"
+    },
+    "p1": {
+      "text": "832-555-0167",
+      "voice": "am_michael",
+      "spell": [
+        "ˈeɪt θɹˈiː tˈuː,",
+        "fˈaɪv fˈaɪv fˈaɪv,",
+        "ˈoʊ wˈʌn sˈɪks sˈɛvən."
+      ],
+      "gap": 0.45
+    },
+    "p2": {
+      "text": "281-555-0193",
+      "voice": "af_bella",
+      "spell": [
+        "tˈuː ˈeɪt wˈʌn,",
+        "fˈaɪv fˈaɪv fˈaɪv,",
+        "ˈoʊ wˈʌn nˈaɪn θɹˈiː."
+      ],
+      "gap": 0.45
+    },
+    "p3": {
+      "text": "346-555-0118",
+      "voice": "am_adam",
+      "spell": [
+        "θɹˈiː fˈɔːɹ sˈɪks,",
+        "fˈaɪv fˈaɪv fˈaɪv,",
+        "ˈoʊ wˈʌn wˈʌn ˈeɪt."
+      ],
+      "gap": 0.45
+    },
+    "h1": {
+      "text": "My address is fourteen fifty Pine Street.",
+      "voice": "am_michael"
+    },
+    "h2": {
+      "text": "My address is twenty-one thirteen Lake Street.",
+      "voice": "am_adam",
+      "ipa": "maɪ ɐdɹˈɛs ɪz twˈɛntiwˈʌn θˌɜːtˈiːn lˈeɪk stɹˈiːt."
+    },
+    "stop": {
+      "text": "stop",
+      "voice": "af_bella",
+      "ipa": "stˈɑːp."
+    },
+    "cool": {
+      "text": "cool",
+      "voice": "af_bella",
+      "ipa": "kˈuːl."
+    },
+    "cool__2": {
+      "text": "cool",
+      "voice": "am_michael",
+      "ipa": "kˈuːl."
+    },
+    "cool__3": {
+      "text": "cool",
+      "voice": "af_sarah",
+      "ipa": "kˈuːl."
+    },
+    "cool__4": {
+      "text": "cool",
+      "voice": "am_adam",
+      "ipa": "kˈuːl."
+    },
+    "fourth": {
+      "text": "fourth",
+      "voice": "af_sarah",
+      "ipa": "fˈɔːɹθ."
+    },
+    "fourth__2": {
+      "text": "fourth",
+      "voice": "am_michael",
+      "ipa": "fˈɔːɹθ."
+    },
+    "fourth__3": {
+      "text": "fourth",
+      "voice": "af_heart",
+      "ipa": "fˈɔːɹθ.",
+      "cut": true
+    },
+    "let": {
+      "text": "let",
+      "voice": "af_bella",
+      "ipa": "lˈɛt."
+    },
+    "let__2": {
+      "text": "let",
+      "voice": "am_michael",
+      "ipa": "lˈɛt."
+    },
+    "let__3": {
+      "text": "let",
+      "voice": "af_sarah",
+      "ipa": "lˈɛt."
+    },
+    "let__4": {
+      "text": "let",
+      "voice": "am_adam",
+      "ipa": "lˈɛt."
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Nói để người ta ghi kịp",
+          "body": [
+            "Nhân viên ghi số điện thoại và địa chỉ của Lan vào máy. Bạn nghe đoạn hội thoại ba lượt, và để ý những chỗ Lan ngừng lại."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Đọc chậm lại, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "d1",
+              "chunks": [
+                {
+                  "en": "What's",
+                  "vi": "là gì"
+                },
+                {
+                  "en": "your phone number?",
+                  "vi": "số điện thoại của chị?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "chunks": [
+                {
+                  "en": "Seven one three,",
+                  "vi": "bảy một ba,"
+                },
+                {
+                  "en": "five five five,",
+                  "vi": "năm năm năm,"
+                },
+                {
+                  "en": "oh one four two.",
+                  "vi": "không một bốn hai."
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "d3",
+              "chunks": [
+                {
+                  "en": "And your address?",
+                  "vi": "còn địa chỉ của chị?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "chunks": [
+                {
+                  "en": "Twenty-five Oak Street,",
+                  "vi": "số 25 đường Oak,"
+                },
+                {
+                  "en": "Apartment three.",
+                  "vi": "căn hộ số 3."
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "d5",
+              "chunks": [
+                {
+                  "en": "Sorry.",
+                  "vi": "xin lỗi chị."
+                },
+                {
+                  "en": "Can you say that",
+                  "vi": "chị nói câu đó"
+                },
+                {
+                  "en": "slowly,",
+                  "vi": "chậm thôi,"
+                },
+                {
+                  "en": "please?",
+                  "vi": "được không?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d6",
+              "chunks": [
+                {
+                  "en": "Twenty-five.",
+                  "vi": "hai mươi lăm."
+                },
+                {
+                  "en": "Oak Street.",
+                  "vi": "đường Oak."
+                },
+                {
+                  "en": "Apartment three.",
+                  "vi": "căn hộ số 3."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Đọc chậm lại, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "d1",
+              "vi": "Số điện thoại của chị là gì?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "vi": "Bảy một ba, năm năm năm, không một bốn hai."
+            },
+            {
+              "speaker": "staff",
+              "audio": "d3",
+              "vi": "Còn địa chỉ của chị?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "vi": "Số 25 đường Oak, căn hộ số 3."
+            },
+            {
+              "speaker": "staff",
+              "audio": "d5",
+              "vi": "Xin lỗi chị. Chị nói chậm lại được không?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d6",
+              "vi": "Hai mươi lăm. Đường Oak. Căn hộ số 3."
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Đọc chậm lại, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "d1"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d3"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d5"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d6"
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Ba dãy số đọc theo nhóm",
+          "layout": "list",
+          "lines": [
+            {
+              "speaker": "doc",
+              "audio": "phone",
+              "chunks": [
+                {
+                  "en": "713-555-0142",
+                  "vi": "số điện thoại: ba nhóm",
+                  "audio": "phone"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "zip",
+              "chunks": [
+                {
+                  "en": "77036",
+                  "vi": "ZIP code: năm chữ số",
+                  "audio": "zip"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "addr",
+              "chunks": [
+                {
+                  "en": "25 Oak Street, Apt 3",
+                  "vi": "địa chỉ: ba phần",
+                  "audio": "addr"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoc",
+      "title": "Học",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Vì sao phải ngắt nhóm",
+          "body": [
+            "Người nghe thường vừa nghe vừa gõ. Một dãy mười chữ số đọc liền một hơi thì không ai ghi kịp: {{fast}}",
+            "Cũng dãy số ấy, đọc thành ba nhóm có chỗ ngừng, thì dễ ghi hơn nhiều: {{phone}}"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Số điện thoại: ba, ba, bốn",
+          "body": [
+            "Số điện thoại ở Mỹ có mười chữ số, viết thành ba nhóm: 713-555-0142. Bạn đọc đúng theo ba nhóm ấy và ngừng ở mỗi dấu gạch.",
+            "Trong mỗi nhóm, các chữ số đọc đều nhau. Giọng hơi lên ở cuối hai nhóm đầu, báo rằng còn nữa, và xuống ở nhóm cuối."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Địa chỉ: ngừng sau mỗi phần",
+          "body": [
+            "Với địa chỉ, mỗi phần là một nhóm: số nhà và tên đường, số căn hộ, thành phố, bang, ZIP code.",
+            "Khi người nghe cần ghi, bạn tách cả số nhà khỏi tên đường, như Lan: {{addr}}"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "ZIP code",
+          "body": [
+            "ZIP code chỉ có năm chữ số nên đọc liền cũng được. Nhiều người ngừng rất nhẹ sau ba chữ số đầu: {{zip}}"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Nhờ người khác đọc chậm lại",
+          "body": [
+            "Khi chính bạn là người phải ghi, bạn nhờ {{slowly|Chị nói chậm lại được không?}} {{slowly_word|chậm}} là từ mới trong câu này.",
+            "Ở tuần 1 bạn đã học Please speak slowly. Câu hôm nay dùng khi bạn muốn nghe lại đúng điều vừa nói, lần này chậm hơn."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luyen",
+      "title": "Luyện",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Ôn tai, rồi tới các nhóm số",
+          "body": [
+            "Bốn câu đầu ôn lại các cặp của bài 2 và của những tuần trước. Sau đó bạn nghe số điện thoại và địa chỉ.",
+            "Mỗi lần mở một câu ôn tai, bạn nghe một giọng đọc khác nhau."
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "stop",
+          "layout": "row",
+          "options": [
+            {
+              "text": "top"
+            },
+            {
+              "text": "stop",
+              "correct": true
+            }
+          ],
+          "explain": "stop có tiếng xì của /s/ ở đầu.",
+          "review": [
+            "w6-l2/stop"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "cool",
+          "layout": "row",
+          "options": [
+            {
+              "text": "cool",
+              "correct": true
+            },
+            {
+              "text": "school"
+            }
+          ],
+          "explain": "cool bắt đầu thẳng bằng /k/.",
+          "review": [
+            "w2-l2/school"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "fourth",
+          "layout": "row",
+          "options": [
+            {
+              "text": "four"
+            },
+            {
+              "text": "fourth",
+              "correct": true
+            }
+          ],
+          "explain": "fourth có âm /θ/ ở cuối.",
+          "review": [
+            "w5-l2/4th"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "let",
+          "layout": "row",
+          "options": [
+            {
+              "text": "late"
+            },
+            {
+              "text": "let",
+              "correct": true
+            }
+          ],
+          "explain": "let có âm /ɛ/ ngắn.",
+          "review": [
+            "w4-l2/let"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một số điện thoại rồi chọn số đúng.",
+          "audio": "p1",
+          "options": [
+            {
+              "text": "832-555-0176"
+            },
+            {
+              "text": "832-555-0167",
+              "correct": true
+            },
+            {
+              "text": "823-555-0167"
+            }
+          ],
+          "explain": "eight three two, five five five, oh one six seven.",
+          "review": [
+            "w6-l4/phone"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một số điện thoại rồi chọn số đúng.",
+          "audio": "p2",
+          "options": [
+            {
+              "text": "281-555-0139"
+            },
+            {
+              "text": "218-555-0193"
+            },
+            {
+              "text": "281-555-0193",
+              "correct": true
+            }
+          ],
+          "explain": "two eight one, five five five, oh one nine three.",
+          "review": [
+            "w6-l4/phone"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một địa chỉ rồi chọn số nhà đúng.",
+          "tags": true,
+          "audio": "h1",
+          "layout": "row",
+          "options": [
+            {
+              "text": "1450",
+              "correct": true
+            },
+            {
+              "text": "1415"
+            },
+            {
+              "text": "4050"
+            }
+          ],
+          "explain": "fourteen fifty: 1450. fifty có đuôi ngắn.",
+          "review": [
+            "w6-l1/1408",
+            "w3-l2/13-30"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một địa chỉ rồi chọn số nhà đúng.",
+          "tags": true,
+          "audio": "h2",
+          "layout": "row",
+          "options": [
+            {
+              "text": "2130"
+            },
+            {
+              "text": "2113",
+              "correct": true
+            },
+            {
+              "text": "2030"
+            }
+          ],
+          "explain": "twenty-one thirteen: 2113. thirteen có âm /n/ ở cuối.",
+          "review": [
+            "w6-l1/1408",
+            "w3-l2/13-30"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Số điện thoại 713-555-0142 đọc thành mấy nhóm?",
+          "options": [
+            {
+              "text": "Hai nhóm"
+            },
+            {
+              "text": "Ba nhóm",
+              "correct": true
+            },
+            {
+              "text": "Mười chữ số liền nhau"
+            }
+          ],
+          "explain": "Ba nhóm, theo hai dấu gạch: ba số, ba số, rồi bốn số.",
+          "review": [
+            "w6-l4/phone"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Người kia đọc địa chỉ quá nhanh, bạn ghi không kịp. Bạn nói câu nào?",
+          "options": [
+            {
+              "text": "Can you say that slowly, please?",
+              "correct": true
+            },
+            {
+              "text": "What does that mean?"
+            },
+            {
+              "text": "Month first?"
+            }
+          ],
+          "explain": "Can you say that slowly, please? nhờ người kia nói lại, chậm hơn.",
+          "review": [
+            "w6-l4/slowly"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Ở hai câu đầu, bạn đọc số điện thoại và địa chỉ thật của mình, theo nhịp của câu mẫu."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "phone",
+          "prompt": "Đọc số điện thoại của bạn thành ba nhóm.",
+          "ask": "d1",
+          "model": "phone",
+          "say": "[ba số], [ba số], [bốn số]",
+          "focus": "Nghe xem bạn có ngừng rõ ở hai chỗ, sau nhóm đầu và sau nhóm giữa, không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "addr",
+          "prompt": "Đọc số nhà, tên đường và số căn hộ của bạn, ngừng sau mỗi phần.",
+          "model": "addr",
+          "say": "[số nhà]. [tên đường]. [số căn hộ].",
+          "focus": "Nghe xem mỗi phần có tách bạch không. Bạn thử ghi lại theo bản thu xem có kịp không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "slowly",
+          "prompt": "Nhờ người kia nói chậm lại.",
+          "model": "slowly",
+          "say": "Can you say that slowly, please?",
+          "focus": "Nghe xem đầu slowly có đủ /s/ rồi /l/ không, và giọng bạn có lên ở cuối không."
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe một số điện thoại rồi gõ lại bằng chữ số.",
+          "audio": "p3",
+          "answer": "346-555-0118",
+          "note": "Bạn gõ có dấu gạch hay không đều được.",
+          "review": [
+            "w6-l4/phone"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe một số điện thoại rồi gõ lại bằng chữ số.",
+          "audio": "p1",
+          "answer": "832-555-0167",
+          "review": [
+            "w6-l4/phone"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "slowly",
+          "answer": "Can you say that slowly, please?",
+          "review": [
+            "w6-l4/slowly"
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "phone",
+      "en": "Seven one three, five five five, oh one four two.",
+      "vi": "713-555-0142, đọc thành ba nhóm",
+      "audio": "phone"
+    },
+    {
+      "id": "slowly",
+      "en": "Can you say that slowly, please?",
+      "vi": "Bạn nói chậm lại được không?",
+      "audio": "slowly"
+    },
+    {
+      "id": "slowly-word",
+      "en": "slowly",
+      "vi": "chậm, một cách chậm rãi",
+      "audio": "slowly_word"
+    },
+    {
+      "id": "and-address",
+      "en": "And your address?",
+      "vi": "Còn địa chỉ của bạn?",
+      "audio": "d3"
+    }
+  ],
+  "canDo": [
+    "Đọc số điện thoại thành ba nhóm: ba số, ba số, bốn số.",
+    "Đọc địa chỉ có chỗ ngừng sau mỗi phần.",
+    "Nhờ người khác đọc chậm lại: Can you say that slowly, please?"
+  ],
+  "realTask": "Hôm nay, bạn đọc số điện thoại và địa chỉ của mình thành tiếng, mỗi thứ ba lần, có chỗ ngừng sau từng nhóm. Bạn thu âm một lần, nghe lại, và thử ghi ra giấy theo bản thu xem có kịp không."
+}

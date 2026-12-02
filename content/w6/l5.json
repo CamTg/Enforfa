@@ -1,0 +1,780 @@
+{
+  "id": "w6-l5",
+  "title": "Gọi cấp cứu 911",
+  "goal": "Hết bài này, bạn biết nói gì trong nửa phút đầu của một cuộc gọi 911: địa chỉ của mình, I need help, loại trợ giúp cần, và Vietnamese, please để xin thông dịch viên.",
+  "speakers": {
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "dispatcher": {
+      "name": "Tổng đài 911",
+      "voice": "am_adam"
+    }
+  },
+  "audio": {
+    "d1": {
+      "text": "Nine one one. What's the address of your emergency?",
+      "voice": "am_adam",
+      "contour": "fall"
+    },
+    "d2": {
+      "text": "Twenty-five Oak Street, Apartment three.",
+      "voice": "af_heart"
+    },
+    "d3": {
+      "text": "OK. What's your emergency?",
+      "voice": "am_adam",
+      "contour": "fall"
+    },
+    "d4": {
+      "text": "I need help. I need an ambulance. Vietnamese, please.",
+      "voice": "af_heart"
+    },
+    "d5": {
+      "text": "OK. Stay on the line.",
+      "voice": "am_adam"
+    },
+    "d6": {
+      "text": "OK.",
+      "voice": "af_heart"
+    },
+    "nine_one_one": {
+      "text": "nine one one",
+      "voice": "af_heart"
+    },
+    "emergency": {
+      "text": "emergency",
+      "voice": "af_heart"
+    },
+    "q_addr": {
+      "text": "What's the address of your emergency?",
+      "voice": "am_adam",
+      "contour": "fall"
+    },
+    "q_what": {
+      "text": "What's your emergency?",
+      "voice": "am_adam",
+      "contour": "fall"
+    },
+    "help": {
+      "text": "I need help.",
+      "voice": "af_heart"
+    },
+    "ambulance": {
+      "text": "I need an ambulance.",
+      "voice": "af_heart"
+    },
+    "police": {
+      "text": "I need the police.",
+      "voice": "af_heart"
+    },
+    "fire": {
+      "text": "Fire!",
+      "voice": "af_heart"
+    },
+    "vietnamese": {
+      "text": "Vietnamese, please.",
+      "voice": "af_heart"
+    },
+    "stay": {
+      "text": "Stay on the line.",
+      "voice": "am_adam"
+    },
+    "my_address": {
+      "text": "My address is twenty-five Oak Street.",
+      "voice": "af_heart"
+    },
+    "m_addr": {
+      "text": "Twenty-five Oak Street, Apartment three.",
+      "voice": "af_heart"
+    },
+    "q_name": {
+      "text": "What's your name?",
+      "voice": "am_adam",
+      "contour": "fall"
+    },
+    "a_name": {
+      "text": "Lan Nguyen.",
+      "voice": "af_heart",
+      "ipa": "lˈɑːn ŋwˈɪn."
+    },
+    "help_amb": {
+      "text": "I need help. I need an ambulance.",
+      "voice": "af_heart"
+    },
+    "q_phone": {
+      "text": "What's your phone number?",
+      "voice": "am_adam",
+      "contour": "fall"
+    },
+    "a_phone": {
+      "text": "Seven one three, five five five, oh one four two.",
+      "voice": "af_bella",
+      "spell": [
+        "sˈɛvən wˈʌn θɹˈiː,",
+        "fˈaɪv fˈaɪv fˈaɪv,",
+        "ˈoʊ wˈʌn fˈɔːɹ tˈuː."
+      ],
+      "gap": 0.4
+    },
+    "q_breathing": {
+      "text": "Is he breathing?",
+      "voice": "am_adam",
+      "contour": "rise"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Một cuộc gọi bạn mong không bao giờ phải gọi",
+          "body": [
+            "Bài này chuẩn bị cho một tình huống hiếm gặp nhưng quan trọng. Trong đoạn hội thoại, Lan gọi 911 vì có người trong nhà cần cấp cứu. Bạn nghe ba lượt.",
+            "Người nhận cuộc gọi nói nhanh và hỏi ngắn. Bạn không cần hiểu hết; bạn cần nói được ba điều."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Cuộc gọi 911, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "dispatcher",
+              "audio": "d1",
+              "chunks": [
+                {
+                  "en": "Nine one one.",
+                  "vi": "911 xin nghe."
+                },
+                {
+                  "en": "What's the address",
+                  "vi": "địa chỉ ở đâu"
+                },
+                {
+                  "en": "of your emergency?",
+                  "vi": "nơi xảy ra việc khẩn cấp?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "chunks": [
+                {
+                  "en": "Twenty-five Oak Street,",
+                  "vi": "số 25 đường Oak,"
+                },
+                {
+                  "en": "Apartment three.",
+                  "vi": "căn hộ số 3."
+                }
+              ]
+            },
+            {
+              "speaker": "dispatcher",
+              "audio": "d3",
+              "chunks": [
+                {
+                  "en": "OK.",
+                  "vi": "vâng."
+                },
+                {
+                  "en": "What's",
+                  "vi": "là gì"
+                },
+                {
+                  "en": "your emergency?",
+                  "vi": "việc khẩn cấp của chị?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "chunks": [
+                {
+                  "en": "I need help.",
+                  "vi": "tôi cần giúp đỡ."
+                },
+                {
+                  "en": "I need",
+                  "vi": "tôi cần"
+                },
+                {
+                  "en": "an ambulance.",
+                  "vi": "xe cấp cứu."
+                },
+                {
+                  "en": "Vietnamese,",
+                  "vi": "tiếng Việt,"
+                },
+                {
+                  "en": "please.",
+                  "vi": "làm ơn."
+                }
+              ]
+            },
+            {
+              "speaker": "dispatcher",
+              "audio": "d5",
+              "chunks": [
+                {
+                  "en": "OK.",
+                  "vi": "vâng."
+                },
+                {
+                  "en": "Stay",
+                  "vi": "chị giữ"
+                },
+                {
+                  "en": "on the line.",
+                  "vi": "máy nhé."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d6",
+              "chunks": [
+                {
+                  "en": "OK.",
+                  "vi": "vâng."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Cuộc gọi 911, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "dispatcher",
+              "audio": "d1",
+              "vi": "911 xin nghe. Việc khẩn cấp xảy ra ở địa chỉ nào?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "vi": "Số 25 đường Oak, căn hộ số 3."
+            },
+            {
+              "speaker": "dispatcher",
+              "audio": "d3",
+              "vi": "Vâng. Chị gặp việc gì?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "vi": "Tôi cần giúp đỡ. Tôi cần xe cấp cứu. Cho tôi nói tiếng Việt."
+            },
+            {
+              "speaker": "dispatcher",
+              "audio": "d5",
+              "vi": "Vâng. Chị giữ máy nhé."
+            },
+            {
+              "speaker": "lan",
+              "audio": "d6",
+              "vi": "Vâng."
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Cuộc gọi 911, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "dispatcher",
+              "audio": "d1"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2"
+            },
+            {
+              "speaker": "dispatcher",
+              "audio": "d3"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4"
+            },
+            {
+              "speaker": "dispatcher",
+              "audio": "d5"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoc",
+      "title": "Học",
+      "steps": [
+        {
+          "type": "text",
+          "title": "911",
+          "body": [
+            "Ở Mỹ, số gọi cảnh sát, cứu hỏa và cấp cứu là một số chung, đọc từng chữ số: {{nine_one_one}}. Cuộc gọi miễn phí, từ điện thoại nào cũng gọi được.",
+            "{{emergency|việc khẩn cấp}} là việc nguy hiểm tới người hoặc tài sản ngay lúc này, như có người bất tỉnh, có cháy, hay có trộm đang ở trong nhà. Số này chỉ dùng cho những việc như vậy."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Điều thứ nhất: địa chỉ",
+          "body": [
+            "Câu hỏi đầu tiên thường là về nơi cần giúp: {{q_addr|Việc khẩn cấp xảy ra ở địa chỉ nào?}} Có nơi hỏi ngắn hơn, Where is your emergency?",
+            "Bạn nói ngay địa chỉ đã tập ở bài 1 và bài 4: {{d2}} Nếu cuộc gọi bị ngắt, họ vẫn biết phải tới đâu. Bạn cũng có thể nói {{my_address|Địa chỉ của tôi là số 25 đường Oak.}}"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Điều thứ hai: bạn cần gì",
+          "body": [
+            "Họ hỏi tiếp {{q_what|Chị gặp việc gì?}} Câu ngắn nhất và đủ dùng là {{help|Tôi cần giúp đỡ.}}",
+            "Nếu nói được thêm, bạn nói loại trợ giúp. Có người bệnh hoặc bị thương: {{ambulance|Tôi cần xe cấp cứu.}} Có trộm cướp hay đánh nhau: {{police|Tôi cần cảnh sát.}} Có cháy: {{fire|Cháy!}}",
+            "Ở tuần 1 bạn đã học I need a doctor. Khuôn I need… hôm nay là khuôn ấy."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Điều thứ ba: xin thông dịch viên",
+          "body": [
+            "Bạn nói tên thứ tiếng của mình bằng tiếng Anh: {{vietnamese|Cho tôi nói tiếng Việt.}} Tổng đài 911 có dịch vụ thông dịch qua điện thoại và sẽ nối một thông dịch viên vào cuộc gọi.",
+            "Trong lúc chờ nối máy, bạn có thể nghe tiếng lách cách hoặc tiếng chuông, và phải đợi một lúc. Đó là chuyện bình thường."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Không cúp máy",
+          "body": [
+            "{{stay|Chị giữ máy nhé.}} nghĩa là bạn đừng cúp máy. Bạn chỉ cúp máy khi người ở tổng đài bảo cúp.",
+            "Nếu bạn lỡ bấm nhầm 911, bạn cũng đừng cúp máy. Bạn ở lại và nói đó là nhầm, nếu không họ sẽ phải gọi lại để kiểm tra."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Nguồn của bài này",
+          "body": [
+            "Các lời khuyên trên theo hướng dẫn công khai của trung tâm 911 thành phố Portland và thành phố Minneapolis: nói tên thứ tiếng của mình bằng tiếng Anh, cố nói loại trợ giúp cần và địa chỉ, và giữ máy cho tới khi tổng đài kết thúc cuộc gọi.",
+            "Mỗi nơi có thể hỏi theo thứ tự hơi khác. Ba điều bạn chuẩn bị thì nơi nào cũng cần."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luyen",
+      "title": "Luyện",
+      "steps": [
+        {
+          "type": "choose",
+          "prompt": "Nghe câu hỏi của tổng đài rồi chọn câu đáp hợp với câu ấy.",
+          "audio": "q_addr",
+          "options": [
+            {
+              "text": "Twenty-five Oak Street, Apartment three.",
+              "correct": true
+            },
+            {
+              "text": "I need help."
+            },
+            {
+              "text": "Vietnamese, please."
+            }
+          ],
+          "explain": "Câu hỏi có từ address: họ hỏi địa chỉ nơi cần giúp.",
+          "review": [
+            "w6-l5/q-addr",
+            "w6-l1/i-live-at"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu hỏi của tổng đài rồi chọn câu đáp hợp với câu ấy.",
+          "audio": "q_what",
+          "options": [
+            {
+              "text": "Houston, Texas."
+            },
+            {
+              "text": "I need an ambulance.",
+              "correct": true
+            },
+            {
+              "text": "Yes, I do."
+            }
+          ],
+          "explain": "What's your emergency? hỏi bạn gặp việc gì.",
+          "review": [
+            "w6-l5/q-what",
+            "w6-l5/ambulance"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Chồng bạn ngã và không dậy được. Bạn nói câu nào với 911?",
+          "options": [
+            {
+              "text": "I need the police."
+            },
+            {
+              "text": "Fire!"
+            },
+            {
+              "text": "I need an ambulance.",
+              "correct": true
+            }
+          ],
+          "explain": "Có người bị thương hay bị bệnh nặng thì cần xe cấp cứu: an ambulance.",
+          "review": [
+            "w6-l5/ambulance"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn thấy khói và lửa trong bếp nhà hàng xóm. Bạn nói gì với 911?",
+          "options": [
+            {
+              "text": "Fire!",
+              "correct": true
+            },
+            {
+              "text": "I need a doctor."
+            },
+            {
+              "text": "Stay on the line."
+            }
+          ],
+          "explain": "Fire nghĩa là lửa, đám cháy.",
+          "review": [
+            "w6-l5/fire"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Có người lạ đang cạy cửa nhà bạn. Bạn nói câu nào với 911?",
+          "options": [
+            {
+              "text": "I need an ambulance."
+            },
+            {
+              "text": "I need the police.",
+              "correct": true
+            },
+            {
+              "text": "Vietnamese, please."
+            }
+          ],
+          "explain": "Trộm cướp là việc của cảnh sát: the police.",
+          "review": [
+            "w6-l5/police"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn không hiểu người ở tổng đài nói gì. Bạn nói câu nào để có người nói tiếng Việt?",
+          "options": [
+            {
+              "text": "I'm from Vietnam."
+            },
+            {
+              "text": "Vietnamese, please.",
+              "correct": true
+            },
+            {
+              "text": "Sorry?"
+            }
+          ],
+          "explain": "Bạn nói tên thứ tiếng của mình bằng tiếng Anh, và tổng đài sẽ nối thông dịch viên.",
+          "review": [
+            "w6-l5/vietnamese"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu của tổng đài. Bạn nên làm gì?",
+          "audio": "stay",
+          "options": [
+            {
+              "text": "Giữ máy, không cúp.",
+              "correct": true
+            },
+            {
+              "text": "Cúp máy và chờ họ gọi lại."
+            },
+            {
+              "text": "Đọc lại số điện thoại."
+            }
+          ],
+          "explain": "Stay on the line: bạn giữ máy.",
+          "review": [
+            "w6-l5/stay"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Việc nào nên gọi 911?",
+          "options": [
+            {
+              "text": "Hỏi giờ mở cửa của hiệu thuốc."
+            },
+            {
+              "text": "Một người bất tỉnh, gọi không dậy.",
+              "correct": true
+            },
+            {
+              "text": "Đặt lịch khám bác sĩ."
+            }
+          ],
+          "explain": "911 chỉ dùng cho việc nguy hiểm ngay lúc này.",
+          "review": [
+            "w6-l5/emergency"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn lỡ bấm nhầm 911. Bạn nên làm gì?",
+          "options": [
+            {
+              "text": "Cúp máy ngay."
+            },
+            {
+              "text": "Ở lại và nói đó là nhầm.",
+              "correct": true
+            },
+            {
+              "text": "Tắt điện thoại."
+            }
+          ],
+          "explain": "Nếu bạn cúp máy, tổng đài phải gọi lại để kiểm tra. Bạn ở lại và nói đó là nhầm.",
+          "review": [
+            "w6-l5/stay"
+          ]
+        },
+        {
+          "type": "order",
+          "prompt": "Bấm lần lượt các chữ để xếp thành câu \"Tôi cần xe cấp cứu.\"",
+          "words": [
+            "an",
+            "need",
+            "ambulance",
+            "I"
+          ],
+          "answer": [
+            "I",
+            "need",
+            "an",
+            "ambulance"
+          ],
+          "audio": "ambulance",
+          "gloss": "Tôi cần xe cấp cứu.",
+          "review": [
+            "w6-l5/ambulance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Bạn tập ba điều cần nói, với địa chỉ thật của mình. Bạn tập cho tới khi nói được mà không cần nhìn giấy."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "addr",
+          "prompt": "Tổng đài hỏi địa chỉ. Bạn nói địa chỉ của mình.",
+          "ask": "q_addr",
+          "model": "m_addr",
+          "say": "[số nhà] [tên đường], [số căn hộ].",
+          "focus": "Nghe xem bạn có nói rõ từng phần và ngừng giữa các phần không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "help",
+          "prompt": "Tổng đài hỏi bạn gặp việc gì. Bạn nói bạn cần giúp đỡ và cần xe cấp cứu.",
+          "ask": "q_what",
+          "model": "help_amb",
+          "say": "I need help. I need an ambulance.",
+          "focus": "Nghe xem cuối help có âm /p/, và ambulance có nhấn ở âm tiết đầu không."
+        },
+        {
+          "type": "speak",
+          "id": "viet",
+          "prompt": "Xin thông dịch viên tiếng Việt.",
+          "model": "vietnamese",
+          "say": "Vietnamese, please.",
+          "focus": "Nghe xem Vietnamese có nhấn ở âm tiết cuối, và cuối từ có âm /z/ không.",
+          "check": false
+        },
+        {
+          "type": "quick",
+          "id": "call",
+          "prompt": "Đáp nhanh",
+          "context": [
+            "Bây giờ bạn tập đáp ngay, trong vai Lan Nguyen ở số 25 đường Oak, căn hộ số 3, số điện thoại 713-555-0142. Người ở tổng đài hỏi theo thứ tự bất kỳ.",
+            "Có một câu bạn chưa học. Trong một cuộc gọi thật, gặp câu không hiểu thì bạn nói Vietnamese, please."
+          ],
+          "seconds": 4,
+          "items": [
+            {
+              "ask": "q_addr",
+              "model": "m_addr",
+              "say": "Twenty-five Oak Street, Apartment three.",
+              "review": [
+                "w6-l5/q-addr"
+              ]
+            },
+            {
+              "ask": "q_what",
+              "model": "help",
+              "say": "I need help.",
+              "review": [
+                "w6-l5/help"
+              ]
+            },
+            {
+              "ask": "q_name",
+              "model": "a_name",
+              "say": "Lan Nguyen.",
+              "review": [
+                "w1-l3/whats-your-name"
+              ]
+            },
+            {
+              "ask": "q_phone",
+              "model": "a_phone",
+              "say": "Seven one three, five five five, oh one four two.",
+              "review": [
+                "w6-l4/phone"
+              ]
+            },
+            {
+              "ask": "q_breathing",
+              "model": "vietnamese",
+              "say": "Vietnamese, please.",
+              "review": [
+                "w6-l5/vietnamese"
+              ],
+              "askVi": "Câu này nghĩa là \"Anh ấy có còn thở không?\" Bạn chưa học câu này. Trong cuộc gọi 911, khi không hiểu, bạn xin thông dịch viên."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "help",
+          "answer": "I need help.",
+          "review": [
+            "w6-l5/help"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "vietnamese",
+          "answer": "Vietnamese, please.",
+          "review": [
+            "w6-l5/vietnamese"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "ambulance",
+          "answer": "I need an ambulance.",
+          "review": [
+            "w6-l5/ambulance"
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "emergency",
+      "en": "emergency",
+      "vi": "việc khẩn cấp",
+      "audio": "emergency"
+    },
+    {
+      "id": "q-addr",
+      "en": "What's the address of your emergency?",
+      "vi": "Việc khẩn cấp xảy ra ở địa chỉ nào?",
+      "audio": "q_addr"
+    },
+    {
+      "id": "q-what",
+      "en": "What's your emergency?",
+      "vi": "Bạn gặp việc gì?",
+      "audio": "q_what"
+    },
+    {
+      "id": "help",
+      "en": "I need help.",
+      "vi": "Tôi cần giúp đỡ.",
+      "audio": "help"
+    },
+    {
+      "id": "ambulance",
+      "en": "I need an ambulance.",
+      "vi": "Tôi cần xe cấp cứu.",
+      "audio": "ambulance"
+    },
+    {
+      "id": "police",
+      "en": "I need the police.",
+      "vi": "Tôi cần cảnh sát.",
+      "audio": "police"
+    },
+    {
+      "id": "fire",
+      "en": "Fire!",
+      "vi": "Cháy!",
+      "audio": "fire"
+    },
+    {
+      "id": "vietnamese",
+      "en": "Vietnamese, please.",
+      "vi": "Cho tôi nói tiếng Việt. (xin thông dịch viên)",
+      "audio": "vietnamese"
+    },
+    {
+      "id": "stay",
+      "en": "Stay on the line.",
+      "vi": "Bạn giữ máy nhé.",
+      "audio": "stay"
+    }
+  ],
+  "canDo": [
+    "Nói địa chỉ của mình khi tổng đài 911 hỏi.",
+    "Nói I need help. và loại trợ giúp cần: police, fire, an ambulance.",
+    "Xin thông dịch viên bằng Vietnamese, please."
+  ],
+  "realTask": "Hôm nay, bạn viết địa chỉ nhà mình bằng tiếng Anh lên một tấm thẻ và dán cạnh cửa hoặc để trong ví. Bạn tập nói to ba câu của bài này, nhưng không gọi 911 để tập: số này chỉ dùng khi có việc khẩn cấp thật."
+}

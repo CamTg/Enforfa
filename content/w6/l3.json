@@ -1,0 +1,715 @@
+{
+  "id": "w6-l3",
+  "title": "Thành phố, bang và ZIP code",
+  "goal": "Hết bài này, bạn nói được thành phố, bang và ZIP code của mình, và đọc được trọn một địa chỉ từ số nhà tới ZIP code.",
+  "speakers": {
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "staff": {
+      "name": "Nhân viên",
+      "voice": "af_jessica"
+    }
+  },
+  "audio": {
+    "d1": {
+      "text": "What city?",
+      "voice": "af_jessica"
+    },
+    "d2": {
+      "text": "Houston.",
+      "voice": "af_heart"
+    },
+    "d3": {
+      "text": "And the state?",
+      "voice": "af_jessica",
+      "contour": "rise"
+    },
+    "d4": {
+      "text": "Texas.",
+      "voice": "af_heart"
+    },
+    "d5": {
+      "text": "What's your ZIP code?",
+      "voice": "af_jessica",
+      "contour": "fall"
+    },
+    "d6": {
+      "text": "Seven seven oh three six.",
+      "voice": "af_heart"
+    },
+    "d7": {
+      "text": "Seven seven oh three six. Thank you.",
+      "voice": "af_jessica",
+      "ipa": "sˈɛvən sˈɛvən ˈoʊ θɹˈiː sˈɪks. θˈæŋk juː"
+    },
+    "city": {
+      "text": "city",
+      "voice": "af_bella",
+      "ipa": "sˈɪɾi."
+    },
+    "state": {
+      "text": "state",
+      "voice": "af_bella",
+      "ipa": "stˈeɪt."
+    },
+    "zip_code": {
+      "text": "ZIP code",
+      "voice": "af_heart"
+    },
+    "q_city": {
+      "text": "What city?",
+      "voice": "af_jessica"
+    },
+    "q_state": {
+      "text": "And the state?",
+      "voice": "af_jessica",
+      "contour": "rise"
+    },
+    "q_zip": {
+      "text": "What's your ZIP code?",
+      "voice": "af_jessica",
+      "contour": "fall"
+    },
+    "houston_texas": {
+      "text": "Houston, Texas",
+      "voice": "af_heart"
+    },
+    "i_live_in": {
+      "text": "I live in Houston, Texas.",
+      "voice": "af_heart"
+    },
+    "zip": {
+      "text": "seven seven oh three six",
+      "voice": "af_heart"
+    },
+    "full": {
+      "text": "Twenty-five Oak Street, Apartment three, Houston, Texas, seven seven oh three six.",
+      "voice": "af_heart"
+    },
+    "z1": {
+      "text": "seven seven oh three six.",
+      "voice": "af_jessica",
+      "ipa": "sˈɛvən sˈɛvən ˈoʊ θɹˈiː sˈɪks"
+    },
+    "z2": {
+      "text": "seven seven oh six three.",
+      "voice": "am_michael"
+    },
+    "z3": {
+      "text": "nine five one one two.",
+      "voice": "am_adam"
+    },
+    "z4": {
+      "text": "three oh three four oh.",
+      "voice": "af_jessica",
+      "ipa": "θɹˈiː ˈoʊ θɹˈiː fˈɔːɹ ˈoʊ"
+    },
+    "z5": {
+      "text": "nine two six eight three.",
+      "voice": "am_michael"
+    },
+    "c1": {
+      "text": "I live in San Jose, California.",
+      "voice": "am_michael"
+    },
+    "c2": {
+      "text": "I live in Atlanta, Georgia.",
+      "voice": "am_adam"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Thành phố, bang, ZIP code",
+          "body": [
+            "Sau số nhà và tên đường, nhân viên hỏi Lan phần còn lại của địa chỉ. Bạn nghe đoạn hội thoại ba lượt."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Phần còn lại của địa chỉ, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "d1",
+              "chunks": [
+                {
+                  "en": "What city?",
+                  "vi": "thành phố nào ạ?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "chunks": [
+                {
+                  "en": "Houston.",
+                  "vi": "Houston."
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "d3",
+              "chunks": [
+                {
+                  "en": "And the state?",
+                  "vi": "còn bang?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "chunks": [
+                {
+                  "en": "Texas.",
+                  "vi": "Texas."
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "d5",
+              "chunks": [
+                {
+                  "en": "What's",
+                  "vi": "là gì"
+                },
+                {
+                  "en": "your ZIP code?",
+                  "vi": "ZIP code của chị?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d6",
+              "chunks": [
+                {
+                  "en": "Seven seven oh three six.",
+                  "vi": "bảy, bảy, không, ba, sáu."
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "d7",
+              "chunks": [
+                {
+                  "en": "Seven seven oh three six.",
+                  "vi": "bảy, bảy, không, ba, sáu."
+                },
+                {
+                  "en": "Thank you.",
+                  "vi": "cảm ơn chị."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Phần còn lại của địa chỉ, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "d1",
+              "vi": "Thành phố nào ạ?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "vi": "Houston."
+            },
+            {
+              "speaker": "staff",
+              "audio": "d3",
+              "vi": "Còn bang ạ?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "vi": "Texas."
+            },
+            {
+              "speaker": "staff",
+              "audio": "d5",
+              "vi": "ZIP code của chị là gì?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d6",
+              "vi": "Bảy, bảy, không, ba, sáu."
+            },
+            {
+              "speaker": "staff",
+              "audio": "d7",
+              "vi": "Bảy, bảy, không, ba, sáu. Cảm ơn chị."
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Phần còn lại của địa chỉ, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "d1"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d3"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d5"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d6"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoc",
+      "title": "Học",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Một địa chỉ ở Mỹ có gì",
+          "body": [
+            "Một địa chỉ đầy đủ viết thành hai dòng: [[25 Oak Street, Apt 3|Houston, TX 77036]]",
+            "Dòng đầu là số nhà, tên đường và số căn hộ, như bạn học ở bài 1. Dòng sau là {{city|thành phố}}, {{state|bang}} và {{zip_code}}.",
+            "Thứ tự đi từ nhỏ tới lớn, giống cách viết địa chỉ ở Việt Nam."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Thành phố và bang",
+          "body": [
+            "Tên thành phố đứng trước tên bang: {{houston_texas}}. Câu bạn học ở tuần 1 nay có thêm tên bang: {{i_live_in|Tôi sống ở Houston, bang Texas.}}",
+            "Nước Mỹ có 50 bang. Khi viết địa chỉ, tên bang rút thành hai chữ cái in hoa: Texas là TX, California là CA. Khi nói, bạn đọc tên đầy đủ."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "ZIP code",
+          "body": [
+            "{{zip_code}} là mã bưu chính, gồm năm chữ số, đứng cuối địa chỉ. Bạn đọc từng chữ số một, và số 0 thường đọc là oh: {{zip|bảy, bảy, không, ba, sáu}}.",
+            "Đây là cách đọc bạn đã dùng cho số điện thoại ở tuần 1."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Ba câu hỏi ngắn",
+          "body": [
+            "Nhân viên thường hỏi từng phần bằng câu rất ngắn: {{q_city|Thành phố nào ạ?}} {{q_state|Còn bang ạ?}} {{q_zip|ZIP code của chị là gì?}}",
+            "Bạn trả lời cũng ngắn như vậy, chỉ cần tên thành phố, tên bang, hay năm chữ số."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Trọn một địa chỉ",
+          "body": [
+            "Khi nói liền cả địa chỉ, bạn ngừng một chút sau mỗi phần: {{full}}",
+            "Bài 4 sẽ luyện kỹ chỗ ngừng này."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luyen",
+      "title": "Luyện",
+      "steps": [
+        {
+          "type": "choose",
+          "prompt": "Nghe một ZIP code rồi chọn số đúng.",
+          "tags": true,
+          "audio": "z1",
+          "layout": "row",
+          "options": [
+            {
+              "text": "77063"
+            },
+            {
+              "text": "77036",
+              "correct": true
+            },
+            {
+              "text": "77306"
+            }
+          ],
+          "explain": "seven seven oh three six.",
+          "review": [
+            "w6-l3/zip"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một ZIP code rồi chọn số đúng.",
+          "tags": true,
+          "audio": "z2",
+          "layout": "row",
+          "options": [
+            {
+              "text": "77036"
+            },
+            {
+              "text": "77063",
+              "correct": true
+            },
+            {
+              "text": "70763"
+            }
+          ],
+          "explain": "seven seven oh six three.",
+          "review": [
+            "w6-l3/zip"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một ZIP code rồi chọn số đúng.",
+          "tags": true,
+          "audio": "z3",
+          "layout": "row",
+          "options": [
+            {
+              "text": "95112",
+              "correct": true
+            },
+            {
+              "text": "95122"
+            },
+            {
+              "text": "59112"
+            }
+          ],
+          "explain": "nine five one one two.",
+          "review": [
+            "w6-l3/zip"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một ZIP code rồi chọn số đúng.",
+          "tags": true,
+          "audio": "z4",
+          "layout": "row",
+          "options": [
+            {
+              "text": "30430"
+            },
+            {
+              "text": "30340",
+              "correct": true
+            },
+            {
+              "text": "33040"
+            }
+          ],
+          "explain": "three oh three four oh.",
+          "review": [
+            "w6-l3/zip",
+            "w1-l6/oh"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu. Người nói sống ở bang nào?",
+          "audio": "c1",
+          "layout": "row",
+          "options": [
+            {
+              "text": "California",
+              "correct": true
+            },
+            {
+              "text": "San Jose"
+            },
+            {
+              "text": "Texas"
+            }
+          ],
+          "explain": "Tên thành phố đứng trước, tên bang đứng sau: San Jose là thành phố, California là bang.",
+          "review": [
+            "w6-l3/city",
+            "w6-l2/state"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu. Người nói sống ở thành phố nào?",
+          "audio": "c2",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Georgia"
+            },
+            {
+              "text": "Atlanta",
+              "correct": true
+            },
+            {
+              "text": "Houston"
+            }
+          ],
+          "explain": "Atlanta là thành phố, Georgia là bang.",
+          "review": [
+            "w6-l3/city"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Trong địa chỉ này, phần nào là bang?",
+          "tag": "25 Oak Street, Apt 3|Houston, TX 77036",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Houston"
+            },
+            {
+              "text": "TX",
+              "correct": true
+            },
+            {
+              "text": "77036"
+            }
+          ],
+          "explain": "TX là chữ viết tắt của Texas.",
+          "review": [
+            "w6-l2/state"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Trong địa chỉ này, phần nào là ZIP code?",
+          "tag": "25 Oak Street, Apt 3|Houston, TX 77036",
+          "layout": "row",
+          "options": [
+            {
+              "text": "25"
+            },
+            {
+              "text": "Apt 3"
+            },
+            {
+              "text": "77036",
+              "correct": true
+            }
+          ],
+          "explain": "ZIP code là năm chữ số đứng cuối địa chỉ.",
+          "review": [
+            "w6-l3/zip-code"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu hỏi rồi chọn câu đáp hợp với câu ấy.",
+          "audio": "q_zip",
+          "options": [
+            {
+              "text": "Houston."
+            },
+            {
+              "text": "Seven seven oh three six.",
+              "correct": true
+            },
+            {
+              "text": "Texas."
+            }
+          ],
+          "explain": "What's your ZIP code? hỏi năm chữ số cuối địa chỉ.",
+          "review": [
+            "w6-l3/q-zip"
+          ]
+        },
+        {
+          "type": "order",
+          "prompt": "Bấm lần lượt các phần để xếp thành một địa chỉ đúng thứ tự.",
+          "words": [
+            "Houston,",
+            "77036",
+            "25 Oak Street,",
+            "Texas",
+            "Apt 3,"
+          ],
+          "answer": [
+            "25 Oak Street,",
+            "Apt 3,",
+            "Houston,",
+            "Texas",
+            "77036"
+          ],
+          "audio": "full",
+          "gloss": "Số 25 đường Oak, căn hộ số 3, Houston, Texas, 77036",
+          "review": [
+            "w6-l3/full"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Ở ba câu đầu, bạn nói thành phố, bang và ZIP code thật của mình; câu mẫu là của Lan. Câu cuối bạn đọc theo mẫu."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "city",
+          "prompt": "Nói thành phố và bang bạn đang sống.",
+          "ask": "q_city",
+          "model": "i_live_in",
+          "say": "I live in [thành phố], [bang].",
+          "focus": "Nghe xem cuối live có âm /v/ không, và bạn có ngừng nhẹ giữa thành phố và bang không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "zip",
+          "prompt": "Nhân viên hỏi ZIP code. Bạn đọc từng chữ số của ZIP code nhà mình.",
+          "ask": "q_zip",
+          "model": "zip",
+          "say": "[năm chữ số ZIP code của bạn]",
+          "focus": "Nghe xem năm chữ số có tách bạch và đều nhau không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "full",
+          "prompt": "Đọc trọn địa chỉ của Lan, ngừng một chút sau mỗi phần.",
+          "tag": "25 Oak Street, Apt 3|Houston, TX 77036",
+          "model": "full",
+          "say": "Twenty-five Oak Street, Apartment three, Houston, Texas, seven seven oh three six.",
+          "focus": "Nghe xem bạn có ngừng sau Street, sau three và sau Texas không."
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe một ZIP code rồi gõ lại bằng chữ số.",
+          "audio": "z3",
+          "answer": "95112",
+          "review": [
+            "w6-l3/zip"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe một ZIP code rồi gõ lại bằng chữ số.",
+          "audio": "z5",
+          "answer": "92683",
+          "review": [
+            "w6-l3/zip"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "q_zip",
+          "answer": "What's your ZIP code?",
+          "review": [
+            "w6-l3/q-zip"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "i_live_in",
+          "answer": "I live in Houston, Texas.",
+          "review": [
+            "w6-l3/i-live-in"
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "city",
+      "en": "city",
+      "vi": "thành phố",
+      "audio": "city"
+    },
+    {
+      "id": "zip-code",
+      "en": "ZIP code",
+      "vi": "mã bưu chính, năm chữ số cuối địa chỉ",
+      "audio": "zip_code"
+    },
+    {
+      "id": "q-city",
+      "en": "What city?",
+      "vi": "Thành phố nào?",
+      "audio": "q_city"
+    },
+    {
+      "id": "q-zip",
+      "en": "What's your ZIP code?",
+      "vi": "ZIP code của bạn là gì?",
+      "audio": "q_zip"
+    },
+    {
+      "id": "zip",
+      "en": "seven seven oh three six",
+      "vi": "77036, đọc từng chữ số",
+      "audio": "zip"
+    },
+    {
+      "id": "i-live-in",
+      "en": "I live in Houston, Texas.",
+      "vi": "Tôi sống ở Houston, bang Texas.",
+      "audio": "i_live_in"
+    },
+    {
+      "id": "full",
+      "en": "Twenty-five Oak Street, Apartment three, Houston, Texas, seven seven oh three six.",
+      "vi": "25 Oak Street, Apt 3, Houston, TX 77036",
+      "audio": "full"
+    }
+  ],
+  "canDo": [
+    "Nói thành phố và bang mình đang sống.",
+    "Đọc ZIP code từng chữ số một.",
+    "Nói trọn một địa chỉ theo đúng thứ tự."
+  ],
+  "realTask": "Hôm nay, bạn tìm ZIP code của nhà mình trên một lá thư hoặc hóa đơn, rồi đọc to từng chữ số. Sau đó bạn nói trọn địa chỉ của mình một lần, từ số nhà tới ZIP code."
+}

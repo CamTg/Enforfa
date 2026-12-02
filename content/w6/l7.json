@@ -1,0 +1,786 @@
+{
+  "id": "w6-l7",
+  "title": "Ôn tuần và thử ngoài đời",
+  "goal": "Bài này không thêm khuôn câu mới. Bạn ôn cả tuần qua một cuộc gọi đăng ký, làm một bài kiểm tra nhỏ, rồi tự đánh giá và đặt mục tiêu cho tuần sau.",
+  "speakers": {
+    "doc": {
+      "name": "",
+      "voice": "af_heart"
+    },
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "staff": {
+      "name": "Nhân viên",
+      "voice": "af_jessica"
+    },
+    "dispatcher": {
+      "name": "Tổng đài 911",
+      "voice": "am_adam"
+    },
+    "minh": {
+      "name": "Minh",
+      "voice": "am_michael"
+    }
+  },
+  "listenNote": "Một cuộc gọi điện nghe ba lượt, và một bài kiểm tra nhỏ mười câu",
+  "audio": {
+    "r1": {
+      "text": "What's your address?",
+      "voice": "af_jessica",
+      "contour": "fall"
+    },
+    "r2": {
+      "text": "Twenty-five Oak Street, Apartment three.",
+      "voice": "af_heart"
+    },
+    "r3": {
+      "text": "Sorry. Can you say that slowly, please?",
+      "voice": "af_jessica",
+      "contour": "rise"
+    },
+    "r4": {
+      "text": "Twenty-five. Oak Street. Apartment three.",
+      "voice": "af_heart",
+      "spell": [
+        "twˈɛnti fˈaɪv.",
+        "ˈoʊk stɹˈiːt.",
+        "əpˈɑːɹtmənt θɹˈiː."
+      ],
+      "gap": 0.45
+    },
+    "r5": {
+      "text": "Thank you. What city?",
+      "voice": "af_jessica"
+    },
+    "r6": {
+      "text": "Houston, Texas.",
+      "voice": "af_heart"
+    },
+    "r7": {
+      "text": "And your ZIP code?",
+      "voice": "af_jessica",
+      "contour": "rise"
+    },
+    "r8": {
+      "text": "Seven seven oh three six.",
+      "voice": "af_heart"
+    },
+    "stop": {
+      "text": "stop",
+      "voice": "af_bella",
+      "ipa": "stˈɑːp."
+    },
+    "tore": {
+      "text": "tore",
+      "voice": "af_bella",
+      "ipa": "tˈɔːɹ."
+    },
+    "h1": {
+      "text": "I live at nine fifteen Oak Street.",
+      "voice": "am_michael",
+      "ipa": "aɪ lˈɪv æt nˈaɪn fˌɪftˈiːn ˈoʊk stɹˈiːt."
+    },
+    "h2": {
+      "text": "I live at sixteen oh two Pine Street.",
+      "voice": "am_adam"
+    },
+    "q_what": {
+      "text": "What's your emergency?",
+      "voice": "am_adam",
+      "contour": "fall"
+    },
+    "stay": {
+      "text": "Stay on the line.",
+      "voice": "am_adam"
+    },
+    "p1": {
+      "text": "281-555-0176",
+      "voice": "af_bella",
+      "spell": [
+        "tˈuː ˈeɪt wˈʌn,",
+        "fˈaɪv fˈaɪv fˈaɪv,",
+        "ˈoʊ wˈʌn sˈɛvən sˈɪks."
+      ],
+      "gap": 0.45
+    },
+    "m_addr": {
+      "text": "Twenty-five Oak Street, Apartment three.",
+      "voice": "af_heart"
+    },
+    "m_city": {
+      "text": "Houston, Texas.",
+      "voice": "af_heart"
+    },
+    "m_zip": {
+      "text": "Seven seven oh three six.",
+      "voice": "af_heart"
+    },
+    "help": {
+      "text": "I need help.",
+      "voice": "af_heart"
+    },
+    "q_city": {
+      "text": "What city?",
+      "voice": "af_jessica"
+    },
+    "q_zip": {
+      "text": "What's your ZIP code?",
+      "voice": "af_jessica",
+      "contour": "fall"
+    },
+    "q_mail": {
+      "text": "Is this your mailing address?",
+      "voice": "af_jessica",
+      "contour": "rise"
+    },
+    "m_again": {
+      "text": "Sorry? Can you say that again?",
+      "voice": "af_heart",
+      "contour": "rise"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Một cuộc gọi đăng ký",
+          "body": [
+            "Bài này ôn lại cả tuần qua một cuộc gọi. Lan đăng ký một dịch vụ qua điện thoại và phải đọc địa chỉ cho nhân viên ghi. Bạn nghe ba lượt như mọi bài."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Đăng ký qua điện thoại, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "r1",
+              "chunks": [
+                {
+                  "en": "What's",
+                  "vi": "là gì"
+                },
+                {
+                  "en": "your address?",
+                  "vi": "địa chỉ của chị?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "r2",
+              "chunks": [
+                {
+                  "en": "Twenty-five Oak Street,",
+                  "vi": "số 25 đường Oak,"
+                },
+                {
+                  "en": "Apartment three.",
+                  "vi": "căn hộ số 3."
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "r3",
+              "chunks": [
+                {
+                  "en": "Sorry.",
+                  "vi": "xin lỗi chị."
+                },
+                {
+                  "en": "Can you say that",
+                  "vi": "chị nói câu đó"
+                },
+                {
+                  "en": "slowly,",
+                  "vi": "chậm thôi,"
+                },
+                {
+                  "en": "please?",
+                  "vi": "được không?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "r4",
+              "chunks": [
+                {
+                  "en": "Twenty-five.",
+                  "vi": "hai mươi lăm."
+                },
+                {
+                  "en": "Oak Street.",
+                  "vi": "đường Oak."
+                },
+                {
+                  "en": "Apartment three.",
+                  "vi": "căn hộ số 3."
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "r5",
+              "chunks": [
+                {
+                  "en": "Thank you.",
+                  "vi": "cảm ơn chị."
+                },
+                {
+                  "en": "What city?",
+                  "vi": "thành phố nào ạ?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "r6",
+              "chunks": [
+                {
+                  "en": "Houston, Texas.",
+                  "vi": "Houston, bang Texas."
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "r7",
+              "chunks": [
+                {
+                  "en": "And your ZIP code?",
+                  "vi": "còn ZIP code của chị?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "r8",
+              "chunks": [
+                {
+                  "en": "Seven seven oh three six.",
+                  "vi": "bảy, bảy, không, ba, sáu."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Đăng ký qua điện thoại, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "r1",
+              "vi": "Địa chỉ của chị là gì?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r2",
+              "vi": "Số 25 đường Oak, căn hộ số 3."
+            },
+            {
+              "speaker": "staff",
+              "audio": "r3",
+              "vi": "Xin lỗi chị. Chị nói chậm lại được không?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r4",
+              "vi": "Hai mươi lăm. Đường Oak. Căn hộ số 3."
+            },
+            {
+              "speaker": "staff",
+              "audio": "r5",
+              "vi": "Cảm ơn chị. Thành phố nào ạ?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r6",
+              "vi": "Houston, bang Texas."
+            },
+            {
+              "speaker": "staff",
+              "audio": "r7",
+              "vi": "Còn ZIP code của chị?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r8",
+              "vi": "Bảy, bảy, không, ba, sáu."
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Đăng ký qua điện thoại, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "r1"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r2"
+            },
+            {
+              "speaker": "staff",
+              "audio": "r3"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r4"
+            },
+            {
+              "speaker": "staff",
+              "audio": "r5"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r6"
+            },
+            {
+              "speaker": "staff",
+              "audio": "r7"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "onlai",
+      "title": "Ôn lại",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Kiểm tra nhỏ",
+          "body": [
+            "Phần này có mười câu, ôn lại bài 1 đến bài 6. App không chấm điểm. Câu nào bạn chọn sai, thẻ từ liên quan được đưa lên đầu lịch ôn để bạn gặp lại sớm."
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một địa chỉ rồi chọn số nhà đúng.",
+          "tags": true,
+          "audio": "h1",
+          "layout": "row",
+          "options": [
+            {
+              "text": "950"
+            },
+            {
+              "text": "915",
+              "correct": true
+            },
+            {
+              "text": "9015"
+            }
+          ],
+          "explain": "nine fifteen: 915.",
+          "review": [
+            "w6-l1/125",
+            "w3-l2/13-30"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một địa chỉ rồi chọn số nhà đúng.",
+          "tags": true,
+          "audio": "h2",
+          "layout": "row",
+          "options": [
+            {
+              "text": "1602",
+              "correct": true
+            },
+            {
+              "text": "1620"
+            },
+            {
+              "text": "6002"
+            }
+          ],
+          "explain": "sixteen oh two: 16 rồi 02.",
+          "review": [
+            "w6-l1/1408"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "stop",
+          "layout": "row",
+          "options": [
+            {
+              "text": "top"
+            },
+            {
+              "text": "stop",
+              "correct": true
+            }
+          ],
+          "explain": "stop có tiếng xì của /s/ ở đầu.",
+          "review": [
+            "w6-l2/stop"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "tore",
+          "layout": "row",
+          "options": [
+            {
+              "text": "tore",
+              "correct": true
+            },
+            {
+              "text": "store"
+            }
+          ],
+          "explain": "tore bắt đầu thẳng bằng /t/.",
+          "review": [
+            "w6-l2/store"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Chọn in hay at: I live ___ 25 Oak Street.",
+          "layout": "row",
+          "options": [
+            {
+              "text": "in"
+            },
+            {
+              "text": "at",
+              "correct": true
+            }
+          ],
+          "explain": "Với một địa chỉ có số nhà thì dùng at.",
+          "review": [
+            "w6-l1/i-live-at"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Trong địa chỉ này, phần nào là bang?",
+          "tag": "1408 Lake Ave, Apt 2B|San Jose, CA 95112",
+          "layout": "row",
+          "options": [
+            {
+              "text": "San Jose"
+            },
+            {
+              "text": "CA",
+              "correct": true
+            },
+            {
+              "text": "Lake Ave"
+            }
+          ],
+          "explain": "CA là chữ viết tắt của California.",
+          "review": [
+            "w6-l2/state"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Ave trong địa chỉ này đọc là gì?",
+          "tag": "1408 Lake Ave, Apt 2B|San Jose, CA 95112",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Avenue",
+              "correct": true
+            },
+            {
+              "text": "Apartment"
+            },
+            {
+              "text": "Address"
+            }
+          ],
+          "explain": "Ave là Avenue.",
+          "review": [
+            "w6-l6/avenue"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu hỏi của tổng đài 911 rồi chọn câu đáp hợp với câu ấy.",
+          "audio": "q_what",
+          "options": [
+            {
+              "text": "I need an ambulance.",
+              "correct": true
+            },
+            {
+              "text": "Seven seven oh three six."
+            },
+            {
+              "text": "Yes, it is."
+            }
+          ],
+          "explain": "What's your emergency? hỏi bạn gặp việc gì.",
+          "review": [
+            "w6-l5/q-what",
+            "w6-l5/ambulance"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu của tổng đài 911. Bạn nên làm gì?",
+          "audio": "stay",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Cúp máy."
+            },
+            {
+              "text": "Giữ máy.",
+              "correct": true
+            },
+            {
+              "text": "Gọi lại sau."
+            }
+          ],
+          "explain": "Stay on the line: bạn giữ máy.",
+          "review": [
+            "w6-l5/stay"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe một số điện thoại rồi gõ lại bằng chữ số.",
+          "audio": "p1",
+          "answer": "281-555-0176",
+          "note": "Bạn gõ có dấu gạch hay không đều được.",
+          "review": [
+            "w6-l4/phone"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Ở câu đầu, bạn đọc địa chỉ thật của mình. Sau đó bạn đáp nhanh trong vai Lan."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "addr",
+          "prompt": "Nhân viên hỏi địa chỉ. Bạn nói trọn địa chỉ của mình, ngừng sau mỗi phần.",
+          "ask": "r1",
+          "model": "m_addr",
+          "say": "[số nhà] [tên đường], [số căn hộ]. [thành phố], [bang], [ZIP code].",
+          "focus": "Nghe xem một người đang gõ theo có kịp ghi không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "help",
+          "prompt": "Tổng đài 911 hỏi bạn gặp việc gì. Bạn nói bạn cần giúp đỡ.",
+          "ask": "q_what",
+          "model": "help",
+          "say": "I need help.",
+          "focus": "Nghe xem cuối help có âm /p/ không."
+        },
+        {
+          "type": "quick",
+          "id": "register",
+          "prompt": "Đáp nhanh",
+          "context": [
+            "Bây giờ bạn tập đáp ngay, trong vai Lan: số 25 đường Oak, căn hộ số 3, Houston, Texas, ZIP code 77036. Nhân viên hỏi theo thứ tự bất kỳ.",
+            "Có một câu bạn chưa học. Gặp câu không hiểu, bạn nói Sorry? Can you say that again?"
+          ],
+          "seconds": 4,
+          "items": [
+            {
+              "ask": "r1",
+              "model": "m_addr",
+              "say": "Twenty-five Oak Street, Apartment three.",
+              "review": [
+                "w6-l1/q-address"
+              ]
+            },
+            {
+              "ask": "q_city",
+              "model": "m_city",
+              "say": "Houston, Texas.",
+              "review": [
+                "w6-l3/q-city"
+              ]
+            },
+            {
+              "ask": "q_zip",
+              "model": "m_zip",
+              "say": "Seven seven oh three six.",
+              "review": [
+                "w6-l3/q-zip"
+              ]
+            },
+            {
+              "ask": "q_mail",
+              "model": "m_again",
+              "say": "Sorry? Can you say that again?",
+              "review": [
+                "w2-l6/say-again"
+              ],
+              "askVi": "Câu này nghĩa là \"Đây có phải địa chỉ nhận thư của chị không?\" Bạn chưa học câu này, nên hỏi lại là cách đáp đúng."
+            }
+          ]
+        },
+        {
+          "type": "compare",
+          "prompt": "So với đầu tuần",
+          "first": "w6-l1/mine",
+          "latest": "w6-l7/addr",
+          "firstLabel": "Bản thu ở bài 1: I live at…",
+          "latestLabel": "Bản thu hôm nay",
+          "body": [
+            "Bạn nghe bản thu địa chỉ ở bài 1, rồi nghe bản vừa thu. Để ý xem hôm nay bạn ngắt nhóm có rõ hơn không, và từ Street có đủ ba phụ âm đầu không."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "cloze",
+          "id": "register",
+          "prompt": "Nghe lại cuộc gọi rồi gõ những chữ còn trống.",
+          "review": [
+            "w6-l1/q-address",
+            "w6-l4/slowly"
+          ],
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "r1",
+              "text": "What's your [[1:address]]?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r2",
+              "text": "Twenty-five Oak [[1:Street]], [[2:Apartment]] three."
+            },
+            {
+              "speaker": "staff",
+              "audio": "r3",
+              "text": "Sorry. Can you [[2:say]] that [[1:slowly]], please?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r4",
+              "text": "[[2:Twenty-five]]. Oak Street. Apartment [[1:three]]."
+            },
+            {
+              "speaker": "staff",
+              "audio": "r5",
+              "text": "Thank you. What [[1:city]]?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r6",
+              "text": "Houston, [[2:Texas]]."
+            },
+            {
+              "speaker": "staff",
+              "audio": "r7",
+              "text": "And your [[1:ZIP]] [[2:code]]?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r8",
+              "text": "Seven seven [[2:oh]] three [[1:six]]."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tongket",
+      "title": "Tổng kết",
+      "steps": [
+        {
+          "type": "checklist",
+          "id": "week6",
+          "prompt": "Bạn đánh dấu những việc đã làm được",
+          "note": "Không ai chấm phần này. Việc nào chưa đánh dấu được, bạn ôn lại bài có việc ấy.",
+          "items": [
+            "Tôi nói được số nhà, tên đường và số căn hộ của mình.",
+            "Tôi nói được thành phố, bang và ZIP code của mình.",
+            "Tôi đọc số điện thoại và địa chỉ thành từng nhóm để người khác ghi kịp.",
+            "Tôi biết ba điều cần nói khi gọi 911.",
+            "Tôi đọc được địa chỉ trên phong bì.",
+            "Tôi đọc street, state, stop với đủ phụ âm đầu."
+          ]
+        },
+        {
+          "type": "goal",
+          "key": "w6",
+          "week": 6,
+          "showGoal": "w5",
+          "prompt": "Mục tiêu tuần sau",
+          "body": [
+            "Bạn chọn một việc muốn làm được bằng tiếng Anh trong tuần tới, rồi gõ vào ô dưới đây.",
+            "Tuần sau học cách giới thiệu người trong gia đình."
+          ],
+          "label": "Mục tiêu và giờ học của bạn cho tuần sau",
+          "placeholder": "Ví dụ: giới thiệu được chồng và con với hàng xóm; học lúc 8 giờ tối ở bàn ăn"
+        },
+        {
+          "type": "text",
+          "title": "Nghe thêm",
+          "body": [
+            "Nếu còn thời gian, bạn xem lại hai bài của VOA Learning English mà tuần 1 đã dẫn. Lần này bạn nghe phần nói địa chỉ: [Lesson 2: Hello, I'm Anna!](https://learningenglish.voanews.com/a/lets-learn-english-lesson-2-hello/3113733.html), [Lesson 3: I'm Here!](https://learningenglish.voanews.com/a/lets-learn-english-lesson-3-i-am-here/3126527.html)",
+            "Bạn để ý cách các nhân vật đọc số nhà và tên đường. Liên kết mở trang của VOA và cần có mạng."
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "and-zip",
+      "en": "And your ZIP code?",
+      "vi": "Còn ZIP code của bạn?",
+      "audio": "r7"
+    },
+    {
+      "id": "houston-texas",
+      "en": "Houston, Texas.",
+      "vi": "Houston, bang Texas.",
+      "audio": "m_city"
+    }
+  ],
+  "canDo": [
+    "Nói trọn địa chỉ và số điện thoại của mình cho người khác ghi.",
+    "Nói được ba điều cần nói khi gọi 911.",
+    "Biết những phần nào của tuần 6 còn cần ôn."
+  ],
+  "realTask": "Tuần này, bạn chọn một trong hai việc. Một là nói trọn địa chỉ của mình cho một người nói tiếng Anh, như khi đặt hàng, đăng ký thẻ thư viện hay gọi tới một văn phòng, và ngắt nhóm để họ ghi kịp. Hai là dạy một người trong nhà ba điều cần nói khi gọi 911, bằng chính địa chỉ nhà mình."
+}

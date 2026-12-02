@@ -1,0 +1,1095 @@
+{
+  "id": "w4-l4",
+  "title": "Seven fifteen hay seven fifty?",
+  "goal": "Hết bài này, bạn nghe ra seven fifteen với seven fifty khi người ta nói giờ, hỏi lại được khi chưa chắc, và đọc đủ âm cuối của close, closed, o'clock.",
+  "speakers": {
+    "doc": {
+      "name": "",
+      "voice": "af_heart"
+    },
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "minh": {
+      "name": "Minh",
+      "voice": "am_michael"
+    }
+  },
+  "listenNote": "Một đoạn hội thoại ngắn nghe ba lượt, ba cặp giờ dễ lẫn và sáu từ có âm cuối cần giữ",
+  "audio": {
+    "d1": {
+      "text": "What time is the bus?",
+      "voice": "am_michael",
+      "contour": "fall"
+    },
+    "d2": {
+      "text": "It's at seven fifteen.",
+      "voice": "af_heart",
+      "ipa": "ɪts æt sˈɛvən fˌɪftˈiːn."
+    },
+    "d3": {
+      "text": "Seven fifteen or seven fifty?",
+      "voice": "am_michael",
+      "ipa": "sˈɛvən fˌɪftˈiːn ɔːɹ sˈɛvən fˈɪfti?"
+    },
+    "d4": {
+      "text": "Seven fifteen. One five.",
+      "voice": "af_heart",
+      "ipa": "sˈɛvən fˌɪftˈiːn. wˈʌn fˈaɪv."
+    },
+    "d5": {
+      "text": "OK. Thanks!",
+      "voice": "am_michael"
+    },
+    "t715": {
+      "text": "seven fifteen",
+      "voice": "af_bella",
+      "ipa": "sˈɛvən fˌɪftˈiːn"
+    },
+    "t715__2": {
+      "text": "seven fifteen",
+      "voice": "am_michael",
+      "ipa": "sˈɛvən fˌɪftˈiːn"
+    },
+    "t715__3": {
+      "text": "seven fifteen",
+      "voice": "am_adam",
+      "ipa": "sˈɛvən fˌɪftˈiːn"
+    },
+    "t750": {
+      "text": "seven fifty",
+      "voice": "af_bella"
+    },
+    "t750__2": {
+      "text": "seven fifty",
+      "voice": "am_michael"
+    },
+    "t750__3": {
+      "text": "seven fifty",
+      "voice": "am_adam"
+    },
+    "t813": {
+      "text": "eight thirteen",
+      "voice": "af_bella",
+      "ipa": "ˈeɪt θˌɜːtˈiːn"
+    },
+    "t813__2": {
+      "text": "eight thirteen",
+      "voice": "am_michael",
+      "ipa": "ˈeɪt θˌɜːtˈiːn"
+    },
+    "t813__3": {
+      "text": "eight thirteen",
+      "voice": "am_adam",
+      "ipa": "ˈeɪt θˌɜːtˈiːn"
+    },
+    "t830": {
+      "text": "eight thirty",
+      "voice": "af_bella"
+    },
+    "t830__2": {
+      "text": "eight thirty",
+      "voice": "am_michael"
+    },
+    "t830__3": {
+      "text": "eight thirty",
+      "voice": "am_adam"
+    },
+    "t614": {
+      "text": "six fourteen",
+      "voice": "af_bella",
+      "ipa": "sˈɪks fˌɔːɹtˈiːn"
+    },
+    "t614__2": {
+      "text": "six fourteen",
+      "voice": "am_michael",
+      "ipa": "sˈɪks fˌɔːɹtˈiːn"
+    },
+    "t614__3": {
+      "text": "six fourteen",
+      "voice": "am_adam",
+      "ipa": "sˈɪks fˌɔːɹtˈiːn"
+    },
+    "t640": {
+      "text": "six forty",
+      "voice": "af_bella"
+    },
+    "t640__2": {
+      "text": "six forty",
+      "voice": "am_michael"
+    },
+    "t640__3": {
+      "text": "six forty",
+      "voice": "am_adam"
+    },
+    "close": {
+      "text": "close",
+      "voice": "af_bella",
+      "ipa": "klˈoʊz."
+    },
+    "closed": {
+      "text": "closed",
+      "voice": "af_bella",
+      "ipa": "klˈoʊzd."
+    },
+    "open": {
+      "text": "open",
+      "voice": "af_bella",
+      "ipa": "ˈoʊpən."
+    },
+    "oclock": {
+      "text": "o'clock",
+      "voice": "af_bella",
+      "ipa": "əklˈɑːk."
+    },
+    "five": {
+      "text": "five",
+      "voice": "af_heart",
+      "ipa": "fˈaɪv.",
+      "cut": true
+    },
+    "nine": {
+      "text": "nine",
+      "voice": "af_bella",
+      "ipa": "nˈaɪn."
+    },
+    "ask": {
+      "text": "Seven fifteen or seven fifty?",
+      "voice": "af_heart",
+      "ipa": "sˈɛvən fˌɪftˈiːn ɔːɹ sˈɛvən fˈɪfti?"
+    },
+    "one_five": {
+      "text": "One five?",
+      "voice": "af_heart",
+      "contour": "rise"
+    },
+    "were_closed": {
+      "text": "We're closed.",
+      "voice": "af_heart"
+    },
+    "we_close": {
+      "text": "We close at nine.",
+      "voice": "af_heart"
+    },
+    "let": {
+      "text": "let",
+      "voice": "af_bella",
+      "ipa": "lˈɛt."
+    },
+    "let__2": {
+      "text": "let",
+      "voice": "am_michael",
+      "ipa": "lˈɛt."
+    },
+    "let__3": {
+      "text": "let",
+      "voice": "af_sarah",
+      "ipa": "lˈɛt."
+    },
+    "let__4": {
+      "text": "let",
+      "voice": "am_adam",
+      "ipa": "lˈɛt."
+    },
+    "wait": {
+      "text": "wait",
+      "voice": "af_bella",
+      "ipa": "wˈeɪt."
+    },
+    "wait__2": {
+      "text": "wait",
+      "voice": "am_michael",
+      "ipa": "wˈeɪt."
+    },
+    "wait__3": {
+      "text": "wait",
+      "voice": "af_sarah",
+      "ipa": "wˈeɪt."
+    },
+    "wait__4": {
+      "text": "wait",
+      "voice": "am_adam",
+      "ipa": "wˈeɪt."
+    },
+    "sixty": {
+      "text": "sixty",
+      "voice": "af_bella",
+      "ipa": "sˈɪksti."
+    },
+    "sixty__2": {
+      "text": "sixty",
+      "voice": "am_michael",
+      "ipa": "sˈɪksti."
+    },
+    "sixty__3": {
+      "text": "sixty",
+      "voice": "am_adam",
+      "ipa": "sˈɪksti."
+    },
+    "sixty__4": {
+      "text": "sixty",
+      "voice": "af_heart",
+      "ipa": "sˈɪksti."
+    },
+    "half": {
+      "text": "half",
+      "voice": "af_sarah",
+      "ipa": "hˈæf."
+    },
+    "half__2": {
+      "text": "half",
+      "voice": "am_adam",
+      "ipa": "hˈæf."
+    },
+    "half__3": {
+      "text": "half",
+      "voice": "am_fenrir",
+      "ipa": "hˈæf."
+    },
+    "s750": {
+      "text": "It's at seven fifty.",
+      "voice": "af_heart"
+    },
+    "s813": {
+      "text": "It's eight thirteen.",
+      "voice": "am_michael",
+      "ipa": "ɪts ˈeɪt θˌɜːtˈiːn."
+    },
+    "s640": {
+      "text": "We open at six forty.",
+      "voice": "am_adam"
+    },
+    "m_ends": {
+      "text": "close, closed, open, o'clock.",
+      "voice": "af_heart"
+    },
+    "m_715": {
+      "text": "It's at seven fifteen.",
+      "voice": "af_heart",
+      "ipa": "ɪts æt sˈɛvən fˌɪftˈiːn."
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Mười lăm hay năm mươi",
+          "body": [
+            "Minh hỏi giờ xe buýt và nghe chưa rõ số phút. Bạn nghe đoạn hội thoại ba lượt, rồi nghe ba cặp giờ dễ lẫn và sáu từ có âm cuối cần giữ."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Xe buýt mấy giờ, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "d1",
+              "chunks": [
+                {
+                  "en": "What time",
+                  "vi": "mấy giờ"
+                },
+                {
+                  "en": "is the bus?",
+                  "vi": "xe buýt chạy?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "chunks": [
+                {
+                  "en": "It's",
+                  "vi": "nó chạy"
+                },
+                {
+                  "en": "at seven fifteen.",
+                  "vi": "lúc bảy giờ mười lăm."
+                }
+              ]
+            },
+            {
+              "speaker": "minh",
+              "audio": "d3",
+              "chunks": [
+                {
+                  "en": "Seven fifteen",
+                  "vi": "bảy giờ mười lăm"
+                },
+                {
+                  "en": "or",
+                  "vi": "hay"
+                },
+                {
+                  "en": "seven fifty?",
+                  "vi": "bảy giờ năm mươi?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "chunks": [
+                {
+                  "en": "Seven fifteen.",
+                  "vi": "bảy giờ mười lăm."
+                },
+                {
+                  "en": "One five.",
+                  "vi": "một, năm."
+                }
+              ]
+            },
+            {
+              "speaker": "minh",
+              "audio": "d5",
+              "chunks": [
+                {
+                  "en": "OK.",
+                  "vi": "được rồi."
+                },
+                {
+                  "en": "Thanks!",
+                  "vi": "cảm ơn!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Xe buýt mấy giờ, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "d1",
+              "vi": "Xe buýt mấy giờ chạy?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "vi": "Lúc bảy giờ mười lăm."
+            },
+            {
+              "speaker": "minh",
+              "audio": "d3",
+              "vi": "Bảy giờ mười lăm hay bảy giờ năm mươi?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "vi": "Bảy giờ mười lăm. Một, năm."
+            },
+            {
+              "speaker": "minh",
+              "audio": "d5",
+              "vi": "Được rồi. Cảm ơn!"
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Xe buýt mấy giờ, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "d1"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2"
+            },
+            {
+              "speaker": "minh",
+              "audio": "d3"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4"
+            },
+            {
+              "speaker": "minh",
+              "audio": "d5"
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Ba cặp giờ dễ lẫn",
+          "layout": "grid",
+          "lines": [
+            {
+              "speaker": "doc",
+              "audio": "t715",
+              "chunks": [
+                {
+                  "en": "seven fifteen",
+                  "vi": "7:15",
+                  "audio": "t715"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "t750",
+              "chunks": [
+                {
+                  "en": "seven fifty",
+                  "vi": "7:50",
+                  "audio": "t750"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "t813",
+              "chunks": [
+                {
+                  "en": "eight thirteen",
+                  "vi": "8:13",
+                  "audio": "t813"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "t830",
+              "chunks": [
+                {
+                  "en": "eight thirty",
+                  "vi": "8:30",
+                  "audio": "t830"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "t614",
+              "chunks": [
+                {
+                  "en": "six fourteen",
+                  "vi": "6:14",
+                  "audio": "t614"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "t640",
+              "chunks": [
+                {
+                  "en": "six forty",
+                  "vi": "6:40",
+                  "audio": "t640"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Sáu từ có âm cuối cần giữ",
+          "layout": "list",
+          "lines": [
+            {
+              "speaker": "doc",
+              "audio": "close",
+              "chunks": [
+                {
+                  "en": "close",
+                  "vi": "/kloʊz/ · đóng cửa",
+                  "audio": "close"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "closed",
+              "chunks": [
+                {
+                  "en": "closed",
+                  "vi": "/kloʊzd/ · đã đóng cửa",
+                  "audio": "closed"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "open",
+              "chunks": [
+                {
+                  "en": "open",
+                  "vi": "/ˈoʊpən/ · mở cửa",
+                  "audio": "open"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "oclock",
+              "chunks": [
+                {
+                  "en": "o'clock",
+                  "vi": "/əˈklɑːk/ · giờ chẵn",
+                  "audio": "oclock"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "five",
+              "chunks": [
+                {
+                  "en": "five",
+                  "vi": "/faɪv/ · số năm",
+                  "audio": "five"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "nine",
+              "chunks": [
+                {
+                  "en": "nine",
+                  "vi": "/naɪn/ · số chín",
+                  "audio": "nine"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoc",
+      "title": "Học",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Cặp số cũ, chỗ dùng mới",
+          "body": [
+            "Ở tuần 3 bạn đã luyện thirteen với thirty trong giá tiền. Với giờ, cặp này còn quan trọng hơn: nghe nhầm {{t715|7:15}} thành {{t750|7:50}} thì trễ xe buýt.",
+            "Cách nghe vẫn như cũ. Số có teen có âm /n/ ở cuối và đuôi dài. Số tròn chục có đuôi ngắn và không có /n/."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Chỉ ba cặp là lẫn được",
+          "body": [
+            "Số phút không bao giờ quá 59. Vì vậy sau số giờ, bạn chỉ có thể lẫn ba cặp: thirteen với thirty, fourteen với forty, fifteen với fifty.",
+            "Còn seven sixteen thì chắc chắn là 7:16, vì không có phút thứ 60."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Hỏi lại",
+          "body": [
+            "Bạn hỏi lại theo cách đã học, đọc cả hai giờ ra: {{ask|Bảy giờ mười lăm hay bảy giờ năm mươi?}}",
+            "Một cách ngắn hơn là đọc hai chữ số của phút với giọng lên: {{one_five|Một, năm à?}}"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "close và closed",
+          "body": [
+            "{{close}} kết thúc bằng /z/. {{closed|đã đóng cửa}} có thêm âm /d/ ngay sau /z/, và hai âm ấy đọc liền nhau, không chen nguyên âm vào giữa.",
+            "Hai từ này cho hai nghĩa khác nhau: {{we_close|Chúng tôi đóng cửa lúc chín giờ.}} nói về giờ đóng cửa, còn {{were_closed|Chúng tôi đóng cửa rồi.}} nói rằng bây giờ không vào được."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Âm cuối trong các từ về giờ",
+          "body": [
+            "Bạn giữ đủ âm cuối của những từ hay dùng khi nói giờ: /k/ trong {{oclock}}, /v/ trong {{five}}, /n/ trong {{nine}} và {{open}}.",
+            "Bỏ âm cuối thì five và nine nghe gần giống nhau, mà đó lại là hai giờ khác nhau."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luyen",
+      "title": "Luyện",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Ôn tai, rồi tới các cặp giờ",
+          "body": [
+            "Bốn câu đầu ôn lại các cặp của bài 2 và của tuần 3. Sau đó là các cặp giờ của bài này.",
+            "Mỗi lần mở một câu, bạn nghe một giọng đọc khác nhau."
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "let",
+          "layout": "row",
+          "options": [
+            {
+              "text": "late"
+            },
+            {
+              "text": "let",
+              "correct": true
+            }
+          ],
+          "explain": "let có âm /ɛ/: ngắn, và miệng đứng yên.",
+          "review": [
+            "w4-l2/let"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "wait",
+          "layout": "row",
+          "options": [
+            {
+              "text": "wait",
+              "correct": true
+            },
+            {
+              "text": "wet"
+            }
+          ],
+          "explain": "wait có âm /eɪ/: dài, và miệng khép dần lại.",
+          "review": [
+            "w4-l2/wait"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một số rồi chọn số bạn vừa nghe.",
+          "audio": "sixty",
+          "layout": "row",
+          "options": [
+            {
+              "text": "16"
+            },
+            {
+              "text": "60",
+              "correct": true
+            }
+          ],
+          "explain": "sixty là 60: đuôi ngắn, không có /n/.",
+          "review": [
+            "w3-l2/60",
+            "w3-l2/13-30"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "half",
+          "layout": "row",
+          "options": [
+            {
+              "text": "half",
+              "correct": true
+            },
+            {
+              "text": "have"
+            }
+          ],
+          "explain": "half kết thúc bằng /f/: chỉ có hơi, không rung.",
+          "review": [
+            "w3-l4/half"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một giờ rồi chọn đồng hồ đúng.",
+          "tags": true,
+          "audio": "t715",
+          "layout": "row",
+          "options": [
+            {
+              "text": "7:15",
+              "correct": true
+            },
+            {
+              "text": "7:50"
+            }
+          ],
+          "explain": "seven fifteen: fifteen có âm /n/ ở cuối và đuôi dài.",
+          "review": [
+            "w4-l4/715-750"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một giờ rồi chọn đồng hồ đúng.",
+          "tags": true,
+          "audio": "t750",
+          "layout": "row",
+          "options": [
+            {
+              "text": "7:15"
+            },
+            {
+              "text": "7:50",
+              "correct": true
+            }
+          ],
+          "explain": "seven fifty: fifty có đuôi ngắn, không có /n/.",
+          "review": [
+            "w4-l4/715-750"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một giờ rồi chọn đồng hồ đúng.",
+          "tags": true,
+          "audio": "t830",
+          "layout": "row",
+          "options": [
+            {
+              "text": "8:13"
+            },
+            {
+              "text": "8:30",
+              "correct": true
+            }
+          ],
+          "explain": "eight thirty: thirty có đuôi ngắn, không có /n/.",
+          "review": [
+            "w4-l4/715-750",
+            "w3-l2/13-30"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một giờ rồi chọn đồng hồ đúng.",
+          "tags": true,
+          "audio": "t813",
+          "layout": "row",
+          "options": [
+            {
+              "text": "8:13",
+              "correct": true
+            },
+            {
+              "text": "8:30"
+            }
+          ],
+          "explain": "eight thirteen: thirteen có âm /n/ ở cuối và đuôi dài.",
+          "review": [
+            "w4-l4/715-750",
+            "w3-l2/13-30"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một giờ rồi chọn đồng hồ đúng.",
+          "tags": true,
+          "audio": "t640",
+          "layout": "row",
+          "options": [
+            {
+              "text": "6:14"
+            },
+            {
+              "text": "6:40",
+              "correct": true
+            }
+          ],
+          "explain": "six forty: forty có đuôi ngắn, không có /n/.",
+          "review": [
+            "w4-l4/715-750"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một giờ rồi chọn đồng hồ đúng.",
+          "tags": true,
+          "audio": "t614",
+          "layout": "row",
+          "options": [
+            {
+              "text": "6:14",
+              "correct": true
+            },
+            {
+              "text": "6:40"
+            }
+          ],
+          "explain": "six fourteen: fourteen có âm /n/ ở cuối và đuôi dài.",
+          "review": [
+            "w4-l4/715-750"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn đồng hồ đúng.",
+          "tags": true,
+          "audio": "s750",
+          "layout": "row",
+          "options": [
+            {
+              "text": "7:15"
+            },
+            {
+              "text": "7:50",
+              "correct": true
+            }
+          ],
+          "explain": "It's at seven fifty: fifty có đuôi ngắn, không có /n/.",
+          "review": [
+            "w4-l4/715-750"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn đồng hồ đúng.",
+          "tags": true,
+          "audio": "s813",
+          "layout": "row",
+          "options": [
+            {
+              "text": "8:13",
+              "correct": true
+            },
+            {
+              "text": "8:30"
+            }
+          ],
+          "explain": "It's eight thirteen: thirteen có âm /n/ ở cuối và đuôi dài.",
+          "review": [
+            "w4-l4/715-750"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn đồng hồ đúng.",
+          "tags": true,
+          "audio": "s640",
+          "layout": "row",
+          "options": [
+            {
+              "text": "6:14"
+            },
+            {
+              "text": "6:40",
+              "correct": true
+            }
+          ],
+          "explain": "We open at six forty: forty có đuôi ngắn, không có /n/.",
+          "review": [
+            "w4-l4/715-750"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn nghe \"nine sixteen\". Đó là mấy giờ?",
+          "layout": "row",
+          "options": [
+            {
+              "text": "9:16",
+              "correct": true
+            },
+            {
+              "text": "9:60"
+            },
+            {
+              "text": "Chưa chắc, phải hỏi lại"
+            }
+          ],
+          "explain": "Số phút không quá 59, nên đây chỉ có thể là 9:16.",
+          "review": [
+            "w3-l1/16"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu dưới đây. Câu ấy nghĩa là gì?",
+          "audio": "were_closed",
+          "options": [
+            {
+              "text": "Chín giờ thì đóng cửa."
+            },
+            {
+              "text": "Bây giờ không vào được.",
+              "correct": true
+            },
+            {
+              "text": "Bây giờ đang mở cửa."
+            }
+          ],
+          "explain": "We're closed: chúng tôi đóng cửa rồi.",
+          "review": [
+            "w4-l4/were-closed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Bạn nghe câu mẫu, thu âm câu của mình, rồi nghe lại và so với mẫu."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "t715",
+          "prompt": "Nói giờ xe buýt: bảy giờ mười lăm.",
+          "tag": "7:15",
+          "model": "m_715",
+          "say": "It's at seven fifteen.",
+          "focus": "Nghe xem fifteen của bạn có âm /n/ ở cuối và đuôi dài không."
+        },
+        {
+          "type": "speak",
+          "id": "ask",
+          "prompt": "Bạn nghe chưa rõ số phút. Bạn hỏi lại: bảy giờ mười lăm hay bảy giờ năm mươi?",
+          "ask": "d2",
+          "model": "ask",
+          "say": "Seven fifteen or seven fifty?",
+          "focus": "Nghe xem hai số phút của bạn có khác nhau rõ không: fifteen có /n/, fifty thì không."
+        },
+        {
+          "type": "speak",
+          "id": "ends",
+          "prompt": "Đọc nhóm từ có âm cuối cần giữ.",
+          "model": "m_ends",
+          "say": "close, closed, open, o'clock",
+          "focus": "Nghe xem closed có đủ /z/ rồi /d/ ở cuối không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "closed",
+          "prompt": "Nói rằng cửa hàng đóng cửa rồi.",
+          "model": "were_closed",
+          "say": "We're closed.",
+          "focus": "Nghe xem cuối closed có âm /d/ không."
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe rồi gõ lại giờ bằng chữ số.",
+          "audio": "t750",
+          "answer": "7:50",
+          "note": "Bạn gõ 7:30 hay 730 đều được.",
+          "review": [
+            "w4-l4/715-750"
+          ],
+          "vary": true
+        },
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe rồi gõ lại giờ bằng chữ số.",
+          "audio": "t813",
+          "answer": "8:13",
+          "note": "Bạn gõ 7:30 hay 730 đều được.",
+          "review": [
+            "w4-l4/715-750"
+          ],
+          "vary": true
+        },
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe một câu rồi gõ lại giờ bằng chữ số.",
+          "audio": "s640",
+          "answer": "6:40",
+          "note": "Bạn gõ 7:30 hay 730 đều được.",
+          "review": [
+            "w4-l4/715-750"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "were_closed",
+          "answer": "We're closed.",
+          "review": [
+            "w4-l4/were-closed"
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "715-750",
+      "en": "seven fifteen, seven fifty",
+      "vi": "7:15 và 7:50 (fifteen có /n/ ở cuối)",
+      "audio": "t715"
+    },
+    {
+      "id": "ask",
+      "en": "Seven fifteen or seven fifty?",
+      "vi": "Bảy giờ mười lăm hay bảy giờ năm mươi?",
+      "audio": "ask"
+    },
+    {
+      "id": "one-five-q",
+      "en": "One five?",
+      "vi": "Một, năm à? (đọc hai chữ số để kiểm tra)",
+      "audio": "one_five"
+    },
+    {
+      "id": "what-time-bus",
+      "en": "What time is the bus?",
+      "vi": "Xe buýt mấy giờ chạy?",
+      "audio": "d1"
+    },
+    {
+      "id": "closed",
+      "en": "closed",
+      "vi": "đã đóng cửa /kloʊzd/",
+      "audio": "closed"
+    },
+    {
+      "id": "were-closed",
+      "en": "We're closed.",
+      "vi": "Chúng tôi đóng cửa rồi.",
+      "audio": "were_closed"
+    },
+    {
+      "id": "we-close",
+      "en": "We close at nine.",
+      "vi": "Chúng tôi đóng cửa lúc chín giờ.",
+      "audio": "we_close"
+    }
+  ],
+  "canDo": [
+    "Nghe ra 7:15 với 7:50, 8:13 với 8:30.",
+    "Hỏi lại: Seven fifteen or seven fifty?",
+    "Đọc đủ âm cuối của close, closed, o'clock."
+  ],
+  "realTask": "Hôm nay, mỗi lần nghe một giờ có fifteen hoặc fifty, thirteen hoặc thirty, bạn nhắc lại giờ ấy và thêm hai chữ số, như Seven fifteen. One five? Bạn làm vậy cả khi đã nghe rõ, để thành thói quen."
+}

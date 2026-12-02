@@ -1,0 +1,817 @@
+{
+  "id": "w7-l5",
+  "title": "Do you have children?",
+  "goal": "Hết bài này, bạn nói được nhà mình có mấy con, mấy anh chị em với I have…, hỏi được Do you have children?, và đáp bằng Yes, I do. hoặc No, I don't.",
+  "speakers": {
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "minh": {
+      "name": "Minh",
+      "voice": "am_michael"
+    }
+  },
+  "audio": {
+    "d1": {
+      "text": "Do you have children, Minh?",
+      "voice": "af_heart",
+      "contour": "rise",
+      "ipa": "dˈuː juː hæv tʃˈɪldɹən, mˈɪn?"
+    },
+    "d2": {
+      "text": "Yes, I do. I have one son. He's four.",
+      "voice": "am_michael"
+    },
+    "d3": {
+      "text": "I have two children, a son and a daughter.",
+      "voice": "af_heart"
+    },
+    "d4": {
+      "text": "Do you have brothers and sisters?",
+      "voice": "am_michael",
+      "contour": "rise"
+    },
+    "d5": {
+      "text": "I have one brother. I don't have a sister.",
+      "voice": "af_heart"
+    },
+    "d6": {
+      "text": "And your parents?",
+      "voice": "am_michael",
+      "contour": "rise"
+    },
+    "d7": {
+      "text": "They're in Vietnam with my brother.",
+      "voice": "af_heart"
+    },
+    "parents": {
+      "text": "parents",
+      "voice": "af_bella",
+      "ipa": "pˈɛɹənts."
+    },
+    "children": {
+      "text": "children",
+      "voice": "af_bella",
+      "ipa": "tʃˈɪldɹən."
+    },
+    "child": {
+      "text": "child",
+      "voice": "af_bella",
+      "ipa": "tʃˈaɪld."
+    },
+    "i_have_two": {
+      "text": "I have two children.",
+      "voice": "af_heart"
+    },
+    "i_have_one": {
+      "text": "I have one brother.",
+      "voice": "af_heart"
+    },
+    "do_you_have": {
+      "text": "Do you have children?",
+      "voice": "af_heart",
+      "contour": "rise"
+    },
+    "yes_i_do": {
+      "text": "Yes, I do.",
+      "voice": "am_michael"
+    },
+    "no_i_dont": {
+      "text": "No, I don't.",
+      "voice": "am_michael"
+    },
+    "i_dont_have": {
+      "text": "I don't have a sister.",
+      "voice": "af_heart"
+    },
+    "one_child": {
+      "text": "I have one child.",
+      "voice": "am_michael"
+    },
+    "brothers": {
+      "text": "two brothers",
+      "voice": "af_heart"
+    },
+    "sisters": {
+      "text": "three sisters",
+      "voice": "af_heart"
+    },
+    "do_bs": {
+      "text": "Do you have brothers and sisters?",
+      "voice": "am_michael",
+      "contour": "rise"
+    },
+    "a1": {
+      "text": "I have three children.",
+      "voice": "am_michael"
+    },
+    "a2": {
+      "text": "I have two sisters.",
+      "voice": "af_heart"
+    },
+    "a3": {
+      "text": "No, I don't. I have one sister.",
+      "voice": "af_heart"
+    },
+    "m_yes_two": {
+      "text": "Yes, I do. I have two children.",
+      "voice": "af_heart"
+    },
+    "m_bs": {
+      "text": "I have one brother and two sisters.",
+      "voice": "af_heart"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Lan hỏi lại Minh",
+          "body": [
+            "Xem ảnh xong, tới lượt Lan hỏi về gia đình Minh. Bạn nghe đoạn hội thoại ba lượt."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Chuyện con cái, anh em, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "lan",
+              "audio": "d1",
+              "chunks": [
+                {
+                  "en": "Do you have",
+                  "vi": "bạn có"
+                },
+                {
+                  "en": "children,",
+                  "vi": "con không,"
+                },
+                {
+                  "en": "Minh?",
+                  "vi": "Minh?"
+                }
+              ]
+            },
+            {
+              "speaker": "minh",
+              "audio": "d2",
+              "chunks": [
+                {
+                  "en": "Yes, I do.",
+                  "vi": "có."
+                },
+                {
+                  "en": "I have",
+                  "vi": "tôi có"
+                },
+                {
+                  "en": "one son.",
+                  "vi": "một con trai."
+                },
+                {
+                  "en": "He's four.",
+                  "vi": "thằng bé bốn tuổi."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d3",
+              "chunks": [
+                {
+                  "en": "I have",
+                  "vi": "tôi có"
+                },
+                {
+                  "en": "two children,",
+                  "vi": "hai con,"
+                },
+                {
+                  "en": "a son",
+                  "vi": "một trai"
+                },
+                {
+                  "en": "and a daughter.",
+                  "vi": "và một gái."
+                }
+              ]
+            },
+            {
+              "speaker": "minh",
+              "audio": "d4",
+              "chunks": [
+                {
+                  "en": "Do you have",
+                  "vi": "bạn có"
+                },
+                {
+                  "en": "brothers",
+                  "vi": "anh em trai"
+                },
+                {
+                  "en": "and sisters?",
+                  "vi": "và chị em gái không?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d5",
+              "chunks": [
+                {
+                  "en": "I have",
+                  "vi": "tôi có"
+                },
+                {
+                  "en": "one brother.",
+                  "vi": "một người anh."
+                },
+                {
+                  "en": "I don't have",
+                  "vi": "tôi không có"
+                },
+                {
+                  "en": "a sister.",
+                  "vi": "chị em gái."
+                }
+              ]
+            },
+            {
+              "speaker": "minh",
+              "audio": "d6",
+              "chunks": [
+                {
+                  "en": "And",
+                  "vi": "còn"
+                },
+                {
+                  "en": "your parents?",
+                  "vi": "bố mẹ bạn?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d7",
+              "chunks": [
+                {
+                  "en": "They're",
+                  "vi": "họ"
+                },
+                {
+                  "en": "in Vietnam",
+                  "vi": "ở Việt Nam"
+                },
+                {
+                  "en": "with my brother.",
+                  "vi": "với anh tôi."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Chuyện con cái, anh em, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "lan",
+              "audio": "d1",
+              "vi": "Minh có con chưa?"
+            },
+            {
+              "speaker": "minh",
+              "audio": "d2",
+              "vi": "Có. Tôi có một con trai. Thằng bé bốn tuổi."
+            },
+            {
+              "speaker": "lan",
+              "audio": "d3",
+              "vi": "Tôi có hai con, một trai và một gái."
+            },
+            {
+              "speaker": "minh",
+              "audio": "d4",
+              "vi": "Bạn có anh chị em không?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d5",
+              "vi": "Tôi có một người anh. Tôi không có chị em gái."
+            },
+            {
+              "speaker": "minh",
+              "audio": "d6",
+              "vi": "Còn bố mẹ bạn?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d7",
+              "vi": "Bố mẹ tôi ở Việt Nam với anh tôi."
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Chuyện con cái, anh em, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "lan",
+              "audio": "d1"
+            },
+            {
+              "speaker": "minh",
+              "audio": "d2"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d3"
+            },
+            {
+              "speaker": "minh",
+              "audio": "d4"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d5"
+            },
+            {
+              "speaker": "minh",
+              "audio": "d6"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoc",
+      "title": "Học",
+      "steps": [
+        {
+          "type": "text",
+          "title": "I have…",
+          "body": [
+            "Ở tuần 2 bạn đã gặp I have a phone. Cũng động từ have ấy dùng để nói về người trong gia đình: {{i_have_two|Tôi có hai con.}} {{i_have_one|Tôi có một người anh hoặc em trai.}}",
+            "Sau have là một số, rồi tới danh từ."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "child và children",
+          "body": [
+            "Một đứa con là {{child}}, từ hai đứa trở lên là {{children}}. Từ này không thêm s như các từ khác: {{one_child|Tôi có một con.}}",
+            "Bố mẹ gọi chung là {{parents}}."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Thêm s khi có từ hai trở lên",
+          "body": [
+            "Phần lớn danh từ thêm s khi nói về hai người, hai vật trở lên: one brother, {{brothers|hai anh em trai}}; one sister, {{sisters|ba chị em gái}}.",
+            "Tiếng Việt nói \"hai anh\", \"ba chị\", danh từ giữ nguyên. Tiếng Anh cần chữ s ấy, và nó được đọc lên thành tiếng. Tuần 10 có một bài riêng về cách đọc chữ s này."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Do you have…?",
+          "body": [
+            "Để hỏi, bạn đặt Do ở đầu câu: {{do_you_have|Bạn có con không?}} Đây là câu hỏi có hoặc không, nên giọng đi lên ở cuối.",
+            "Câu đáp ngắn dùng lại chữ do: {{yes_i_do|Có.}} {{no_i_dont|Không.}} Sau đó bạn nói thêm một câu cho đủ ý.",
+            "Câu hỏi về anh chị em: {{do_bs|Bạn có anh chị em không?}}"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "I don't have…",
+          "body": [
+            "Để nói mình không có, bạn thêm don't trước have: {{i_dont_have|Tôi không có chị em gái.}}",
+            "Don't là dạng gọn của do not. Âm /t/ ở cuối rất nhẹ, nhưng nguyên âm /oʊ/ phải tròn và rõ để người nghe không nhầm với do."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luyen",
+      "title": "Luyện",
+      "steps": [
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn nghĩa của từ ấy.",
+          "audio": "parents",
+          "layout": "row",
+          "options": [
+            {
+              "text": "bố mẹ",
+              "correct": true
+            },
+            {
+              "text": "con cái"
+            },
+            {
+              "text": "anh em trai"
+            }
+          ],
+          "explain": "parents là bố mẹ.",
+          "review": [
+            "w7-l5/parents"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn nghĩa của từ ấy.",
+          "audio": "children",
+          "layout": "row",
+          "options": [
+            {
+              "text": "bố mẹ"
+            },
+            {
+              "text": "con cái",
+              "correct": true
+            },
+            {
+              "text": "chị em gái"
+            }
+          ],
+          "explain": "children là con cái, từ hai đứa trở lên.",
+          "review": [
+            "w7-l5/children"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Chọn từ đúng: I have one ___.",
+          "layout": "row",
+          "options": [
+            {
+              "text": "child",
+              "correct": true
+            },
+            {
+              "text": "children"
+            }
+          ],
+          "explain": "Một đứa con là child.",
+          "review": [
+            "w7-l5/children"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Chọn từ đúng: I have two ___.",
+          "layout": "row",
+          "options": [
+            {
+              "text": "brother"
+            },
+            {
+              "text": "brothers",
+              "correct": true
+            }
+          ],
+          "explain": "Từ hai người trở lên thì thêm s.",
+          "review": [
+            "w7-l5/i-have-one"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn ý đúng.",
+          "audio": "a1",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Hai con"
+            },
+            {
+              "text": "Ba con",
+              "correct": true
+            },
+            {
+              "text": "Ba anh em trai"
+            }
+          ],
+          "explain": "I have three children.",
+          "review": [
+            "w7-l5/i-have-two"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn ý đúng.",
+          "audio": "a2",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Hai chị em gái",
+              "correct": true
+            },
+            {
+              "text": "Hai anh em trai"
+            },
+            {
+              "text": "Hai con gái"
+            }
+          ],
+          "explain": "I have two sisters.",
+          "review": [
+            "w7-l2/sister"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu hỏi rồi chọn câu đáp hợp với câu ấy.",
+          "audio": "do_you_have",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Yes, I am."
+            },
+            {
+              "text": "Yes, it is."
+            },
+            {
+              "text": "Yes, I do.",
+              "correct": true
+            }
+          ],
+          "explain": "Câu hỏi bắt đầu bằng Do thì đáp bằng do.",
+          "review": [
+            "w7-l5/do-you-have",
+            "w7-l5/yes-i-do"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn chưa có con. Nghe câu hỏi rồi chọn câu đáp đúng.",
+          "audio": "do_you_have",
+          "layout": "row",
+          "options": [
+            {
+              "text": "No, I don't.",
+              "correct": true
+            },
+            {
+              "text": "No, I'm not."
+            },
+            {
+              "text": "No, it isn't."
+            }
+          ],
+          "explain": "Câu hỏi bắt đầu bằng Do thì đáp bằng don't.",
+          "review": [
+            "w7-l5/yes-i-do"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Lan được hỏi có anh em trai không. Nghe câu đáp của Lan rồi chọn ý đúng.",
+          "audio": "a3",
+          "options": [
+            {
+              "text": "Lan có một anh em trai."
+            },
+            {
+              "text": "Lan có một chị em gái.",
+              "correct": true
+            },
+            {
+              "text": "Lan không có anh chị em."
+            }
+          ],
+          "explain": "No, I don't. I have one sister.",
+          "review": [
+            "w7-l5/yes-i-do",
+            "w7-l2/sister"
+          ]
+        },
+        {
+          "type": "order",
+          "prompt": "Bấm lần lượt các chữ để xếp thành câu \"Bạn có con không?\"",
+          "words": [
+            "have",
+            "children",
+            "Do",
+            "you"
+          ],
+          "answer": [
+            "Do",
+            "you",
+            "have",
+            "children"
+          ],
+          "audio": "do_you_have",
+          "gloss": "Bạn có con không?",
+          "review": [
+            "w7-l5/do-you-have"
+          ]
+        },
+        {
+          "type": "order",
+          "prompt": "Bấm lần lượt các chữ để xếp thành câu \"Tôi không có chị em gái.\"",
+          "words": [
+            "have",
+            "sister",
+            "I",
+            "a",
+            "don't"
+          ],
+          "answer": [
+            "I",
+            "don't",
+            "have",
+            "a",
+            "sister"
+          ],
+          "audio": "i_dont_have",
+          "gloss": "Tôi không có chị em gái.",
+          "review": [
+            "w7-l5/i-dont-have"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Bạn nói về gia đình thật của mình. Câu mẫu là của Lan và Minh, để bạn nghe nhịp của câu."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "kids",
+          "prompt": "Có người hỏi bạn có con không. Bạn đáp, rồi nói thêm một câu.",
+          "ask": "do_you_have",
+          "model": "d2",
+          "say": "Yes, I do. I have [số] [child / children]. hoặc No, I don't.",
+          "focus": "Nghe xem cuối have có âm /v/ không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "bs",
+          "prompt": "Nói bạn có mấy anh em trai, mấy chị em gái.",
+          "model": "m_bs",
+          "say": "I have [số] [brother / brothers] and [số] [sister / sisters].",
+          "focus": "Nghe xem bạn có đọc chữ s ở cuối khi có từ hai người trở lên không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "ask",
+          "prompt": "Hỏi một người bạn xem họ có con không.",
+          "model": "do_you_have",
+          "say": "Do you have children?",
+          "focus": "Nghe xem giọng bạn có đi lên ở cuối câu không."
+        },
+        {
+          "type": "quick",
+          "id": "family",
+          "prompt": "Đáp nhanh",
+          "context": [
+            "Bây giờ bạn tập đáp ngay, trong vai Lan: hai con, một anh trai, không có chị em gái, bố mẹ ở Việt Nam."
+          ],
+          "seconds": 4,
+          "items": [
+            {
+              "ask": "do_you_have",
+              "model": "m_yes_two",
+              "say": "Yes, I do. I have two children.",
+              "review": [
+                "w7-l5/i-have-two"
+              ]
+            },
+            {
+              "ask": "do_bs",
+              "model": "d5",
+              "say": "I have one brother. I don't have a sister.",
+              "review": [
+                "w7-l5/i-have-one",
+                "w7-l5/i-dont-have"
+              ]
+            },
+            {
+              "ask": "d6",
+              "model": "d7",
+              "say": "They're in Vietnam with my brother.",
+              "review": [
+                "w7-l3/theyre"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "i_have_two",
+          "answer": "I have two children.",
+          "review": [
+            "w7-l5/i-have-two"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "do_you_have",
+          "answer": "Do you have children?",
+          "review": [
+            "w7-l5/do-you-have"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "no_i_dont",
+          "answer": "No, I don't.",
+          "review": [
+            "w7-l5/yes-i-do"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "intro",
+          "prompt": "Gõ một câu thật về gia đình bạn, bắt đầu bằng I have.",
+          "example": "I have two children.",
+          "pattern": "^i (don'?t |do not )?have (a |an |one |two |three |four |five |six |seven |eight |nine |ten |no |[0-9]+ )[a-z ]+$",
+          "patternOk": "Đúng khuôn rồi: I have, một số, rồi danh từ.",
+          "patternHelp": "Bạn bắt đầu bằng I have, rồi tới một số viết bằng chữ, rồi tới danh từ. Ví dụ:"
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "parents",
+      "en": "parents",
+      "vi": "bố mẹ",
+      "audio": "parents"
+    },
+    {
+      "id": "children",
+      "en": "child · children",
+      "vi": "một đứa con · các con",
+      "audio": "children"
+    },
+    {
+      "id": "i-have-two",
+      "en": "I have two children.",
+      "vi": "Tôi có hai con.",
+      "audio": "i_have_two"
+    },
+    {
+      "id": "i-have-one",
+      "en": "I have one brother.",
+      "vi": "Tôi có một người anh (em) trai.",
+      "audio": "i_have_one"
+    },
+    {
+      "id": "do-you-have",
+      "en": "Do you have children?",
+      "vi": "Bạn có con không?",
+      "audio": "do_you_have"
+    },
+    {
+      "id": "yes-i-do",
+      "en": "Yes, I do. · No, I don't.",
+      "vi": "Có. · Không.",
+      "audio": "yes_i_do"
+    },
+    {
+      "id": "i-dont-have",
+      "en": "I don't have a sister.",
+      "vi": "Tôi không có chị em gái.",
+      "audio": "i_dont_have"
+    }
+  ],
+  "canDo": [
+    "Nói I have two children. và I have one brother.",
+    "Hỏi Do you have children?",
+    "Đáp Yes, I do. hoặc No, I don't."
+  ],
+  "realTask": "Hôm nay, bạn nói ba câu thật về gia đình mình bằng tiếng Anh, thành tiếng: bạn có mấy con, mấy anh em trai, mấy chị em gái. Nếu có người hỏi Do you have children?, bạn đáp bằng Yes, I do. hoặc No, I don't. rồi thêm một câu với I have…"
+}

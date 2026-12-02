@@ -1,0 +1,797 @@
+{
+  "id": "w8-l1",
+  "title": "Where is the restroom?",
+  "goal": "Hết bài này, bạn hỏi được nhà vệ sinh, thang máy, lối ra ở đâu với Excuse me. Where is the…?, và hiểu được câu chỉ đường ngắn: It's over there. It's on the left. It's on the right.",
+  "speakers": {
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "staff": {
+      "name": "Nhân viên",
+      "voice": "af_jessica"
+    }
+  },
+  "audio": {
+    "d1": {
+      "text": "Excuse me. Where is the restroom?",
+      "voice": "af_heart",
+      "contour": "fall",
+      "ipa": "ɛkskjˈuːz mˌiː. wˌɛɹ ɪz ðə ɹˈɛstɹuːm?"
+    },
+    "d2": {
+      "text": "It's over there, on the left.",
+      "voice": "af_jessica",
+      "ipa": "ɪts ˌoʊvɚ ðˈɛɹ, ɔnðə lˈɛft"
+    },
+    "d3": {
+      "text": "On the left. Thank you.",
+      "voice": "af_heart"
+    },
+    "d4": {
+      "text": "You're welcome.",
+      "voice": "af_jessica",
+      "ipa": "jʊɹ wˈɛlkʌm"
+    },
+    "d5": {
+      "text": "And where is the elevator?",
+      "voice": "af_heart",
+      "contour": "fall"
+    },
+    "d6": {
+      "text": "It's right here, on the right.",
+      "voice": "af_jessica",
+      "ipa": "ɪts ɹˈaɪt hˈɪɹ, ɔnðə ɹˈaɪt"
+    },
+    "restroom": {
+      "text": "restroom",
+      "voice": "af_bella",
+      "ipa": "ɹˈɛstɹuːm."
+    },
+    "elevator": {
+      "text": "elevator",
+      "voice": "af_bella",
+      "ipa": "ˈɛlɪvˌeɪɾɚ."
+    },
+    "exit": {
+      "text": "exit",
+      "voice": "af_bella",
+      "ipa": "ˈɛɡzɪt."
+    },
+    "stairs": {
+      "text": "stairs",
+      "voice": "af_bella",
+      "ipa": "stˈɛɹz."
+    },
+    "left": {
+      "text": "left",
+      "voice": "af_bella",
+      "ipa": "lˈɛft."
+    },
+    "right": {
+      "text": "right",
+      "voice": "af_bella",
+      "ipa": "ɹˈaɪt."
+    },
+    "here": {
+      "text": "here",
+      "voice": "af_bella",
+      "ipa": "hˈɪɹ."
+    },
+    "there": {
+      "text": "there",
+      "voice": "af_bella",
+      "ipa": "ðˈɛɹ."
+    },
+    "excuse_me": {
+      "text": "Excuse me.",
+      "voice": "af_heart",
+      "ipa": "ɛkskjˈuːz mˌiː."
+    },
+    "where_restroom": {
+      "text": "Where is the restroom?",
+      "voice": "af_heart",
+      "contour": "fall"
+    },
+    "where_exit": {
+      "text": "Where is the exit?",
+      "voice": "af_heart",
+      "contour": "fall"
+    },
+    "wheres": {
+      "text": "Where's the elevator?",
+      "voice": "af_heart",
+      "contour": "fall"
+    },
+    "over_there": {
+      "text": "It's over there.",
+      "voice": "af_jessica",
+      "ipa": "ɪts ˌoʊvɚ ðˈɛɹ"
+    },
+    "on_left": {
+      "text": "It's on the left.",
+      "voice": "af_jessica",
+      "ipa": "ɪts ɔnðə lˈɛft"
+    },
+    "on_right": {
+      "text": "It's on the right.",
+      "voice": "af_jessica",
+      "ipa": "ɪts ɔnðə ɹˈaɪt"
+    },
+    "right_here": {
+      "text": "It's right here.",
+      "voice": "af_jessica",
+      "ipa": "ɪts ɹˈaɪt hˈɪɹ"
+    },
+    "youre_welcome": {
+      "text": "You're welcome.",
+      "voice": "af_jessica",
+      "ipa": "jʊɹ wˈɛlkʌm"
+    },
+    "a_left": {
+      "text": "It's over there, on the left.",
+      "voice": "af_jessica",
+      "ipa": "ɪts ˌoʊvɚ ðˈɛɹ, ɔnðə lˈɛft"
+    },
+    "a_right": {
+      "text": "It's over there, on the right.",
+      "voice": "am_michael"
+    },
+    "m_ask": {
+      "text": "Excuse me. Where is the restroom?",
+      "voice": "af_heart",
+      "contour": "fall",
+      "ipa": "ɛkskjˈuːz mˌiː. wˌɛɹ ɪz ðə ɹˈɛstɹuːm?"
+    },
+    "m_exit": {
+      "text": "Excuse me. Where is the exit?",
+      "voice": "af_heart",
+      "contour": "fall",
+      "ipa": "ɛkskjˈuːz mˌiː. wˌɛɹ ɪz ðɪ ˈɛɡzɪt?"
+    },
+    "m_left": {
+      "text": "On the left. Thank you.",
+      "voice": "af_heart"
+    },
+    "m_right": {
+      "text": "On the right. Thank you.",
+      "voice": "af_heart"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Lan hỏi đường trong phòng khám",
+          "body": [
+            "Lan tới một phòng khám lần đầu và hỏi nhân viên ở sảnh. Bạn nghe đoạn hội thoại ba lượt."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Ở sảnh phòng khám, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "lan",
+              "audio": "d1",
+              "chunks": [
+                {
+                  "en": "Excuse me.",
+                  "vi": "xin lỗi chị."
+                },
+                {
+                  "en": "Where is",
+                  "vi": "ở đâu"
+                },
+                {
+                  "en": "the restroom?",
+                  "vi": "nhà vệ sinh?"
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "d2",
+              "chunks": [
+                {
+                  "en": "It's",
+                  "vi": "nó ở"
+                },
+                {
+                  "en": "over there,",
+                  "vi": "đằng kia,"
+                },
+                {
+                  "en": "on the left.",
+                  "vi": "bên trái."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d3",
+              "chunks": [
+                {
+                  "en": "On the left.",
+                  "vi": "bên trái."
+                },
+                {
+                  "en": "Thank you.",
+                  "vi": "cảm ơn chị."
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "d4",
+              "chunks": [
+                {
+                  "en": "You're welcome.",
+                  "vi": "không có gì."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d5",
+              "chunks": [
+                {
+                  "en": "And",
+                  "vi": "còn"
+                },
+                {
+                  "en": "where is",
+                  "vi": "ở đâu"
+                },
+                {
+                  "en": "the elevator?",
+                  "vi": "thang máy?"
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "d6",
+              "chunks": [
+                {
+                  "en": "It's",
+                  "vi": "nó ở"
+                },
+                {
+                  "en": "right here,",
+                  "vi": "ngay đây,"
+                },
+                {
+                  "en": "on the right.",
+                  "vi": "bên phải."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Ở sảnh phòng khám, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "lan",
+              "audio": "d1",
+              "vi": "Xin lỗi chị. Nhà vệ sinh ở đâu ạ?"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d2",
+              "vi": "Ở đằng kia, bên trái."
+            },
+            {
+              "speaker": "lan",
+              "audio": "d3",
+              "vi": "Bên trái. Cảm ơn chị."
+            },
+            {
+              "speaker": "staff",
+              "audio": "d4",
+              "vi": "Không có gì."
+            },
+            {
+              "speaker": "lan",
+              "audio": "d5",
+              "vi": "Còn thang máy ở đâu ạ?"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d6",
+              "vi": "Ngay đây, bên phải."
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Ở sảnh phòng khám, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "lan",
+              "audio": "d1"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d2"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d3"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d4"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d5"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoc",
+      "title": "Học",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Excuse me",
+          "body": [
+            "Khi muốn hỏi một người lạ, bạn mở lời bằng {{excuse_me|xin lỗi, cho tôi hỏi}}. Câu này báo cho người kia biết bạn sắp hỏi, và họ sẽ dừng lại để nghe.",
+            "Sorry dùng khi bạn làm phiền hay có lỗi. Excuse me dùng để gọi sự chú ý, hoặc để xin đi qua khi có người chắn lối."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Where is the…?",
+          "body": [
+            "Ở tuần 2 bạn đã hỏi Where are you? Để hỏi về một nơi hay một vật, bạn dùng is: {{where_restroom|Nhà vệ sinh ở đâu?}} {{where_exit|Lối ra ở đâu?}}",
+            "Trong lời nói nhanh, Where is rút gọn thành Where's: {{wheres|Thang máy ở đâu?}}",
+            "Đây là câu hỏi mở bằng Where, nên giọng đi xuống ở cuối câu."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Bốn nơi cần biết",
+          "body": [
+            "{{restroom|nhà vệ sinh}}, {{elevator|thang máy}}, {{exit|lối ra}}, {{stairs|cầu thang bộ}}.",
+            "Ở Mỹ, nơi công cộng dùng từ restroom. Trong nhà riêng người ta nói bathroom. Từ toilet chỉ cái bồn cầu, nên hỏi Where is the toilet? nghe hơi thô.",
+            "Trước tên nơi chốn có the, vì cả hai người đều hiểu đó là nhà vệ sinh của toà nhà này."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Câu chỉ đường",
+          "body": [
+            "Câu đáp thường bắt đầu bằng It's: {{over_there|Nó ở đằng kia.}} {{right_here|Nó ở ngay đây.}} {{on_left|Nó ở bên trái.}} {{on_right|Nó ở bên phải.}}",
+            "{{left|trái}} và {{right|phải}}; {{here|đây}} và {{there|kia, đó}}. Người chỉ đường hầu như luôn chỉ tay theo, nên bạn nhìn tay họ trong lúc nghe.",
+            "Từ right có hai nghĩa trong bài này. On the right là bên phải. Right here là ngay đây."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Nhắc lại rồi cảm ơn",
+          "body": [
+            "Lan nhắc lại phần chính của câu chỉ đường: On the left. Nếu Lan nghe sai, nhân viên sẽ sửa ngay. Đây là cách kiểm tra bạn đã dùng với số ở tuần 3.",
+            "Khi bạn cảm ơn, người kia thường đáp {{youre_welcome|Không có gì.}}"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luyen",
+      "title": "Luyện",
+      "steps": [
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn nghĩa của từ ấy.",
+          "audio": "restroom",
+          "layout": "row",
+          "options": [
+            {
+              "text": "thang máy"
+            },
+            {
+              "text": "lối ra"
+            },
+            {
+              "text": "nhà vệ sinh",
+              "correct": true
+            }
+          ],
+          "explain": "restroom là nhà vệ sinh.",
+          "review": [
+            "w8-l1/restroom"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn nghĩa của từ ấy.",
+          "audio": "elevator",
+          "layout": "row",
+          "options": [
+            {
+              "text": "thang máy",
+              "correct": true
+            },
+            {
+              "text": "cầu thang bộ"
+            },
+            {
+              "text": "lối ra"
+            }
+          ],
+          "explain": "elevator là thang máy.",
+          "review": [
+            "w8-l1/elevator"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn nghĩa của từ ấy.",
+          "audio": "exit",
+          "layout": "row",
+          "options": [
+            {
+              "text": "lối vào"
+            },
+            {
+              "text": "lối ra",
+              "correct": true
+            },
+            {
+              "text": "cầu thang bộ"
+            }
+          ],
+          "explain": "exit là lối ra.",
+          "review": [
+            "w8-l1/exit"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu chỉ đường rồi chọn ý đúng.",
+          "audio": "on_left",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Bên trái",
+              "correct": true
+            },
+            {
+              "text": "Bên phải"
+            },
+            {
+              "text": "Ngay đây"
+            }
+          ],
+          "explain": "It's on the left.",
+          "review": [
+            "w8-l1/on-left"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu chỉ đường rồi chọn ý đúng.",
+          "audio": "a_right",
+          "options": [
+            {
+              "text": "Đằng kia, bên trái"
+            },
+            {
+              "text": "Đằng kia, bên phải",
+              "correct": true
+            },
+            {
+              "text": "Ngay đây, bên phải"
+            }
+          ],
+          "explain": "It's over there, on the right.",
+          "review": [
+            "w8-l1/on-right",
+            "w8-l1/over-there"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu chỉ đường rồi chọn ý đúng.",
+          "audio": "right_here",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Ở đằng kia"
+            },
+            {
+              "text": "Ở bên phải"
+            },
+            {
+              "text": "Ở ngay đây",
+              "correct": true
+            }
+          ],
+          "explain": "It's right here: ngay đây.",
+          "review": [
+            "w8-l1/right-here"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn muốn hỏi đường một người lạ. Bạn mở lời bằng câu nào?",
+          "layout": "row",
+          "options": [
+            {
+              "text": "You're welcome."
+            },
+            {
+              "text": "Excuse me.",
+              "correct": true
+            },
+            {
+              "text": "I'm fine."
+            }
+          ],
+          "explain": "Excuse me gọi sự chú ý của người kia.",
+          "review": [
+            "w8-l1/excuse-me"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Ở một siêu thị, câu nào lịch sự hơn?",
+          "options": [
+            {
+              "text": "Where is the toilet?"
+            },
+            {
+              "text": "Where is the restroom?",
+              "correct": true
+            }
+          ],
+          "explain": "Ở nơi công cộng tại Mỹ, người ta dùng từ restroom.",
+          "review": [
+            "w8-l1/restroom"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Người ta nói Thank you. với bạn. Bạn đáp thế nào?",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Excuse me."
+            },
+            {
+              "text": "Yes, I do."
+            },
+            {
+              "text": "You're welcome.",
+              "correct": true
+            }
+          ],
+          "explain": "You're welcome đáp lại lời cảm ơn.",
+          "review": [
+            "w8-l1/youre-welcome"
+          ]
+        },
+        {
+          "type": "order",
+          "prompt": "Bấm lần lượt các chữ để xếp thành câu \"Nhà vệ sinh ở đâu?\"",
+          "words": [
+            "the",
+            "Where",
+            "restroom",
+            "is"
+          ],
+          "answer": [
+            "Where",
+            "is",
+            "the",
+            "restroom"
+          ],
+          "audio": "where_restroom",
+          "gloss": "Nhà vệ sinh ở đâu?",
+          "review": [
+            "w8-l1/where-is"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Bạn nghe câu mẫu, thu âm câu của mình, rồi nghe lại và so với mẫu."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "ask",
+          "prompt": "Bạn ở sảnh một toà nhà. Hỏi một nhân viên xem nhà vệ sinh ở đâu.",
+          "model": "m_ask",
+          "say": "Excuse me. Where is the restroom?",
+          "focus": "Nghe xem giọng bạn có đi xuống ở cuối câu, và đầu the có âm /ð/ không."
+        },
+        {
+          "type": "speak",
+          "id": "exit",
+          "prompt": "Hỏi xem lối ra ở đâu.",
+          "model": "m_exit",
+          "say": "Excuse me. Where is the exit?",
+          "focus": "Nghe xem exit có nhấn ở âm tiết đầu, và cuối từ có âm /t/ không."
+        },
+        {
+          "type": "quick",
+          "id": "repeat",
+          "prompt": "Đáp nhanh",
+          "context": [
+            "Bây giờ bạn tập nhắc lại câu chỉ đường rồi cảm ơn. Bạn nghe nhân viên chỉ, rồi nói lại phần chính và thêm Thank you."
+          ],
+          "seconds": 4,
+          "items": [
+            {
+              "ask": "on_left",
+              "model": "m_left",
+              "say": "On the left. Thank you.",
+              "review": [
+                "w8-l1/on-left"
+              ]
+            },
+            {
+              "ask": "on_right",
+              "model": "m_right",
+              "say": "On the right. Thank you.",
+              "review": [
+                "w8-l1/on-right"
+              ]
+            },
+            {
+              "ask": "a_left",
+              "model": "m_left",
+              "say": "On the left. Thank you.",
+              "review": [
+                "w8-l1/over-there"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "where_restroom",
+          "answer": "Where is the restroom?",
+          "review": [
+            "w8-l1/where-is"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "on_left",
+          "answer": "It's on the left.",
+          "review": [
+            "w8-l1/on-left"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "over_there",
+          "answer": "It's over there.",
+          "review": [
+            "w8-l1/over-there"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe một từ rồi gõ lại.",
+          "audio": "exit",
+          "answer": "exit",
+          "review": [
+            "w8-l1/exit"
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "excuse-me",
+      "en": "Excuse me.",
+      "vi": "Xin lỗi, cho tôi hỏi.",
+      "audio": "excuse_me"
+    },
+    {
+      "id": "where-is",
+      "en": "Where is the restroom?",
+      "vi": "Nhà vệ sinh ở đâu?",
+      "audio": "where_restroom"
+    },
+    {
+      "id": "restroom",
+      "en": "restroom",
+      "vi": "nhà vệ sinh (nơi công cộng)",
+      "audio": "restroom"
+    },
+    {
+      "id": "elevator",
+      "en": "elevator",
+      "vi": "thang máy",
+      "audio": "elevator"
+    },
+    {
+      "id": "exit",
+      "en": "exit",
+      "vi": "lối ra",
+      "audio": "exit"
+    },
+    {
+      "id": "stairs",
+      "en": "stairs",
+      "vi": "cầu thang bộ",
+      "audio": "stairs"
+    },
+    {
+      "id": "over-there",
+      "en": "It's over there.",
+      "vi": "Nó ở đằng kia.",
+      "audio": "over_there"
+    },
+    {
+      "id": "right-here",
+      "en": "It's right here.",
+      "vi": "Nó ở ngay đây.",
+      "audio": "right_here"
+    },
+    {
+      "id": "on-left",
+      "en": "It's on the left.",
+      "vi": "Nó ở bên trái.",
+      "audio": "on_left"
+    },
+    {
+      "id": "on-right",
+      "en": "It's on the right.",
+      "vi": "Nó ở bên phải.",
+      "audio": "on_right"
+    },
+    {
+      "id": "youre-welcome",
+      "en": "You're welcome.",
+      "vi": "Không có gì.",
+      "audio": "youre_welcome"
+    }
+  ],
+  "canDo": [
+    "Mở lời với người lạ bằng Excuse me.",
+    "Hỏi Where is the restroom?",
+    "Hiểu over there, on the left, on the right."
+  ],
+  "realTask": "Hôm nay, ở một siêu thị, phòng khám hay toà nhà bạn tới, bạn hỏi một nhân viên: Excuse me. Where is the restroom? Bạn nghe câu đáp, nhắc lại phần chính, rồi cảm ơn. Nếu hôm nay không ra ngoài, bạn tập trọn đoạn ấy thành tiếng ba lần."
+}

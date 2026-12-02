@@ -1,0 +1,933 @@
+{
+  "id": "w10-l4",
+  "title": "Âm cuối rung và không rung: bag và back",
+  "goal": "Hết bài này, bạn nghe ra và đọc được các cặp chỉ khác nhau ở âm cuối, như bag với back, cab với cap, bed với bet, nhờ để ý độ dài của nguyên âm đứng trước.",
+  "speakers": {
+    "doc": {
+      "name": "",
+      "voice": "af_heart"
+    },
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "minh": {
+      "name": "Minh",
+      "voice": "am_michael"
+    }
+  },
+  "listenNote": "Hai câu mẫu và sáu cặp từ",
+  "audio": {
+    "bag": {
+      "text": "bag",
+      "voice": "af_bella",
+      "ipa": "bˈæɡ."
+    },
+    "bag__2": {
+      "text": "bag",
+      "voice": "am_michael",
+      "ipa": "bˈæɡ."
+    },
+    "bag__3": {
+      "text": "bag",
+      "voice": "af_sarah",
+      "ipa": "bˈæɡ."
+    },
+    "bag__4": {
+      "text": "bag",
+      "voice": "am_adam",
+      "ipa": "bˈæɡ."
+    },
+    "back": {
+      "text": "back",
+      "voice": "af_bella",
+      "ipa": "bˈæk."
+    },
+    "back__2": {
+      "text": "back",
+      "voice": "am_michael",
+      "ipa": "bˈæk."
+    },
+    "back__3": {
+      "text": "back",
+      "voice": "af_sarah",
+      "ipa": "bˈæk."
+    },
+    "back__4": {
+      "text": "back",
+      "voice": "am_adam",
+      "ipa": "bˈæk."
+    },
+    "p_bag": {
+      "text": "bag, back, bag, back.",
+      "voice": "af_bella",
+      "spell": [
+        "bˈæɡ.",
+        "bˈæk.",
+        "bˈæɡ.",
+        "bˈæk."
+      ],
+      "gap": 0.45
+    },
+    "cab": {
+      "text": "cab",
+      "voice": "af_bella",
+      "ipa": "kˈæb."
+    },
+    "cab__2": {
+      "text": "cab",
+      "voice": "am_michael",
+      "ipa": "kˈæb."
+    },
+    "cab__3": {
+      "text": "cab",
+      "voice": "af_sarah",
+      "ipa": "kˈæb."
+    },
+    "cab__4": {
+      "text": "cab",
+      "voice": "am_adam",
+      "ipa": "kˈæb."
+    },
+    "cap": {
+      "text": "cap",
+      "voice": "af_bella",
+      "ipa": "kˈæp."
+    },
+    "cap__2": {
+      "text": "cap",
+      "voice": "am_michael",
+      "ipa": "kˈæp."
+    },
+    "cap__3": {
+      "text": "cap",
+      "voice": "af_sarah",
+      "ipa": "kˈæp."
+    },
+    "cap__4": {
+      "text": "cap",
+      "voice": "af_heart",
+      "ipa": "kˈæp."
+    },
+    "p_cab": {
+      "text": "cab, cap, cab, cap.",
+      "voice": "af_bella",
+      "spell": [
+        "kˈæb.",
+        "kˈæp.",
+        "kˈæb.",
+        "kˈæp."
+      ],
+      "gap": 0.45
+    },
+    "bed": {
+      "text": "bed",
+      "voice": "af_sarah",
+      "ipa": "bˈɛd."
+    },
+    "bed__2": {
+      "text": "bed",
+      "voice": "am_michael",
+      "ipa": "bˈɛd."
+    },
+    "bed__3": {
+      "text": "bed",
+      "voice": "am_adam",
+      "ipa": "bˈɛd."
+    },
+    "bet": {
+      "text": "bet",
+      "voice": "af_sarah",
+      "ipa": "bˈɛt."
+    },
+    "bet__2": {
+      "text": "bet",
+      "voice": "am_michael",
+      "ipa": "bˈɛt."
+    },
+    "p_bed": {
+      "text": "bed, bet, bed, bet.",
+      "voice": "af_sarah",
+      "spell": [
+        "bˈɛd.",
+        "bˈɛt.",
+        "bˈɛd.",
+        "bˈɛt."
+      ],
+      "gap": 0.45
+    },
+    "pig": {
+      "text": "pig",
+      "voice": "af_bella",
+      "ipa": "pˈɪɡ."
+    },
+    "pig__2": {
+      "text": "pig",
+      "voice": "af_sarah",
+      "ipa": "pˈɪɡ."
+    },
+    "pig__3": {
+      "text": "pig",
+      "voice": "af_heart",
+      "ipa": "pˈɪɡ."
+    },
+    "pig__4": {
+      "text": "pig",
+      "voice": "am_fenrir",
+      "ipa": "pˈɪɡ."
+    },
+    "pick": {
+      "text": "pick",
+      "voice": "af_bella",
+      "ipa": "pˈɪk."
+    },
+    "pick__2": {
+      "text": "pick",
+      "voice": "am_michael",
+      "ipa": "pˈɪk."
+    },
+    "pick__3": {
+      "text": "pick",
+      "voice": "af_sarah",
+      "ipa": "pˈɪk."
+    },
+    "pick__4": {
+      "text": "pick",
+      "voice": "am_adam",
+      "ipa": "pˈɪk."
+    },
+    "p_pig": {
+      "text": "pig, pick, pig, pick.",
+      "voice": "af_bella",
+      "spell": [
+        "pˈɪɡ.",
+        "pˈɪk.",
+        "pˈɪɡ.",
+        "pˈɪk."
+      ],
+      "gap": 0.45
+    },
+    "robe": {
+      "text": "robe",
+      "voice": "af_bella",
+      "ipa": "ɹˈoʊb."
+    },
+    "robe__2": {
+      "text": "robe",
+      "voice": "am_michael",
+      "ipa": "ɹˈoʊb."
+    },
+    "robe__3": {
+      "text": "robe",
+      "voice": "af_sarah",
+      "ipa": "ɹˈoʊb."
+    },
+    "robe__4": {
+      "text": "robe",
+      "voice": "am_adam",
+      "ipa": "ɹˈoʊb."
+    },
+    "rope": {
+      "text": "rope",
+      "voice": "af_bella",
+      "ipa": "ɹˈoʊp."
+    },
+    "rope__2": {
+      "text": "rope",
+      "voice": "am_michael",
+      "ipa": "ɹˈoʊp."
+    },
+    "rope__3": {
+      "text": "rope",
+      "voice": "af_sarah",
+      "ipa": "ɹˈoʊp."
+    },
+    "rope__4": {
+      "text": "rope",
+      "voice": "am_adam",
+      "ipa": "ɹˈoʊp."
+    },
+    "p_robe": {
+      "text": "robe, rope, robe, rope.",
+      "voice": "af_bella",
+      "spell": [
+        "ɹˈoʊb.",
+        "ɹˈoʊp.",
+        "ɹˈoʊb.",
+        "ɹˈoʊp."
+      ],
+      "gap": 0.45
+    },
+    "seed": {
+      "text": "seed",
+      "voice": "af_bella",
+      "ipa": "sˈiːd."
+    },
+    "seed__2": {
+      "text": "seed",
+      "voice": "am_michael",
+      "ipa": "sˈiːd."
+    },
+    "seed__3": {
+      "text": "seed",
+      "voice": "af_sarah",
+      "ipa": "sˈiːd."
+    },
+    "seed__4": {
+      "text": "seed",
+      "voice": "am_adam",
+      "ipa": "sˈiːd."
+    },
+    "seat": {
+      "text": "seat",
+      "voice": "af_bella",
+      "ipa": "sˈiːt."
+    },
+    "p_seed": {
+      "text": "seed, seat, seed, seat.",
+      "voice": "af_bella",
+      "spell": [
+        "sˈiːd.",
+        "sˈiːt.",
+        "sˈiːd.",
+        "sˈiːt."
+      ],
+      "gap": 0.45
+    },
+    "s1": {
+      "text": "My bag is in the back.",
+      "voice": "af_heart"
+    },
+    "s2": {
+      "text": "I need a cab. Where's my cap?",
+      "voice": "am_michael"
+    },
+    "men": {
+      "text": "men",
+      "voice": "af_sarah",
+      "ipa": "mˈɛn."
+    },
+    "eyes": {
+      "text": "eyes",
+      "voice": "af_bella",
+      "ipa": "ˈaɪz."
+    },
+    "eyes__2": {
+      "text": "eyes",
+      "voice": "am_michael",
+      "ipa": "ˈaɪz."
+    },
+    "eyes__3": {
+      "text": "eyes",
+      "voice": "af_sarah",
+      "ipa": "ˈaɪz."
+    },
+    "eyes__4": {
+      "text": "eyes",
+      "voice": "am_adam",
+      "ipa": "ˈaɪz."
+    },
+    "hats": {
+      "text": "hats",
+      "voice": "af_bella",
+      "ipa": "hˈæts."
+    },
+    "hats__2": {
+      "text": "hats",
+      "voice": "af_sarah",
+      "ipa": "hˈæts."
+    },
+    "hats__3": {
+      "text": "hats",
+      "voice": "af_heart",
+      "ipa": "hˈæts."
+    },
+    "m_v": {
+      "text": "bag, cab, bed, seed.",
+      "voice": "af_sarah",
+      "spell": [
+        "bˈæɡ.",
+        "kˈæb.",
+        "bˈɛd.",
+        "sˈiːd."
+      ],
+      "gap": 0.35
+    },
+    "m_u": {
+      "text": "back, cap, bet, seat.",
+      "voice": "af_sarah",
+      "spell": [
+        "bˈæk.",
+        "kˈæp.",
+        "bˈɛt.",
+        "sˈiːt."
+      ],
+      "gap": 0.35
+    },
+    "m_s1": {
+      "text": "My bag is in the back.",
+      "voice": "af_heart"
+    },
+    "m_s2": {
+      "text": "Is this seat free?",
+      "voice": "af_heart",
+      "contour": "rise"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Âm cuối quyết định nghĩa",
+          "body": [
+            "Ở tuần 2 bạn đã tập giữ âm cuối của từ. Bài này đi thêm một bước: cùng một chỗ đặt lưỡi, âm cuối có rung hay không rung làm thành hai từ khác nhau.",
+            "Bạn nghe hai câu mẫu, rồi sáu cặp từ. Ở mỗi cặp, bạn bấm Nghe cả đoạn để nghe theo thứ tự A, B, A, B."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Hai câu mẫu",
+          "layout": "list",
+          "lines": [
+            {
+              "speaker": "lan",
+              "audio": "s1",
+              "chunks": [
+                {
+                  "en": "My bag is in the back.",
+                  "vi": "Túi của tôi ở đằng sau.",
+                  "audio": "s1"
+                }
+              ]
+            },
+            {
+              "speaker": "minh",
+              "audio": "s2",
+              "chunks": [
+                {
+                  "en": "I need a cab. Where's my cap?",
+                  "vi": "Tôi cần một chiếc taxi. Mũ lưỡi trai của tôi đâu?",
+                  "audio": "s2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Sáu cặp: âm cuối có rung, rồi không rung",
+          "layout": "pairs",
+          "lines": [
+            {
+              "speaker": "doc",
+              "audio": "p_bag",
+              "chunks": [
+                {
+                  "en": "bag",
+                  "vi": "có rung",
+                  "audio": "bag"
+                },
+                {
+                  "en": "back",
+                  "vi": "không rung",
+                  "audio": "back"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_cab",
+              "chunks": [
+                {
+                  "en": "cab",
+                  "vi": "có rung",
+                  "audio": "cab"
+                },
+                {
+                  "en": "cap",
+                  "vi": "không rung",
+                  "audio": "cap"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_bed",
+              "chunks": [
+                {
+                  "en": "bed",
+                  "vi": "có rung",
+                  "audio": "bed"
+                },
+                {
+                  "en": "bet",
+                  "vi": "không rung",
+                  "audio": "bet"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_pig",
+              "chunks": [
+                {
+                  "en": "pig",
+                  "vi": "có rung",
+                  "audio": "pig"
+                },
+                {
+                  "en": "pick",
+                  "vi": "không rung",
+                  "audio": "pick"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_robe",
+              "chunks": [
+                {
+                  "en": "robe",
+                  "vi": "có rung",
+                  "audio": "robe"
+                },
+                {
+                  "en": "rope",
+                  "vi": "không rung",
+                  "audio": "rope"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_seed",
+              "chunks": [
+                {
+                  "en": "seed",
+                  "vi": "có rung",
+                  "audio": "seed"
+                },
+                {
+                  "en": "seat",
+                  "vi": "không rung",
+                  "audio": "seat"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoc",
+      "title": "Học",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Ba đôi âm cuối",
+          "body": [
+            "/ɡ/ và /k/ đọc cùng một chỗ, ở cuối lưỡi: {{p_bag}} /b/ và /p/ đọc bằng hai môi: {{p_cab}} /d/ và /t/ đọc bằng đầu lưỡi: {{p_bed}}",
+            "Trong mỗi đôi, âm đầu có rung ở cổ, âm sau không rung."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Tiếng Việt chỉ có một nửa",
+          "body": [
+            "Cuối từ tiếng Việt chỉ có p, t, c, là những âm không rung, và chúng chỉ được chặn lại chứ không bật ra. Vì vậy người Việt hay đọc bag thành back, bed thành bet.",
+            "Từ bị đổi nghĩa: bag là cái túi, back là đằng sau, cái lưng. Cab là taxi, cap là mũ lưỡi trai."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Bí quyết nằm ở nguyên âm",
+          "body": [
+            "Ở cuối từ, người bản xứ cũng không bật mạnh các âm này. Tai họ phân biệt chủ yếu nhờ độ dài của nguyên âm đứng trước: trước âm có rung, nguyên âm dài hơn hẳn.",
+            "Bạn nghe lại và để ý độ dài: {{bag}} dài, {{back}} ngắn. {{bed}} dài, {{bet}} ngắn. {{seed}} dài, {{seat}} ngắn.",
+            "Vậy để nói bag cho ra bag, bạn kéo dài âm /æ/ rồi mới khép lại bằng /ɡ/. Để nói back, bạn cắt nguyên âm thật gọn."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Liên hệ với chữ s của bài 2",
+          "body": [
+            "Đây cũng là lý do chữ s số nhiều có hai cách đọc. Sau âm có rung, nó là /z/: bags, beds, cabs. Sau âm không rung, nó là /s/: backs, bets, caps.",
+            "Và ở tuần 7, bạn đã gặp đúng hiện tượng này với ice và eyes: nguyên âm trước /z/ dài hơn nguyên âm trước /s/."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Thêm ba cặp",
+          "body": [
+            "{{p_pig}} {{p_robe}} {{p_seed}}",
+            "Pig là con lợn, pick là chọn, nhặt. Robe là áo choàng, rope là dây thừng. Seed là hạt giống, seat là chỗ ngồi."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luyen",
+      "title": "Luyện",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Ôn tai, rồi tới âm cuối",
+          "body": [
+            "Ba câu đầu ôn lại các cặp của những bài trước. Sau đó là các cặp của bài này.",
+            "Mỗi lần mở một câu, bạn nghe một giọng đọc khác nhau."
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "men",
+          "layout": "row",
+          "options": [
+            {
+              "text": "man"
+            },
+            {
+              "text": "men",
+              "correct": true
+            }
+          ],
+          "explain": "men có âm /ɛ/.",
+          "review": [
+            "w9-l2/man"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "eyes",
+          "layout": "row",
+          "options": [
+            {
+              "text": "ice"
+            },
+            {
+              "text": "eyes",
+              "correct": true
+            }
+          ],
+          "explain": "eyes kết thúc bằng /z/, nguyên âm dài hơn.",
+          "review": [
+            "w7-l4/eyes"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "hats",
+          "layout": "row",
+          "options": [
+            {
+              "text": "hat"
+            },
+            {
+              "text": "hats",
+              "correct": true
+            }
+          ],
+          "explain": "hats có /s/ ở cuối.",
+          "review": [
+            "w10-l2/s"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "bag",
+          "layout": "row",
+          "options": [
+            {
+              "text": "bag",
+              "correct": true
+            },
+            {
+              "text": "back"
+            }
+          ],
+          "explain": "bag: nguyên âm dài, kết thúc bằng /ɡ/.",
+          "review": [
+            "w10-l4/bag"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "back",
+          "layout": "row",
+          "options": [
+            {
+              "text": "bag"
+            },
+            {
+              "text": "back",
+              "correct": true
+            }
+          ],
+          "explain": "back: nguyên âm ngắn, kết thúc bằng /k/.",
+          "review": [
+            "w10-l4/bag"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "cap",
+          "layout": "row",
+          "options": [
+            {
+              "text": "cab"
+            },
+            {
+              "text": "cap",
+              "correct": true
+            }
+          ],
+          "explain": "cap: nguyên âm ngắn, kết thúc bằng /p/.",
+          "review": [
+            "w10-l4/cab"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "bed",
+          "layout": "row",
+          "options": [
+            {
+              "text": "bed",
+              "correct": true
+            },
+            {
+              "text": "bet"
+            }
+          ],
+          "explain": "bed: nguyên âm dài, kết thúc bằng /d/.",
+          "review": [
+            "w10-l4/bed"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "pick",
+          "layout": "row",
+          "options": [
+            {
+              "text": "pig"
+            },
+            {
+              "text": "pick",
+              "correct": true
+            }
+          ],
+          "explain": "pick: nguyên âm ngắn, kết thúc bằng /k/.",
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "seed",
+          "layout": "row",
+          "options": [
+            {
+              "text": "seed",
+              "correct": true
+            },
+            {
+              "text": "seat"
+            }
+          ],
+          "explain": "seed: nguyên âm dài, kết thúc bằng /d/.",
+          "review": [
+            "w10-l4/seat"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "rope",
+          "layout": "row",
+          "options": [
+            {
+              "text": "robe"
+            },
+            {
+              "text": "rope",
+              "correct": true
+            }
+          ],
+          "explain": "rope: nguyên âm ngắn, kết thúc bằng /p/.",
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Trong cặp bag và back, nguyên âm của từ nào dài hơn?",
+          "layout": "row",
+          "options": [
+            {
+              "text": "bag",
+              "correct": true
+            },
+            {
+              "text": "back"
+            }
+          ],
+          "explain": "Trước âm cuối có rung /ɡ/, nguyên âm dài hơn.",
+          "review": [
+            "w10-l4/bag"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Bạn đọc từng nhóm theo mẫu, thu âm lại, rồi nghe bản thu. Mỗi nhóm có một điểm cần chú ý khi nghe lại."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "v",
+          "prompt": "Đọc bốn từ có âm cuối rung. Bạn kéo dài nguyên âm.",
+          "model": "m_v",
+          "say": "bag, cab, bed, seed",
+          "focus": "Nghe xem nguyên âm của bạn có dài không, và cuối từ có khép lại không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "u",
+          "prompt": "Đọc bốn từ có âm cuối không rung. Bạn cắt nguyên âm cho gọn.",
+          "model": "m_u",
+          "say": "back, cap, bet, seat",
+          "focus": "Nghe xem bốn từ này có ngắn hơn hẳn nhóm trước không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "s1",
+          "prompt": "Đọc một câu có cả bag lẫn back.",
+          "model": "m_s1",
+          "say": "My bag is in the back.",
+          "focus": "Nghe xem bag và back của bạn có khác nhau không."
+        },
+        {
+          "type": "speak",
+          "id": "s2",
+          "prompt": "Trên xe buýt, hỏi xem chỗ ngồi này có trống không.",
+          "model": "m_s2",
+          "say": "Is this seat free?",
+          "focus": "Nghe xem cuối seat có âm /t/ không."
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe một từ rồi gõ lại.",
+          "audio": "back",
+          "answer": "back",
+          "review": [
+            "w10-l4/bag"
+          ],
+          "vary": true
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe một từ rồi gõ lại.",
+          "audio": "bag",
+          "answer": "bag",
+          "review": [
+            "w10-l4/bag"
+          ],
+          "vary": true
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe một từ rồi gõ lại.",
+          "audio": "seat",
+          "answer": "seat",
+          "review": [
+            "w10-l4/seat"
+          ],
+          "vary": true
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "s1",
+          "answer": "My bag is in the back.",
+          "review": [
+            "w10-l4/bag"
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "bag",
+      "en": "bag · back",
+      "vi": "cái túi (nguyên âm dài) · đằng sau, cái lưng (nguyên âm ngắn)",
+      "audio": "p_bag"
+    },
+    {
+      "id": "cab",
+      "en": "cab · cap",
+      "vi": "taxi · mũ lưỡi trai",
+      "audio": "p_cab"
+    },
+    {
+      "id": "bed",
+      "en": "bed · bet",
+      "vi": "cái giường · đánh cuộc",
+      "audio": "p_bed"
+    },
+    {
+      "id": "seat",
+      "en": "seed · seat",
+      "vi": "hạt giống · chỗ ngồi",
+      "audio": "p_seed"
+    },
+    {
+      "id": "seat-free",
+      "en": "Is this seat free?",
+      "vi": "Chỗ này có ai ngồi chưa?",
+      "audio": "m_s2"
+    }
+  ],
+  "canDo": [
+    "Nghe ra bag với back, cab với cap, bed với bet.",
+    "Kéo dài nguyên âm trước âm cuối có rung.",
+    "Giữ được âm cuối của từ khi nói cả câu."
+  ],
+  "realTask": "Hôm nay, bạn đọc to sáu cặp bag, back; cab, cap; bed, bet; pig, pick; robe, rope; seed, seat. Với từ đầu của mỗi cặp, bạn kéo dài nguyên âm ra. Bạn thu âm lại và nghe xem hai từ trong mỗi cặp có khác nhau không."
+}

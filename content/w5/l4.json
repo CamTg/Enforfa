@@ -1,0 +1,962 @@
+{
+  "id": "w5-l4",
+  "title": "Cách đọc năm",
+  "goal": "Hết bài này, bạn đọc được một năm bất kỳ, như nineteen ninety hay two thousand five, và nghe ra nineteen ninety với nineteen nineteen.",
+  "speakers": {
+    "doc": {
+      "name": "",
+      "voice": "af_heart"
+    },
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "staff": {
+      "name": "Nhân viên",
+      "voice": "af_jessica"
+    }
+  },
+  "listenNote": "Một đoạn hội thoại ngắn nghe ba lượt, và mười năm làm mẫu",
+  "audio": {
+    "d1": {
+      "text": "What year?",
+      "voice": "af_jessica"
+    },
+    "d2": {
+      "text": "Nineteen ninety.",
+      "voice": "af_heart"
+    },
+    "d3": {
+      "text": "Nineteen ninety or nineteen nineteen?",
+      "voice": "af_jessica",
+      "ipa": "nˈaɪntiːn nˈaɪnti ɔːɹ nˈaɪntiːn nˌaɪntˈiːn"
+    },
+    "d4": {
+      "text": "Nineteen ninety. One, nine, nine, zero.",
+      "voice": "af_heart",
+      "ipa": "nˈaɪntiːn nˈaɪnti. wˈʌn, nˈaɪn, nˈaɪn, zˈɪɹoʊ."
+    },
+    "d5": {
+      "text": "Thank you.",
+      "voice": "af_jessica",
+      "ipa": "θˈæŋk juː"
+    },
+    "y1975": {
+      "text": "nineteen seventy-five",
+      "voice": "af_bella"
+    },
+    "y1985": {
+      "text": "nineteen eighty-five",
+      "voice": "af_bella"
+    },
+    "y1990": {
+      "text": "nineteen ninety",
+      "voice": "af_bella"
+    },
+    "y1999": {
+      "text": "nineteen ninety-nine",
+      "voice": "af_bella"
+    },
+    "y2000": {
+      "text": "two thousand",
+      "voice": "af_bella"
+    },
+    "y2005": {
+      "text": "two thousand five",
+      "voice": "af_bella"
+    },
+    "y2010": {
+      "text": "twenty ten",
+      "voice": "af_bella"
+    },
+    "y2015": {
+      "text": "twenty fifteen",
+      "voice": "af_bella"
+    },
+    "y2024": {
+      "text": "twenty twenty-four",
+      "voice": "af_bella"
+    },
+    "y1908": {
+      "text": "nineteen oh eight",
+      "voice": "af_bella"
+    },
+    "y1919": {
+      "text": "nineteen nineteen",
+      "voice": "af_bella",
+      "ipa": "nˈaɪntiːn nˌaɪntˈiːn."
+    },
+    "y1980": {
+      "text": "nineteen eighty",
+      "voice": "af_bella"
+    },
+    "y2013": {
+      "text": "twenty thirteen",
+      "voice": "af_bella",
+      "ipa": "twˈɛnti θˌɜːtˈiːn."
+    },
+    "y2030": {
+      "text": "twenty thirty",
+      "voice": "af_bella"
+    },
+    "y1960": {
+      "text": "nineteen sixty",
+      "voice": "af_bella"
+    },
+    "y1990__2": {
+      "text": "nineteen ninety",
+      "voice": "am_michael"
+    },
+    "y1990__3": {
+      "text": "nineteen ninety",
+      "voice": "am_adam"
+    },
+    "y1919__2": {
+      "text": "nineteen nineteen",
+      "voice": "am_michael",
+      "ipa": "nˈaɪntiːn nˌaɪntˈiːn."
+    },
+    "y1919__3": {
+      "text": "nineteen nineteen",
+      "voice": "am_adam",
+      "ipa": "nˈaɪntiːn nˌaɪntˈiːn."
+    },
+    "y1980__2": {
+      "text": "nineteen eighty",
+      "voice": "af_sarah"
+    },
+    "y1980__3": {
+      "text": "nineteen eighty",
+      "voice": "am_adam"
+    },
+    "y2013__2": {
+      "text": "twenty thirteen",
+      "voice": "am_michael",
+      "ipa": "twˈɛnti θˌɜːtˈiːn."
+    },
+    "y2013__3": {
+      "text": "twenty thirteen",
+      "voice": "am_adam",
+      "ipa": "twˈɛnti θˌɜːtˈiːn."
+    },
+    "y2030__2": {
+      "text": "twenty thirty",
+      "voice": "am_michael"
+    },
+    "y2030__3": {
+      "text": "twenty thirty",
+      "voice": "am_adam"
+    },
+    "year": {
+      "text": "year",
+      "voice": "af_bella",
+      "ipa": "jˈɪɹ."
+    },
+    "what_year": {
+      "text": "What year?",
+      "voice": "af_jessica"
+    },
+    "fourth": {
+      "text": "fourth",
+      "voice": "af_sarah",
+      "ipa": "fˈɔːɹθ."
+    },
+    "fourth__2": {
+      "text": "fourth",
+      "voice": "am_michael",
+      "ipa": "fˈɔːɹθ."
+    },
+    "fourth__3": {
+      "text": "fourth",
+      "voice": "af_heart",
+      "ipa": "fˈɔːɹθ.",
+      "cut": true
+    },
+    "let": {
+      "text": "let",
+      "voice": "af_bella",
+      "ipa": "lˈɛt."
+    },
+    "let__2": {
+      "text": "let",
+      "voice": "am_michael",
+      "ipa": "lˈɛt."
+    },
+    "let__3": {
+      "text": "let",
+      "voice": "af_sarah",
+      "ipa": "lˈɛt."
+    },
+    "let__4": {
+      "text": "let",
+      "voice": "am_adam",
+      "ipa": "lˈɛt."
+    },
+    "ten": {
+      "text": "ten",
+      "voice": "af_bella",
+      "ipa": "tˈɛn."
+    },
+    "t715": {
+      "text": "seven fifteen",
+      "voice": "af_bella",
+      "ipa": "sˈɛvən fˌɪftˈiːn"
+    },
+    "t715__2": {
+      "text": "seven fifteen",
+      "voice": "am_michael",
+      "ipa": "sˈɛvən fˌɪftˈiːn"
+    },
+    "m1990": {
+      "text": "nineteen ninety",
+      "voice": "af_heart"
+    },
+    "m2005": {
+      "text": "two thousand five",
+      "voice": "af_heart"
+    },
+    "m2015": {
+      "text": "twenty fifteen",
+      "voice": "af_heart",
+      "ipa": "twˈɛnti fˌɪftˈiːn"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "1990 hay 1919",
+          "body": [
+            "Nhân viên hỏi năm sinh của Lan và nghe chưa rõ. Bạn nghe đoạn hội thoại ba lượt, rồi nghe mười năm làm mẫu."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Năm nào, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "d1",
+              "chunks": [
+                {
+                  "en": "What year?",
+                  "vi": "năm nào ạ?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "chunks": [
+                {
+                  "en": "Nineteen ninety.",
+                  "vi": "một chín chín mươi."
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "d3",
+              "chunks": [
+                {
+                  "en": "Nineteen ninety",
+                  "vi": "một chín chín mươi"
+                },
+                {
+                  "en": "or",
+                  "vi": "hay"
+                },
+                {
+                  "en": "nineteen nineteen?",
+                  "vi": "một chín mười chín?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "chunks": [
+                {
+                  "en": "Nineteen ninety.",
+                  "vi": "một chín chín mươi."
+                },
+                {
+                  "en": "One, nine, nine, zero.",
+                  "vi": "một, chín, chín, không."
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "d5",
+              "chunks": [
+                {
+                  "en": "Thank you.",
+                  "vi": "cảm ơn chị."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Năm nào, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "d1",
+              "vi": "Năm nào ạ?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "vi": "Một chín chín mươi."
+            },
+            {
+              "speaker": "staff",
+              "audio": "d3",
+              "vi": "1990 hay 1919 ạ?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "vi": "1990. Một, chín, chín, không."
+            },
+            {
+              "speaker": "staff",
+              "audio": "d5",
+              "vi": "Cảm ơn chị."
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Năm nào, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "d1"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d3"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d5"
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Mười năm làm mẫu",
+          "layout": "grid",
+          "lines": [
+            {
+              "speaker": "doc",
+              "audio": "y1975",
+              "chunks": [
+                {
+                  "en": "nineteen seventy-five",
+                  "vi": "1975",
+                  "audio": "y1975"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "y1985",
+              "chunks": [
+                {
+                  "en": "nineteen eighty-five",
+                  "vi": "1985",
+                  "audio": "y1985"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "y1990",
+              "chunks": [
+                {
+                  "en": "nineteen ninety",
+                  "vi": "1990",
+                  "audio": "y1990"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "y1999",
+              "chunks": [
+                {
+                  "en": "nineteen ninety-nine",
+                  "vi": "1999",
+                  "audio": "y1999"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "y2000",
+              "chunks": [
+                {
+                  "en": "two thousand",
+                  "vi": "2000",
+                  "audio": "y2000"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "y2005",
+              "chunks": [
+                {
+                  "en": "two thousand five",
+                  "vi": "2005",
+                  "audio": "y2005"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "y2010",
+              "chunks": [
+                {
+                  "en": "twenty ten",
+                  "vi": "2010",
+                  "audio": "y2010"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "y2015",
+              "chunks": [
+                {
+                  "en": "twenty fifteen",
+                  "vi": "2015",
+                  "audio": "y2015"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "y2024",
+              "chunks": [
+                {
+                  "en": "twenty twenty-four",
+                  "vi": "2024",
+                  "audio": "y2024"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "y1908",
+              "chunks": [
+                {
+                  "en": "nineteen oh eight",
+                  "vi": "1908",
+                  "audio": "y1908"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoc",
+      "title": "Học",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Chia năm làm hai nửa",
+          "body": [
+            "Tiếng Anh đọc {{year|năm}} thành hai số có hai chữ số. 1990 là 19 và 90: {{y1990}}. 1985 là 19 và 85: {{y1985}}.",
+            "Cách đọc này giống cách đọc giá tiền và giờ bạn đã học: twelve fifty, seven thirty."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Khi nửa sau nhỏ hơn 10",
+          "body": [
+            "Khi nửa sau nhỏ hơn 10, số 0 đọc là oh: 1908 là {{y1908}}."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Từ năm 2000 tới 2009",
+          "body": [
+            "Năm 2000 là {{y2000}}. Chín năm tiếp theo đọc là two thousand rồi tới số lẻ: 2005 là {{y2005}}."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Từ năm 2010 trở đi",
+          "body": [
+            "Từ 2010, người ta lại chia hai nửa: 2010 là {{y2010}}, 2015 là {{y2015}}, 2024 là {{y2024}}.",
+            "Bạn cũng sẽ nghe two thousand fifteen. Cả hai cách đều đúng."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "teen và ty trong năm",
+          "body": [
+            "Cặp teen và ty lại có mặt: {{y1990}} là 1990, còn {{y1919}} là 1919. Với năm sinh, nhầm cặp này là lệch mấy chục tuổi.",
+            "Khi người nghe chưa chắc, bạn đọc từng chữ số, như Lan: {{d4}}"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luyen",
+      "title": "Luyện",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Ôn tai, rồi tới các năm",
+          "body": [
+            "Bốn câu đầu ôn lại các cặp của bài 2 và của tuần 4. Sau đó bạn nghe năm.",
+            "Mỗi lần mở một câu, bạn nghe một giọng đọc khác nhau."
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "fourth",
+          "layout": "row",
+          "options": [
+            {
+              "text": "four"
+            },
+            {
+              "text": "fourth",
+              "correct": true
+            }
+          ],
+          "explain": "fourth có âm /θ/ ở cuối.",
+          "review": [
+            "w5-l2/4th"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "ten",
+          "layout": "row",
+          "options": [
+            {
+              "text": "ten",
+              "correct": true
+            },
+            {
+              "text": "tenth"
+            }
+          ],
+          "explain": "ten không có /θ/ ở cuối.",
+          "review": [
+            "w5-l2/10th"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "let",
+          "layout": "row",
+          "options": [
+            {
+              "text": "late"
+            },
+            {
+              "text": "let",
+              "correct": true
+            }
+          ],
+          "explain": "let có âm /ɛ/ ngắn.",
+          "review": [
+            "w4-l2/let"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một giờ rồi chọn đồng hồ đúng.",
+          "tags": true,
+          "audio": "t715",
+          "layout": "row",
+          "options": [
+            {
+              "text": "7:15",
+              "correct": true
+            },
+            {
+              "text": "7:50"
+            }
+          ],
+          "explain": "seven fifteen: fifteen có âm /n/ ở cuối.",
+          "review": [
+            "w4-l4/715-750"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một năm rồi chọn năm đúng.",
+          "audio": "y1990",
+          "layout": "row",
+          "options": [
+            {
+              "text": "1990",
+              "correct": true
+            },
+            {
+              "text": "1919"
+            }
+          ],
+          "explain": "nineteen ninety: ninety có đuôi ngắn, không có /n/ ở cuối.",
+          "review": [
+            "w5-l4/1990"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một năm rồi chọn năm đúng.",
+          "audio": "y1919",
+          "layout": "row",
+          "options": [
+            {
+              "text": "1990"
+            },
+            {
+              "text": "1919",
+              "correct": true
+            }
+          ],
+          "explain": "nineteen nineteen: nửa sau có /n/ ở cuối và đuôi dài.",
+          "review": [
+            "w5-l4/1990"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một năm rồi chọn năm đúng.",
+          "audio": "y1980",
+          "layout": "row",
+          "options": [
+            {
+              "text": "1980",
+              "correct": true
+            },
+            {
+              "text": "1918"
+            }
+          ],
+          "explain": "nineteen eighty: eighty có đuôi ngắn.",
+          "review": [
+            "w5-l4/1990",
+            "w3-l2/80"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một năm rồi chọn năm đúng.",
+          "audio": "y2013",
+          "layout": "row",
+          "options": [
+            {
+              "text": "2013",
+              "correct": true
+            },
+            {
+              "text": "2030"
+            }
+          ],
+          "explain": "twenty thirteen: thirteen có /n/ ở cuối.",
+          "review": [
+            "w5-l4/2015",
+            "w3-l2/13-30"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một năm rồi chọn năm đúng.",
+          "audio": "y2030",
+          "layout": "row",
+          "options": [
+            {
+              "text": "2013"
+            },
+            {
+              "text": "2030",
+              "correct": true
+            }
+          ],
+          "explain": "twenty thirty: thirty có đuôi ngắn.",
+          "review": [
+            "w5-l4/2015",
+            "w3-l2/13-30"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một năm rồi chọn năm đúng.",
+          "audio": "y2005",
+          "layout": "row",
+          "options": [
+            {
+              "text": "2015"
+            },
+            {
+              "text": "2005",
+              "correct": true
+            },
+            {
+              "text": "2050"
+            }
+          ],
+          "explain": "two thousand five: 2005.",
+          "review": [
+            "w5-l4/2005"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một năm rồi chọn năm đúng.",
+          "audio": "y1960",
+          "layout": "row",
+          "options": [
+            {
+              "text": "1960",
+              "correct": true
+            },
+            {
+              "text": "1916"
+            },
+            {
+              "text": "1966"
+            }
+          ],
+          "explain": "nineteen sixty: 1960.",
+          "review": [
+            "w5-l4/1990",
+            "w3-l2/60"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Năm này đọc thế nào?",
+          "tag": "1975",
+          "options": [
+            {
+              "text": "nineteen seventy-five",
+              "correct": true
+            },
+            {
+              "text": "one nine seven five"
+            },
+            {
+              "text": "nineteen hundred seventy-five"
+            }
+          ],
+          "explain": "Chia làm hai nửa, 19 và 75: nineteen seventy-five.",
+          "review": [
+            "w5-l4/1990"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Năm này đọc thế nào?",
+          "tag": "2008",
+          "options": [
+            {
+              "text": "twenty oh eight"
+            },
+            {
+              "text": "two thousand eight",
+              "correct": true
+            },
+            {
+              "text": "twenty eight"
+            }
+          ],
+          "explain": "Từ 2001 tới 2009 đọc là two thousand rồi tới số lẻ.",
+          "review": [
+            "w5-l4/2005"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Bạn nghe câu mẫu, thu âm câu của mình, rồi nghe lại và so với mẫu."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "y1",
+          "prompt": "Bạn nhìn năm trên nhãn rồi đọc thành tiếng.",
+          "tag": "1990",
+          "model": "m1990",
+          "say": "nineteen ninety",
+          "focus": "Nghe xem ninety của bạn có đuôi ngắn, không có /n/ ở cuối không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "y2",
+          "prompt": "Bạn nhìn năm trên nhãn rồi đọc thành tiếng.",
+          "tag": "2005",
+          "model": "m2005",
+          "say": "two thousand five",
+          "focus": "Nghe xem đầu thousand có âm /θ/, và cuối five có /v/ không."
+        },
+        {
+          "type": "speak",
+          "id": "y3",
+          "prompt": "Bạn nhìn năm trên nhãn rồi đọc thành tiếng.",
+          "tag": "2015",
+          "model": "m2015",
+          "say": "twenty fifteen",
+          "focus": "Nghe xem fifteen của bạn có âm /n/ ở cuối và đuôi dài không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "mine",
+          "prompt": "Nói năm sinh của bạn.",
+          "ask": "what_year",
+          "model": "m1990",
+          "say": "[năm sinh của bạn]",
+          "focus": "Nghe xem bạn có đọc năm thành hai nửa rõ ràng không.",
+          "check": false
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe một năm rồi gõ lại bằng chữ số.",
+          "audio": "y1985",
+          "answer": "1985",
+          "review": [
+            "w5-l4/1990"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe một năm rồi gõ lại bằng chữ số.",
+          "audio": "y2005",
+          "answer": "2005",
+          "review": [
+            "w5-l4/2005"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe một năm rồi gõ lại bằng chữ số.",
+          "audio": "y1919",
+          "answer": "1919",
+          "review": [
+            "w5-l4/1990"
+          ],
+          "vary": true
+        },
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe một năm rồi gõ lại bằng chữ số.",
+          "audio": "y2024",
+          "answer": "2024",
+          "review": [
+            "w5-l4/2015"
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "1990",
+      "en": "nineteen ninety",
+      "vi": "1990",
+      "audio": "y1990"
+    },
+    {
+      "id": "1908",
+      "en": "nineteen oh eight",
+      "vi": "1908",
+      "audio": "y1908"
+    },
+    {
+      "id": "2000",
+      "en": "two thousand",
+      "vi": "2000",
+      "audio": "y2000"
+    },
+    {
+      "id": "2005",
+      "en": "two thousand five",
+      "vi": "2005",
+      "audio": "y2005"
+    },
+    {
+      "id": "2015",
+      "en": "twenty fifteen",
+      "vi": "2015",
+      "audio": "y2015"
+    },
+    {
+      "id": "year",
+      "en": "year",
+      "vi": "năm /jɪr/",
+      "audio": "year"
+    },
+    {
+      "id": "what-year",
+      "en": "What year?",
+      "vi": "Năm nào?",
+      "audio": "what_year"
+    }
+  ],
+  "canDo": [
+    "Đọc năm theo hai nửa: nineteen ninety.",
+    "Đọc các năm từ 2000: two thousand five, twenty fifteen.",
+    "Nghe ra nineteen ninety với nineteen nineteen."
+  ],
+  "realTask": "Hôm nay, bạn nói to năm sinh của mình và của ba người thân bằng tiếng Anh. Bạn tập cho tới khi nói năm sinh của mình mà không phải dừng lại nghĩ."
+}

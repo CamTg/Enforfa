@@ -1,0 +1,755 @@
+{
+  "id": "w9-l7",
+  "title": "Ôn tuần và thử ngoài đời",
+  "goal": "Bài này không thêm khuôn câu mới. Bạn ôn cả tuần qua một cuộc gọi điện, làm một bài kiểm tra nhỏ, rồi tự đánh giá và đặt mục tiêu cho tuần sau.",
+  "speakers": {
+    "doc": {
+      "name": "",
+      "voice": "af_heart"
+    },
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "minh": {
+      "name": "Minh",
+      "voice": "am_michael"
+    },
+    "boss": {
+      "name": "Quản lý",
+      "voice": "am_adam"
+    }
+  },
+  "listenNote": "Một cuộc gọi điện nghe ba lượt, và một bài kiểm tra nhỏ mười câu",
+  "audio": {
+    "r1": {
+      "text": "Hello?",
+      "voice": "am_adam",
+      "contour": "rise"
+    },
+    "r2": {
+      "text": "Hi. It's Lan. I'm sick today.",
+      "voice": "af_heart",
+      "ipa": "hˈaɪ. ɪts lˈɑːn. aɪm sˈɪk tədˈeɪ."
+    },
+    "r3": {
+      "text": "Oh, I'm sorry. Are you OK?",
+      "voice": "am_adam",
+      "contour": "rise"
+    },
+    "r4": {
+      "text": "I'm cold and tired.",
+      "voice": "af_heart"
+    },
+    "r5": {
+      "text": "Stay home today. Are you free on Thursday?",
+      "voice": "am_adam",
+      "contour": "rise"
+    },
+    "r6": {
+      "text": "Yes, I am. See you on Thursday.",
+      "voice": "af_heart"
+    },
+    "bad": {
+      "text": "bad",
+      "voice": "af_bella",
+      "ipa": "bˈæd."
+    },
+    "bad__2": {
+      "text": "bad",
+      "voice": "am_michael",
+      "ipa": "bˈæd."
+    },
+    "bad__3": {
+      "text": "bad",
+      "voice": "af_sarah",
+      "ipa": "bˈæd."
+    },
+    "bad__4": {
+      "text": "bad",
+      "voice": "am_adam",
+      "ipa": "bˈæd."
+    },
+    "men": {
+      "text": "men",
+      "voice": "af_sarah",
+      "ipa": "mˈɛn."
+    },
+    "h1": {
+      "text": "It's windy and cold.",
+      "voice": "am_michael"
+    },
+    "h2": {
+      "text": "It's fifty degrees.",
+      "voice": "af_heart"
+    },
+    "h3": {
+      "text": "He's thirsty.",
+      "voice": "am_michael"
+    },
+    "h4": {
+      "text": "It's Wednesday.",
+      "voice": "am_adam"
+    },
+    "h5": {
+      "text": "You're hungry?",
+      "voice": "af_heart",
+      "contour": "rise"
+    },
+    "q_free": {
+      "text": "Are you free on Sunday?",
+      "voice": "am_adam",
+      "contour": "rise"
+    },
+    "m_weather": {
+      "text": "It's sunny and warm today.",
+      "voice": "af_heart"
+    },
+    "m_sick": {
+      "text": "Hi. It's Lan. I'm sick today.",
+      "voice": "af_heart",
+      "ipa": "hˈaɪ. ɪts lˈɑːn. aɪm sˈɪk tədˈeɪ."
+    },
+    "q_ok": {
+      "text": "Are you OK?",
+      "voice": "am_adam",
+      "contour": "rise"
+    },
+    "a_cold": {
+      "text": "I'm cold and tired.",
+      "voice": "af_heart"
+    },
+    "a_yes": {
+      "text": "Yes, I am. See you on Sunday.",
+      "voice": "af_heart"
+    },
+    "q_cover": {
+      "text": "Can you cover a shift on Friday?",
+      "voice": "am_adam",
+      "contour": "rise"
+    },
+    "m_again": {
+      "text": "Sorry? Can you say that again?",
+      "voice": "af_heart",
+      "contour": "rise"
+    },
+    "q_weather": {
+      "text": "How's the weather?",
+      "voice": "am_michael",
+      "contour": "fall"
+    },
+    "stay_home": {
+      "text": "Stay home today.",
+      "voice": "am_adam"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Một cuộc gọi buổi sáng",
+          "body": [
+            "Bài này ôn lại cả tuần qua một cuộc gọi. Lan bị ốm và gọi cho người quản lý để xin nghỉ. Bạn nghe ba lượt như mọi bài.",
+            "Có hai cụm mới mà bạn đoán được từ tình huống: I'm sorry ở đây là lời chia buồn, còn Stay home là \"cứ ở nhà\"."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Lan gọi báo ốm, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "boss",
+              "audio": "r1",
+              "chunks": [
+                {
+                  "en": "Hello?",
+                  "vi": "a lô?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "r2",
+              "chunks": [
+                {
+                  "en": "Hi.",
+                  "vi": "chào anh."
+                },
+                {
+                  "en": "It's Lan.",
+                  "vi": "tôi là Lan."
+                },
+                {
+                  "en": "I'm sick",
+                  "vi": "tôi bị ốm"
+                },
+                {
+                  "en": "today.",
+                  "vi": "hôm nay."
+                }
+              ]
+            },
+            {
+              "speaker": "boss",
+              "audio": "r3",
+              "chunks": [
+                {
+                  "en": "Oh,",
+                  "vi": "ồ,"
+                },
+                {
+                  "en": "I'm sorry.",
+                  "vi": "tôi rất tiếc."
+                },
+                {
+                  "en": "Are you OK?",
+                  "vi": "chị có sao không?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "r4",
+              "chunks": [
+                {
+                  "en": "I'm cold",
+                  "vi": "tôi thấy lạnh"
+                },
+                {
+                  "en": "and tired.",
+                  "vi": "và mệt."
+                }
+              ]
+            },
+            {
+              "speaker": "boss",
+              "audio": "r5",
+              "chunks": [
+                {
+                  "en": "Stay home",
+                  "vi": "chị cứ ở nhà"
+                },
+                {
+                  "en": "today.",
+                  "vi": "hôm nay."
+                },
+                {
+                  "en": "Are you free",
+                  "vi": "chị có rảnh"
+                },
+                {
+                  "en": "on Thursday?",
+                  "vi": "vào thứ Năm không?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "r6",
+              "chunks": [
+                {
+                  "en": "Yes, I am.",
+                  "vi": "có ạ."
+                },
+                {
+                  "en": "See you",
+                  "vi": "hẹn gặp anh"
+                },
+                {
+                  "en": "on Thursday.",
+                  "vi": "thứ Năm."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Lan gọi báo ốm, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "boss",
+              "audio": "r1",
+              "vi": "A lô?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r2",
+              "vi": "Chào anh. Tôi là Lan. Hôm nay tôi bị ốm."
+            },
+            {
+              "speaker": "boss",
+              "audio": "r3",
+              "vi": "Ồ, tôi rất tiếc. Chị có sao không?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r4",
+              "vi": "Tôi thấy lạnh và mệt."
+            },
+            {
+              "speaker": "boss",
+              "audio": "r5",
+              "vi": "Hôm nay chị cứ ở nhà. Thứ Năm chị có rảnh không?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r6",
+              "vi": "Có ạ. Hẹn gặp anh thứ Năm."
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Lan gọi báo ốm, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "boss",
+              "audio": "r1"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r2"
+            },
+            {
+              "speaker": "boss",
+              "audio": "r3"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r4"
+            },
+            {
+              "speaker": "boss",
+              "audio": "r5"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "onlai",
+      "title": "Ôn lại",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Kiểm tra nhỏ",
+          "body": [
+            "Phần này có mười câu, ôn lại bài 1 đến bài 6. App không chấm điểm. Câu nào bạn chọn sai, thẻ từ liên quan được đưa lên đầu lịch ôn để bạn gặp lại sớm."
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn ý đúng.",
+          "audio": "h1",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Có gió và lạnh",
+              "correct": true
+            },
+            {
+              "text": "Có nắng và lạnh"
+            },
+            {
+              "text": "Có gió và mát"
+            }
+          ],
+          "explain": "It's windy and cold.",
+          "review": [
+            "w9-l1/windy",
+            "w9-l1/cold"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn nhiệt độ đúng.",
+          "tags": true,
+          "audio": "h2",
+          "layout": "row",
+          "options": [
+            {
+              "text": "15°"
+            },
+            {
+              "text": "50°",
+              "correct": true
+            }
+          ],
+          "explain": "fifty: 50. Đuôi ngắn, không có /n/ ở cuối.",
+          "review": [
+            "w9-l1/its-45",
+            "w3-l2/13-30"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "bad",
+          "layout": "row",
+          "options": [
+            {
+              "text": "bad",
+              "correct": true
+            },
+            {
+              "text": "bed"
+            }
+          ],
+          "explain": "bad có âm /æ/: miệng mở rộng.",
+          "review": [
+            "w9-l2/bad"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "men",
+          "layout": "row",
+          "options": [
+            {
+              "text": "man"
+            },
+            {
+              "text": "men",
+              "correct": true
+            }
+          ],
+          "explain": "men có âm /ɛ/.",
+          "review": [
+            "w9-l2/man"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn ý đúng.",
+          "audio": "h3",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Anh ấy đói."
+            },
+            {
+              "text": "Anh ấy khát.",
+              "correct": true
+            },
+            {
+              "text": "Anh ấy mệt."
+            }
+          ],
+          "explain": "He's thirsty.",
+          "review": [
+            "w9-l3/thirsty"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Trong xe buýt bật máy lạnh, bạn thấy lạnh. Bạn nói câu nào?",
+          "layout": "row",
+          "options": [
+            {
+              "text": "It's cold today."
+            },
+            {
+              "text": "I'm cold.",
+              "correct": true
+            }
+          ],
+          "explain": "Bạn nói về cảm giác của mình: I'm cold.",
+          "review": [
+            "w9-l3/im-cold"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn: đó là câu kể hay câu hỏi?",
+          "audio": "h5",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Câu kể"
+            },
+            {
+              "text": "Câu hỏi",
+              "correct": true
+            }
+          ],
+          "explain": "Giọng đi lên: You're hungry?",
+          "review": [
+            "w9-l4/rise"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe tên một ngày rồi chọn ngày đúng.",
+          "audio": "h4",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Thứ Hai"
+            },
+            {
+              "text": "Thứ Tư",
+              "correct": true
+            },
+            {
+              "text": "Thứ Năm"
+            }
+          ],
+          "explain": "Wednesday là thứ Tư.",
+          "review": [
+            "w9-l5/wednesday"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn nhìn dự báo rồi trả lời. Ngày nào có mưa?",
+          "tag": "Houston · 3 days|Fri · Sunny · 68° / 50°|Sat · Rain · 55° / 47°|Sun · Cloudy · 60° / 45°",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Friday"
+            },
+            {
+              "text": "Saturday",
+              "correct": true
+            },
+            {
+              "text": "Sunday"
+            }
+          ],
+          "explain": "Dòng Sat ghi Rain.",
+          "review": [
+            "w9-l6/rain",
+            "w9-l5/saturday"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn nhìn dự báo rồi trả lời. Thứ Sáu, nhiệt độ cao nhất là bao nhiêu?",
+          "tag": "Houston · 3 days|Fri · Sunny · 68° / 50°|Sat · Rain · 55° / 47°|Sun · Cloudy · 60° / 45°",
+          "tags": true,
+          "layout": "row",
+          "options": [
+            {
+              "text": "50°"
+            },
+            {
+              "text": "60°"
+            },
+            {
+              "text": "68°",
+              "correct": true
+            }
+          ],
+          "explain": "Dòng Fri: 68° là cao nhất, 50° là thấp nhất.",
+          "review": [
+            "w9-l6/high"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Ở hai câu đầu, bạn nói thật về hôm nay. Sau đó bạn đáp nhanh trong vai Lan."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "weather",
+          "prompt": "Nói hôm nay trời ở chỗ bạn thế nào.",
+          "ask": "q_weather",
+          "model": "m_weather",
+          "say": "It's [sunny / rainy / cloudy / windy] and [hot / warm / cool / cold] today.",
+          "focus": "Nghe xem giọng bạn có rơi xuống ở cuối câu không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "sick",
+          "prompt": "Bạn gọi cho người quản lý để báo ốm. Bạn chào, nói tên mình, rồi nói mình bị ốm.",
+          "ask": "r1",
+          "model": "m_sick",
+          "say": "Hi. It's [tên bạn]. I'm sick today.",
+          "focus": "Nghe xem cuối sick có âm /k/ không.",
+          "check": false
+        },
+        {
+          "type": "quick",
+          "id": "call",
+          "prompt": "Đáp nhanh",
+          "context": [
+            "Bây giờ bạn tập đáp ngay, trong vai Lan đang ốm: thấy lạnh và mệt, Chủ nhật thì rảnh.",
+            "Có một câu bạn chưa học. Gặp câu không hiểu, bạn nói Sorry? Can you say that again?"
+          ],
+          "seconds": 4,
+          "items": [
+            {
+              "ask": "q_ok",
+              "model": "a_cold",
+              "say": "I'm cold and tired.",
+              "review": [
+                "w9-l3/tired",
+                "w9-l3/im-cold"
+              ]
+            },
+            {
+              "ask": "q_free",
+              "model": "a_yes",
+              "say": "Yes, I am. See you on Sunday.",
+              "review": [
+                "w9-l5/free",
+                "w9-l5/see-you"
+              ]
+            },
+            {
+              "ask": "q_cover",
+              "model": "m_again",
+              "say": "Sorry? Can you say that again?",
+              "review": [
+                "w2-l6/say-again"
+              ],
+              "askVi": "Câu này nghĩa là \"Chị làm thay một ca vào thứ Sáu được không?\" Bạn chưa học câu này, nên hỏi lại là cách đáp đúng."
+            }
+          ]
+        },
+        {
+          "type": "compare",
+          "prompt": "So với đầu tuần",
+          "first": "w9-l1/today",
+          "latest": "w9-l7/weather",
+          "firstLabel": "Bản thu ở bài 1: thời tiết hôm ấy",
+          "latestLabel": "Bản thu hôm nay",
+          "body": [
+            "Bạn nghe bản thu câu về thời tiết ở bài 1, rồi nghe bản vừa thu. Để ý xem hôm nay giọng bạn có rơi xuống rõ hơn ở cuối câu không."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "cloze",
+          "id": "sickcall",
+          "prompt": "Nghe lại cuộc gọi rồi gõ những chữ còn trống.",
+          "review": [
+            "w9-l3/sick",
+            "w9-l5/see-you"
+          ],
+          "lines": [
+            {
+              "speaker": "boss",
+              "audio": "r1",
+              "text": "Hello?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r2",
+              "text": "Hi. It's Lan. I'm [[1:sick]] [[2:today]]."
+            },
+            {
+              "speaker": "boss",
+              "audio": "r3",
+              "text": "Oh, I'm sorry. Are you [[1:OK]]?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r4",
+              "text": "I'm [[1:cold]] and [[2:tired]]."
+            },
+            {
+              "speaker": "boss",
+              "audio": "r5",
+              "text": "Stay home today. Are you [[2:free]] on [[1:Thursday]]?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r6",
+              "text": "Yes, I [[2:am]]. See you [[2:on]] [[1:Thursday]]."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tongket",
+      "title": "Tổng kết",
+      "steps": [
+        {
+          "type": "checklist",
+          "id": "week9",
+          "prompt": "Bạn đánh dấu những việc đã làm được",
+          "note": "Không ai chấm phần này. Việc nào chưa đánh dấu được, bạn ôn lại bài có việc ấy.",
+          "items": [
+            "Tôi nói được trời nóng, lạnh, nắng, mưa, và bao nhiêu độ.",
+            "Tôi nói được mình mệt, đói, khát, ốm.",
+            "Tôi dùng đúng I'm cold và It's cold.",
+            "Tôi nói được tên bảy ngày trong tuần và dùng on trước tên ngày.",
+            "Tôi đọc được dự báo thời tiết trên điện thoại.",
+            "Tôi nói câu kể với giọng đi xuống ở cuối."
+          ]
+        },
+        {
+          "type": "goal",
+          "key": "w9",
+          "week": 9,
+          "showGoal": "w8",
+          "prompt": "Mục tiêu tuần sau",
+          "body": [
+            "Bạn chọn một việc muốn làm được bằng tiếng Anh trong tuần tới, rồi gõ vào ô dưới đây.",
+            "Tuần sau học cách hỏi giá và hỏi mua một món đồ."
+          ],
+          "label": "Mục tiêu và giờ học của bạn cho tuần sau",
+          "placeholder": "Ví dụ: hỏi được giá một món đồ ở chợ; học lúc 8 giờ tối ở bàn ăn"
+        },
+        {
+          "type": "text",
+          "title": "Nghe thêm",
+          "body": [
+            "Nếu còn thời gian, bạn xem hai bài của VOA Learning English có cùng chủ đề: [Lesson 9: Is It Cold?](https://learningenglish.voanews.com/a/lets-learn-english-lesson-9-is-it-cold/3261789.html), [Lesson 17: Are You Free on Friday?](https://learningenglish.voanews.com/a/are-you-free-on-friday-lets-learn-english/3355785.html)",
+            "Bài 9 nói về thời tiết, bài 17 nói về các ngày trong tuần và chuyện bận, rảnh. Liên kết mở trang của VOA và cần có mạng."
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "im-sick-call",
+      "en": "Hi. It's Lan. I'm sick today.",
+      "vi": "Chào anh. Tôi là Lan. Hôm nay tôi bị ốm.",
+      "audio": "r2"
+    },
+    {
+      "id": "stay-home",
+      "en": "Stay home today.",
+      "vi": "Hôm nay bạn cứ ở nhà.",
+      "audio": "stay_home"
+    }
+  ],
+  "canDo": [
+    "Nói được trời thế nào và bao nhiêu độ.",
+    "Nói được mình thấy thế nào, bận hay rảnh ngày nào.",
+    "Biết những phần nào của tuần 9 còn cần ôn."
+  ],
+  "realTask": "Tuần này, bạn mở lời với một người nói tiếng Anh bằng một câu về thời tiết, như It's cold today! hay It's a nice day!, rồi nghe họ đáp. Nếu chưa gặp được ai, mỗi sáng bạn đọc to dự báo thời tiết trên điện thoại bằng tiếng Anh."
+}

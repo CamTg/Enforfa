@@ -1,0 +1,728 @@
+{
+  "id": "w7-l3",
+  "title": "He's six. She's ten.",
+  "goal": "Hết bài này, bạn nói về người khác với He's…, She's…, They're…, nói về cả nhà với We're…, và hỏi đáp được tuổi của trẻ em với How old is…?",
+  "speakers": {
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "minh": {
+      "name": "Minh",
+      "voice": "am_michael"
+    }
+  },
+  "audio": {
+    "d1": {
+      "text": "How old is your son?",
+      "voice": "am_michael",
+      "contour": "fall"
+    },
+    "d2": {
+      "text": "He's six.",
+      "voice": "af_heart"
+    },
+    "d3": {
+      "text": "And your daughter?",
+      "voice": "am_michael",
+      "contour": "rise"
+    },
+    "d4": {
+      "text": "She's ten. They're at school now.",
+      "voice": "af_heart"
+    },
+    "d5": {
+      "text": "Are they from Vietnam?",
+      "voice": "am_michael",
+      "contour": "rise"
+    },
+    "d6": {
+      "text": "Yes. We're from Vietnam.",
+      "voice": "af_heart"
+    },
+    "hes": {
+      "text": "He's six.",
+      "voice": "af_heart"
+    },
+    "shes": {
+      "text": "She's ten.",
+      "voice": "af_heart"
+    },
+    "theyre": {
+      "text": "They're at school.",
+      "voice": "af_heart"
+    },
+    "were": {
+      "text": "We're from Vietnam.",
+      "voice": "af_heart"
+    },
+    "how_old_son": {
+      "text": "How old is your son?",
+      "voice": "am_michael",
+      "contour": "fall"
+    },
+    "how_old_daughter": {
+      "text": "How old is your daughter?",
+      "voice": "am_michael",
+      "contour": "fall"
+    },
+    "years_old": {
+      "text": "He's six years old.",
+      "voice": "af_heart"
+    },
+    "he": {
+      "text": "he",
+      "voice": "af_sarah",
+      "ipa": "hˈiː."
+    },
+    "she": {
+      "text": "she",
+      "voice": "af_bella",
+      "ipa": "ʃˈiː."
+    },
+    "we": {
+      "text": "we",
+      "voice": "af_bella",
+      "ipa": "wˈiː."
+    },
+    "they": {
+      "text": "they",
+      "voice": "af_bella",
+      "ipa": "ðˈeɪ."
+    },
+    "my_husband_is": {
+      "text": "My husband is from Vietnam.",
+      "voice": "af_heart"
+    },
+    "hes_from": {
+      "text": "He's from Vietnam.",
+      "voice": "af_heart"
+    },
+    "a1": {
+      "text": "She's eight.",
+      "voice": "af_heart"
+    },
+    "a2": {
+      "text": "He's thirteen.",
+      "voice": "am_michael",
+      "ipa": "hiːz θˌɜːtˈiːn."
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Minh hỏi về hai đứa trẻ",
+          "body": [
+            "Minh vẫn đang xem ảnh và hỏi tuổi hai con của Lan. Bạn nghe đoạn hội thoại ba lượt."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Hai đứa trẻ, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "d1",
+              "chunks": [
+                {
+                  "en": "How old",
+                  "vi": "bao nhiêu tuổi"
+                },
+                {
+                  "en": "is your son?",
+                  "vi": "con trai bạn?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "chunks": [
+                {
+                  "en": "He's",
+                  "vi": "thằng bé"
+                },
+                {
+                  "en": "six.",
+                  "vi": "sáu tuổi."
+                }
+              ]
+            },
+            {
+              "speaker": "minh",
+              "audio": "d3",
+              "chunks": [
+                {
+                  "en": "And",
+                  "vi": "còn"
+                },
+                {
+                  "en": "your daughter?",
+                  "vi": "con gái bạn?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "chunks": [
+                {
+                  "en": "She's ten.",
+                  "vi": "con bé mười tuổi."
+                },
+                {
+                  "en": "They're",
+                  "vi": "chúng nó"
+                },
+                {
+                  "en": "at school",
+                  "vi": "ở trường"
+                },
+                {
+                  "en": "now.",
+                  "vi": "bây giờ."
+                }
+              ]
+            },
+            {
+              "speaker": "minh",
+              "audio": "d5",
+              "chunks": [
+                {
+                  "en": "Are they",
+                  "vi": "chúng có phải"
+                },
+                {
+                  "en": "from Vietnam?",
+                  "vi": "từ Việt Nam không?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d6",
+              "chunks": [
+                {
+                  "en": "Yes.",
+                  "vi": "ừ."
+                },
+                {
+                  "en": "We're",
+                  "vi": "chúng tôi"
+                },
+                {
+                  "en": "from Vietnam.",
+                  "vi": "từ Việt Nam."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Hai đứa trẻ, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "d1",
+              "vi": "Con trai bạn mấy tuổi?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "vi": "Thằng bé sáu tuổi."
+            },
+            {
+              "speaker": "minh",
+              "audio": "d3",
+              "vi": "Còn con gái bạn?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "vi": "Con bé mười tuổi. Giờ này chúng nó đang ở trường."
+            },
+            {
+              "speaker": "minh",
+              "audio": "d5",
+              "vi": "Hai cháu từ Việt Nam sang à?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d6",
+              "vi": "Ừ. Cả nhà tôi từ Việt Nam sang."
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Hai đứa trẻ, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "d1"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2"
+            },
+            {
+              "speaker": "minh",
+              "audio": "d3"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4"
+            },
+            {
+              "speaker": "minh",
+              "audio": "d5"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoc",
+      "title": "Học",
+      "steps": [
+        {
+          "type": "text",
+          "title": "he, she, we, they",
+          "body": [
+            "Ở tuần 1 bạn đã dùng I'm để nói về mình và You're để nói về người đối diện. Bài này thêm bốn từ: {{he|anh ấy, ông ấy, thằng bé}}, {{she|cô ấy, bà ấy, con bé}}, {{we|chúng tôi, chúng ta}}, {{they|họ, chúng nó}}.",
+            "Tiếng Việt đổi cách gọi theo tuổi và quan hệ. Tiếng Anh chỉ hỏi một điều: người ấy là nam thì he, là nữ thì she."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "He's, She's, We're, They're",
+          "body": [
+            "Trong lời nói, bốn từ ấy dính liền với is hoặc are: {{hes|Thằng bé sáu tuổi.}} {{shes|Con bé mười tuổi.}} {{were|Chúng tôi từ Việt Nam sang.}} {{theyre|Chúng nó đang ở trường.}}",
+            "He's là he is, She's là she is. We're là we are, They're là they are. Một người thì is, từ hai người trở lên thì are.",
+            "Khi đã nhắc tới một người, câu sau bạn dùng he hoặc she để khỏi lặp lại: {{my_husband_is|Chồng tôi từ Việt Nam sang.}} {{hes_from|Anh ấy từ Việt Nam sang.}}"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Hỏi tuổi",
+          "body": [
+            "{{how_old_son|Con trai bạn mấy tuổi?}} {{how_old_daughter|Con gái bạn mấy tuổi?}} Câu đáp ngắn nhất là He's hoặc She's cộng với một số.",
+            "Câu đầy đủ có thêm years old: {{years_old|Thằng bé sáu tuổi.}} Cả hai cách đều đúng.",
+            "Tiếng Việt nói \"sáu tuổi\" không cần động từ. Tiếng Anh luôn cần is: He's six."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Hỏi tuổi ai thì được",
+          "body": [
+            "Ở Mỹ, hỏi tuổi trẻ em là chuyện bình thường và thân thiện. Hỏi tuổi một người lớn mới quen thì thường bị coi là thiếu tế nhị, nên bạn tránh hỏi How old are you? với người lớn.",
+            "Ở phòng khám hay văn phòng, người ta hỏi ngày sinh của bạn bằng câu What's your date of birth? mà bạn đã học ở tuần 5."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luyen",
+      "title": "Luyện",
+      "steps": [
+        {
+          "type": "choose",
+          "prompt": "Chọn từ đúng: This is my daughter. ___ ten.",
+          "layout": "row",
+          "options": [
+            {
+              "text": "He's"
+            },
+            {
+              "text": "She's",
+              "correct": true
+            },
+            {
+              "text": "They're"
+            }
+          ],
+          "explain": "Con gái là nữ, một người: She's.",
+          "review": [
+            "w7-l3/shes"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Chọn từ đúng: This is my husband. ___ from Vietnam.",
+          "layout": "row",
+          "options": [
+            {
+              "text": "He's",
+              "correct": true
+            },
+            {
+              "text": "She's"
+            },
+            {
+              "text": "We're"
+            }
+          ],
+          "explain": "Chồng là nam, một người: He's.",
+          "review": [
+            "w7-l3/hes"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Chọn từ đúng: This is my son, and this is my daughter. ___ at school.",
+          "layout": "row",
+          "options": [
+            {
+              "text": "He's"
+            },
+            {
+              "text": "She's"
+            },
+            {
+              "text": "They're",
+              "correct": true
+            }
+          ],
+          "explain": "Hai người thì dùng They're.",
+          "review": [
+            "w7-l3/theyre"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn nói về cả nhà mình. Chọn từ đúng: ___ from Vietnam.",
+          "layout": "row",
+          "options": [
+            {
+              "text": "They're"
+            },
+            {
+              "text": "We're",
+              "correct": true
+            },
+            {
+              "text": "He's"
+            }
+          ],
+          "explain": "Có cả bạn trong đó thì dùng We're.",
+          "review": [
+            "w7-l3/were"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn ý đúng.",
+          "audio": "a1",
+          "options": [
+            {
+              "text": "Con trai, 8 tuổi"
+            },
+            {
+              "text": "Con gái, 8 tuổi",
+              "correct": true
+            },
+            {
+              "text": "Con gái, 18 tuổi"
+            }
+          ],
+          "explain": "She's eight: một người nữ, tám tuổi.",
+          "review": [
+            "w7-l3/shes"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn ý đúng.",
+          "audio": "a2",
+          "options": [
+            {
+              "text": "Con trai, 13 tuổi",
+              "correct": true
+            },
+            {
+              "text": "Con trai, 30 tuổi"
+            },
+            {
+              "text": "Con gái, 13 tuổi"
+            }
+          ],
+          "explain": "He's thirteen: một người nam, mười ba tuổi.",
+          "review": [
+            "w7-l3/hes",
+            "w3-l2/13-30"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu hỏi rồi chọn câu đáp hợp với câu ấy.",
+          "audio": "how_old_son",
+          "options": [
+            {
+              "text": "She's ten."
+            },
+            {
+              "text": "He's six.",
+              "correct": true
+            },
+            {
+              "text": "I'm fine."
+            }
+          ],
+          "explain": "Câu hỏi về con trai, nên câu đáp bắt đầu bằng He's.",
+          "review": [
+            "w7-l3/how-old"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu hỏi rồi chọn câu đáp hợp với câu ấy.",
+          "audio": "how_old_daughter",
+          "options": [
+            {
+              "text": "She's ten.",
+              "correct": true
+            },
+            {
+              "text": "He's six."
+            },
+            {
+              "text": "It's ten o'clock."
+            }
+          ],
+          "explain": "Câu hỏi về con gái, nên câu đáp bắt đầu bằng She's.",
+          "review": [
+            "w7-l3/how-old"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn mới quen một người hàng xóm lớn tuổi. Câu nào nên tránh?",
+          "options": [
+            {
+              "text": "How are you?"
+            },
+            {
+              "text": "How old are you?",
+              "correct": true
+            },
+            {
+              "text": "Where are you from?"
+            }
+          ],
+          "explain": "Hỏi tuổi người lớn mới quen thường bị coi là thiếu tế nhị.",
+          "review": [
+            "w7-l3/how-old"
+          ]
+        },
+        {
+          "type": "order",
+          "prompt": "Bấm lần lượt các chữ để xếp thành câu \"Con trai bạn mấy tuổi?\"",
+          "words": [
+            "your",
+            "old",
+            "son",
+            "How",
+            "is"
+          ],
+          "answer": [
+            "How",
+            "old",
+            "is",
+            "your",
+            "son"
+          ],
+          "audio": "how_old_son",
+          "gloss": "Con trai bạn mấy tuổi?",
+          "review": [
+            "w7-l3/how-old"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Bạn nói về người thật trong gia đình mình. Nếu nhà chưa có trẻ em, bạn nói về một đứa cháu hoặc đọc theo mẫu."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "he",
+          "prompt": "Nói tuổi của một bé trai hoặc một người nam trong nhà.",
+          "ask": "how_old_son",
+          "model": "hes",
+          "say": "He's [số tuổi].",
+          "focus": "Nghe xem cuối he's có âm /z/ không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "she",
+          "prompt": "Nói tuổi của một bé gái hoặc một người nữ trong nhà.",
+          "ask": "how_old_daughter",
+          "model": "shes",
+          "say": "She's [số tuổi].",
+          "focus": "Nghe xem đầu she's là /ʃ/, khác với /s/ không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "we",
+          "prompt": "Nói cả nhà bạn từ đâu tới.",
+          "model": "were",
+          "say": "We're from Vietnam.",
+          "focus": "Nghe xem đầu Vietnam có âm /v/ không."
+        },
+        {
+          "type": "speak",
+          "id": "ask",
+          "prompt": "Hỏi tuổi con gái của một người bạn.",
+          "model": "how_old_daughter",
+          "say": "How old is your daughter?",
+          "focus": "Nghe xem giọng bạn có đi xuống ở cuối câu không."
+        },
+        {
+          "type": "quick",
+          "id": "ages",
+          "prompt": "Đáp nhanh",
+          "context": [
+            "Bây giờ bạn tập đáp ngay, trong vai Lan: con trai sáu tuổi, con gái mười tuổi, cả nhà từ Việt Nam sang."
+          ],
+          "seconds": 4,
+          "items": [
+            {
+              "ask": "how_old_son",
+              "model": "hes",
+              "say": "He's six.",
+              "review": [
+                "w7-l3/hes"
+              ]
+            },
+            {
+              "ask": "how_old_daughter",
+              "model": "shes",
+              "say": "She's ten.",
+              "review": [
+                "w7-l3/shes"
+              ]
+            },
+            {
+              "ask": "d5",
+              "model": "d6",
+              "say": "Yes. We're from Vietnam.",
+              "review": [
+                "w7-l3/were"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "hes",
+          "answer": "He's six.",
+          "review": [
+            "w7-l3/hes"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "shes",
+          "answer": "She's ten.",
+          "review": [
+            "w7-l3/shes"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "how_old_son",
+          "answer": "How old is your son?",
+          "review": [
+            "w7-l3/how-old"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "were",
+          "answer": "We're from Vietnam.",
+          "review": [
+            "w7-l3/were"
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "hes",
+      "en": "He's six.",
+      "vi": "Thằng bé sáu tuổi. (He's = he is)",
+      "audio": "hes"
+    },
+    {
+      "id": "shes",
+      "en": "She's ten.",
+      "vi": "Con bé mười tuổi. (She's = she is)",
+      "audio": "shes"
+    },
+    {
+      "id": "were",
+      "en": "We're from Vietnam.",
+      "vi": "Chúng tôi từ Việt Nam sang. (We're = we are)",
+      "audio": "were"
+    },
+    {
+      "id": "theyre",
+      "en": "They're at school.",
+      "vi": "Chúng nó đang ở trường. (They're = they are)",
+      "audio": "theyre"
+    },
+    {
+      "id": "how-old",
+      "en": "How old is your son?",
+      "vi": "Con trai bạn mấy tuổi?",
+      "audio": "how_old_son"
+    },
+    {
+      "id": "years-old",
+      "en": "He's six years old.",
+      "vi": "Thằng bé sáu tuổi.",
+      "audio": "years_old"
+    }
+  ],
+  "canDo": [
+    "Nói về một người nam với He's… và một người nữ với She's…",
+    "Nói về nhiều người với They're… và về cả nhà với We're…",
+    "Hỏi và đáp tuổi của trẻ em."
+  ],
+  "realTask": "Hôm nay, bạn nói tuổi của từng đứa trẻ trong nhà hoặc trong họ hàng bằng tiếng Anh, thành tiếng: My son is… He's… Nếu có người hỏi How old is your son? hay How old is your daughter?, bạn đáp bằng một câu ngắn."
+}

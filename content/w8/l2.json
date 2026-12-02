@@ -1,0 +1,965 @@
+{
+  "id": "w8-l2",
+  "title": "Âm /ð/ trong the và there",
+  "goal": "Hết bài này, bạn đọc được the thật nhẹ trước một danh từ, biết khi nào the đọc là /ði/, và đọc được there, over there với âm /ð/.",
+  "speakers": {
+    "doc": {
+      "name": "",
+      "voice": "af_heart"
+    },
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "minh": {
+      "name": "Minh",
+      "voice": "am_michael"
+    }
+  },
+  "listenNote": "Một đoạn hội thoại ngắn nghe ba lượt, sáu cụm từ có the, và ba cặp từ",
+  "audio": {
+    "d1": {
+      "text": "Where's the exit?",
+      "voice": "am_michael",
+      "contour": "fall"
+    },
+    "d2": {
+      "text": "It's over there, next to the stairs.",
+      "voice": "af_heart"
+    },
+    "d3": {
+      "text": "And the elevator?",
+      "voice": "am_michael",
+      "contour": "rise"
+    },
+    "d4": {
+      "text": "The elevator is there, on the left.",
+      "voice": "af_heart"
+    },
+    "the_restroom": {
+      "text": "the restroom",
+      "voice": "af_heart"
+    },
+    "the_stairs": {
+      "text": "the stairs",
+      "voice": "af_heart"
+    },
+    "the_door": {
+      "text": "the door",
+      "voice": "af_heart"
+    },
+    "the_exit": {
+      "text": "the exit",
+      "voice": "af_heart"
+    },
+    "the_elevator": {
+      "text": "the elevator",
+      "voice": "af_heart"
+    },
+    "the_office": {
+      "text": "the office",
+      "voice": "af_heart"
+    },
+    "day": {
+      "text": "day",
+      "voice": "af_bella",
+      "ipa": "dˈeɪ."
+    },
+    "they": {
+      "text": "they",
+      "voice": "af_bella",
+      "ipa": "ðˈeɪ."
+    },
+    "they__2": {
+      "text": "they",
+      "voice": "am_michael",
+      "ipa": "ðˈeɪ."
+    },
+    "they__3": {
+      "text": "they",
+      "voice": "af_sarah",
+      "ipa": "ðˈeɪ."
+    },
+    "they__4": {
+      "text": "they",
+      "voice": "am_adam",
+      "ipa": "ðˈeɪ."
+    },
+    "p_day": {
+      "text": "day, they, day, they.",
+      "voice": "af_bella",
+      "spell": [
+        "dˈeɪ.",
+        "ðˈeɪ.",
+        "dˈeɪ.",
+        "ðˈeɪ."
+      ],
+      "gap": 0.45
+    },
+    "dare": {
+      "text": "dare",
+      "voice": "af_bella",
+      "ipa": "dˈɛɹ."
+    },
+    "dare__2": {
+      "text": "dare",
+      "voice": "af_sarah",
+      "ipa": "dˈɛɹ."
+    },
+    "dare__3": {
+      "text": "dare",
+      "voice": "af_heart",
+      "ipa": "dˈɛɹ."
+    },
+    "there": {
+      "text": "there",
+      "voice": "af_bella",
+      "ipa": "ðˈɛɹ."
+    },
+    "there__2": {
+      "text": "there",
+      "voice": "am_michael",
+      "ipa": "ðˈɛɹ."
+    },
+    "there__3": {
+      "text": "there",
+      "voice": "am_adam",
+      "ipa": "ðˈɛɹ."
+    },
+    "there__4": {
+      "text": "there",
+      "voice": "af_heart",
+      "ipa": "ðˈɛɹ."
+    },
+    "p_dare": {
+      "text": "dare, there, dare, there.",
+      "voice": "af_bella",
+      "spell": [
+        "dˈɛɹ.",
+        "ðˈɛɹ.",
+        "dˈɛɹ.",
+        "ðˈɛɹ."
+      ],
+      "gap": 0.45
+    },
+    "den": {
+      "text": "den",
+      "voice": "af_sarah",
+      "ipa": "dˈɛn."
+    },
+    "den__2": {
+      "text": "den",
+      "voice": "af_heart",
+      "ipa": "dˈɛn."
+    },
+    "then": {
+      "text": "then",
+      "voice": "af_bella",
+      "ipa": "ðˈɛn."
+    },
+    "then__2": {
+      "text": "then",
+      "voice": "am_michael",
+      "ipa": "ðˈɛn."
+    },
+    "then__3": {
+      "text": "then",
+      "voice": "af_sarah",
+      "ipa": "ðˈɛn."
+    },
+    "then__4": {
+      "text": "then",
+      "voice": "am_adam",
+      "ipa": "ðˈɛn."
+    },
+    "p_den": {
+      "text": "den, then, den, then.",
+      "voice": "af_sarah",
+      "spell": [
+        "dˈɛn.",
+        "ðˈɛn.",
+        "dˈɛn.",
+        "ðˈɛn."
+      ],
+      "gap": 0.45
+    },
+    "door": {
+      "text": "door",
+      "voice": "af_bella",
+      "ipa": "dˈɔːɹ."
+    },
+    "office": {
+      "text": "office",
+      "voice": "af_bella",
+      "ipa": "ˈɑːfɪs."
+    },
+    "over_there": {
+      "text": "over there",
+      "voice": "af_heart"
+    },
+    "its_over_there": {
+      "text": "It's over there.",
+      "voice": "af_heart"
+    },
+    "wheres_the": {
+      "text": "Where's the restroom?",
+      "voice": "af_heart",
+      "contour": "fall"
+    },
+    "on_the_left": {
+      "text": "on the left",
+      "voice": "af_heart"
+    },
+    "next_to_the": {
+      "text": "next to the stairs",
+      "voice": "af_heart"
+    },
+    "night": {
+      "text": "night",
+      "voice": "af_bella",
+      "ipa": "nˈaɪt."
+    },
+    "night__2": {
+      "text": "night",
+      "voice": "am_michael",
+      "ipa": "nˈaɪt."
+    },
+    "night__3": {
+      "text": "night",
+      "voice": "af_sarah",
+      "ipa": "nˈaɪt."
+    },
+    "night__4": {
+      "text": "night",
+      "voice": "am_adam",
+      "ipa": "nˈaɪt."
+    },
+    "eyes": {
+      "text": "eyes",
+      "voice": "af_bella",
+      "ipa": "ˈaɪz."
+    },
+    "eyes__2": {
+      "text": "eyes",
+      "voice": "am_michael",
+      "ipa": "ˈaɪz."
+    },
+    "eyes__3": {
+      "text": "eyes",
+      "voice": "af_sarah",
+      "ipa": "ˈaɪz."
+    },
+    "eyes__4": {
+      "text": "eyes",
+      "voice": "am_adam",
+      "ipa": "ˈaɪz."
+    },
+    "top": {
+      "text": "top",
+      "voice": "af_bella",
+      "ipa": "tˈɑːp."
+    },
+    "top__2": {
+      "text": "top",
+      "voice": "am_michael",
+      "ipa": "tˈɑːp."
+    },
+    "top__3": {
+      "text": "top",
+      "voice": "af_sarah",
+      "ipa": "tˈɑːp."
+    },
+    "top__4": {
+      "text": "top",
+      "voice": "af_heart",
+      "ipa": "tˈɑːp."
+    },
+    "m_a": {
+      "text": "the restroom, the stairs, the door.",
+      "voice": "af_heart"
+    },
+    "m_b": {
+      "text": "the exit, the elevator, the office.",
+      "voice": "af_heart"
+    },
+    "m_c": {
+      "text": "It's over there, on the left.",
+      "voice": "af_heart"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Một từ nhỏ có mặt ở khắp nơi",
+          "body": [
+            "The là từ được dùng nhiều nhất trong tiếng Anh, và nó bắt đầu bằng âm /ð/. Bạn nghe đoạn hội thoại ba lượt, rồi nghe sáu cụm từ có the và ba cặp từ.",
+            "Ở phần các cặp từ, bạn bấm Nghe cả đoạn để nghe từng cặp đọc theo thứ tự A, B, A, B."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Tìm lối ra, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "d1",
+              "chunks": [
+                {
+                  "en": "Where's",
+                  "vi": "ở đâu"
+                },
+                {
+                  "en": "the exit?",
+                  "vi": "lối ra?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "chunks": [
+                {
+                  "en": "It's",
+                  "vi": "nó ở"
+                },
+                {
+                  "en": "over there,",
+                  "vi": "đằng kia,"
+                },
+                {
+                  "en": "next to",
+                  "vi": "cạnh"
+                },
+                {
+                  "en": "the stairs.",
+                  "vi": "cầu thang bộ."
+                }
+              ]
+            },
+            {
+              "speaker": "minh",
+              "audio": "d3",
+              "chunks": [
+                {
+                  "en": "And",
+                  "vi": "còn"
+                },
+                {
+                  "en": "the elevator?",
+                  "vi": "thang máy?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "chunks": [
+                {
+                  "en": "The elevator",
+                  "vi": "thang máy"
+                },
+                {
+                  "en": "is there,",
+                  "vi": "ở đó,"
+                },
+                {
+                  "en": "on the left.",
+                  "vi": "bên trái."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Tìm lối ra, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "d1",
+              "vi": "Lối ra ở đâu?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "vi": "Ở đằng kia, cạnh cầu thang bộ."
+            },
+            {
+              "speaker": "minh",
+              "audio": "d3",
+              "vi": "Còn thang máy?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "vi": "Thang máy ở đó, bên trái."
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Tìm lối ra, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "d1"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2"
+            },
+            {
+              "speaker": "minh",
+              "audio": "d3"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4"
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Sáu cụm từ có the",
+          "layout": "list",
+          "lines": [
+            {
+              "speaker": "doc",
+              "audio": "the_restroom",
+              "chunks": [
+                {
+                  "en": "the restroom",
+                  "vi": "/ðə/ · nhà vệ sinh",
+                  "audio": "the_restroom"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "the_stairs",
+              "chunks": [
+                {
+                  "en": "the stairs",
+                  "vi": "/ðə/ · cầu thang bộ",
+                  "audio": "the_stairs"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "the_door",
+              "chunks": [
+                {
+                  "en": "the door",
+                  "vi": "/ðə/ · cái cửa",
+                  "audio": "the_door"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "the_exit",
+              "chunks": [
+                {
+                  "en": "the exit",
+                  "vi": "/ði/ · lối ra",
+                  "audio": "the_exit"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "the_elevator",
+              "chunks": [
+                {
+                  "en": "the elevator",
+                  "vi": "/ði/ · thang máy",
+                  "audio": "the_elevator"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "the_office",
+              "chunks": [
+                {
+                  "en": "the office",
+                  "vi": "/ði/ · văn phòng",
+                  "audio": "the_office"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Ba cặp /d/ và /ð/",
+          "layout": "pairs",
+          "lines": [
+            {
+              "speaker": "doc",
+              "audio": "p_day",
+              "chunks": [
+                {
+                  "en": "day",
+                  "vi": "/d/",
+                  "audio": "day"
+                },
+                {
+                  "en": "they",
+                  "vi": "/ð/",
+                  "audio": "they"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_dare",
+              "chunks": [
+                {
+                  "en": "dare",
+                  "vi": "/d/",
+                  "audio": "dare"
+                },
+                {
+                  "en": "there",
+                  "vi": "/ð/",
+                  "audio": "there"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_den",
+              "chunks": [
+                {
+                  "en": "den",
+                  "vi": "/d/",
+                  "audio": "den"
+                },
+                {
+                  "en": "then",
+                  "vi": "/ð/",
+                  "audio": "then"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoc",
+      "title": "Học",
+      "steps": [
+        {
+          "type": "text",
+          "title": "The đọc rất nhẹ",
+          "body": [
+            "Trong câu, the không bao giờ được nhấn. Nó đọc là /ðə/, với nguyên âm /ə/ ngắn và mờ như chữ \"ơ\" đọc lướt: {{the_restroom}}, {{the_stairs}}, {{the_door}}.",
+            "Sức nặng của cụm từ nằm ở danh từ đứng sau. Bạn đọc the nhanh tới mức nó gần như dính vào danh từ: the-RESTroom."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "The trước một nguyên âm",
+          "body": [
+            "Khi từ đứng sau bắt đầu bằng một nguyên âm, the đọc là /ði/, gần như chữ \"đi\" đọc nhẹ: {{the_exit}}, {{the_elevator}}, {{the_office}}.",
+            "Lý do cũng giống a và an ở tuần 2: hai nguyên âm đứng liền nhau thì khó đọc, nên tiếng Anh đổi âm để nối cho trơn.",
+            "Nếu bạn đọc /ðə/ ở cả hai trường hợp, người nghe vẫn hiểu. Biết quy tắc này giúp bạn nghe ra the khi người khác nói nhanh."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Đầu lưỡi ở đâu",
+          "body": [
+            "Với /ð/, đầu lưỡi chạm nhẹ vào mép răng trên, hơi đi qua liên tục và cổ họng rung. Vì the rất ngắn nên lưỡi chỉ chạm thoáng qua.",
+            "Bạn so từng cặp, từ đầu bắt đầu bằng /d/, từ sau bằng /ð/: {{p_day}} {{p_dare}} {{p_den}}"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "there và over there",
+          "body": [
+            "{{there|đó, kia}} cũng bắt đầu bằng /ð/. Khác với the, từ này được nhấn rõ: {{over_there|đằng kia}}, {{its_over_there|Nó ở đằng kia.}}",
+            "Trong over there, âm /r/ cuối của over nối sang there, và giọng nhấn vào there."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "The trong các cụm chỉ đường",
+          "body": [
+            "Các cụm chỉ đường của tuần này đều có the ở giữa, đọc lướt: {{on_the_left|bên trái}}, {{next_to_the|cạnh cầu thang bộ}}, {{wheres_the|Nhà vệ sinh ở đâu?}}"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luyen",
+      "title": "Luyện",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Ôn tai, rồi tới /ð/",
+          "body": [
+            "Ba câu đầu ôn lại các cặp của những tuần trước. Sau đó là các cặp và quy tắc của bài này.",
+            "Mỗi lần mở một câu, bạn nghe một giọng đọc khác nhau."
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "night",
+          "layout": "row",
+          "options": [
+            {
+              "text": "light"
+            },
+            {
+              "text": "night",
+              "correct": true
+            }
+          ],
+          "explain": "night bắt đầu bằng /n/.",
+          "review": [
+            "w7-l4/light"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "eyes",
+          "layout": "row",
+          "options": [
+            {
+              "text": "ice"
+            },
+            {
+              "text": "eyes",
+              "correct": true
+            }
+          ],
+          "explain": "eyes kết thúc bằng /z/.",
+          "review": [
+            "w7-l4/eyes"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "top",
+          "layout": "row",
+          "options": [
+            {
+              "text": "top",
+              "correct": true
+            },
+            {
+              "text": "stop"
+            }
+          ],
+          "explain": "top bắt đầu thẳng bằng /t/.",
+          "review": [
+            "w6-l2/stop"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "there",
+          "layout": "row",
+          "options": [
+            {
+              "text": "dare"
+            },
+            {
+              "text": "there",
+              "correct": true
+            }
+          ],
+          "explain": "there bắt đầu bằng /ð/: hơi đi qua liên tục.",
+          "review": [
+            "w8-l2/there"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "day",
+          "layout": "row",
+          "options": [
+            {
+              "text": "day",
+              "correct": true
+            },
+            {
+              "text": "they"
+            }
+          ],
+          "explain": "day bắt đầu bằng /d/: hơi bị chặn rồi bật ra.",
+          "review": [
+            "w7-l2/they"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "den",
+          "layout": "row",
+          "options": [
+            {
+              "text": "den",
+              "correct": true
+            },
+            {
+              "text": "then"
+            }
+          ],
+          "explain": "den bắt đầu bằng /d/.",
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Trong cụm này, the đọc thế nào?",
+          "tag": "the exit",
+          "layout": "row",
+          "options": [
+            {
+              "text": "/ðə/"
+            },
+            {
+              "text": "/ði/",
+              "correct": true
+            }
+          ],
+          "explain": "exit bắt đầu bằng một nguyên âm, nên the đọc là /ði/.",
+          "review": [
+            "w8-l2/the-exit"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Trong cụm này, the đọc thế nào?",
+          "tag": "the restroom",
+          "layout": "row",
+          "options": [
+            {
+              "text": "/ðə/",
+              "correct": true
+            },
+            {
+              "text": "/ði/"
+            }
+          ],
+          "explain": "restroom bắt đầu bằng một phụ âm, nên the đọc là /ðə/.",
+          "review": [
+            "w8-l2/the-restroom"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Trong cụm này, the đọc thế nào?",
+          "tag": "the office",
+          "layout": "row",
+          "options": [
+            {
+              "text": "/ðə/"
+            },
+            {
+              "text": "/ði/",
+              "correct": true
+            }
+          ],
+          "explain": "office bắt đầu bằng một nguyên âm, nên the đọc là /ði/.",
+          "review": [
+            "w8-l2/the-exit"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Trong cụm \"the stairs\", từ nào được nhấn?",
+          "layout": "row",
+          "options": [
+            {
+              "text": "the"
+            },
+            {
+              "text": "stairs",
+              "correct": true
+            }
+          ],
+          "explain": "The luôn đọc nhẹ. Sức nặng nằm ở danh từ.",
+          "review": [
+            "w8-l2/the-restroom"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một cụm từ rồi chọn cụm bạn vừa nghe.",
+          "audio": "the_elevator",
+          "layout": "row",
+          "options": [
+            {
+              "text": "the exit"
+            },
+            {
+              "text": "the elevator",
+              "correct": true
+            },
+            {
+              "text": "the office"
+            }
+          ],
+          "explain": "the elevator: thang máy.",
+          "review": [
+            "w8-l1/elevator"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Bạn đọc từng nhóm theo mẫu, thu âm lại, rồi nghe bản thu. Mỗi nhóm có một điểm cần chú ý khi nghe lại."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "a",
+          "prompt": "Đọc ba cụm có the là /ðə/.",
+          "model": "m_a",
+          "say": "the restroom, the stairs, the door",
+          "focus": "Nghe xem the có nhẹ và ngắn hơn hẳn danh từ đứng sau không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "b",
+          "prompt": "Đọc ba cụm có the là /ði/.",
+          "model": "m_b",
+          "say": "the exit, the elevator, the office",
+          "focus": "Nghe xem the có nối trơn sang nguyên âm đứng sau không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "c",
+          "prompt": "Đọc một câu chỉ đường có there và the.",
+          "model": "m_c",
+          "say": "It's over there, on the left.",
+          "focus": "Nghe xem there có được nhấn, còn the thì lướt nhẹ không."
+        },
+        {
+          "type": "speak",
+          "id": "d",
+          "prompt": "Hỏi xem nhà vệ sinh ở đâu.",
+          "model": "wheres_the",
+          "say": "Where's the restroom?",
+          "focus": "Nghe xem cuối where's có âm /z/ rồi mới tới /ð/ của the không."
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe một từ rồi gõ lại. Từ này nghĩa là \"đó, kia\".",
+          "audio": "there",
+          "answer": "there",
+          "review": [
+            "w8-l2/there"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe một cụm từ rồi gõ lại.",
+          "audio": "the_exit",
+          "answer": "the exit",
+          "review": [
+            "w8-l2/the-exit"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "its_over_there",
+          "answer": "It's over there.",
+          "review": [
+            "w8-l1/over-there"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "d1",
+          "answer": "Where's the exit?",
+          "review": [
+            "w8-l1/where-is"
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "the-restroom",
+      "en": "the restroom",
+      "vi": "the đọc /ðə/ trước một phụ âm",
+      "audio": "the_restroom"
+    },
+    {
+      "id": "the-exit",
+      "en": "the exit",
+      "vi": "the đọc /ði/ trước một nguyên âm",
+      "audio": "the_exit"
+    },
+    {
+      "id": "there",
+      "en": "there",
+      "vi": "đó, kia /ðɛr/",
+      "audio": "there"
+    },
+    {
+      "id": "door",
+      "en": "door",
+      "vi": "cái cửa",
+      "audio": "door"
+    },
+    {
+      "id": "office",
+      "en": "office",
+      "vi": "văn phòng",
+      "audio": "office"
+    }
+  ],
+  "canDo": [
+    "Đọc the nhẹ và nhanh trước danh từ.",
+    "Đọc the là /ði/ trước exit, elevator, office.",
+    "Đọc there và over there với âm /ð/."
+  ],
+  "realTask": "Hôm nay, bạn đọc to sáu cụm the restroom, the stairs, the door, the exit, the elevator, the office, mỗi cụm năm lần. Bạn đọc the thật nhẹ và nhanh, rồi nhấn vào danh từ đứng sau."
+}

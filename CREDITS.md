@@ -30,6 +30,14 @@ Tuần 3 dùng chúng như sau:
 - Mức thuế bán hàng 8,25 phần trăm ở Houston trong bài 6 và bài 7 là mức cao nhất mà luật Texas cho phép (6,25 phần trăm của bang cộng 2 phần trăm của địa phương), theo Texas Comptroller of Public Accounts.
 - Phần tự đánh giá và bài điền chỗ trống ở bài 7 làm như tuần 1.
 
+Tuần 4 đến tuần 12 dùng chúng như sau:
+
+- Hội thoại, lời giảng, các bài phát âm, các biển, hoá đơn và mẫu đơn trong bài đều do Enforfa soạn. Tên người, địa chỉ và số điện thoại trong bài là ví dụ đặt ra; số điện thoại dùng dải 555-01xx dành cho ví dụ.
+- Bài 5 của tuần 6 (gọi 911) soạn theo hướng dẫn công khai của các trung tâm 911 ở Mỹ, đối chiếu với trang hướng dẫn của thành phố Portland (Oregon) và thành phố Minneapolis (Minnesota): nói địa chỉ trước, trả lời câu hỏi của tổng đài, không gác máy, và có thể xin thông dịch viên bằng cách nói tên ngôn ngữ của mình.
+- Mức thuế 8,25 phần trăm trên các hoá đơn ở tuần 10 và tuần 12 lấy theo nguồn đã ghi ở tuần 3.
+- Mục Nghe thêm ở bài 7 dẫn tới các bài của Let's Learn English, Level 1: tuần 5 dẫn bài 18 và 19, tuần 6 dẫn bài 2 và 3, tuần 7 dẫn bài 12, tuần 8 dẫn bài 6 và 11, tuần 9 dẫn bài 9 và 17, tuần 10 dẫn bài 11 và 23, tuần 11 dẫn bài 16 và 20, tuần 12 dẫn lại bài 1 đến 6. App chỉ đặt liên kết tới trang của VOA, không chép nội dung.
+- Hai bài kiểm tra cuối chặng ở tuần 12 do Enforfa soạn từ nội dung của mười một tuần trước. Bảng tự đánh giá ở bài 7 của tuần 8 và tuần 12 làm như tuần 1.
+
 Danh sách tài liệu:
 
 - **Let's Learn English, Level 1**, Voice of America Learning English. Nội dung do VOA tự sản xuất thuộc phạm vi công cộng; tư liệu của bên thứ ba (như của Associated Press) thì không. Ghi nguồn: Voice of America (VOA). https://learningenglish.voanews.com/p/6021.html

@@ -1,0 +1,995 @@
+{
+  "id": "w9-l2",
+  "title": "Hai âm /æ/ và /ɛ/: bad và bed",
+  "goal": "Hết bài này, bạn nghe ra và đọc được hai nguyên âm /æ/ và /ɛ/ trong các cặp bad với bed, man với men, và đọc đúng /æ/ trong sad, bad, happy.",
+  "speakers": {
+    "doc": {
+      "name": "",
+      "voice": "af_heart"
+    },
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "minh": {
+      "name": "Minh",
+      "voice": "am_michael"
+    }
+  },
+  "listenNote": "Hai câu mẫu, năm cặp từ, và sáu từ có âm /æ/",
+  "audio": {
+    "bad": {
+      "text": "bad",
+      "voice": "af_bella",
+      "ipa": "bˈæd."
+    },
+    "bad__2": {
+      "text": "bad",
+      "voice": "am_michael",
+      "ipa": "bˈæd."
+    },
+    "bad__3": {
+      "text": "bad",
+      "voice": "af_sarah",
+      "ipa": "bˈæd."
+    },
+    "bad__4": {
+      "text": "bad",
+      "voice": "am_adam",
+      "ipa": "bˈæd."
+    },
+    "bed": {
+      "text": "bed",
+      "voice": "af_sarah",
+      "ipa": "bˈɛd."
+    },
+    "bed__2": {
+      "text": "bed",
+      "voice": "am_michael",
+      "ipa": "bˈɛd."
+    },
+    "bed__3": {
+      "text": "bed",
+      "voice": "am_adam",
+      "ipa": "bˈɛd."
+    },
+    "p_bad": {
+      "text": "bad, bed, bad, bed.",
+      "voice": "af_sarah",
+      "spell": [
+        "bˈæd.",
+        "bˈɛd.",
+        "bˈæd.",
+        "bˈɛd."
+      ],
+      "gap": 0.45
+    },
+    "man": {
+      "text": "man",
+      "voice": "af_bella",
+      "ipa": "mˈæn."
+    },
+    "man__2": {
+      "text": "man",
+      "voice": "am_michael",
+      "ipa": "mˈæn."
+    },
+    "man__3": {
+      "text": "man",
+      "voice": "af_sarah",
+      "ipa": "mˈæn."
+    },
+    "man__4": {
+      "text": "man",
+      "voice": "am_adam",
+      "ipa": "mˈæn."
+    },
+    "men": {
+      "text": "men",
+      "voice": "af_sarah",
+      "ipa": "mˈɛn."
+    },
+    "p_man": {
+      "text": "man, men, man, men.",
+      "voice": "af_sarah",
+      "spell": [
+        "mˈæn.",
+        "mˈɛn.",
+        "mˈæn.",
+        "mˈɛn."
+      ],
+      "gap": 0.45
+    },
+    "sad": {
+      "text": "sad",
+      "voice": "af_bella",
+      "ipa": "sˈæd."
+    },
+    "sad__2": {
+      "text": "sad",
+      "voice": "am_michael",
+      "ipa": "sˈæd."
+    },
+    "sad__3": {
+      "text": "sad",
+      "voice": "af_heart",
+      "ipa": "sˈæd."
+    },
+    "said": {
+      "text": "said",
+      "voice": "af_bella",
+      "ipa": "sˈɛd."
+    },
+    "said__2": {
+      "text": "said",
+      "voice": "am_michael",
+      "ipa": "sˈɛd."
+    },
+    "said__3": {
+      "text": "said",
+      "voice": "af_sarah",
+      "ipa": "sˈɛd."
+    },
+    "said__4": {
+      "text": "said",
+      "voice": "am_adam",
+      "ipa": "sˈɛd."
+    },
+    "p_sad": {
+      "text": "sad, said, sad, said.",
+      "voice": "af_heart",
+      "spell": [
+        "sˈæd.",
+        "sˈɛd.",
+        "sˈæd.",
+        "sˈɛd."
+      ],
+      "gap": 0.45
+    },
+    "pan": {
+      "text": "pan",
+      "voice": "af_bella",
+      "ipa": "pˈæn."
+    },
+    "pan__2": {
+      "text": "pan",
+      "voice": "am_michael",
+      "ipa": "pˈæn."
+    },
+    "pan__3": {
+      "text": "pan",
+      "voice": "af_sarah",
+      "ipa": "pˈæn."
+    },
+    "pan__4": {
+      "text": "pan",
+      "voice": "am_adam",
+      "ipa": "pˈæn."
+    },
+    "pen": {
+      "text": "pen",
+      "voice": "af_bella",
+      "ipa": "pˈɛn."
+    },
+    "p_pan": {
+      "text": "pan, pen, pan, pen.",
+      "voice": "af_sarah",
+      "spell": [
+        "pˈæn.",
+        "pˈɛn.",
+        "pˈæn.",
+        "pˈɛn."
+      ],
+      "gap": 0.45
+    },
+    "had": {
+      "text": "had",
+      "voice": "af_bella",
+      "ipa": "hˈæd."
+    },
+    "had__2": {
+      "text": "had",
+      "voice": "am_michael",
+      "ipa": "hˈæd."
+    },
+    "had__3": {
+      "text": "had",
+      "voice": "af_sarah",
+      "ipa": "hˈæd."
+    },
+    "had__4": {
+      "text": "had",
+      "voice": "af_heart",
+      "ipa": "hˈæd."
+    },
+    "head": {
+      "text": "head",
+      "voice": "af_bella",
+      "ipa": "hˈɛd."
+    },
+    "head__2": {
+      "text": "head",
+      "voice": "am_michael",
+      "ipa": "hˈɛd."
+    },
+    "head__3": {
+      "text": "head",
+      "voice": "af_sarah",
+      "ipa": "hˈɛd."
+    },
+    "head__4": {
+      "text": "head",
+      "voice": "af_heart",
+      "ipa": "hˈɛd."
+    },
+    "p_had": {
+      "text": "had, head, had, head.",
+      "voice": "af_sarah",
+      "spell": [
+        "hˈæd.",
+        "hˈɛd.",
+        "hˈæd.",
+        "hˈɛd."
+      ],
+      "gap": 0.45
+    },
+    "happy": {
+      "text": "happy",
+      "voice": "af_bella",
+      "ipa": "hˈæpi."
+    },
+    "bag": {
+      "text": "bag",
+      "voice": "af_bella",
+      "ipa": "bˈæɡ."
+    },
+    "family": {
+      "text": "family",
+      "voice": "af_bella",
+      "ipa": "fˈæməli."
+    },
+    "Saturday": {
+      "text": "Saturday",
+      "voice": "af_bella",
+      "ipa": "sˈæɾɚdeɪ."
+    },
+    "weather": {
+      "text": "weather",
+      "voice": "af_bella",
+      "ipa": "wˈɛðɚ."
+    },
+    "ten": {
+      "text": "ten",
+      "voice": "af_bella",
+      "ipa": "tˈɛn."
+    },
+    "yes": {
+      "text": "yes",
+      "voice": "af_bella",
+      "ipa": "jˈɛs."
+    },
+    "s1": {
+      "text": "The weather is bad today.",
+      "voice": "am_michael"
+    },
+    "s2": {
+      "text": "I'm sad. My bed is wet!",
+      "voice": "af_heart"
+    },
+    "late": {
+      "text": "late",
+      "voice": "af_bella",
+      "ipa": "lˈeɪt."
+    },
+    "late__2": {
+      "text": "late",
+      "voice": "am_michael",
+      "ipa": "lˈeɪt."
+    },
+    "late__3": {
+      "text": "late",
+      "voice": "af_sarah",
+      "ipa": "lˈeɪt."
+    },
+    "late__4": {
+      "text": "late",
+      "voice": "am_adam",
+      "ipa": "lˈeɪt."
+    },
+    "they": {
+      "text": "they",
+      "voice": "af_bella",
+      "ipa": "ðˈeɪ."
+    },
+    "they__2": {
+      "text": "they",
+      "voice": "am_michael",
+      "ipa": "ðˈeɪ."
+    },
+    "they__3": {
+      "text": "they",
+      "voice": "af_sarah",
+      "ipa": "ðˈeɪ."
+    },
+    "they__4": {
+      "text": "they",
+      "voice": "am_adam",
+      "ipa": "ðˈeɪ."
+    },
+    "light": {
+      "text": "light",
+      "voice": "af_bella",
+      "ipa": "lˈaɪt."
+    },
+    "light__2": {
+      "text": "light",
+      "voice": "am_michael",
+      "ipa": "lˈaɪt."
+    },
+    "light__3": {
+      "text": "light",
+      "voice": "af_sarah",
+      "ipa": "lˈaɪt."
+    },
+    "light__4": {
+      "text": "light",
+      "voice": "am_adam",
+      "ipa": "lˈaɪt."
+    },
+    "m_a": {
+      "text": "bad, man, sad, happy.",
+      "voice": "af_heart",
+      "spell": [
+        "bˈæd.",
+        "mˈæn.",
+        "sˈæd.",
+        "hˈæpi."
+      ],
+      "gap": 0.35
+    },
+    "m_e": {
+      "text": "bed, men, said, weather.",
+      "voice": "af_sarah",
+      "spell": [
+        "bˈɛd.",
+        "mˈɛn.",
+        "sˈɛd.",
+        "wˈɛðɚ."
+      ],
+      "gap": 0.35
+    },
+    "m_s1": {
+      "text": "The weather is bad today.",
+      "voice": "af_heart"
+    },
+    "m_s2": {
+      "text": "I'm happy on Saturday.",
+      "voice": "af_heart"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Hai nguyên âm gần nhau",
+          "body": [
+            "Tiếng Việt có một âm \"e\" đứng giữa hai âm này, nên người Việt hay đọc cả bad lẫn bed thành một. Bạn nghe hai câu mẫu, rồi năm cặp từ.",
+            "Ở phần các cặp từ, bạn bấm Nghe cả đoạn để nghe từng cặp đọc theo thứ tự A, B, A, B."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Hai câu mẫu",
+          "layout": "list",
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "s1",
+              "chunks": [
+                {
+                  "en": "The weather is bad today.",
+                  "vi": "Hôm nay thời tiết xấu.",
+                  "audio": "s1"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "s2",
+              "chunks": [
+                {
+                  "en": "I'm sad. My bed is wet!",
+                  "vi": "Tôi buồn. Giường tôi bị ướt!",
+                  "audio": "s2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Năm cặp /æ/ và /ɛ/",
+          "layout": "pairs",
+          "lines": [
+            {
+              "speaker": "doc",
+              "audio": "p_bad",
+              "chunks": [
+                {
+                  "en": "bad",
+                  "vi": "/æ/",
+                  "audio": "bad"
+                },
+                {
+                  "en": "bed",
+                  "vi": "/ɛ/",
+                  "audio": "bed"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_man",
+              "chunks": [
+                {
+                  "en": "man",
+                  "vi": "/æ/",
+                  "audio": "man"
+                },
+                {
+                  "en": "men",
+                  "vi": "/ɛ/",
+                  "audio": "men"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_sad",
+              "chunks": [
+                {
+                  "en": "sad",
+                  "vi": "/æ/",
+                  "audio": "sad"
+                },
+                {
+                  "en": "said",
+                  "vi": "/ɛ/",
+                  "audio": "said"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_pan",
+              "chunks": [
+                {
+                  "en": "pan",
+                  "vi": "/æ/",
+                  "audio": "pan"
+                },
+                {
+                  "en": "pen",
+                  "vi": "/ɛ/",
+                  "audio": "pen"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_had",
+              "chunks": [
+                {
+                  "en": "had",
+                  "vi": "/æ/",
+                  "audio": "had"
+                },
+                {
+                  "en": "head",
+                  "vi": "/ɛ/",
+                  "audio": "head"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Sáu từ có âm /æ/",
+          "layout": "list",
+          "lines": [
+            {
+              "speaker": "doc",
+              "audio": "bad",
+              "chunks": [
+                {
+                  "en": "bad",
+                  "vi": "xấu, tệ",
+                  "audio": "bad"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "sad",
+              "chunks": [
+                {
+                  "en": "sad",
+                  "vi": "buồn",
+                  "audio": "sad"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "happy",
+              "chunks": [
+                {
+                  "en": "happy",
+                  "vi": "vui",
+                  "audio": "happy"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "bag",
+              "chunks": [
+                {
+                  "en": "bag",
+                  "vi": "cái túi",
+                  "audio": "bag"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "family",
+              "chunks": [
+                {
+                  "en": "family",
+                  "vi": "gia đình",
+                  "audio": "family"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "Saturday",
+              "chunks": [
+                {
+                  "en": "Saturday",
+                  "vi": "thứ Bảy",
+                  "audio": "Saturday"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoc",
+      "title": "Học",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Âm /ɛ/ bạn đã biết",
+          "body": [
+            "/ɛ/ là âm trong {{bed}}, {{ten}}, {{yes}}, và trong let, wet của tuần 4. Miệng mở vừa, giống chữ \"e\" của tiếng Việt nhưng ngắn hơn."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Âm /æ/",
+          "body": [
+            "/æ/ là âm trong {{bad}}, {{man}}, {{bag}}. Bạn hạ hàm xuống thấp hơn so với /ɛ/, kéo hai khoé miệng sang ngang, và để lưỡi nằm thấp, phẳng.",
+            "Một cách tìm âm này: bạn bắt đầu nói \"e\" rồi mở miệng dần ra như sắp nói \"a\", và dừng ở giữa đường. Âm này cũng dài hơn /ɛ/ một chút."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "So từng cặp",
+          "body": [
+            "Từ đầu có /æ/, miệng mở rộng. Từ sau có /ɛ/, miệng khép hơn: {{p_bad}} {{p_man}} {{p_sad}} {{p_pan}} {{p_had}}",
+            "Bạn đặt một ngón tay dưới cằm. Khi đọc bad, cằm đẩy ngón tay xuống rõ hơn khi đọc bed."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Chữ viết giúp bạn đoán",
+          "body": [
+            "/æ/ hầu như luôn viết bằng chữ a: bad, man, bag, {{happy}}, {{family}}, {{Saturday}}.",
+            "/ɛ/ thường viết bằng chữ e: bed, men, pen, ten. Đôi khi nó viết là ea hoặc ai: head, {{weather}}, said.",
+            "Chữ a không phải lúc nào cũng là /æ/. Trong late, day nó là /eɪ/, còn trong father nó là /ɑː/."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Khi nào lẫn hai âm thì gây hiểu nhầm",
+          "body": [
+            "Man là một người đàn ông, men là nhiều người. Lẫn hai từ này là nói sai số lượng.",
+            "Bad là xấu, bed là cái giường. Nếu bạn nói I have a bad back, tức là tôi đau lưng, mà đọc thành bed, người nghe phải đoán."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luyen",
+      "title": "Luyện",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Ôn tai, rồi tới /æ/ và /ɛ/",
+          "body": [
+            "Ba câu đầu ôn lại các cặp của những tuần trước. Sau đó là các cặp của bài này.",
+            "Mỗi lần mở một câu, bạn nghe một giọng đọc khác nhau."
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "late",
+          "layout": "row",
+          "options": [
+            {
+              "text": "late",
+              "correct": true
+            },
+            {
+              "text": "let"
+            }
+          ],
+          "explain": "late có âm /eɪ/: dài, và miệng khép dần lại.",
+          "review": [
+            "w4-l2/late"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "they",
+          "layout": "row",
+          "options": [
+            {
+              "text": "day"
+            },
+            {
+              "text": "they",
+              "correct": true
+            }
+          ],
+          "explain": "they bắt đầu bằng /ð/.",
+          "review": [
+            "w7-l2/they"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "light",
+          "layout": "row",
+          "options": [
+            {
+              "text": "light",
+              "correct": true
+            },
+            {
+              "text": "night"
+            }
+          ],
+          "explain": "light bắt đầu bằng /l/.",
+          "review": [
+            "w7-l4/light"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "bad",
+          "layout": "row",
+          "options": [
+            {
+              "text": "bad",
+              "correct": true
+            },
+            {
+              "text": "bed"
+            }
+          ],
+          "explain": "bad có âm /æ/: miệng mở rộng.",
+          "review": [
+            "w9-l2/bad"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "bed",
+          "layout": "row",
+          "options": [
+            {
+              "text": "bad"
+            },
+            {
+              "text": "bed",
+              "correct": true
+            }
+          ],
+          "explain": "bed có âm /ɛ/: miệng khép hơn.",
+          "review": [
+            "w9-l2/bad"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "men",
+          "layout": "row",
+          "options": [
+            {
+              "text": "man"
+            },
+            {
+              "text": "men",
+              "correct": true
+            }
+          ],
+          "explain": "men có âm /ɛ/. Đây là số nhiều của man.",
+          "review": [
+            "w9-l2/man"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "man",
+          "layout": "row",
+          "options": [
+            {
+              "text": "man",
+              "correct": true
+            },
+            {
+              "text": "men"
+            }
+          ],
+          "explain": "man có âm /æ/.",
+          "review": [
+            "w9-l2/man"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "sad",
+          "layout": "row",
+          "options": [
+            {
+              "text": "sad",
+              "correct": true
+            },
+            {
+              "text": "said"
+            }
+          ],
+          "explain": "sad có âm /æ/.",
+          "review": [
+            "w9-l2/sad"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "pen",
+          "layout": "row",
+          "options": [
+            {
+              "text": "pan"
+            },
+            {
+              "text": "pen",
+              "correct": true
+            }
+          ],
+          "explain": "pen có âm /ɛ/.",
+          "review": [
+            "w9-l2/pan"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "had",
+          "layout": "row",
+          "options": [
+            {
+              "text": "had",
+              "correct": true
+            },
+            {
+              "text": "head"
+            }
+          ],
+          "explain": "had có âm /æ/.",
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Từ nào có âm /æ/?",
+          "layout": "row",
+          "options": [
+            {
+              "text": "weather"
+            },
+            {
+              "text": "happy",
+              "correct": true
+            },
+            {
+              "text": "ten"
+            }
+          ],
+          "explain": "happy viết với chữ a và đọc là /æ/. Hai từ kia có /ɛ/.",
+          "review": [
+            "w9-l2/happy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Bạn đọc từng nhóm theo mẫu, thu âm lại, rồi nghe bản thu. Mỗi nhóm có một điểm cần chú ý khi nghe lại."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "a",
+          "prompt": "Đọc bốn từ có âm /æ/.",
+          "model": "m_a",
+          "say": "bad, man, sad, happy",
+          "focus": "Nghe xem miệng bạn có mở rộng không. Nếu nghe giống \"bed, men\", bạn hạ hàm xuống thêm.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "e",
+          "prompt": "Đọc bốn từ có âm /ɛ/.",
+          "model": "m_e",
+          "say": "bed, men, said, weather",
+          "focus": "Nghe xem bốn từ này có khác hẳn nhóm trước không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "s1",
+          "prompt": "Đọc một câu có cả hai âm.",
+          "model": "m_s1",
+          "say": "The weather is bad today.",
+          "focus": "Nghe xem weather có /ɛ/, còn bad có /æ/ không."
+        },
+        {
+          "type": "speak",
+          "id": "s2",
+          "prompt": "Đọc một câu có ba âm /æ/.",
+          "model": "m_s2",
+          "say": "I'm happy on Saturday.",
+          "focus": "Nghe xem happy và Saturday có nhấn ở âm tiết đầu không."
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe một từ rồi gõ lại.",
+          "audio": "bad",
+          "answer": "bad",
+          "review": [
+            "w9-l2/bad"
+          ],
+          "vary": true
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe một từ rồi gõ lại.",
+          "audio": "bed",
+          "answer": "bed",
+          "review": [
+            "w9-l2/bad"
+          ],
+          "vary": true
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe một từ rồi gõ lại.",
+          "audio": "men",
+          "answer": "men",
+          "review": [
+            "w9-l2/man"
+          ],
+          "vary": true
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "s1",
+          "answer": "The weather is bad today.",
+          "review": [
+            "w9-l2/bad"
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "bad",
+      "en": "bad · bed",
+      "vi": "/æ/ xấu, tệ · /ɛ/ cái giường",
+      "audio": "p_bad"
+    },
+    {
+      "id": "man",
+      "en": "man · men",
+      "vi": "/æ/ một người đàn ông · /ɛ/ nhiều người đàn ông",
+      "audio": "p_man"
+    },
+    {
+      "id": "sad",
+      "en": "sad · said",
+      "vi": "/æ/ buồn · /ɛ/ đã nói",
+      "audio": "p_sad"
+    },
+    {
+      "id": "pan",
+      "en": "pan · pen",
+      "vi": "/æ/ cái chảo · /ɛ/ cái bút",
+      "audio": "p_pan"
+    },
+    {
+      "id": "happy",
+      "en": "happy",
+      "vi": "vui /ˈhæpi/",
+      "audio": "happy"
+    },
+    {
+      "id": "weather-bad",
+      "en": "The weather is bad today.",
+      "vi": "Hôm nay thời tiết xấu.",
+      "audio": "s1"
+    }
+  ],
+  "canDo": [
+    "Nghe ra bad với bed, man với men.",
+    "Đọc /æ/ với miệng mở rộng.",
+    "Đọc đúng sad, bad, happy, Saturday."
+  ],
+  "realTask": "Hôm nay, bạn đứng trước gương và đọc năm cặp bad, bed; man, men; sad, said; pan, pen; had, head. Với từ đầu của mỗi cặp, bạn nhìn xem miệng mình có mở rộng hơn hẳn không."
+}

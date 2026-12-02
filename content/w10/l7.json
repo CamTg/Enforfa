@@ -1,0 +1,837 @@
+{
+  "id": "w10-l7",
+  "title": "Ôn tuần và thử ngoài đời",
+  "goal": "Bài này không thêm khuôn câu mới. Bạn ôn cả tuần qua một lần đi mua hàng, làm một bài kiểm tra nhỏ, rồi tự đánh giá và đặt mục tiêu cho tuần sau.",
+  "speakers": {
+    "doc": {
+      "name": "",
+      "voice": "af_heart"
+    },
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "minh": {
+      "name": "Minh",
+      "voice": "am_michael"
+    },
+    "staff": {
+      "name": "Nhân viên",
+      "voice": "af_jessica"
+    }
+  },
+  "listenNote": "Một đoạn hội thoại nghe ba lượt, và một bài kiểm tra nhỏ mười câu",
+  "audio": {
+    "r1": {
+      "text": "Excuse me. How much is this umbrella?",
+      "voice": "af_heart",
+      "contour": "fall",
+      "ipa": "ɛkskjˈuːz mˌiː. hˌaʊ mˈʌtʃ ɪz ðɪs ʌmbɹˈɛlə?"
+    },
+    "r2": {
+      "text": "It's nine dollars.",
+      "voice": "af_jessica",
+      "ipa": "ɪts nˈaɪn dˈɑːlɚz"
+    },
+    "r3": {
+      "text": "And how much are these cups?",
+      "voice": "af_heart",
+      "contour": "fall"
+    },
+    "r4": {
+      "text": "They're two for five dollars.",
+      "voice": "af_jessica",
+      "ipa": "ðeɪɚ tˈuː fɔːɹ fˈaɪv dˈɑːlɚz"
+    },
+    "r5": {
+      "text": "OK. I'll take the umbrella and two cups.",
+      "voice": "af_heart"
+    },
+    "r6": {
+      "text": "That's fourteen dollars, plus tax. Anything else?",
+      "voice": "af_jessica",
+      "ipa": "ðæts fˌɔːɹtˈiːn dˈɑːlɚz, plˈʌs tˈæks. ˈɛnɪθˌɪŋ ˈɛls?"
+    },
+    "r7": {
+      "text": "No, thank you. Can I have a receipt, please?",
+      "voice": "af_heart"
+    },
+    "back": {
+      "text": "back",
+      "voice": "af_bella",
+      "ipa": "bˈæk."
+    },
+    "back__2": {
+      "text": "back",
+      "voice": "am_michael",
+      "ipa": "bˈæk."
+    },
+    "back__3": {
+      "text": "back",
+      "voice": "af_sarah",
+      "ipa": "bˈæk."
+    },
+    "back__4": {
+      "text": "back",
+      "voice": "am_adam",
+      "ipa": "bˈæk."
+    },
+    "hats": {
+      "text": "hats",
+      "voice": "af_bella",
+      "ipa": "hˈæts."
+    },
+    "hats__2": {
+      "text": "hats",
+      "voice": "af_sarah",
+      "ipa": "hˈæts."
+    },
+    "hats__3": {
+      "text": "hats",
+      "voice": "af_heart",
+      "ipa": "hˈæts."
+    },
+    "box": {
+      "text": "box",
+      "voice": "af_bella",
+      "ipa": "bˈɑːks."
+    },
+    "box__2": {
+      "text": "box",
+      "voice": "am_michael",
+      "ipa": "bˈɑːks."
+    },
+    "box__3": {
+      "text": "box",
+      "voice": "af_sarah",
+      "ipa": "bˈɑːks."
+    },
+    "box__4": {
+      "text": "box",
+      "voice": "am_adam",
+      "ipa": "bˈɑːks."
+    },
+    "h1": {
+      "text": "How much are those?",
+      "voice": "am_michael",
+      "contour": "fall"
+    },
+    "h2": {
+      "text": "They're sixteen dollars.",
+      "voice": "af_jessica",
+      "ipa": "ðeɪɚ sˌɪkstˈiːn dˈɑːlɚz"
+    },
+    "h3": {
+      "text": "Can I have two teas, please?",
+      "voice": "am_michael",
+      "contour": "rise"
+    },
+    "q_else": {
+      "text": "Anything else?",
+      "voice": "af_jessica",
+      "contour": "rise"
+    },
+    "m_ask": {
+      "text": "Excuse me. How much is this?",
+      "voice": "af_heart",
+      "contour": "fall",
+      "ipa": "ɛkskjˈuːz mˌiː. hˌaʊ mˈʌtʃ ɪz ðˈɪs?"
+    },
+    "m_have": {
+      "text": "Can I have a coffee, please?",
+      "voice": "af_heart",
+      "contour": "rise"
+    },
+    "p9": {
+      "text": "It's nine dollars.",
+      "voice": "af_jessica",
+      "ipa": "ɪts nˈaɪn dˈɑːlɚz"
+    },
+    "m9": {
+      "text": "Nine. I'll take it.",
+      "voice": "af_heart"
+    },
+    "p5": {
+      "text": "They're two for five dollars.",
+      "voice": "af_jessica",
+      "ipa": "ðeɪɚ tˈuː fɔːɹ fˈaɪv dˈɑːlɚz"
+    },
+    "m5": {
+      "text": "Two for five. I'll take them.",
+      "voice": "af_heart"
+    },
+    "m_no": {
+      "text": "No, thank you.",
+      "voice": "af_heart"
+    },
+    "q_rewards": {
+      "text": "Do you have a rewards card?",
+      "voice": "af_jessica",
+      "contour": "rise"
+    },
+    "m_again": {
+      "text": "Sorry? Can you say that again?",
+      "voice": "af_heart",
+      "contour": "rise"
+    },
+    "r1x": {
+      "text": "How much is this umbrella?",
+      "voice": "af_heart",
+      "contour": "fall"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Một lần mua hàng trọn vẹn",
+          "body": [
+            "Bài này ôn lại cả tuần qua một lần mua hàng. Trời sắp mưa nên Lan mua một cái ô, tiện mua thêm mấy cái cốc. Bạn nghe ba lượt như mọi bài.",
+            "Cụm two for five dollars và plus tax là của tuần 3."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Mua ô và cốc, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "lan",
+              "audio": "r1",
+              "chunks": [
+                {
+                  "en": "Excuse me.",
+                  "vi": "xin lỗi chị."
+                },
+                {
+                  "en": "How much",
+                  "vi": "bao nhiêu tiền"
+                },
+                {
+                  "en": "is this umbrella?",
+                  "vi": "cái ô này?"
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "r2",
+              "chunks": [
+                {
+                  "en": "It's",
+                  "vi": "nó giá"
+                },
+                {
+                  "en": "nine dollars.",
+                  "vi": "chín đô."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "r3",
+              "chunks": [
+                {
+                  "en": "And how much",
+                  "vi": "còn bao nhiêu tiền"
+                },
+                {
+                  "en": "are these cups?",
+                  "vi": "mấy cái cốc này?"
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "r4",
+              "chunks": [
+                {
+                  "en": "They're",
+                  "vi": "chúng giá"
+                },
+                {
+                  "en": "two for",
+                  "vi": "hai cái"
+                },
+                {
+                  "en": "five dollars.",
+                  "vi": "năm đô."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "r5",
+              "chunks": [
+                {
+                  "en": "OK.",
+                  "vi": "được."
+                },
+                {
+                  "en": "I'll take",
+                  "vi": "tôi lấy"
+                },
+                {
+                  "en": "the umbrella",
+                  "vi": "cái ô"
+                },
+                {
+                  "en": "and two cups.",
+                  "vi": "và hai cái cốc."
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "r6",
+              "chunks": [
+                {
+                  "en": "That's",
+                  "vi": "tất cả là"
+                },
+                {
+                  "en": "fourteen dollars,",
+                  "vi": "mười bốn đô,"
+                },
+                {
+                  "en": "plus tax.",
+                  "vi": "chưa thuế."
+                },
+                {
+                  "en": "Anything else?",
+                  "vi": "còn gì nữa không ạ?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "r7",
+              "chunks": [
+                {
+                  "en": "No, thank you.",
+                  "vi": "không, cảm ơn chị."
+                },
+                {
+                  "en": "Can I have",
+                  "vi": "cho tôi xin"
+                },
+                {
+                  "en": "a receipt,",
+                  "vi": "hoá đơn,"
+                },
+                {
+                  "en": "please?",
+                  "vi": "được không?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Mua ô và cốc, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "lan",
+              "audio": "r1",
+              "vi": "Xin lỗi chị. Cái ô này bao nhiêu tiền?"
+            },
+            {
+              "speaker": "staff",
+              "audio": "r2",
+              "vi": "Chín đô."
+            },
+            {
+              "speaker": "lan",
+              "audio": "r3",
+              "vi": "Còn mấy cái cốc này bao nhiêu tiền?"
+            },
+            {
+              "speaker": "staff",
+              "audio": "r4",
+              "vi": "Hai cái năm đô."
+            },
+            {
+              "speaker": "lan",
+              "audio": "r5",
+              "vi": "Được. Tôi lấy cái ô và hai cái cốc."
+            },
+            {
+              "speaker": "staff",
+              "audio": "r6",
+              "vi": "Mười bốn đô, chưa thuế. Chị lấy gì nữa không ạ?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r7",
+              "vi": "Không, cảm ơn chị. Cho tôi xin hoá đơn."
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Mua ô và cốc, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "lan",
+              "audio": "r1"
+            },
+            {
+              "speaker": "staff",
+              "audio": "r2"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r3"
+            },
+            {
+              "speaker": "staff",
+              "audio": "r4"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r5"
+            },
+            {
+              "speaker": "staff",
+              "audio": "r6"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "onlai",
+      "title": "Ôn lại",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Kiểm tra nhỏ",
+          "body": [
+            "Phần này có mười câu, ôn lại bài 1 đến bài 6. App không chấm điểm. Câu nào bạn chọn sai, thẻ từ liên quan được đưa lên đầu lịch ôn để bạn gặp lại sớm."
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn cầm một cái mũ trên tay. Bạn hỏi giá bằng câu nào?",
+          "options": [
+            {
+              "text": "How much are these?"
+            },
+            {
+              "text": "How much is this?",
+              "correct": true
+            },
+            {
+              "text": "How much is that?"
+            }
+          ],
+          "explain": "Một món, ở gần: is this.",
+          "review": [
+            "w10-l1/how-much",
+            "w10-l1/this-that"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu hỏi. Người hỏi nói về món ở gần hay ở xa?",
+          "audio": "h1",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Ở gần"
+            },
+            {
+              "text": "Ở xa",
+              "correct": true
+            }
+          ],
+          "explain": "How much are those? Those chỉ nhiều món ở xa.",
+          "review": [
+            "w10-l3/these-those"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu báo giá rồi chọn nhãn đúng.",
+          "tags": true,
+          "audio": "h2",
+          "layout": "row",
+          "options": [
+            {
+              "text": "$16",
+              "correct": true
+            },
+            {
+              "text": "$60"
+            }
+          ],
+          "explain": "sixteen: 16. Có /n/ ở cuối và đuôi dài.",
+          "review": [
+            "w3-l2/13-30",
+            "w10-l3/theyre"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "hats",
+          "layout": "row",
+          "options": [
+            {
+              "text": "hat"
+            },
+            {
+              "text": "hats",
+              "correct": true
+            }
+          ],
+          "explain": "hats có /s/ ở cuối.",
+          "review": [
+            "w10-l2/s"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "box",
+          "layout": "row",
+          "options": [
+            {
+              "text": "box",
+              "correct": true
+            },
+            {
+              "text": "boxes"
+            }
+          ],
+          "explain": "box chỉ có một âm tiết.",
+          "review": [
+            "w10-l2/iz"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "back",
+          "layout": "row",
+          "options": [
+            {
+              "text": "bag"
+            },
+            {
+              "text": "back",
+              "correct": true
+            }
+          ],
+          "explain": "back: nguyên âm ngắn, kết thúc bằng /k/.",
+          "review": [
+            "w10-l4/bag"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu gọi món rồi chọn ý đúng.",
+          "audio": "h3",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Một trà"
+            },
+            {
+              "text": "Hai trà",
+              "correct": true
+            },
+            {
+              "text": "Hai cà phê"
+            }
+          ],
+          "explain": "Can I have two teas, please?",
+          "review": [
+            "w10-l5/can-i-have",
+            "w10-l5/tea"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn muốn gọi thêm một món. Nghe câu hỏi rồi chọn câu đáp đúng.",
+          "audio": "q_else",
+          "options": [
+            {
+              "text": "No, thank you."
+            },
+            {
+              "text": "Yes. A donut, please.",
+              "correct": true
+            },
+            {
+              "text": "That's all."
+            }
+          ],
+          "explain": "Bạn nói Yes rồi gọi món tiếp theo.",
+          "review": [
+            "w10-l5/anything-else"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn nhìn hoá đơn rồi trả lời. Một cái cốc giá bao nhiêu?",
+          "tag": "CORNER STORE|Umbrella   9.00|Cups  2 @ 2.50   5.00|Subtotal   14.00|Tax   1.16|TOTAL   15.16",
+          "tags": true,
+          "layout": "row",
+          "options": [
+            {
+              "text": "$2.50",
+              "correct": true
+            },
+            {
+              "text": "$5.00"
+            },
+            {
+              "text": "$2.00"
+            }
+          ],
+          "explain": "2 @ 2.50: hai cái, mỗi cái 2.50.",
+          "review": [
+            "w10-l6/two-at"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn nhìn hoá đơn rồi trả lời. Khách phải trả bao nhiêu?",
+          "tag": "CORNER STORE|Umbrella   9.00|Cups  2 @ 2.50   5.00|Subtotal   14.00|Tax   1.16|TOTAL   15.16",
+          "tags": true,
+          "layout": "row",
+          "options": [
+            {
+              "text": "$14.00"
+            },
+            {
+              "text": "$1.16"
+            },
+            {
+              "text": "$15.16",
+              "correct": true
+            }
+          ],
+          "explain": "Dòng TOTAL ghi 15.16.",
+          "review": [
+            "w10-l6/total"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Ở hai câu đầu, bạn nói như khi đi mua hàng thật. Sau đó bạn đáp nhanh trong vai Lan."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "ask",
+          "prompt": "Bạn cầm một món đồ không có nhãn giá. Hỏi người bán.",
+          "model": "m_ask",
+          "say": "Excuse me. How much is this?",
+          "focus": "Nghe xem cuối much có âm /tʃ/, và this có /s/ ở cuối không."
+        },
+        {
+          "type": "speak",
+          "id": "have",
+          "prompt": "Ở quầy, gọi một món bạn hay mua.",
+          "model": "m_have",
+          "say": "Can I have [a / an / số] […], please?",
+          "focus": "Nghe xem giọng bạn có đi lên ở please không.",
+          "check": false
+        },
+        {
+          "type": "quick",
+          "id": "shop",
+          "prompt": "Đáp nhanh",
+          "context": [
+            "Bây giờ bạn tập đáp ngay, trong vai Lan: nghe giá thì nhắc lại rồi nói lấy, và không mua gì thêm.",
+            "Có một câu bạn chưa học. Gặp câu không hiểu, bạn nói Sorry? Can you say that again?"
+          ],
+          "seconds": 4,
+          "items": [
+            {
+              "ask": "p9",
+              "model": "m9",
+              "say": "Nine. I'll take it.",
+              "review": [
+                "w10-l1/ill-take-it"
+              ]
+            },
+            {
+              "ask": "p5",
+              "model": "m5",
+              "say": "Two for five. I'll take them.",
+              "review": [
+                "w10-l3/take-them",
+                "w3-l6/two-for-five"
+              ]
+            },
+            {
+              "ask": "q_else",
+              "model": "m_no",
+              "say": "No, thank you.",
+              "review": [
+                "w10-l5/anything-else"
+              ]
+            },
+            {
+              "ask": "q_rewards",
+              "model": "m_again",
+              "say": "Sorry? Can you say that again?",
+              "review": [
+                "w2-l6/say-again"
+              ],
+              "askVi": "Câu này nghĩa là \"Chị có thẻ tích điểm không?\" Bạn chưa học câu này, nên hỏi lại là cách đáp đúng."
+            }
+          ]
+        },
+        {
+          "type": "compare",
+          "prompt": "So với đầu tuần",
+          "first": "w10-l1/ask",
+          "latest": "w10-l7/ask",
+          "firstLabel": "Bản thu ở bài 1: How much is this?",
+          "latestLabel": "Bản thu hôm nay",
+          "body": [
+            "Bạn nghe bản thu câu hỏi giá ở bài 1, rồi nghe bản vừa thu. Để ý xem hôm nay các âm cuối của much, is, this có rõ hơn không."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "cloze",
+          "id": "shop",
+          "prompt": "Nghe lại đoạn hội thoại rồi gõ những chữ còn trống.",
+          "review": [
+            "w10-l1/how-much",
+            "w10-l6/can-receipt"
+          ],
+          "lines": [
+            {
+              "speaker": "lan",
+              "audio": "r1",
+              "text": "Excuse me. How [[1:much]] is [[2:this]] umbrella?"
+            },
+            {
+              "speaker": "staff",
+              "audio": "r2",
+              "text": "It's [[1:nine]] dollars."
+            },
+            {
+              "speaker": "lan",
+              "audio": "r3",
+              "text": "And how much [[2:are]] [[1:these]] cups?"
+            },
+            {
+              "speaker": "staff",
+              "audio": "r4",
+              "text": "[[2:They're]] two for [[1:five]] dollars."
+            },
+            {
+              "speaker": "lan",
+              "audio": "r5",
+              "text": "OK. I'll [[1:take]] the umbrella and two [[2:cups]]."
+            },
+            {
+              "speaker": "staff",
+              "audio": "r6",
+              "text": "That's [[1:fourteen]] dollars, plus tax. [[2:Anything]] else?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "r7",
+              "text": "No, thank you. Can I [[1:have]] a [[2:receipt]], please?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tongket",
+      "title": "Tổng kết",
+      "steps": [
+        {
+          "type": "checklist",
+          "id": "week10",
+          "prompt": "Bạn đánh dấu những việc đã làm được",
+          "note": "Không ai chấm phần này. Việc nào chưa đánh dấu được, bạn ôn lại bài có việc ấy.",
+          "items": [
+            "Tôi hỏi được giá một món với How much is this?",
+            "Tôi dùng đúng this, that, these, those.",
+            "Tôi hỏi mua được bằng Can I have…, please?",
+            "Tôi đọc ra chữ s khi nói về từ hai món trở lên.",
+            "Tôi đọc được Subtotal, Tax, Total trên hoá đơn.",
+            "Tôi nghe ra bag với back."
+          ]
+        },
+        {
+          "type": "goal",
+          "key": "w10",
+          "week": 10,
+          "showGoal": "w9",
+          "prompt": "Mục tiêu tuần sau",
+          "body": [
+            "Bạn chọn một việc muốn làm được bằng tiếng Anh trong tuần tới, rồi gõ vào ô dưới đây.",
+            "Tuần sau bạn ghép mọi thứ đã học thành một lời tự giới thiệu đầy đủ, có cả nghề nghiệp, và điền trọn một mẫu đăng ký."
+          ],
+          "label": "Mục tiêu và giờ học của bạn cho tuần sau",
+          "placeholder": "Ví dụ: tự giới thiệu được bằng năm câu; học lúc 8 giờ tối ở bàn ăn"
+        },
+        {
+          "type": "text",
+          "title": "Nghe thêm",
+          "body": [
+            "Nếu còn thời gian, bạn xem một bài của VOA Learning English về chuyện đi mua đồ: [Lesson 23: What Do You Want?](https://learningenglish.voanews.com/a/lets-learn-english-lesson-23-what-do-you-want/3413753.html)",
+            "Bài [Lesson 11: This Is My Neighborhood](https://learningenglish.voanews.com/a/lets-learn-english-lesson-11-this-is-my-neighborhood/3293986.html) mà tuần 8 đã dẫn cũng có cảnh đi mua hàng. Liên kết mở trang của VOA và cần có mạng."
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "two-cups",
+      "en": "I'll take the umbrella and two cups.",
+      "vi": "Tôi lấy cái ô và hai cái cốc.",
+      "audio": "r5"
+    },
+    {
+      "id": "how-much-umbrella",
+      "en": "How much is this umbrella?",
+      "vi": "Cái ô này bao nhiêu tiền?",
+      "audio": "r1x"
+    }
+  ],
+  "canDo": [
+    "Hỏi giá một món và nhiều món.",
+    "Hỏi mua bằng Can I have…, please?",
+    "Đọc được hoá đơn.",
+    "Biết những phần nào của tuần 10 còn cần ôn."
+  ],
+  "realTask": "Tuần này, bạn làm trọn một lần mua hàng bằng tiếng Anh: hỏi giá một món, nhắc lại con số, nói I'll take it., trả tiền, rồi xin hoá đơn. Về nhà, bạn đọc lại hoá đơn và tìm dòng Subtotal, Tax, Total."
+}

@@ -1,0 +1,1020 @@
+{
+  "id": "w10-l2",
+  "title": "Ba cách đọc chữ s cuối từ",
+  "goal": "Hết bài này, bạn biết chữ s của số nhiều có ba cách đọc, /s/ trong hats, /z/ trong bags, /ɪz/ trong boxes, và đọc được chữ s ấy thành tiếng.",
+  "speakers": {
+    "doc": {
+      "name": "",
+      "voice": "af_heart"
+    },
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "minh": {
+      "name": "Minh",
+      "voice": "am_michael"
+    }
+  },
+  "listenNote": "Chín cặp từ: một cái, rồi nhiều cái",
+  "audio": {
+    "hat": {
+      "text": "hat",
+      "voice": "af_bella",
+      "ipa": "hˈæt."
+    },
+    "hats": {
+      "text": "hats",
+      "voice": "af_bella",
+      "ipa": "hˈæts."
+    },
+    "hats__2": {
+      "text": "hats",
+      "voice": "af_sarah",
+      "ipa": "hˈæts."
+    },
+    "hats__3": {
+      "text": "hats",
+      "voice": "af_heart",
+      "ipa": "hˈæts."
+    },
+    "p_hat": {
+      "text": "hat, hats, hat, hats.",
+      "voice": "af_bella",
+      "spell": [
+        "hˈæt.",
+        "hˈæts.",
+        "hˈæt.",
+        "hˈæts."
+      ],
+      "gap": 0.45
+    },
+    "cup": {
+      "text": "cup",
+      "voice": "af_bella",
+      "ipa": "kˈʌp."
+    },
+    "cups": {
+      "text": "cups",
+      "voice": "af_bella",
+      "ipa": "kˈʌps."
+    },
+    "cups__2": {
+      "text": "cups",
+      "voice": "am_adam",
+      "ipa": "kˈʌps."
+    },
+    "cups__3": {
+      "text": "cups",
+      "voice": "af_heart",
+      "ipa": "kˈʌps.",
+      "cut": true
+    },
+    "p_cup": {
+      "text": "cup, cups, cup, cups.",
+      "voice": "af_bella",
+      "spell": [
+        "kˈʌp.",
+        "kˈʌps.",
+        "kˈʌp.",
+        "kˈʌps."
+      ],
+      "gap": 0.45
+    },
+    "book": {
+      "text": "book",
+      "voice": "af_bella",
+      "ipa": "bˈʊk."
+    },
+    "books": {
+      "text": "books",
+      "voice": "af_bella",
+      "ipa": "bˈʊks."
+    },
+    "books__2": {
+      "text": "books",
+      "voice": "am_michael",
+      "ipa": "bˈʊks."
+    },
+    "books__3": {
+      "text": "books",
+      "voice": "af_sarah",
+      "ipa": "bˈʊks."
+    },
+    "books__4": {
+      "text": "books",
+      "voice": "am_adam",
+      "ipa": "bˈʊks."
+    },
+    "p_book": {
+      "text": "book, books, book, books.",
+      "voice": "af_bella",
+      "spell": [
+        "bˈʊk.",
+        "bˈʊks.",
+        "bˈʊk.",
+        "bˈʊks."
+      ],
+      "gap": 0.45
+    },
+    "bag": {
+      "text": "bag",
+      "voice": "af_bella",
+      "ipa": "bˈæɡ."
+    },
+    "bag__2": {
+      "text": "bag",
+      "voice": "am_michael",
+      "ipa": "bˈæɡ."
+    },
+    "bag__3": {
+      "text": "bag",
+      "voice": "af_sarah",
+      "ipa": "bˈæɡ."
+    },
+    "bag__4": {
+      "text": "bag",
+      "voice": "am_adam",
+      "ipa": "bˈæɡ."
+    },
+    "bags": {
+      "text": "bags",
+      "voice": "af_bella",
+      "ipa": "bˈæɡz."
+    },
+    "bags__2": {
+      "text": "bags",
+      "voice": "am_michael",
+      "ipa": "bˈæɡz."
+    },
+    "bags__3": {
+      "text": "bags",
+      "voice": "af_sarah",
+      "ipa": "bˈæɡz."
+    },
+    "bags__4": {
+      "text": "bags",
+      "voice": "am_adam",
+      "ipa": "bˈæɡz."
+    },
+    "p_bag": {
+      "text": "bag, bags, bag, bags.",
+      "voice": "af_bella",
+      "spell": [
+        "bˈæɡ.",
+        "bˈæɡz.",
+        "bˈæɡ.",
+        "bˈæɡz."
+      ],
+      "gap": 0.45
+    },
+    "key": {
+      "text": "key",
+      "voice": "af_bella",
+      "ipa": "kˈiː."
+    },
+    "keys": {
+      "text": "keys",
+      "voice": "af_bella",
+      "ipa": "kˈiːz."
+    },
+    "p_key": {
+      "text": "key, keys, key, keys.",
+      "voice": "af_bella",
+      "spell": [
+        "kˈiː.",
+        "kˈiːz.",
+        "kˈiː.",
+        "kˈiːz."
+      ],
+      "gap": 0.45
+    },
+    "pen": {
+      "text": "pen",
+      "voice": "af_bella",
+      "ipa": "pˈɛn."
+    },
+    "pens": {
+      "text": "pens",
+      "voice": "af_sarah",
+      "ipa": "pˈɛnz."
+    },
+    "pens__2": {
+      "text": "pens",
+      "voice": "am_adam",
+      "ipa": "pˈɛnz."
+    },
+    "pens__3": {
+      "text": "pens",
+      "voice": "af_heart",
+      "ipa": "pˈɛnz."
+    },
+    "pens__4": {
+      "text": "pens",
+      "voice": "am_fenrir",
+      "ipa": "pˈɛnz."
+    },
+    "p_pen": {
+      "text": "pen, pens, pen, pens.",
+      "voice": "af_sarah",
+      "spell": [
+        "pˈɛn.",
+        "pˈɛnz.",
+        "pˈɛn.",
+        "pˈɛnz."
+      ],
+      "gap": 0.45
+    },
+    "box": {
+      "text": "box",
+      "voice": "af_bella",
+      "ipa": "bˈɑːks."
+    },
+    "box__2": {
+      "text": "box",
+      "voice": "am_michael",
+      "ipa": "bˈɑːks."
+    },
+    "box__3": {
+      "text": "box",
+      "voice": "af_sarah",
+      "ipa": "bˈɑːks."
+    },
+    "box__4": {
+      "text": "box",
+      "voice": "am_adam",
+      "ipa": "bˈɑːks."
+    },
+    "boxes": {
+      "text": "boxes",
+      "voice": "af_bella",
+      "ipa": "bˈɑːksᵻz."
+    },
+    "boxes__2": {
+      "text": "boxes",
+      "voice": "am_michael",
+      "ipa": "bˈɑːksᵻz."
+    },
+    "boxes__3": {
+      "text": "boxes",
+      "voice": "af_sarah",
+      "ipa": "bˈɑːksᵻz."
+    },
+    "boxes__4": {
+      "text": "boxes",
+      "voice": "am_adam",
+      "ipa": "bˈɑːksᵻz."
+    },
+    "p_box": {
+      "text": "box, boxes, box, boxes.",
+      "voice": "af_bella",
+      "spell": [
+        "bˈɑːks.",
+        "bˈɑːksᵻz.",
+        "bˈɑːks.",
+        "bˈɑːksᵻz."
+      ],
+      "gap": 0.45
+    },
+    "watch": {
+      "text": "watch",
+      "voice": "af_bella",
+      "ipa": "wˈɑːtʃ."
+    },
+    "watches": {
+      "text": "watches",
+      "voice": "af_bella",
+      "ipa": "wˈɑːtʃᵻz."
+    },
+    "watches__2": {
+      "text": "watches",
+      "voice": "am_michael",
+      "ipa": "wˈɑːtʃᵻz."
+    },
+    "watches__3": {
+      "text": "watches",
+      "voice": "af_sarah",
+      "ipa": "wˈɑːtʃᵻz."
+    },
+    "watches__4": {
+      "text": "watches",
+      "voice": "am_adam",
+      "ipa": "wˈɑːtʃᵻz."
+    },
+    "p_watch": {
+      "text": "watch, watches, watch, watches.",
+      "voice": "af_bella",
+      "spell": [
+        "wˈɑːtʃ.",
+        "wˈɑːtʃᵻz.",
+        "wˈɑːtʃ.",
+        "wˈɑːtʃᵻz."
+      ],
+      "gap": 0.45
+    },
+    "glass": {
+      "text": "glass",
+      "voice": "af_bella",
+      "ipa": "ɡlˈæs."
+    },
+    "glass__2": {
+      "text": "glass",
+      "voice": "am_michael",
+      "ipa": "ɡlˈæs."
+    },
+    "glass__3": {
+      "text": "glass",
+      "voice": "af_sarah",
+      "ipa": "ɡlˈæs."
+    },
+    "glass__4": {
+      "text": "glass",
+      "voice": "am_adam",
+      "ipa": "ɡlˈæs."
+    },
+    "glasses": {
+      "text": "glasses",
+      "voice": "af_bella",
+      "ipa": "ɡlˈæsᵻz."
+    },
+    "glasses__2": {
+      "text": "glasses",
+      "voice": "am_michael",
+      "ipa": "ɡlˈæsᵻz."
+    },
+    "glasses__3": {
+      "text": "glasses",
+      "voice": "af_sarah",
+      "ipa": "ɡlˈæsᵻz."
+    },
+    "glasses__4": {
+      "text": "glasses",
+      "voice": "am_adam",
+      "ipa": "ɡlˈæsᵻz."
+    },
+    "p_glass": {
+      "text": "glass, glasses, glass, glasses.",
+      "voice": "af_bella",
+      "spell": [
+        "ɡlˈæs.",
+        "ɡlˈæsᵻz.",
+        "ɡlˈæs.",
+        "ɡlˈæsᵻz."
+      ],
+      "gap": 0.45
+    },
+    "two_bags": {
+      "text": "two bags",
+      "voice": "af_heart"
+    },
+    "three_boxes": {
+      "text": "three boxes",
+      "voice": "af_heart"
+    },
+    "ten_dollars": {
+      "text": "ten dollars",
+      "voice": "af_heart"
+    },
+    "one_dollar": {
+      "text": "one dollar",
+      "voice": "af_heart"
+    },
+    "m_s": {
+      "text": "hats, cups, books.",
+      "voice": "af_bella",
+      "spell": [
+        "hˈæts.",
+        "kˈʌps.",
+        "bˈʊks."
+      ],
+      "gap": 0.35
+    },
+    "m_z": {
+      "text": "bags, keys, pens.",
+      "voice": "af_sarah",
+      "spell": [
+        "bˈæɡz.",
+        "kˈiːz.",
+        "pˈɛnz."
+      ],
+      "gap": 0.35
+    },
+    "m_iz": {
+      "text": "boxes, watches, glasses.",
+      "voice": "af_bella",
+      "spell": [
+        "bˈɑːksᵻz.",
+        "wˈɑːtʃᵻz.",
+        "ɡlˈæsᵻz."
+      ],
+      "gap": 0.35
+    },
+    "m_count": {
+      "text": "one key, two keys. one box, two boxes.",
+      "voice": "af_heart"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Một cái, nhiều cái",
+          "body": [
+            "Tiếng Việt nói \"hai cái mũ\", từ \"mũ\" giữ nguyên. Tiếng Anh thêm s vào cuối danh từ khi có từ hai cái trở lên, và chữ s ấy phải đọc ra thành tiếng.",
+            "Bạn nghe chín cặp từ, chia làm ba nhóm theo cách đọc chữ s. Ở mỗi cặp, bạn bấm Nghe cả đoạn để nghe theo thứ tự A, B, A, B."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Nhóm 1: thêm /s/",
+          "layout": "pairs",
+          "lines": [
+            {
+              "speaker": "doc",
+              "audio": "p_hat",
+              "chunks": [
+                {
+                  "en": "hat",
+                  "vi": "một",
+                  "audio": "hat"
+                },
+                {
+                  "en": "hats",
+                  "vi": "nhiều: /s/",
+                  "audio": "hats"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_cup",
+              "chunks": [
+                {
+                  "en": "cup",
+                  "vi": "một",
+                  "audio": "cup"
+                },
+                {
+                  "en": "cups",
+                  "vi": "nhiều: /s/",
+                  "audio": "cups"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_book",
+              "chunks": [
+                {
+                  "en": "book",
+                  "vi": "một",
+                  "audio": "book"
+                },
+                {
+                  "en": "books",
+                  "vi": "nhiều: /s/",
+                  "audio": "books"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Nhóm 2: thêm /z/",
+          "layout": "pairs",
+          "lines": [
+            {
+              "speaker": "doc",
+              "audio": "p_bag",
+              "chunks": [
+                {
+                  "en": "bag",
+                  "vi": "một",
+                  "audio": "bag"
+                },
+                {
+                  "en": "bags",
+                  "vi": "nhiều: /z/",
+                  "audio": "bags"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_key",
+              "chunks": [
+                {
+                  "en": "key",
+                  "vi": "một",
+                  "audio": "key"
+                },
+                {
+                  "en": "keys",
+                  "vi": "nhiều: /z/",
+                  "audio": "keys"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_pen",
+              "chunks": [
+                {
+                  "en": "pen",
+                  "vi": "một",
+                  "audio": "pen"
+                },
+                {
+                  "en": "pens",
+                  "vi": "nhiều: /z/",
+                  "audio": "pens"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Nhóm 3: thêm /ɪz/",
+          "layout": "pairs",
+          "lines": [
+            {
+              "speaker": "doc",
+              "audio": "p_box",
+              "chunks": [
+                {
+                  "en": "box",
+                  "vi": "một",
+                  "audio": "box"
+                },
+                {
+                  "en": "boxes",
+                  "vi": "nhiều: /ɪz/",
+                  "audio": "boxes"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_watch",
+              "chunks": [
+                {
+                  "en": "watch",
+                  "vi": "một",
+                  "audio": "watch"
+                },
+                {
+                  "en": "watches",
+                  "vi": "nhiều: /ɪz/",
+                  "audio": "watches"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_glass",
+              "chunks": [
+                {
+                  "en": "glass",
+                  "vi": "một",
+                  "audio": "glass"
+                },
+                {
+                  "en": "glasses",
+                  "vi": "nhiều: /ɪz/",
+                  "audio": "glasses"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoc",
+      "title": "Học",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Vì sao có ba cách đọc",
+          "body": [
+            "Chữ viết chỉ có một: thêm s, hoặc es. Cách đọc thì đi theo âm đứng ngay trước nó. Bạn không cần thuộc quy tắc để nói đúng; miệng bạn sẽ tự chọn cách dễ đọc nhất, và đó chính là quy tắc.",
+            "Điều cần tập là đừng bỏ mất âm ấy, vì tiếng Việt không có phụ âm /s/ hay /z/ ở cuối từ."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "/s/ sau âm không rung",
+          "body": [
+            "Sau /t/, /p/, /k/, /f/, là những âm không rung ở cổ, chữ s đọc là /s/: {{hats}}, {{cups}}, {{books}}.",
+            "Hai âm đọc liền nhau: /ts/, /ps/, /ks/. Bạn đã đọc /ts/ trong It's và /ks/ trong six."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "/z/ sau âm có rung",
+          "body": [
+            "Sau một nguyên âm hoặc một phụ âm có rung như /ɡ/, /n/, /d/, /l/, /m/, chữ s đọc là /z/: {{bags}}, {{keys}}, {{pens}}.",
+            "Đây là âm /z/ bạn đã tập ở tuần 7 với he's và his. Từ dollars cũng thuộc nhóm này: {{one_dollar}}, {{ten_dollars}}."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "/ɪz/ sau âm xì",
+          "body": [
+            "Sau /s/, /z/, /ʃ/, /tʃ/, /dʒ/, là những âm xì hoặc xát, không thể đọc thêm một /s/ sát vào được. Tiếng Anh chêm một nguyên âm ngắn vào giữa, và từ dài thêm một âm tiết: {{boxes}}, {{watches}}, {{glasses}}.",
+            "Box có một âm tiết, boxes có hai: BOK-siz. Những từ này thường viết thêm es."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Số nhiều trong câu",
+          "body": [
+            "Sau một số từ hai trở lên, danh từ luôn có s: {{two_bags}}, {{three_boxes}}.",
+            "Người nghe dựa vào chữ s ấy để biết bạn nói một hay nhiều. Khi mua hàng, bỏ chữ s có thể khiến người bán đưa bạn một món trong khi bạn cần hai."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luyen",
+      "title": "Luyện",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Một hay nhiều",
+          "body": [
+            "Sáu câu đầu, bạn nghe và chọn từ số ít hay số nhiều. Sau đó bạn chọn cách đọc chữ s.",
+            "Mỗi lần mở một câu, bạn nghe một giọng đọc khác nhau."
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "hats",
+          "layout": "row",
+          "options": [
+            {
+              "text": "hat"
+            },
+            {
+              "text": "hats",
+              "correct": true
+            }
+          ],
+          "explain": "hats có /s/ ở cuối, sau /t/.",
+          "review": [
+            "w10-l2/s"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "bag",
+          "layout": "row",
+          "options": [
+            {
+              "text": "bag",
+              "correct": true
+            },
+            {
+              "text": "bags"
+            }
+          ],
+          "explain": "bag kết thúc bằng /ɡ/, không có /z/.",
+          "review": [
+            "w10-l2/z"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "keys",
+          "layout": "row",
+          "options": [
+            {
+              "text": "key"
+            },
+            {
+              "text": "keys",
+              "correct": true
+            }
+          ],
+          "explain": "keys có /z/ ở cuối.",
+          "review": [
+            "w10-l2/z"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "boxes",
+          "layout": "row",
+          "options": [
+            {
+              "text": "box"
+            },
+            {
+              "text": "boxes",
+              "correct": true
+            }
+          ],
+          "explain": "boxes có hai âm tiết.",
+          "review": [
+            "w10-l2/iz"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "book",
+          "layout": "row",
+          "options": [
+            {
+              "text": "book",
+              "correct": true
+            },
+            {
+              "text": "books"
+            }
+          ],
+          "explain": "book kết thúc bằng /k/.",
+          "review": [
+            "w10-l2/s"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "pens",
+          "layout": "row",
+          "options": [
+            {
+              "text": "pen"
+            },
+            {
+              "text": "pens",
+              "correct": true
+            }
+          ],
+          "explain": "pens có /z/ ở cuối, sau /n/.",
+          "review": [
+            "w10-l2/z"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Chữ s trong từ này đọc thế nào?",
+          "tag": "cups",
+          "layout": "row",
+          "options": [
+            {
+              "text": "/s/",
+              "correct": true
+            },
+            {
+              "text": "/z/"
+            },
+            {
+              "text": "/ɪz/"
+            }
+          ],
+          "explain": "Sau /p/, là âm không rung, chữ s đọc là /s/.",
+          "review": [
+            "w10-l2/s"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Chữ s trong từ này đọc thế nào?",
+          "tag": "phones",
+          "layout": "row",
+          "options": [
+            {
+              "text": "/s/"
+            },
+            {
+              "text": "/z/",
+              "correct": true
+            },
+            {
+              "text": "/ɪz/"
+            }
+          ],
+          "explain": "Sau /n/, là âm có rung, chữ s đọc là /z/.",
+          "review": [
+            "w10-l2/z"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Chữ s trong từ này đọc thế nào?",
+          "tag": "dishes",
+          "layout": "row",
+          "options": [
+            {
+              "text": "/s/"
+            },
+            {
+              "text": "/z/"
+            },
+            {
+              "text": "/ɪz/",
+              "correct": true
+            }
+          ],
+          "explain": "Sau /ʃ/, là một âm xì, đuôi đọc là /ɪz/ và từ có thêm một âm tiết.",
+          "review": [
+            "w10-l2/iz"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Chữ s trong từ này đọc thế nào?",
+          "tag": "jackets",
+          "layout": "row",
+          "options": [
+            {
+              "text": "/s/",
+              "correct": true
+            },
+            {
+              "text": "/z/"
+            },
+            {
+              "text": "/ɪz/"
+            }
+          ],
+          "explain": "Sau /t/, chữ s đọc là /s/.",
+          "review": [
+            "w10-l2/s"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Từ nào có hai âm tiết?",
+          "layout": "row",
+          "options": [
+            {
+              "text": "bags"
+            },
+            {
+              "text": "hats"
+            },
+            {
+              "text": "buses",
+              "correct": true
+            }
+          ],
+          "explain": "buses kết thúc bằng /ɪz/: BUS-iz.",
+          "review": [
+            "w10-l2/iz"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Bạn đọc từng nhóm theo mẫu, thu âm lại, rồi nghe bản thu. Mỗi nhóm có một điểm cần chú ý khi nghe lại."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "s",
+          "prompt": "Đọc ba từ có đuôi /s/.",
+          "model": "m_s",
+          "say": "hats, cups, books",
+          "focus": "Nghe xem cuối mỗi từ có tiếng xì của /s/ không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "z",
+          "prompt": "Đọc ba từ có đuôi /z/.",
+          "model": "m_z",
+          "say": "bags, keys, pens",
+          "focus": "Nghe xem cuối mỗi từ có /z/, có rung, hay bạn đã bỏ mất.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "iz",
+          "prompt": "Đọc ba từ có đuôi /ɪz/.",
+          "model": "m_iz",
+          "say": "boxes, watches, glasses",
+          "focus": "Nghe xem mỗi từ có đủ hai âm tiết không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "count",
+          "prompt": "Đếm một rồi hai.",
+          "model": "m_count",
+          "say": "one key, two keys. one box, two boxes.",
+          "focus": "Nghe xem từ số ít và từ số nhiều của bạn có khác nhau rõ không.",
+          "check": false
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe một từ rồi gõ lại.",
+          "audio": "bags",
+          "answer": "bags",
+          "review": [
+            "w10-l2/z"
+          ],
+          "vary": true
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe một từ rồi gõ lại.",
+          "audio": "hats",
+          "answer": "hats",
+          "review": [
+            "w10-l2/s"
+          ],
+          "vary": true
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe một từ rồi gõ lại.",
+          "audio": "boxes",
+          "answer": "boxes",
+          "review": [
+            "w10-l2/iz"
+          ],
+          "vary": true
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe một cụm từ rồi gõ lại.",
+          "audio": "three_boxes",
+          "answer": "three boxes",
+          "review": [
+            "w10-l2/iz"
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "s",
+      "en": "hats · cups · books",
+      "vi": "Đuôi /s/, sau âm không rung /t/ /p/ /k/.",
+      "audio": "m_s"
+    },
+    {
+      "id": "z",
+      "en": "bags · keys · pens",
+      "vi": "Đuôi /z/, sau nguyên âm và âm có rung.",
+      "audio": "m_z"
+    },
+    {
+      "id": "iz",
+      "en": "boxes · watches · glasses",
+      "vi": "Đuôi /ɪz/, sau âm xì. Từ dài thêm một âm tiết.",
+      "audio": "m_iz"
+    },
+    {
+      "id": "two-bags",
+      "en": "one bag · two bags",
+      "vi": "một cái túi · hai cái túi",
+      "audio": "p_bag"
+    }
+  ],
+  "canDo": [
+    "Đọc /s/ trong hats, cups, books.",
+    "Đọc /z/ trong bags, keys, pens.",
+    "Đọc /ɪz/ trong boxes, watches, glasses.",
+    "Nghe ra một từ là số ít hay số nhiều."
+  ],
+  "realTask": "Hôm nay, bạn nhìn quanh nhà và đếm to năm thứ bằng tiếng Anh, mỗi thứ hai lần: one key, two keys; one cup, two cups; one box, two boxes. Bạn nghe xem mình có đọc ra chữ s không."
+}

@@ -1,0 +1,992 @@
+{
+  "id": "w7-l4",
+  "title": "Âm /z/ cuối từ, và /l/ với /n/ đầu từ",
+  "goal": "Hết bài này, bạn đọc được âm /z/ ở cuối he's, she's, his, và nghe ra, nói ra được light với night, low với no.",
+  "speakers": {
+    "doc": {
+      "name": "",
+      "voice": "af_heart"
+    },
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "minh": {
+      "name": "Minh",
+      "voice": "am_michael"
+    }
+  },
+  "listenNote": "Hai câu mẫu, ba cặp /s/ và /z/, bốn cặp /l/ và /n/",
+  "audio": {
+    "ice": {
+      "text": "ice",
+      "voice": "af_bella",
+      "ipa": "ˈaɪs."
+    },
+    "ice__2": {
+      "text": "ice",
+      "voice": "am_fenrir",
+      "ipa": "ˈaɪs."
+    },
+    "eyes": {
+      "text": "eyes",
+      "voice": "af_bella",
+      "ipa": "ˈaɪz."
+    },
+    "eyes__2": {
+      "text": "eyes",
+      "voice": "am_michael",
+      "ipa": "ˈaɪz."
+    },
+    "eyes__3": {
+      "text": "eyes",
+      "voice": "af_sarah",
+      "ipa": "ˈaɪz."
+    },
+    "eyes__4": {
+      "text": "eyes",
+      "voice": "am_adam",
+      "ipa": "ˈaɪz."
+    },
+    "p_ice": {
+      "text": "ice, eyes, ice, eyes.",
+      "voice": "af_bella",
+      "spell": [
+        "ˈaɪs.",
+        "ˈaɪz.",
+        "ˈaɪs.",
+        "ˈaɪz."
+      ],
+      "gap": 0.45
+    },
+    "hiss": {
+      "text": "hiss",
+      "voice": "af_bella",
+      "ipa": "hˈɪs."
+    },
+    "his": {
+      "text": "his",
+      "voice": "af_bella",
+      "ipa": "hˈɪz."
+    },
+    "his__2": {
+      "text": "his",
+      "voice": "am_michael",
+      "ipa": "hˈɪz."
+    },
+    "his__3": {
+      "text": "his",
+      "voice": "af_sarah",
+      "ipa": "hˈɪz."
+    },
+    "his__4": {
+      "text": "his",
+      "voice": "am_adam",
+      "ipa": "hˈɪz."
+    },
+    "p_hiss": {
+      "text": "hiss, his, hiss, his.",
+      "voice": "af_bella",
+      "spell": [
+        "hˈɪs.",
+        "hˈɪz.",
+        "hˈɪs.",
+        "hˈɪz."
+      ],
+      "gap": 0.45
+    },
+    "rice": {
+      "text": "rice",
+      "voice": "af_bella",
+      "ipa": "ɹˈaɪs."
+    },
+    "rice__2": {
+      "text": "rice",
+      "voice": "am_michael",
+      "ipa": "ɹˈaɪs."
+    },
+    "rice__3": {
+      "text": "rice",
+      "voice": "af_sarah",
+      "ipa": "ɹˈaɪs."
+    },
+    "rice__4": {
+      "text": "rice",
+      "voice": "am_adam",
+      "ipa": "ɹˈaɪs."
+    },
+    "rise": {
+      "text": "rise",
+      "voice": "af_bella",
+      "ipa": "ɹˈaɪz."
+    },
+    "rise__2": {
+      "text": "rise",
+      "voice": "am_michael",
+      "ipa": "ɹˈaɪz."
+    },
+    "rise__3": {
+      "text": "rise",
+      "voice": "af_sarah",
+      "ipa": "ɹˈaɪz."
+    },
+    "rise__4": {
+      "text": "rise",
+      "voice": "am_adam",
+      "ipa": "ɹˈaɪz."
+    },
+    "p_rice": {
+      "text": "rice, rise, rice, rise.",
+      "voice": "af_bella",
+      "spell": [
+        "ɹˈaɪs.",
+        "ɹˈaɪz.",
+        "ɹˈaɪs.",
+        "ɹˈaɪz."
+      ],
+      "gap": 0.45
+    },
+    "light": {
+      "text": "light",
+      "voice": "af_bella",
+      "ipa": "lˈaɪt."
+    },
+    "light__2": {
+      "text": "light",
+      "voice": "am_michael",
+      "ipa": "lˈaɪt."
+    },
+    "light__3": {
+      "text": "light",
+      "voice": "af_sarah",
+      "ipa": "lˈaɪt."
+    },
+    "light__4": {
+      "text": "light",
+      "voice": "am_adam",
+      "ipa": "lˈaɪt."
+    },
+    "night": {
+      "text": "night",
+      "voice": "af_bella",
+      "ipa": "nˈaɪt."
+    },
+    "night__2": {
+      "text": "night",
+      "voice": "am_michael",
+      "ipa": "nˈaɪt."
+    },
+    "night__3": {
+      "text": "night",
+      "voice": "af_sarah",
+      "ipa": "nˈaɪt."
+    },
+    "night__4": {
+      "text": "night",
+      "voice": "am_adam",
+      "ipa": "nˈaɪt."
+    },
+    "p_light": {
+      "text": "light, night, light, night.",
+      "voice": "af_bella",
+      "spell": [
+        "lˈaɪt.",
+        "nˈaɪt.",
+        "lˈaɪt.",
+        "nˈaɪt."
+      ],
+      "gap": 0.45
+    },
+    "low": {
+      "text": "low",
+      "voice": "af_bella",
+      "ipa": "lˈoʊ."
+    },
+    "low__2": {
+      "text": "low",
+      "voice": "am_michael",
+      "ipa": "lˈoʊ."
+    },
+    "low__3": {
+      "text": "low",
+      "voice": "af_sarah",
+      "ipa": "lˈoʊ."
+    },
+    "low__4": {
+      "text": "low",
+      "voice": "am_adam",
+      "ipa": "lˈoʊ."
+    },
+    "no": {
+      "text": "no",
+      "voice": "af_bella",
+      "ipa": "nˈoʊ."
+    },
+    "p_low": {
+      "text": "low, no, low, no.",
+      "voice": "af_bella",
+      "spell": [
+        "lˈoʊ.",
+        "nˈoʊ.",
+        "lˈoʊ.",
+        "nˈoʊ."
+      ],
+      "gap": 0.45
+    },
+    "line": {
+      "text": "line",
+      "voice": "af_bella",
+      "ipa": "lˈaɪn."
+    },
+    "line__2": {
+      "text": "line",
+      "voice": "am_michael",
+      "ipa": "lˈaɪn."
+    },
+    "line__3": {
+      "text": "line",
+      "voice": "am_adam",
+      "ipa": "lˈaɪn."
+    },
+    "line__4": {
+      "text": "line",
+      "voice": "af_heart",
+      "ipa": "lˈaɪn."
+    },
+    "nine": {
+      "text": "nine",
+      "voice": "af_bella",
+      "ipa": "nˈaɪn."
+    },
+    "p_line": {
+      "text": "line, nine, line, nine.",
+      "voice": "af_bella",
+      "spell": [
+        "lˈaɪn.",
+        "nˈaɪn.",
+        "lˈaɪn.",
+        "nˈaɪn."
+      ],
+      "gap": 0.45
+    },
+    "let": {
+      "text": "let",
+      "voice": "af_bella",
+      "ipa": "lˈɛt."
+    },
+    "let__2": {
+      "text": "let",
+      "voice": "am_michael",
+      "ipa": "lˈɛt."
+    },
+    "let__3": {
+      "text": "let",
+      "voice": "af_sarah",
+      "ipa": "lˈɛt."
+    },
+    "let__4": {
+      "text": "let",
+      "voice": "am_adam",
+      "ipa": "lˈɛt."
+    },
+    "net": {
+      "text": "net",
+      "voice": "af_sarah",
+      "ipa": "nˈɛt."
+    },
+    "net__2": {
+      "text": "net",
+      "voice": "am_michael",
+      "ipa": "nˈɛt."
+    },
+    "net__3": {
+      "text": "net",
+      "voice": "am_adam",
+      "ipa": "nˈɛt."
+    },
+    "net__4": {
+      "text": "net",
+      "voice": "am_fenrir",
+      "ipa": "nˈɛt."
+    },
+    "p_let": {
+      "text": "let, net, let, net.",
+      "voice": "af_sarah",
+      "spell": [
+        "lˈɛt.",
+        "nˈɛt.",
+        "lˈɛt.",
+        "nˈɛt."
+      ],
+      "gap": 0.45
+    },
+    "is": {
+      "text": "is",
+      "voice": "af_bella",
+      "ipa": "ˈɪz."
+    },
+    "lot": {
+      "text": "lot",
+      "voice": "af_bella",
+      "ipa": "lˈɑːt."
+    },
+    "not": {
+      "text": "not",
+      "voice": "af_bella",
+      "ipa": "nˈɑːt."
+    },
+    "name": {
+      "text": "name",
+      "voice": "af_bella",
+      "ipa": "nˈeɪm."
+    },
+    "hes": {
+      "text": "he's",
+      "voice": "af_bella",
+      "ipa": "hˈiːz."
+    },
+    "shes": {
+      "text": "she's",
+      "voice": "af_bella",
+      "ipa": "ʃˈiːz."
+    },
+    "s1": {
+      "text": "He's my son. She's my daughter.",
+      "voice": "af_heart"
+    },
+    "s2": {
+      "text": "This is his phone.",
+      "voice": "am_michael"
+    },
+    "day": {
+      "text": "day",
+      "voice": "af_bella",
+      "ipa": "dˈeɪ."
+    },
+    "store": {
+      "text": "store",
+      "voice": "af_bella",
+      "ipa": "stˈɔːɹ."
+    },
+    "store__2": {
+      "text": "store",
+      "voice": "am_michael",
+      "ipa": "stˈɔːɹ."
+    },
+    "store__3": {
+      "text": "store",
+      "voice": "af_sarah",
+      "ipa": "stˈɔːɹ."
+    },
+    "store__4": {
+      "text": "store",
+      "voice": "am_adam",
+      "ipa": "stˈɔːɹ."
+    },
+    "m_z": {
+      "text": "he's, she's, his, is.",
+      "voice": "af_bella",
+      "spell": [
+        "hˈiːz.",
+        "ʃˈiːz.",
+        "hˈɪz.",
+        "ˈɪz."
+      ],
+      "gap": 0.35
+    },
+    "m_ln": {
+      "text": "light, night. low, no. line, nine.",
+      "voice": "af_heart"
+    },
+    "m_his": {
+      "text": "His name is Nam.",
+      "voice": "af_heart",
+      "ipa": "hɪz nˈeɪm ɪz nˈɑːm."
+    },
+    "m_eight": {
+      "text": "She's eight.",
+      "voice": "af_heart"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Hai âm của bài này",
+          "body": [
+            "Bài này có hai phần. Phần đầu là âm /z/ ở cuối từ, có trong he's, she's, his. Phần sau là hai âm đầu /l/ và /n/.",
+            "Ở phần các cặp từ, bạn bấm Nghe cả đoạn để nghe từng cặp đọc theo thứ tự A, B, A, B."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Hai câu có âm /z/ cuối từ",
+          "layout": "list",
+          "lines": [
+            {
+              "speaker": "lan",
+              "audio": "s1",
+              "chunks": [
+                {
+                  "en": "He's my son. She's my daughter.",
+                  "vi": "Nó là con trai tôi. Nó là con gái tôi.",
+                  "audio": "s1"
+                }
+              ]
+            },
+            {
+              "speaker": "minh",
+              "audio": "s2",
+              "chunks": [
+                {
+                  "en": "This is his phone.",
+                  "vi": "Đây là điện thoại của anh ấy.",
+                  "audio": "s2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Ba cặp /s/ và /z/ cuối từ",
+          "layout": "pairs",
+          "lines": [
+            {
+              "speaker": "doc",
+              "audio": "p_ice",
+              "chunks": [
+                {
+                  "en": "ice",
+                  "vi": "/s/",
+                  "audio": "ice"
+                },
+                {
+                  "en": "eyes",
+                  "vi": "/z/",
+                  "audio": "eyes"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_hiss",
+              "chunks": [
+                {
+                  "en": "hiss",
+                  "vi": "/s/",
+                  "audio": "hiss"
+                },
+                {
+                  "en": "his",
+                  "vi": "/z/",
+                  "audio": "his"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_rice",
+              "chunks": [
+                {
+                  "en": "rice",
+                  "vi": "/s/",
+                  "audio": "rice"
+                },
+                {
+                  "en": "rise",
+                  "vi": "/z/",
+                  "audio": "rise"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Bốn cặp /l/ và /n/ đầu từ",
+          "layout": "pairs",
+          "lines": [
+            {
+              "speaker": "doc",
+              "audio": "p_light",
+              "chunks": [
+                {
+                  "en": "light",
+                  "vi": "/l/",
+                  "audio": "light"
+                },
+                {
+                  "en": "night",
+                  "vi": "/n/",
+                  "audio": "night"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_low",
+              "chunks": [
+                {
+                  "en": "low",
+                  "vi": "/l/",
+                  "audio": "low"
+                },
+                {
+                  "en": "no",
+                  "vi": "/n/",
+                  "audio": "no"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_line",
+              "chunks": [
+                {
+                  "en": "line",
+                  "vi": "/l/",
+                  "audio": "line"
+                },
+                {
+                  "en": "nine",
+                  "vi": "/n/",
+                  "audio": "nine"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_let",
+              "chunks": [
+                {
+                  "en": "let",
+                  "vi": "/l/",
+                  "audio": "let"
+                },
+                {
+                  "en": "net",
+                  "vi": "/n/",
+                  "audio": "net"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoc",
+      "title": "Học",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Âm /z/",
+          "body": [
+            "/z/ đọc với lưỡi và môi y như /s/, chỉ thêm rung ở cổ họng. Bạn kéo dài sss rồi bật giọng lên thành zzz, và đặt tay lên cổ để thấy chỗ khác nhau.",
+            "Tiếng Việt miền Bắc có âm này ở đầu chữ \"da\", \"gia\". Tiếng Việt không có nó ở cuối từ, nên người Việt hay bỏ mất hoặc đọc thành /s/."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Chữ s đọc là /z/",
+          "body": [
+            "Trong nhiều từ rất hay gặp, chữ s ở cuối đọc là /z/: {{hes}}, {{shes}}, {{his}}, {{is}}.",
+            "Bạn so từng cặp, từ đầu kết thúc bằng /s/, từ sau bằng /z/: {{p_ice}} {{p_hiss}} {{p_rice}}",
+            "Nguyên âm đứng trước /z/ nghe dài hơn nguyên âm đứng trước /s/. Tai người bản xứ dựa nhiều vào độ dài ấy, nên bạn cứ kéo dài nguyên âm ra một chút: eyes dài hơn ice."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Vì sao cần âm cuối này",
+          "body": [
+            "He's và she's chỉ khác he và she ở âm /z/. Bỏ âm ấy thì câu He's six thành \"he six\", người nghe vẫn đoán được nhưng phải cố.",
+            "Khi từ sau bắt đầu bằng một nguyên âm, /z/ nối sang từ đó: his‿address, she's‿eight."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "/l/ và /n/ ở đầu từ",
+          "body": [
+            "Với /n/, đầu lưỡi chặn kín sau răng trên và hơi đi ra đằng mũi. Với /l/, đầu lưỡi cũng chạm chỗ ấy nhưng hơi đi ra đằng miệng, qua hai bên lưỡi.",
+            "Bạn bịt mũi lại rồi đọc: /l/ vẫn đọc được bình thường, còn /n/ thì bị nghẹt. Đó là cách thử nhanh nhất.",
+            "Bạn nghe từng cặp: {{p_light}} {{p_low}} {{p_line}} {{p_let}}",
+            "Ở một số vùng miền Bắc, hai âm này hay lẫn nhau trong tiếng Việt. Nếu bạn không lẫn trong tiếng Việt thì trong tiếng Anh cũng không lẫn, và bạn chỉ cần làm lướt phần này."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Những từ bạn đã biết",
+          "body": [
+            "{{name}}, nine, no, {{not}} bắt đầu bằng /n/. Tên Lan, late, let, live, {{lot}} bắt đầu bằng /l/.",
+            "Lẫn hai âm này có thể đổi nghĩa cả câu: I have no light là \"tôi không có đèn\", còn I have no night thì không ai hiểu."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luyen",
+      "title": "Luyện",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Ôn tai, rồi tới các cặp mới",
+          "body": [
+            "Hai câu đầu ôn lại cặp của những bài trước. Sau đó là /s/ với /z/, rồi /l/ với /n/.",
+            "Mỗi lần mở một câu, bạn nghe một giọng đọc khác nhau."
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "day",
+          "layout": "row",
+          "options": [
+            {
+              "text": "day",
+              "correct": true
+            },
+            {
+              "text": "they"
+            }
+          ],
+          "explain": "day bắt đầu bằng /d/.",
+          "review": [
+            "w7-l2/they"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "store",
+          "layout": "row",
+          "options": [
+            {
+              "text": "tore"
+            },
+            {
+              "text": "store",
+              "correct": true
+            }
+          ],
+          "explain": "store có /s/ ở đầu.",
+          "review": [
+            "w6-l2/store"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "eyes",
+          "layout": "row",
+          "options": [
+            {
+              "text": "ice"
+            },
+            {
+              "text": "eyes",
+              "correct": true
+            }
+          ],
+          "explain": "eyes kết thúc bằng /z/, và nguyên âm dài hơn.",
+          "review": [
+            "w7-l4/eyes"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "ice",
+          "layout": "row",
+          "options": [
+            {
+              "text": "ice",
+              "correct": true
+            },
+            {
+              "text": "eyes"
+            }
+          ],
+          "explain": "ice kết thúc bằng /s/, và nguyên âm ngắn hơn.",
+          "review": [
+            "w7-l4/eyes"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "rise",
+          "layout": "row",
+          "options": [
+            {
+              "text": "rice"
+            },
+            {
+              "text": "rise",
+              "correct": true
+            }
+          ],
+          "explain": "rise kết thúc bằng /z/.",
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "his",
+          "layout": "row",
+          "options": [
+            {
+              "text": "hiss"
+            },
+            {
+              "text": "his",
+              "correct": true
+            }
+          ],
+          "explain": "his kết thúc bằng /z/.",
+          "review": [
+            "w7-l1/his"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "light",
+          "layout": "row",
+          "options": [
+            {
+              "text": "light",
+              "correct": true
+            },
+            {
+              "text": "night"
+            }
+          ],
+          "explain": "light bắt đầu bằng /l/: hơi ra đằng miệng.",
+          "review": [
+            "w7-l4/light"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "night",
+          "layout": "row",
+          "options": [
+            {
+              "text": "light"
+            },
+            {
+              "text": "night",
+              "correct": true
+            }
+          ],
+          "explain": "night bắt đầu bằng /n/: hơi ra đằng mũi.",
+          "review": [
+            "w7-l4/light"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "no",
+          "layout": "row",
+          "options": [
+            {
+              "text": "low"
+            },
+            {
+              "text": "no",
+              "correct": true
+            }
+          ],
+          "explain": "no bắt đầu bằng /n/.",
+          "review": [
+            "w7-l4/light"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "line",
+          "layout": "row",
+          "options": [
+            {
+              "text": "line",
+              "correct": true
+            },
+            {
+              "text": "nine"
+            }
+          ],
+          "explain": "line bắt đầu bằng /l/.",
+          "review": [
+            "w7-l4/light"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "net",
+          "layout": "row",
+          "options": [
+            {
+              "text": "let"
+            },
+            {
+              "text": "net",
+              "correct": true
+            }
+          ],
+          "explain": "net bắt đầu bằng /n/.",
+          "review": [
+            "w7-l4/light"
+          ],
+          "vary": true
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Bạn đọc từng nhóm theo mẫu, thu âm lại, rồi nghe bản thu. Mỗi nhóm có một điểm cần chú ý khi nghe lại."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "z",
+          "prompt": "Đọc bốn từ kết thúc bằng /z/.",
+          "model": "m_z",
+          "say": "he's, she's, his, is",
+          "focus": "Nghe xem cuối mỗi từ có tiếng zzz có rung, hay chỉ là tiếng xì của /s/.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "ln",
+          "prompt": "Đọc ba cặp /l/ và /n/.",
+          "model": "m_ln",
+          "say": "light, night. low, no. line, nine.",
+          "focus": "Nghe xem hai từ trong mỗi cặp có khác nhau rõ không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "his",
+          "prompt": "Đọc một câu có ba âm /z/.",
+          "model": "m_his",
+          "say": "His name is Nam.",
+          "focus": "Nghe xem his và is có âm /z/, và name có bắt đầu bằng /n/ không."
+        },
+        {
+          "type": "speak",
+          "id": "eight",
+          "prompt": "Đọc một câu có /z/ nối sang nguyên âm.",
+          "model": "m_eight",
+          "say": "She's eight.",
+          "focus": "Nghe xem /z/ có nối liền sang eight không: she's‿eight."
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe một từ rồi gõ lại.",
+          "audio": "his",
+          "answer": "his",
+          "review": [
+            "w7-l1/his"
+          ],
+          "vary": true
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe một từ rồi gõ lại.",
+          "audio": "light",
+          "answer": "light",
+          "review": [
+            "w7-l4/light"
+          ],
+          "vary": true
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe một từ rồi gõ lại.",
+          "audio": "night",
+          "answer": "night",
+          "review": [
+            "w7-l4/light"
+          ],
+          "vary": true
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "m_his",
+          "answer": "His name is Nam.",
+          "review": [
+            "w7-l1/his-name"
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "z",
+      "en": "he's · she's · his · is",
+      "vi": "Chữ s cuối đọc là /z/, có rung ở cổ.",
+      "audio": "m_z"
+    },
+    {
+      "id": "eyes",
+      "en": "ice · eyes",
+      "vi": "/aɪs/ nước đá · /aɪz/ đôi mắt",
+      "audio": "p_ice"
+    },
+    {
+      "id": "light",
+      "en": "light · night",
+      "vi": "/l/ hơi ra miệng: đèn · /n/ hơi ra mũi: đêm",
+      "audio": "p_light"
+    },
+    {
+      "id": "low",
+      "en": "low · no",
+      "vi": "thấp · không",
+      "audio": "p_low"
+    }
+  ],
+  "canDo": [
+    "Đọc âm /z/ ở cuối he's, she's, his.",
+    "Nghe ra ice với eyes.",
+    "Nghe ra và nói ra light với night, low với no."
+  ],
+  "realTask": "Hôm nay, bạn đọc to ba câu He's my son. She's my daughter. This is his phone. và kéo dài âm /z/ ở cuối he's, she's, his. Nếu ở vùng quê bạn /l/ và /n/ hay lẫn nhau, bạn đọc thêm bốn cặp của bài này trước gương."
+}

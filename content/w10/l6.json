@@ -1,0 +1,660 @@
+{
+  "id": "w10-l6",
+  "title": "Đọc hoá đơn tính tiền",
+  "goal": "Hết bài này, bạn đọc được một tờ hoá đơn tính tiền: từng món, số lượng, Subtotal, Tax, Total, tiền đã đưa và tiền thối. Bạn cũng biết xin hoá đơn và có một cách học từ những tờ giấy thật.",
+  "speakers": {
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "staff": {
+      "name": "Nhân viên",
+      "voice": "af_jessica"
+    }
+  },
+  "audio": {
+    "d1": {
+      "text": "Your total is twenty-one sixty-four.",
+      "voice": "af_jessica",
+      "ipa": "jʊɹ tˈoʊɾəl ɪz twˈɛntiwˈʌn sˈɪkstifˈɔːɹ"
+    },
+    "d2": {
+      "text": "Here's twenty-five.",
+      "voice": "af_heart"
+    },
+    "d3": {
+      "text": "Your change is three thirty-six. Do you want your receipt?",
+      "voice": "af_jessica",
+      "contour": "rise"
+    },
+    "d4": {
+      "text": "Yes, please.",
+      "voice": "af_heart"
+    },
+    "receipt": {
+      "text": "receipt",
+      "voice": "af_bella",
+      "ipa": "ɹᵻsˈiːt."
+    },
+    "subtotal": {
+      "text": "subtotal",
+      "voice": "af_bella",
+      "ipa": "sˈʌbtoʊɾəl."
+    },
+    "item": {
+      "text": "item",
+      "voice": "af_bella",
+      "ipa": "ˈaɪɾəm."
+    },
+    "price": {
+      "text": "price",
+      "voice": "af_bella",
+      "ipa": "pɹˈaɪs."
+    },
+    "tax": {
+      "text": "tax",
+      "voice": "af_heart"
+    },
+    "total": {
+      "text": "total",
+      "voice": "af_heart"
+    },
+    "cash": {
+      "text": "cash",
+      "voice": "af_heart"
+    },
+    "change": {
+      "text": "change",
+      "voice": "af_heart"
+    },
+    "want_receipt": {
+      "text": "Do you want your receipt?",
+      "voice": "af_jessica",
+      "contour": "rise"
+    },
+    "can_receipt": {
+      "text": "Can I have a receipt, please?",
+      "voice": "af_heart",
+      "contour": "rise"
+    },
+    "yes_please": {
+      "text": "Yes, please.",
+      "voice": "af_heart"
+    },
+    "two_at": {
+      "text": "two at three fifty",
+      "voice": "af_heart"
+    },
+    "sub_1999": {
+      "text": "The subtotal is nineteen ninety-nine.",
+      "voice": "af_heart",
+      "ipa": "ðə sˈʌbtoʊɾəl ɪz nˌaɪntˈiːn nˈaɪntinˈaɪn."
+    },
+    "tax_165": {
+      "text": "The tax is one sixty-five.",
+      "voice": "af_heart"
+    },
+    "total_2164": {
+      "text": "The total is twenty-one sixty-four.",
+      "voice": "af_heart"
+    },
+    "card": {
+      "text": "card",
+      "voice": "af_heart"
+    },
+    "r1": {
+      "text": "Your total is seven thirty-one.",
+      "voice": "af_jessica",
+      "ipa": "jʊɹ tˈoʊɾəl ɪz sˈɛvən θˈɜːɾiwˌʌn"
+    },
+    "r2": {
+      "text": "Your change is four eighty.",
+      "voice": "af_jessica",
+      "ipa": "jʊɹ tʃˈeɪndʒ ɪz fˈɔːɹ ˈeɪɾi"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Lan trả tiền",
+          "body": [
+            "Lan mua một cái áo và hai đôi tất, rồi trả bằng tiền mặt. Bạn nghe đoạn hội thoại ba lượt. Các khuôn câu về tiền đều là của tuần 3."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Ở quầy tính tiền, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "d1",
+              "chunks": [
+                {
+                  "en": "Your total",
+                  "vi": "tổng cộng của chị"
+                },
+                {
+                  "en": "is",
+                  "vi": "là"
+                },
+                {
+                  "en": "twenty-one sixty-four.",
+                  "vi": "21 đô 64."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "chunks": [
+                {
+                  "en": "Here's",
+                  "vi": "đây là"
+                },
+                {
+                  "en": "twenty-five.",
+                  "vi": "hai mươi lăm đô."
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "d3",
+              "chunks": [
+                {
+                  "en": "Your change",
+                  "vi": "tiền thối của chị"
+                },
+                {
+                  "en": "is three thirty-six.",
+                  "vi": "là 3 đô 36."
+                },
+                {
+                  "en": "Do you want",
+                  "vi": "chị có lấy"
+                },
+                {
+                  "en": "your receipt?",
+                  "vi": "hoá đơn không?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "chunks": [
+                {
+                  "en": "Yes,",
+                  "vi": "có"
+                },
+                {
+                  "en": "please.",
+                  "vi": "ạ."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Ở quầy tính tiền, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "d1",
+              "vi": "Tổng cộng của chị là 21 đô 64."
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "vi": "Tôi gửi hai mươi lăm đô."
+            },
+            {
+              "speaker": "staff",
+              "audio": "d3",
+              "vi": "Tiền thối của chị là 3 đô 36. Chị có lấy hoá đơn không?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "vi": "Có ạ."
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Ở quầy tính tiền, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "d1"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d3"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoc",
+      "title": "Học",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Tờ hoá đơn",
+          "body": [
+            "{{receipt|hoá đơn tính tiền}} là tờ giấy bạn nhận sau khi trả tiền. Chữ p trong receipt không đọc: ri-SEET.",
+            "Đây là hoá đơn của Lan: [[CITY MARKET|Shirt   12.99|Socks  2 @ 3.50   7.00|Subtotal   19.99|Tax   1.65|TOTAL   21.64|Cash   25.00|Change   3.36]]",
+            "Dòng trên cùng là tên cửa hàng. Tiếp theo là từng {{item|món hàng}} và {{price|giá}} của nó."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Dòng có số lượng",
+          "body": [
+            "Khi bạn mua nhiều hơn một món cùng loại, hoá đơn ghi số lượng, dấu @ và giá một món. Dấu @ đọc là at.",
+            "Socks 2 @ 3.50 đọc là {{two_at|hai món, mỗi món 3 đô 50}}. Con số ở cuối dòng, 7.00, là tiền của cả hai."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Subtotal, Tax, Total",
+          "body": [
+            "{{subtotal|tổng trước thuế}} là tiền của tất cả các món cộng lại: {{sub_1999|Tổng trước thuế là 19 đô 99.}}",
+            "{{tax|thuế}} là thuế bán hàng mà bạn đã gặp ở tuần 3: {{tax_165|Thuế là 1 đô 65.}}",
+            "{{total|tổng cộng}} là số tiền bạn thật sự trả, bằng Subtotal cộng Tax: {{total_2164|Tổng cộng là 21 đô 64.}}"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Hai dòng cuối",
+          "body": [
+            "Dòng {{cash|tiền mặt}} ghi số tiền bạn đã đưa. Nếu bạn trả bằng thẻ, dòng này ghi {{card|thẻ}} hoặc tên loại thẻ, kèm bốn số cuối của thẻ.",
+            "Dòng {{change|tiền thối}} ghi số tiền bạn nhận lại. Bạn đếm tiền thối và so với dòng này trước khi rời quầy."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Xin và giữ hoá đơn",
+          "body": [
+            "Người thu ngân có thể hỏi {{want_receipt|Bạn có lấy hoá đơn không?}} Bạn đáp {{yes_please|Có ạ.}} Nếu họ không hỏi, bạn xin: {{can_receipt|Cho tôi xin hoá đơn.}}",
+            "Ở Mỹ, muốn trả lại hoặc đổi hàng thì hầu như nơi nào cũng đòi hoá đơn. Với quần áo, giày dép và đồ điện, bạn nên giữ hoá đơn ít nhất vài tuần."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Cách học: đọc những tờ giấy thật",
+          "body": [
+            "Hoá đơn, nhãn giá, thư từ, tờ quảng cáo trong hộp thư đều là bài đọc tiếng Anh có sẵn, và chúng nói về chính cuộc sống của bạn.",
+            "Mỗi ngày bạn chọn một tờ, tìm ba từ mình đã biết và một từ chưa biết. Từ chưa biết ấy bạn tra, rồi ghi vào sổ kèm theo nơi bạn đã thấy nó."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luyen",
+      "title": "Luyện",
+      "steps": [
+        {
+          "type": "choose",
+          "prompt": "Bạn nhìn hoá đơn rồi trả lời. Khách đã trả tất cả bao nhiêu tiền?",
+          "tag": "CITY MARKET|Shirt   12.99|Socks  2 @ 3.50   7.00|Subtotal   19.99|Tax   1.65|TOTAL   21.64|Cash   25.00|Change   3.36",
+          "tags": true,
+          "layout": "row",
+          "options": [
+            {
+              "text": "$19.99"
+            },
+            {
+              "text": "$21.64",
+              "correct": true
+            },
+            {
+              "text": "$25.00"
+            }
+          ],
+          "explain": "Dòng TOTAL ghi 21.64.",
+          "review": [
+            "w10-l6/total"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn nhìn hoá đơn rồi trả lời. Thuế là bao nhiêu?",
+          "tag": "CITY MARKET|Shirt   12.99|Socks  2 @ 3.50   7.00|Subtotal   19.99|Tax   1.65|TOTAL   21.64|Cash   25.00|Change   3.36",
+          "tags": true,
+          "layout": "row",
+          "options": [
+            {
+              "text": "$1.65",
+              "correct": true
+            },
+            {
+              "text": "$3.36"
+            },
+            {
+              "text": "$7.00"
+            }
+          ],
+          "explain": "Dòng Tax ghi 1.65.",
+          "review": [
+            "w10-l6/tax"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn nhìn hoá đơn rồi trả lời. Một đôi tất giá bao nhiêu?",
+          "tag": "CITY MARKET|Shirt   12.99|Socks  2 @ 3.50   7.00|Subtotal   19.99|Tax   1.65|TOTAL   21.64|Cash   25.00|Change   3.36",
+          "tags": true,
+          "layout": "row",
+          "options": [
+            {
+              "text": "$7.00"
+            },
+            {
+              "text": "$2.00"
+            },
+            {
+              "text": "$3.50",
+              "correct": true
+            }
+          ],
+          "explain": "2 @ 3.50: hai đôi, mỗi đôi 3.50.",
+          "review": [
+            "w10-l6/two-at"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn nhìn hoá đơn rồi trả lời. Khách nhận lại bao nhiêu tiền thối?",
+          "tag": "CITY MARKET|Shirt   12.99|Socks  2 @ 3.50   7.00|Subtotal   19.99|Tax   1.65|TOTAL   21.64|Cash   25.00|Change   3.36",
+          "tags": true,
+          "layout": "row",
+          "options": [
+            {
+              "text": "$1.65"
+            },
+            {
+              "text": "$3.36",
+              "correct": true
+            },
+            {
+              "text": "$25.00"
+            }
+          ],
+          "explain": "Dòng Change ghi 3.36.",
+          "review": [
+            "w3-l5/your-change"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Dòng nào là tiền của các món cộng lại, chưa có thuế?",
+          "tags": true,
+          "layout": "row",
+          "options": [
+            {
+              "text": "Subtotal",
+              "correct": true
+            },
+            {
+              "text": "Total"
+            },
+            {
+              "text": "Change"
+            }
+          ],
+          "explain": "Subtotal là tổng trước thuế.",
+          "review": [
+            "w10-l6/subtotal"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn nhìn hoá đơn này rồi trả lời. Khách mua mấy cái bánh donut?",
+          "tag": "QUICK STOP|Coffee   2.25|Donut  3 @ 1.50   4.50|Subtotal   6.75|Tax   0.56|TOTAL   7.31|Card   7.31",
+          "layout": "row",
+          "options": [
+            {
+              "text": "1"
+            },
+            {
+              "text": "2"
+            },
+            {
+              "text": "3",
+              "correct": true
+            }
+          ],
+          "explain": "Donut 3 @ 1.50: ba cái, mỗi cái 1.50.",
+          "review": [
+            "w10-l6/two-at"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn nhìn hoá đơn này rồi trả lời. Khách trả bằng gì?",
+          "tag": "QUICK STOP|Coffee   2.25|Donut  3 @ 1.50   4.50|Subtotal   6.75|Tax   0.56|TOTAL   7.31|Card   7.31",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Tiền mặt"
+            },
+            {
+              "text": "Thẻ",
+              "correct": true
+            }
+          ],
+          "explain": "Dòng cuối ghi Card.",
+          "review": [
+            "w3-l5/cash-or-card"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu của người thu ngân rồi chọn hoá đơn khớp với câu ấy.",
+          "tags": true,
+          "audio": "r1",
+          "layout": "row",
+          "options": [
+            {
+              "text": "TOTAL 7.13"
+            },
+            {
+              "text": "TOTAL 7.31",
+              "correct": true
+            },
+            {
+              "text": "TOTAL 17.31"
+            }
+          ],
+          "explain": "seven thirty-one: 7 đô 31.",
+          "review": [
+            "w3-l1/your-total"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn muốn trả lại một cái áo đã mua. Bạn cần mang theo gì?",
+          "layout": "row",
+          "options": [
+            {
+              "text": "The subtotal"
+            },
+            {
+              "text": "The change"
+            },
+            {
+              "text": "The receipt",
+              "correct": true
+            }
+          ],
+          "explain": "Muốn trả lại hàng, bạn cần hoá đơn.",
+          "review": [
+            "w10-l6/receipt"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe câu của người thu ngân rồi gõ lại tiền thối bằng chữ số.",
+          "audio": "r2",
+          "answer": "4.80",
+          "review": [
+            "w3-l5/your-change"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Bạn nghe câu mẫu, thu âm câu của mình, rồi nghe lại và so với mẫu."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "ask",
+          "prompt": "Người thu ngân không đưa hoá đơn. Bạn xin.",
+          "model": "can_receipt",
+          "say": "Can I have a receipt, please?",
+          "focus": "Nghe xem receipt có nhấn ở âm tiết sau, và không có âm /p/ không."
+        },
+        {
+          "type": "speak",
+          "id": "total",
+          "prompt": "Đọc dòng TOTAL của hoá đơn này thành một câu.",
+          "tag": "CITY MARKET|Shirt   12.99|Socks  2 @ 3.50   7.00|Subtotal   19.99|Tax   1.65|TOTAL   21.64|Cash   25.00|Change   3.36",
+          "model": "total_2164",
+          "say": "The total is twenty-one sixty-four.",
+          "focus": "Nghe xem bạn có đọc giá thành hai cụm số không: twenty-one, sixty-four."
+        },
+        {
+          "type": "speak",
+          "id": "tax",
+          "prompt": "Đọc dòng Tax của hoá đơn này thành một câu.",
+          "tag": "CITY MARKET|Shirt   12.99|Socks  2 @ 3.50   7.00|Subtotal   19.99|Tax   1.65|TOTAL   21.64|Cash   25.00|Change   3.36",
+          "model": "tax_165",
+          "say": "The tax is one sixty-five.",
+          "focus": "Nghe xem cuối tax có đủ /ks/ không."
+        },
+        {
+          "type": "speak",
+          "id": "mine",
+          "prompt": "Lấy một hoá đơn thật của bạn và đọc dòng tổng cộng thành một câu.",
+          "model": "total_2164",
+          "say": "The total is […].",
+          "focus": "Nghe xem con số của bạn có rõ không.",
+          "check": false
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe một từ rồi gõ lại. Từ này có một chữ p không đọc.",
+          "audio": "receipt",
+          "answer": "receipt",
+          "review": [
+            "w10-l6/receipt"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "can_receipt",
+          "answer": "Can I have a receipt, please?",
+          "review": [
+            "w10-l6/can-receipt"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe câu của người thu ngân rồi gõ lại tổng tiền bằng chữ số.",
+          "audio": "d1",
+          "answer": "21.64",
+          "review": [
+            "w3-l1/your-total"
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "receipt",
+      "en": "receipt",
+      "vi": "hoá đơn tính tiền /rɪˈsiːt/",
+      "audio": "receipt"
+    },
+    {
+      "id": "subtotal",
+      "en": "subtotal",
+      "vi": "tổng trước thuế",
+      "audio": "subtotal"
+    },
+    {
+      "id": "tax",
+      "en": "tax",
+      "vi": "thuế",
+      "audio": "tax"
+    },
+    {
+      "id": "total",
+      "en": "total",
+      "vi": "tổng cộng (số tiền phải trả)",
+      "audio": "total"
+    },
+    {
+      "id": "two-at",
+      "en": "2 @ 3.50",
+      "vi": "hai món, mỗi món 3 đô 50 (two at three fifty)",
+      "audio": "two_at"
+    },
+    {
+      "id": "can-receipt",
+      "en": "Can I have a receipt, please?",
+      "vi": "Cho tôi xin hoá đơn.",
+      "audio": "can_receipt"
+    },
+    {
+      "id": "want-receipt",
+      "en": "Do you want your receipt?",
+      "vi": "Bạn có lấy hoá đơn không?",
+      "audio": "want_receipt"
+    }
+  ],
+  "canDo": [
+    "Tìm được Subtotal, Tax và Total trên hoá đơn.",
+    "Hiểu dòng ghi số lượng, như 2 @ 3.50.",
+    "Xin hoá đơn bằng Can I have a receipt, please?"
+  ],
+  "realTask": "Hôm nay, bạn lấy một tờ hoá đơn thật trong ví hoặc trong túi đi chợ, tìm dòng Subtotal, Tax và Total, rồi đọc to ba con số ấy bằng tiếng Anh. Bạn dò lại xem từng món trên hoá đơn có đúng với thứ mình đã mua không."
+}

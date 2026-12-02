@@ -1,0 +1,649 @@
+{
+  "id": "w6-l6",
+  "title": "Địa chỉ trên phong bì và mẫu đơn",
+  "goal": "Hết bài này, bạn đọc được địa chỉ trên một phong bì, hiểu các chữ viết tắt St, Ave, Rd, Apt, điền được các ô địa chỉ của mẫu đơn, và có một tấm thẻ địa chỉ để dùng khi cần.",
+  "speakers": {
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "staff": {
+      "name": "Nhân viên",
+      "voice": "af_jessica"
+    }
+  },
+  "audio": {
+    "d1": {
+      "text": "Please write your address here.",
+      "voice": "af_jessica",
+      "ipa": "plˈiːz ɹˈaɪt jʊɹ ɐdɹˈɛs hˈɪɹ"
+    },
+    "d2": {
+      "text": "Street address? What does that mean?",
+      "voice": "af_heart",
+      "contour": "rise"
+    },
+    "d3": {
+      "text": "Your house number and your street.",
+      "voice": "af_jessica",
+      "ipa": "jʊɹ hˈaʊs nˈʌmbɚ ænd jʊɹ stɹˈiːt"
+    },
+    "d4": {
+      "text": "Oh, OK. Thank you.",
+      "voice": "af_heart"
+    },
+    "street": {
+      "text": "Street",
+      "voice": "af_heart"
+    },
+    "avenue": {
+      "text": "Avenue",
+      "voice": "af_heart"
+    },
+    "road": {
+      "text": "Road",
+      "voice": "af_heart"
+    },
+    "boulevard": {
+      "text": "Boulevard",
+      "voice": "af_heart"
+    },
+    "drive": {
+      "text": "Drive",
+      "voice": "af_heart"
+    },
+    "apartment": {
+      "text": "Apartment",
+      "voice": "af_heart"
+    },
+    "unit": {
+      "text": "Unit",
+      "voice": "af_heart"
+    },
+    "street_address": {
+      "text": "street address",
+      "voice": "af_heart"
+    },
+    "house_number": {
+      "text": "house number",
+      "voice": "af_heart"
+    },
+    "envelope_read": {
+      "text": "Lan Nguyen. Twenty-five Oak Street, Apartment three. Houston, Texas, seven seven oh three six.",
+      "voice": "af_heart",
+      "ipa": "lˈɑːn ŋwˈɪn. twˈɛntifˈaɪv ˈoʊk stɹˈiːt, ɐpˈɑːɹtmənt θɹˈiː. hjˈuːstən, tˈɛksəs, sˈɛvən sˈɛvən ˈoʊ θɹˈiː sˈɪks."
+    },
+    "texas": {
+      "text": "Texas",
+      "voice": "af_heart"
+    },
+    "california": {
+      "text": "California",
+      "voice": "af_heart"
+    },
+    "what_mean": {
+      "text": "What does that mean?",
+      "voice": "af_heart"
+    },
+    "r1": {
+      "text": "Four ten Lake Avenue, Unit two.",
+      "voice": "af_jessica",
+      "ipa": "fˈɔːɹ tˈɛn lˈeɪk ˈævənˌuː, jˈuːnɪt tˈuː"
+    },
+    "r2": {
+      "text": "Nineteen oh five Park Road.",
+      "voice": "am_michael"
+    },
+    "r3": {
+      "text": "Three thirty Main Street, Apartment twelve.",
+      "voice": "am_adam"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Một ô chưa hiểu",
+          "body": [
+            "Lan điền mẫu đơn và gặp một ô chưa hiểu, nên hỏi lại bằng câu đã học ở tuần 2. Bạn nghe đoạn hội thoại ba lượt."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Điền ô địa chỉ, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "d1",
+              "chunks": [
+                {
+                  "en": "Please write",
+                  "vi": "chị viết giúp"
+                },
+                {
+                  "en": "your address",
+                  "vi": "địa chỉ của chị"
+                },
+                {
+                  "en": "here.",
+                  "vi": "vào đây."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "chunks": [
+                {
+                  "en": "Street address?",
+                  "vi": "\"street address\" ạ?"
+                },
+                {
+                  "en": "What does that",
+                  "vi": "cái đó"
+                },
+                {
+                  "en": "mean?",
+                  "vi": "nghĩa là gì?"
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "d3",
+              "chunks": [
+                {
+                  "en": "Your house number",
+                  "vi": "số nhà của chị"
+                },
+                {
+                  "en": "and your street.",
+                  "vi": "và tên đường."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "chunks": [
+                {
+                  "en": "Oh, OK.",
+                  "vi": "à, tôi hiểu rồi."
+                },
+                {
+                  "en": "Thank you.",
+                  "vi": "cảm ơn chị."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Điền ô địa chỉ, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "d1",
+              "vi": "Chị viết địa chỉ vào đây giúp tôi."
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "vi": "\"Street address\" ạ? Nghĩa là gì vậy chị?"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d3",
+              "vi": "Số nhà và tên đường của chị."
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "vi": "À, tôi hiểu rồi. Cảm ơn chị."
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Điền ô địa chỉ, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "d1"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d3"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoc",
+      "title": "Học",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Địa chỉ trên phong bì",
+          "body": [
+            "Địa chỉ người nhận viết ở giữa phong bì, thành ba dòng: [[Lan Nguyen|25 Oak St, Apt 3|Houston, TX 77036]]",
+            "Dòng đầu là tên người nhận. Dòng hai là số nhà, tên đường và số căn hộ. Dòng ba là thành phố, bang và ZIP code.",
+            "Bạn nghe cả địa chỉ được đọc thành tiếng: {{envelope_read}}"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Chữ viết tắt của tên đường",
+          "body": [
+            "Từ đi sau tên đường thường được viết tắt, nhưng khi đọc bạn đọc đầy đủ. St là {{street}}, Ave là {{avenue}}, Rd là {{road}}, Blvd là {{boulevard}}, Dr là {{drive}}.",
+            "Tất cả đều chỉ một con đường. Tên gọi nào đi với đường nào là do thành phố đặt, nên bạn chỉ cần nhớ đúng từ có trong địa chỉ của mình."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Apt và Unit",
+          "body": [
+            "Apt là {{apartment}}. Có nơi dùng {{unit}} hoặc dấu # với cùng nghĩa: Apt 3, Unit 3 và #3 đều là căn số 3."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Tên bang viết tắt",
+          "body": [
+            "Tên bang viết bằng hai chữ cái in hoa, không có dấu chấm: TX là {{texas}}, CA là {{california}}.",
+            "Bạn tra chữ viết tắt của bang mình trên một lá thư đã nhận, và nhớ lấy nó."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Các ô địa chỉ của mẫu đơn",
+          "body": [
+            "Mẫu đơn tách địa chỉ thành từng ô: [[Street address|Apt / Unit|City|State|ZIP code]]",
+            "{{street_address}} là số nhà và tên đường, như 25 Oak St. {{house_number|số nhà}} không có ô riêng. Ô Apt / Unit để trống nếu bạn không ở chung cư.",
+            "Gặp ô nào chưa hiểu, bạn chỉ vào và hỏi {{what_mean|Cái đó nghĩa là gì?}}"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Cách học: một tấm thẻ thông tin",
+          "body": [
+            "Bạn ghi họ tên, địa chỉ và số điện thoại bằng tiếng Anh lên một tấm thẻ nhỏ và để trong ví. Khi phải điền đơn, bạn chép từ thẻ. Khi người nghe không hiểu bạn nói, bạn đưa thẻ cho họ xem.",
+            "Tấm thẻ không thay cho việc tập nói. Nó giúp bạn yên tâm trong lúc còn đang tập."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luyen",
+      "title": "Luyện",
+      "steps": [
+        {
+          "type": "choose",
+          "prompt": "Trên phong bì này, dòng nào cho biết thành phố?",
+          "tag": "Lan Nguyen|25 Oak St, Apt 3|Houston, TX 77036",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Dòng một"
+            },
+            {
+              "text": "Dòng hai"
+            },
+            {
+              "text": "Dòng ba",
+              "correct": true
+            }
+          ],
+          "explain": "Dòng ba ghi thành phố, bang và ZIP code: Houston, TX 77036.",
+          "review": [
+            "w6-l3/city"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "St trong địa chỉ này đọc là gì?",
+          "tag": "25 Oak St",
+          "layout": "row",
+          "options": [
+            {
+              "text": "State"
+            },
+            {
+              "text": "Street",
+              "correct": true
+            },
+            {
+              "text": "Stop"
+            }
+          ],
+          "explain": "St sau tên đường là Street.",
+          "review": [
+            "w6-l1/street"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Ave trong địa chỉ này đọc là gì?",
+          "tag": "410 Lake Ave",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Avenue",
+              "correct": true
+            },
+            {
+              "text": "Address"
+            },
+            {
+              "text": "Apartment"
+            }
+          ],
+          "explain": "Ave là Avenue, cũng là một con đường.",
+          "review": [
+            "w6-l6/avenue"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Địa chỉ nào giống với Apt 3?",
+          "layout": "row",
+          "options": [
+            {
+              "text": "#3",
+              "correct": true
+            },
+            {
+              "text": "3rd St"
+            },
+            {
+              "text": "ZIP 3"
+            }
+          ],
+          "explain": "Dấu # trước một số cũng chỉ số căn hộ.",
+          "review": [
+            "w6-l6/unit"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn ở số 25 đường Oak. Bạn viết gì vào ô này?",
+          "tag": "Street address",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Houston"
+            },
+            {
+              "text": "25 Oak St",
+              "correct": true
+            },
+            {
+              "text": "Apt 3"
+            }
+          ],
+          "explain": "Street address là số nhà và tên đường.",
+          "review": [
+            "w6-l6/street-address"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn sống ở Houston, Texas. Bạn viết gì vào ô này?",
+          "tag": "State",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Houston"
+            },
+            {
+              "text": "TX",
+              "correct": true
+            },
+            {
+              "text": "77036"
+            }
+          ],
+          "explain": "Ô State ghi tên bang, viết tắt bằng hai chữ cái.",
+          "review": [
+            "w6-l2/state"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một địa chỉ rồi chọn cách viết đúng.",
+          "tags": true,
+          "audio": "r1",
+          "options": [
+            {
+              "text": "410 Lake Ave, Unit 2",
+              "correct": true
+            },
+            {
+              "text": "410 Lake St, Unit 2"
+            },
+            {
+              "text": "4010 Lake Ave, Unit 2"
+            }
+          ],
+          "explain": "Four ten Lake Avenue, Unit two.",
+          "review": [
+            "w6-l6/avenue",
+            "w6-l1/125"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một địa chỉ rồi chọn cách viết đúng.",
+          "tags": true,
+          "audio": "r2",
+          "options": [
+            {
+              "text": "195 Park Rd"
+            },
+            {
+              "text": "1905 Park Rd",
+              "correct": true
+            },
+            {
+              "text": "1950 Park Rd"
+            }
+          ],
+          "explain": "Nineteen oh five: 1905.",
+          "review": [
+            "w6-l6/road",
+            "w6-l1/1408"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một địa chỉ rồi chọn cách viết đúng.",
+          "tags": true,
+          "audio": "r3",
+          "options": [
+            {
+              "text": "313 Main St, Apt 12"
+            },
+            {
+              "text": "330 Main St, Apt 20"
+            },
+            {
+              "text": "330 Main St, Apt 12",
+              "correct": true
+            }
+          ],
+          "explain": "Three thirty Main Street, Apartment twelve.",
+          "review": [
+            "w6-l1/125",
+            "w3-l2/13-30"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn gặp ô \"Unit\" mà không hiểu. Bạn hỏi câu nào?",
+          "options": [
+            {
+              "text": "What does that mean?",
+              "correct": true
+            },
+            {
+              "text": "Can you say that slowly, please?"
+            },
+            {
+              "text": "What's your address?"
+            }
+          ],
+          "explain": "What does that mean? hỏi nghĩa của một từ bạn đang chỉ vào.",
+          "review": [
+            "w2-l6/what-does-mean"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Bạn nghe câu mẫu, thu âm câu của mình, rồi nghe lại và so với mẫu."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "read",
+          "prompt": "Đọc địa chỉ trên phong bì này. Bạn đọc đủ các chữ viết tắt.",
+          "tag": "Lan Nguyen|25 Oak St, Apt 3|Houston, TX 77036",
+          "model": "envelope_read",
+          "say": "Lan Nguyen. Twenty-five Oak Street, Apartment three. Houston, Texas, seven seven oh three six.",
+          "focus": "Nghe xem bạn có đọc St thành Street, Apt thành Apartment và TX thành Texas không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "ask",
+          "prompt": "Bạn chỉ vào một ô chưa hiểu và hỏi nghĩa.",
+          "model": "what_mean",
+          "say": "What does that mean?",
+          "focus": "Nghe xem cuối that có âm /t/, và cuối mean có âm /n/ không."
+        },
+        {
+          "type": "speak",
+          "id": "mine",
+          "prompt": "Đọc trọn địa chỉ của bạn như đọc một phong bì gửi cho mình: tên, dòng đường, dòng thành phố.",
+          "model": "envelope_read",
+          "say": "[tên bạn]. [số nhà, tên đường, số căn hộ]. [thành phố, bang, ZIP code].",
+          "focus": "Nghe xem bạn có ngừng giữa ba dòng không.",
+          "check": false
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe một địa chỉ rồi gõ lại, viết số nhà bằng chữ số.",
+          "audio": "r2",
+          "answer": "1905 Park Road",
+          "review": [
+            "w6-l6/road"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "what_mean",
+          "answer": "What does that mean?",
+          "review": [
+            "w2-l6/what-does-mean"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "intro",
+          "prompt": "Gõ dòng thành phố, bang và ZIP code của bạn, như trên phong bì.",
+          "example": "Houston, TX 77036",
+          "pattern": "^[a-z .']+ [a-z]{2} [0-9]{5}$",
+          "patternOk": "Đúng mẫu rồi: thành phố, hai chữ cái của bang, rồi năm chữ số. App không lưu địa chỉ của bạn.",
+          "patternHelp": "Bạn gõ tên thành phố, dấu phẩy, hai chữ cái của bang, rồi năm chữ số của ZIP code. Ví dụ:"
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "avenue",
+      "en": "Avenue",
+      "vi": "đường, đại lộ (viết tắt: Ave)",
+      "audio": "avenue"
+    },
+    {
+      "id": "road",
+      "en": "Road",
+      "vi": "đường (viết tắt: Rd)",
+      "audio": "road"
+    },
+    {
+      "id": "boulevard",
+      "en": "Boulevard",
+      "vi": "đại lộ (viết tắt: Blvd)",
+      "audio": "boulevard"
+    },
+    {
+      "id": "drive",
+      "en": "Drive",
+      "vi": "đường (viết tắt: Dr)",
+      "audio": "drive"
+    },
+    {
+      "id": "unit",
+      "en": "Unit",
+      "vi": "căn, căn hộ (cũng viết #)",
+      "audio": "unit"
+    },
+    {
+      "id": "street-address",
+      "en": "street address",
+      "vi": "số nhà và tên đường",
+      "audio": "street_address"
+    },
+    {
+      "id": "house-number",
+      "en": "house number",
+      "vi": "số nhà",
+      "audio": "house_number"
+    },
+    {
+      "id": "what-mean",
+      "en": "What does that mean?",
+      "vi": "Cái đó nghĩa là gì?",
+      "audio": "what_mean"
+    }
+  ],
+  "canDo": [
+    "Đọc địa chỉ trên phong bì.",
+    "Hiểu St, Ave, Rd, Blvd, Apt và tên bang viết tắt.",
+    "Điền các ô Street address, City, State, ZIP code."
+  ],
+  "realTask": "Hôm nay, bạn lấy một lá thư gửi tới nhà mình và đọc to địa chỉ trên phong bì, đọc đủ các chữ viết tắt. Bạn làm một tấm thẻ ghi họ tên, địa chỉ và số điện thoại bằng tiếng Anh, rồi để trong ví."
+}

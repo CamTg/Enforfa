@@ -1,0 +1,801 @@
+{
+  "id": "w11-l1",
+  "title": "What do you do?",
+  "goal": "Hết bài này, bạn hỏi được nghề của người khác với What do you do?, và nói được nghề của mình với I'm a cook. hoặc hoàn cảnh của mình với I'm a student. I'm retired.",
+  "speakers": {
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "anna": {
+      "name": "Anna",
+      "voice": "af_sarah"
+    }
+  },
+  "audio": {
+    "d1": {
+      "text": "Hi. I'm Anna. I live in apartment five.",
+      "voice": "af_sarah"
+    },
+    "d2": {
+      "text": "Hi, Anna. I'm Lan. Nice to meet you.",
+      "voice": "af_heart",
+      "ipa": "hˈaɪ, ˈænə. aɪm lˈɑːn. nˈaɪs tə mˈiːt juː."
+    },
+    "d3": {
+      "text": "Nice to meet you too. What do you do, Lan?",
+      "voice": "af_sarah",
+      "contour": "fall",
+      "ipa": "nˈaɪs tə mˈiːt juː tˈuː. wˌʌt dˈuː juː dˈuː, lˈɑːn?"
+    },
+    "d4": {
+      "text": "I'm a cook. And you?",
+      "voice": "af_heart",
+      "contour": "rise"
+    },
+    "d5": {
+      "text": "I'm a nurse.",
+      "voice": "af_sarah"
+    },
+    "cook": {
+      "text": "cook",
+      "voice": "af_bella",
+      "ipa": "kˈʊk."
+    },
+    "nurse": {
+      "text": "nurse",
+      "voice": "af_bella",
+      "ipa": "nˈɜːs."
+    },
+    "cashier": {
+      "text": "cashier",
+      "voice": "af_bella",
+      "ipa": "kæʃˈɪɹ."
+    },
+    "driver": {
+      "text": "driver",
+      "voice": "af_bella",
+      "ipa": "dɹˈaɪvɚ."
+    },
+    "teacher": {
+      "text": "teacher",
+      "voice": "af_bella",
+      "ipa": "tˈiːtʃɚ."
+    },
+    "student": {
+      "text": "student",
+      "voice": "af_bella",
+      "ipa": "stˈuːdənt."
+    },
+    "job": {
+      "text": "job",
+      "voice": "af_bella",
+      "ipa": "dʒˈɑːb."
+    },
+    "what_do": {
+      "text": "What do you do?",
+      "voice": "af_sarah",
+      "contour": "fall"
+    },
+    "im_a_cook": {
+      "text": "I'm a cook.",
+      "voice": "af_heart"
+    },
+    "im_a_nurse": {
+      "text": "I'm a nurse.",
+      "voice": "af_sarah"
+    },
+    "and_you": {
+      "text": "And you?",
+      "voice": "af_heart",
+      "contour": "rise"
+    },
+    "nail_tech": {
+      "text": "I'm a nail technician.",
+      "voice": "af_heart"
+    },
+    "housekeeper": {
+      "text": "I'm a housekeeper.",
+      "voice": "af_heart"
+    },
+    "im_an": {
+      "text": "I'm an office worker.",
+      "voice": "af_sarah"
+    },
+    "retired": {
+      "text": "I'm retired.",
+      "voice": "af_sarah"
+    },
+    "homemaker": {
+      "text": "I'm a homemaker.",
+      "voice": "af_heart"
+    },
+    "looking": {
+      "text": "I'm looking for a job.",
+      "voice": "af_heart"
+    },
+    "im_a_student": {
+      "text": "I'm a student.",
+      "voice": "af_heart"
+    },
+    "hes_a": {
+      "text": "He's a driver.",
+      "voice": "af_heart"
+    },
+    "shes_a": {
+      "text": "She's a teacher.",
+      "voice": "af_heart"
+    },
+    "a1": {
+      "text": "I'm a cashier.",
+      "voice": "am_michael"
+    },
+    "a2": {
+      "text": "She's a nurse.",
+      "voice": "af_heart"
+    },
+    "a4": {
+      "text": "My husband is a cook.",
+      "voice": "af_sarah"
+    },
+    "m_me": {
+      "text": "I'm a cook. And you?",
+      "voice": "af_heart",
+      "contour": "rise"
+    },
+    "a4x": {
+      "text": "My husband is a driver.",
+      "voice": "af_heart"
+    },
+    "q_husband": {
+      "text": "What does your husband do?",
+      "voice": "af_sarah",
+      "contour": "fall"
+    },
+    "q_nurse": {
+      "text": "Are you a nurse?",
+      "voice": "af_sarah",
+      "contour": "rise"
+    },
+    "no_cook": {
+      "text": "No, I'm not. I'm a cook.",
+      "voice": "af_heart"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Lan gặp người hàng xóm",
+          "body": [
+            "Một người mới chuyển tới khu nhà của Lan và gõ cửa chào. Bạn nghe đoạn hội thoại ba lượt. Hai câu chào đầu là của tuần 1."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Người hàng xóm mới, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "anna",
+              "audio": "d1",
+              "chunks": [
+                {
+                  "en": "Hi.",
+                  "vi": "chào chị."
+                },
+                {
+                  "en": "I'm Anna.",
+                  "vi": "tôi là Anna."
+                },
+                {
+                  "en": "I live in",
+                  "vi": "tôi sống ở"
+                },
+                {
+                  "en": "apartment five.",
+                  "vi": "căn hộ số năm."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "chunks": [
+                {
+                  "en": "Hi, Anna.",
+                  "vi": "chào Anna."
+                },
+                {
+                  "en": "I'm Lan.",
+                  "vi": "tôi là Lan."
+                },
+                {
+                  "en": "Nice to meet you.",
+                  "vi": "rất vui được gặp chị."
+                }
+              ]
+            },
+            {
+              "speaker": "anna",
+              "audio": "d3",
+              "chunks": [
+                {
+                  "en": "Nice to meet you too.",
+                  "vi": "tôi cũng rất vui được gặp chị."
+                },
+                {
+                  "en": "What do you do,",
+                  "vi": "chị làm nghề gì,"
+                },
+                {
+                  "en": "Lan?",
+                  "vi": "Lan?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "chunks": [
+                {
+                  "en": "I'm a cook.",
+                  "vi": "tôi là đầu bếp."
+                },
+                {
+                  "en": "And you?",
+                  "vi": "còn chị?"
+                }
+              ]
+            },
+            {
+              "speaker": "anna",
+              "audio": "d5",
+              "chunks": [
+                {
+                  "en": "I'm a nurse.",
+                  "vi": "tôi là y tá."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Người hàng xóm mới, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "anna",
+              "audio": "d1",
+              "vi": "Chào chị. Tôi là Anna. Tôi ở căn hộ số năm."
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "vi": "Chào Anna. Tôi là Lan. Rất vui được gặp chị."
+            },
+            {
+              "speaker": "anna",
+              "audio": "d3",
+              "vi": "Tôi cũng rất vui được gặp chị. Chị làm nghề gì vậy, Lan?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "vi": "Tôi làm đầu bếp. Còn chị?"
+            },
+            {
+              "speaker": "anna",
+              "audio": "d5",
+              "vi": "Tôi làm y tá."
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Người hàng xóm mới, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "anna",
+              "audio": "d1"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2"
+            },
+            {
+              "speaker": "anna",
+              "audio": "d3"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4"
+            },
+            {
+              "speaker": "anna",
+              "audio": "d5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoc",
+      "title": "Học",
+      "steps": [
+        {
+          "type": "text",
+          "title": "What do you do?",
+          "body": [
+            "{{what_do|Bạn làm nghề gì?}} Câu này hỏi về công việc, dù trong câu không có từ job hay work. Người Mỹ rất hay hỏi câu này khi mới quen.",
+            "Nó không có nghĩa là \"bạn đang làm gì đấy\". Câu hỏi về việc đang làm lúc này là What are you doing?, bạn sẽ học sau.",
+            "{{job|công việc, nghề}} là từ bạn đã gặp ở tuần 2."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "I'm a…",
+          "body": [
+            "Bạn đáp bằng I'm a cộng với tên nghề: {{im_a_cook|Tôi là đầu bếp.}} {{im_a_nurse|Tôi là y tá.}}",
+            "Tiếng Việt nói \"tôi làm đầu bếp\", không có gì đứng trước tên nghề. Tiếng Anh cần a ở đó, và người Việt rất hay quên. I'm cook là câu sai mà người nghe nhận ra ngay.",
+            "Trước tên nghề bắt đầu bằng nguyên âm, a đổi thành an như ở tuần 2: {{im_an|Tôi là nhân viên văn phòng.}}"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Sáu nghề",
+          "body": [
+            "{{cook}}, {{nurse}}, {{cashier}}, {{driver}}, {{teacher}}, {{student}}.",
+            "Thêm hai nghề nhiều người Việt ở Mỹ làm: {{nail_tech|Tôi là thợ làm móng.}} {{housekeeper|Tôi là người dọn phòng, dọn nhà.}}",
+            "Nếu nghề của bạn không có ở đây, bạn tra từ điển hoặc hỏi một người biết tiếng Anh, rồi ghi lại để dùng trong cả tuần này."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Khi bạn không đi làm",
+          "body": [
+            "Câu hỏi What do you do? vẫn có câu đáp: {{im_a_student|Tôi là học viên.}} {{homemaker|Tôi ở nhà nội trợ.}} {{retired|Tôi đã nghỉ hưu.}} {{looking|Tôi đang tìm việc.}}",
+            "Retired không có a đứng trước, vì nó là từ tả chứ không phải tên một nghề."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "And you?",
+          "body": [
+            "Sau khi trả lời, bạn hỏi lại bằng {{and_you|Còn bạn?}}, câu bạn đã dùng sau How are you? ở tuần 1. Giọng đi lên. Hỏi lại như vậy là phép lịch sự, và nó giữ cho cuộc trò chuyện tiếp tục."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Nói về người khác",
+          "body": [
+            "Với he và she: {{hes_a|Anh ấy là tài xế.}} {{shes_a|Cô ấy là giáo viên.}}"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luyen",
+      "title": "Luyện",
+      "steps": [
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn nghĩa của từ ấy.",
+          "audio": "cashier",
+          "layout": "row",
+          "options": [
+            {
+              "text": "y tá"
+            },
+            {
+              "text": "tài xế"
+            },
+            {
+              "text": "thu ngân",
+              "correct": true
+            }
+          ],
+          "explain": "cashier là thu ngân.",
+          "review": [
+            "w11-l1/cashier"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn nghĩa của từ ấy.",
+          "audio": "teacher",
+          "layout": "row",
+          "options": [
+            {
+              "text": "giáo viên",
+              "correct": true
+            },
+            {
+              "text": "học viên"
+            },
+            {
+              "text": "đầu bếp"
+            }
+          ],
+          "explain": "teacher là giáo viên.",
+          "review": [
+            "w11-l1/teacher"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn ý đúng.",
+          "audio": "a1",
+          "options": [
+            {
+              "text": "Người nói là thu ngân.",
+              "correct": true
+            },
+            {
+              "text": "Người nói là đầu bếp."
+            },
+            {
+              "text": "Người nói là tài xế."
+            }
+          ],
+          "explain": "I'm a cashier.",
+          "review": [
+            "w11-l1/cashier"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn ý đúng.",
+          "audio": "a2",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Anh ấy là y tá."
+            },
+            {
+              "text": "Cô ấy là y tá.",
+              "correct": true
+            },
+            {
+              "text": "Cô ấy là giáo viên."
+            }
+          ],
+          "explain": "She's a nurse.",
+          "review": [
+            "w11-l1/nurse",
+            "w7-l3/shes"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn ý đúng.",
+          "audio": "a4",
+          "options": [
+            {
+              "text": "Người nói là đầu bếp."
+            },
+            {
+              "text": "Chồng người nói là đầu bếp.",
+              "correct": true
+            },
+            {
+              "text": "Chồng người nói là tài xế."
+            }
+          ],
+          "explain": "My husband is a cook.",
+          "review": [
+            "w11-l1/cook",
+            "w7-l1/husband"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Câu nào đúng?",
+          "layout": "row",
+          "options": [
+            {
+              "text": "I'm cook."
+            },
+            {
+              "text": "I'm a cook.",
+              "correct": true
+            },
+            {
+              "text": "I a cook."
+            }
+          ],
+          "explain": "Trước tên nghề cần có a: I'm a cook.",
+          "review": [
+            "w11-l1/im-a"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Chọn a hay an: I'm ___ office worker.",
+          "layout": "row",
+          "options": [
+            {
+              "text": "a"
+            },
+            {
+              "text": "an",
+              "correct": true
+            }
+          ],
+          "explain": "office bắt đầu bằng một nguyên âm: an.",
+          "review": [
+            "w11-l1/im-a"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu hỏi rồi chọn câu đáp hợp với câu ấy.",
+          "audio": "what_do",
+          "options": [
+            {
+              "text": "I'm fine, thanks."
+            },
+            {
+              "text": "I'm a student.",
+              "correct": true
+            },
+            {
+              "text": "I'm from Vietnam."
+            }
+          ],
+          "explain": "What do you do? hỏi nghề nghiệp.",
+          "review": [
+            "w11-l1/what-do"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn đã nghỉ hưu. Bạn đáp câu What do you do? thế nào?",
+          "layout": "row",
+          "options": [
+            {
+              "text": "I'm a retired."
+            },
+            {
+              "text": "I'm tired."
+            },
+            {
+              "text": "I'm retired.",
+              "correct": true
+            }
+          ],
+          "explain": "retired là từ tả, không có a đứng trước.",
+          "review": [
+            "w11-l1/retired"
+          ]
+        },
+        {
+          "type": "order",
+          "prompt": "Bấm lần lượt các chữ để xếp thành câu \"Bạn làm nghề gì?\"",
+          "words": [
+            "do",
+            "What",
+            "you",
+            "do"
+          ],
+          "answer": [
+            "What",
+            "do",
+            "you",
+            "do"
+          ],
+          "audio": "what_do",
+          "gloss": "Bạn làm nghề gì?",
+          "review": [
+            "w11-l1/what-do"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Bạn nói về công việc thật của mình. Câu mẫu là của Lan, để bạn nghe nhịp của câu."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "me",
+          "prompt": "Anna hỏi bạn làm nghề gì. Bạn trả lời thật, rồi hỏi lại.",
+          "ask": "what_do",
+          "model": "m_me",
+          "say": "I'm [a / an] [nghề của bạn]. And you?",
+          "focus": "Nghe xem bạn có nói a hoặc an trước tên nghề không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "ask",
+          "prompt": "Hỏi một người mới quen xem họ làm nghề gì.",
+          "model": "what_do",
+          "say": "What do you do?",
+          "focus": "Nghe xem giọng bạn có đi xuống ở cuối câu không."
+        },
+        {
+          "type": "speak",
+          "id": "other",
+          "prompt": "Nói nghề của một người trong gia đình bạn.",
+          "model": "a4x",
+          "say": "My [husband / wife / son…] is [a / an] […].",
+          "focus": "Nghe xem is có âm /z/ ở cuối không.",
+          "check": false
+        },
+        {
+          "type": "quick",
+          "id": "jobs",
+          "prompt": "Đáp nhanh",
+          "context": [
+            "Bây giờ bạn tập đáp ngay, trong vai Lan: Lan là đầu bếp, chồng Lan là tài xế."
+          ],
+          "seconds": 4,
+          "items": [
+            {
+              "ask": "what_do",
+              "model": "im_a_cook",
+              "say": "I'm a cook.",
+              "review": [
+                "w11-l1/im-a"
+              ]
+            },
+            {
+              "ask": "q_husband",
+              "model": "hes_a",
+              "say": "He's a driver.",
+              "review": [
+                "w11-l1/driver"
+              ]
+            },
+            {
+              "ask": "q_nurse",
+              "model": "no_cook",
+              "say": "No, I'm not. I'm a cook.",
+              "review": [
+                "w11-l1/cook"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "what_do",
+          "answer": "What do you do?",
+          "review": [
+            "w11-l1/what-do"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "im_a_cook",
+          "answer": "I'm a cook.",
+          "review": [
+            "w11-l1/im-a"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "a2",
+          "answer": "She's a nurse.",
+          "review": [
+            "w11-l1/nurse"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "intro",
+          "prompt": "Gõ một câu thật về công việc của bạn.",
+          "example": "I'm a cook.",
+          "pattern": "^(i'?m|i am) (an? [a-z ]+|retired|looking for a job)$",
+          "patternOk": "Đúng khuôn rồi. Bạn nhớ câu này cho cả tuần.",
+          "patternHelp": "Bạn bắt đầu bằng I'm a hoặc I'm an, rồi tới tên nghề. Nếu đã nghỉ hưu, bạn gõ I'm retired. Ví dụ:"
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "cook",
+      "en": "cook",
+      "vi": "đầu bếp, người nấu ăn",
+      "audio": "cook"
+    },
+    {
+      "id": "nurse",
+      "en": "nurse",
+      "vi": "y tá, điều dưỡng",
+      "audio": "nurse"
+    },
+    {
+      "id": "cashier",
+      "en": "cashier",
+      "vi": "thu ngân",
+      "audio": "cashier"
+    },
+    {
+      "id": "driver",
+      "en": "driver",
+      "vi": "tài xế",
+      "audio": "driver"
+    },
+    {
+      "id": "teacher",
+      "en": "teacher",
+      "vi": "giáo viên",
+      "audio": "teacher"
+    },
+    {
+      "id": "student",
+      "en": "student",
+      "vi": "học sinh, sinh viên, học viên",
+      "audio": "student"
+    },
+    {
+      "id": "what-do",
+      "en": "What do you do?",
+      "vi": "Bạn làm nghề gì?",
+      "audio": "what_do"
+    },
+    {
+      "id": "im-a",
+      "en": "I'm a cook.",
+      "vi": "Tôi là đầu bếp. (cần có a)",
+      "audio": "im_a_cook"
+    },
+    {
+      "id": "retired",
+      "en": "I'm retired.",
+      "vi": "Tôi đã nghỉ hưu.",
+      "audio": "retired"
+    },
+    {
+      "id": "homemaker",
+      "en": "I'm a homemaker.",
+      "vi": "Tôi ở nhà nội trợ.",
+      "audio": "homemaker"
+    },
+    {
+      "id": "looking",
+      "en": "I'm looking for a job.",
+      "vi": "Tôi đang tìm việc.",
+      "audio": "looking"
+    },
+    {
+      "id": "nail-tech",
+      "en": "I'm a nail technician.",
+      "vi": "Tôi là thợ làm móng.",
+      "audio": "nail_tech"
+    }
+  ],
+  "canDo": [
+    "Hỏi What do you do?",
+    "Nói nghề của mình: I'm a…",
+    "Dùng a hoặc an trước tên nghề.",
+    "Hỏi lại bằng And you?"
+  ],
+  "realTask": "Hôm nay, bạn tìm tên tiếng Anh của đúng công việc mình đang làm, rồi nói to năm lần: I'm a… hoặc I'm an… Nếu bạn không đi làm, bạn chọn một câu hợp với mình trong bài, như I'm a student. hay I'm retired."
+}

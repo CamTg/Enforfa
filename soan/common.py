@@ -12,6 +12,8 @@ SPEAKERS = {
     "minh": {"name": "Minh", "voice": MINH},
     "staff": {"name": "Nhân viên", "voice": STAFF},
     "boss": {"name": "Quản lý", "voice": BOSS},
+    "dispatcher": {"name": "Tổng đài 911", "voice": BOSS},
+    "anna": {"name": "Anna", "voice": "af_sarah"},
 }
 VOICE_OF = {k: v["voice"] for k, v in SPEAKERS.items()}
 
@@ -23,7 +25,7 @@ SELECT = json.load(open(os.path.join(HERE, "giong.json")))
 # Phiên âm của những câu có tên Lan, Minh, Nguyen, để máy đọc tên theo cách đã chọn ở tuần 1.
 TEN_PATH = os.path.join(HERE, "ten.json")
 TEN = json.load(open(TEN_PATH))
-NAME = re.compile(r"\b(Lan|Nguyen|Minh)\b")
+NAME = re.compile(r"\b(Lan|Nguyen|Minh|Nam|Mai|Huy)\b")
 
 
 def name_ipa(text):
@@ -35,11 +37,62 @@ def name_ipa(text):
             raise SystemExit(f"Câu {text!r} có tên riêng mà chưa có trong soan/ten.json. Cài kokoro-onnx rồi chạy lại.")
         models = os.environ.get("ENFORFA_MODELS", os.path.expanduser("~/tts/models"))
         k = Kokoro(os.path.join(models, "kokoro-v1.0.onnx"), os.path.join(models, "voices-v1.0.bin"))
-        spoken = NAME.sub(lambda m: {"Lan": "Lahn", "Nguyen": "Win", "Minh": "Min"}[m.group()], text)
-        TEN[text] = k.tokenizer.phonemize(spoken, "en-us").replace("wˈɪn", "ŋwˈɪn")
+        spoken = NAME.sub(lambda m: {"Lan": "Lahn", "Nguyen": "Win", "Minh": "Min", "Nam": "Nahm", "Mai": "My", "Huy": "Hwee"}[m.group()], text)
+        TEN[text] = k.tokenizer.phonemize(spoken, "en-us").replace("wˈɪn", "ŋwˈɪn").replace("ˈeɪtʃwˈiː", "hwˈiː")
         with open(TEN_PATH, "w") as f:
             json.dump(TEN, f, ensure_ascii=False, indent=1); f.write("\n")
     return TEN[text]
+
+
+STAFF_PATH = os.path.join(HERE, "staff.json")
+STAFF_IPA = json.load(open(STAFF_PATH)) if os.path.exists(STAFF_PATH) else {}
+
+
+def staff_ipa(text):
+    """Phiên âm một câu kể của giọng af_jessica, bỏ dấu câu cuối.
+
+    Giọng này thêm một âm "s" khi câu kết thúc bằng một phụ âm hữu thanh rồi tới dấu chấm
+    (five thành "fives", a.m. thành "a.m.s"). Bỏ dấu câu cuối trong phiên âm thì hết.
+    Câu mới thì cần Kokoro để tạo, rồi được ghi vào staff.json.
+    """
+    if text not in STAFF_IPA:
+        try:
+            from kokoro_onnx import Kokoro
+        except ImportError:
+            raise SystemExit(f"Câu {text!r} chưa có trong soan/staff.json. Cài kokoro-onnx rồi chạy lại.")
+        models = os.environ.get("ENFORFA_MODELS", os.path.expanduser("~/tts/models"))
+        k = Kokoro(os.path.join(models, "kokoro-v1.0.onnx"), os.path.join(models, "voices-v1.0.bin"))
+        STAFF_IPA[text] = k.tokenizer.phonemize(text, "en-us")
+        with open(STAFF_PATH, "w") as f:
+            json.dump(STAFF_IPA, f, ensure_ascii=False, indent=1); f.write("\n")
+    return STAFF_IPA[text]
+
+
+TEEN_PATH = os.path.join(HERE, "teen.json")
+TEEN = json.load(open(TEEN_PATH)) if os.path.exists(TEEN_PATH) else {}
+TEENS = ["thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen"]
+
+
+def teen_ipa(text):
+    """Phiên âm một câu, với các số có teen nhấn ở teen (Kokoro tự đọc thì nhấn âm tiết đầu).
+
+    Dùng cho câu mà số có teen đứng cuối cụm hay được đem so với số tròn chục.
+    Câu mới thì cần Kokoro để tạo, rồi được ghi vào teen.json.
+    """
+    if text not in TEEN:
+        try:
+            from kokoro_onnx import Kokoro
+        except ImportError:
+            raise SystemExit(f"Câu {text!r} chưa có trong soan/teen.json. Cài kokoro-onnx rồi chạy lại.")
+        models = os.environ.get("ENFORFA_MODELS", os.path.expanduser("~/tts/models"))
+        k = Kokoro(os.path.join(models, "kokoro-v1.0.onnx"), os.path.join(models, "voices-v1.0.bin"))
+        out = k.tokenizer.phonemize(text, "en-us")
+        for w in TEENS:
+            out = out.replace(k.tokenizer.phonemize(w, "en-us"), IPA[w])
+        TEEN[text] = out
+        with open(TEEN_PATH, "w") as f:
+            json.dump(TEEN, f, ensure_ascii=False, indent=1); f.write("\n")
+    return TEEN[text]
 
 
 class Lesson:
@@ -56,6 +109,7 @@ class Lesson:
     # ---- âm thanh ----
     def say(self, id, text, who="lan", **kw):
         """Một câu hay cụm từ."""
+        if kw.pop("teen", False): kw["ipa"] = teen_ipa(text)
         self.audio[id] = {"text": text, "voice": VOICE_OF.get(who, who), **kw}
         return id
 
@@ -89,6 +143,19 @@ class Lesson:
         self.audio[id] = {"text": f"{a}, {b}, {a}, {b}.", "voice": va, "spell": [pa, pb, pa, pb], "gap": 0.45}
         if voice:  # một giọng đọc rõ cả hai từ ở dạng đứng riêng
             self.audio[id].update(voice=voice, spell=[ia + ".", ib + ".", ia + ".", ib + "."])
+        return id
+
+    def seq(self, id, words, voice="af_bella", gap=0.35):
+        """Một dãy từ đọc rời từng từ rồi nối lại, cho câu mẫu của bài phát âm.
+
+        Từ nào chon_giong.py đã chọn cách cắt riêng cho giọng này thì dùng cách ấy.
+        """
+        parts = []
+        for w in words:
+            ipa = IPA[w.lower()]
+            v, m = (SELECT.get(f"{w}|{ipa}") or {"main": [voice, "word"]})["main"]
+            parts.append(ipa + "." if (m == "word" or v != voice) else {"ipa": ipa, "word": w.lower(), "cut": m})
+        self.audio[id] = {"text": ", ".join(words) + ".", "voice": voice, "spell": parts, "gap": gap}
         return id
 
     # ---- phần và bước ----
@@ -143,6 +210,12 @@ class Lesson:
         for spec in self.audio.values():
             if "ipa" not in spec and "spell" not in spec and NAME.search(spec["text"]):
                 spec["ipa"] = name_ipa(spec["text"])
+            # Kokoro đọc "Excuse me" với excuse là danh từ (/s/ cuối). Sửa thành động từ (/z/).
+            if "spell" not in spec and re.search(r"\bexcuse me\b", spec["text"], re.I):
+                spec["ipa"] = (spec["ipa"] if "ipa" in spec else staff_ipa(spec["text"])).replace("ɛkskjˈuːs mˌiː", "ɛkskjˈuːz mˌiː")
+            # Từ tuần 4: câu kể của giọng af_jessica luôn đọc theo phiên âm không có dấu câu cuối (xem staff_ipa).
+            if int(w[1:]) >= 4 and spec["voice"] == STAFF and "spell" not in spec and spec["text"].rstrip()[-1] in ".!":
+                spec["ipa"] = (spec["ipa"] if "ipa" in spec else staff_ipa(spec["text"])).rstrip(".!")
         with open(path, "w") as f:
             json.dump(d, f, ensure_ascii=False, indent=2); f.write("\n")
         print(d["id"], "bước", sum(len(p["steps"]) for p in self.parts), "âm", len(self.audio), "thẻ", len(self.cards), "không dùng", unused)
@@ -203,6 +276,14 @@ def number(audio, answer, prompt="Nghe rồi gõ lại bằng chữ số.", revi
     if review: d["review"] = review
     if vary: d["vary"] = True
     return d
+
+def clock(audio, answer, prompt="Nghe rồi gõ lại giờ bằng chữ số.", review=None, vary=False, note="Bạn gõ 7:30 hay 730 đều được."):
+    """Nghe một giờ rồi gõ bằng chữ số. answer viết như 7:30."""
+    return number(audio, answer, prompt=prompt, review=review, vary=vary, note=note)
+
+def datenum(audio, answer, prompt="Nghe một ngày rồi gõ lại bằng chữ số, tháng trước, ngày sau.", review=None, note="Bạn gõ 5/3 hay 05/03 đều được."):
+    """Nghe một ngày rồi gõ theo kiểu Mỹ, tháng/ngày hoặc tháng/ngày/năm. answer viết như 5/3 hay 05/03/1990."""
+    return number(audio, answer, prompt=prompt, review=review, note=note)
 
 def quick(id, context, items, seconds=4):
     """Đáp nhanh. items: (câu hỏi, câu trả lời mẫu, chữ của câu trả lời, [thẻ ôn], [ghi chú về câu hỏi])."""

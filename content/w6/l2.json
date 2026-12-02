@@ -1,0 +1,1169 @@
+{
+  "id": "w6-l2",
+  "title": "Hai, ba phụ âm đầu từ",
+  "goal": "Hết bài này, bạn đọc được street, state, stop, school mà không bỏ âm /s/ và không chen nguyên âm vào giữa, và nghe ra top với stop.",
+  "speakers": {
+    "doc": {
+      "name": "",
+      "voice": "af_heart"
+    },
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "minh": {
+      "name": "Minh",
+      "voice": "am_michael"
+    }
+  },
+  "listenNote": "Một đoạn hội thoại ngắn nghe ba lượt, tám từ có cụm phụ âm đầu và bốn cặp từ",
+  "audio": {
+    "d1": {
+      "text": "Stop! This is my street.",
+      "voice": "am_michael"
+    },
+    "d2": {
+      "text": "Oak Street?",
+      "voice": "af_heart",
+      "contour": "rise"
+    },
+    "d3": {
+      "text": "Yes. The store is on my street.",
+      "voice": "am_michael"
+    },
+    "d4": {
+      "text": "And the school?",
+      "voice": "af_heart",
+      "contour": "rise"
+    },
+    "d5": {
+      "text": "The school is on State Street.",
+      "voice": "am_michael"
+    },
+    "street": {
+      "text": "street",
+      "voice": "af_bella",
+      "ipa": "stɹˈiːt."
+    },
+    "street__2": {
+      "text": "street",
+      "voice": "am_michael",
+      "ipa": "stɹˈiːt."
+    },
+    "street__3": {
+      "text": "street",
+      "voice": "af_sarah",
+      "ipa": "stɹˈiːt."
+    },
+    "street__4": {
+      "text": "street",
+      "voice": "am_adam",
+      "ipa": "stɹˈiːt."
+    },
+    "state": {
+      "text": "state",
+      "voice": "af_bella",
+      "ipa": "stˈeɪt."
+    },
+    "state__2": {
+      "text": "state",
+      "voice": "af_heart",
+      "ipa": "stˈeɪt."
+    },
+    "state__3": {
+      "text": "state",
+      "voice": "am_fenrir",
+      "ipa": "stˈeɪt."
+    },
+    "stop": {
+      "text": "stop",
+      "voice": "af_bella",
+      "ipa": "stˈɑːp."
+    },
+    "store": {
+      "text": "store",
+      "voice": "af_bella",
+      "ipa": "stˈɔːɹ."
+    },
+    "store__2": {
+      "text": "store",
+      "voice": "am_michael",
+      "ipa": "stˈɔːɹ."
+    },
+    "store__3": {
+      "text": "store",
+      "voice": "af_sarah",
+      "ipa": "stˈɔːɹ."
+    },
+    "store__4": {
+      "text": "store",
+      "voice": "am_adam",
+      "ipa": "stˈɔːɹ."
+    },
+    "speak": {
+      "text": "speak",
+      "voice": "af_bella",
+      "ipa": "spˈiːk."
+    },
+    "speak__2": {
+      "text": "speak",
+      "voice": "af_sarah",
+      "ipa": "spˈiːk."
+    },
+    "speak__3": {
+      "text": "speak",
+      "voice": "am_adam",
+      "ipa": "spˈiːk."
+    },
+    "speak__4": {
+      "text": "speak",
+      "voice": "af_heart",
+      "ipa": "spˈiːk."
+    },
+    "spell": {
+      "text": "spell",
+      "voice": "af_bella",
+      "ipa": "spˈɛl."
+    },
+    "spell__2": {
+      "text": "spell",
+      "voice": "am_michael",
+      "ipa": "spˈɛl."
+    },
+    "spell__3": {
+      "text": "spell",
+      "voice": "af_sarah",
+      "ipa": "spˈɛl."
+    },
+    "spell__4": {
+      "text": "spell",
+      "voice": "am_adam",
+      "ipa": "spˈɛl."
+    },
+    "school": {
+      "text": "school",
+      "voice": "af_bella",
+      "ipa": "skˈuːl."
+    },
+    "stay": {
+      "text": "stay",
+      "voice": "af_bella",
+      "ipa": "stˈeɪ."
+    },
+    "stay__2": {
+      "text": "stay",
+      "voice": "am_michael",
+      "ipa": "stˈeɪ."
+    },
+    "stay__3": {
+      "text": "stay",
+      "voice": "af_sarah",
+      "ipa": "stˈeɪ."
+    },
+    "stay__4": {
+      "text": "stay",
+      "voice": "am_adam",
+      "ipa": "stˈeɪ."
+    },
+    "top": {
+      "text": "top",
+      "voice": "af_bella",
+      "ipa": "tˈɑːp."
+    },
+    "top__2": {
+      "text": "top",
+      "voice": "am_michael",
+      "ipa": "tˈɑːp."
+    },
+    "top__3": {
+      "text": "top",
+      "voice": "af_sarah",
+      "ipa": "tˈɑːp."
+    },
+    "top__4": {
+      "text": "top",
+      "voice": "af_heart",
+      "ipa": "tˈɑːp."
+    },
+    "p_top": {
+      "text": "top, stop, top, stop.",
+      "voice": "af_bella",
+      "spell": [
+        "tˈɑːp.",
+        "stˈɑːp.",
+        "tˈɑːp.",
+        "stˈɑːp."
+      ],
+      "gap": 0.45
+    },
+    "tore": {
+      "text": "tore",
+      "voice": "af_bella",
+      "ipa": "tˈɔːɹ."
+    },
+    "p_tore": {
+      "text": "tore, store, tore, store.",
+      "voice": "af_bella",
+      "spell": [
+        "tˈɔːɹ.",
+        "stˈɔːɹ.",
+        "tˈɔːɹ.",
+        "stˈɔːɹ."
+      ],
+      "gap": 0.45
+    },
+    "cool": {
+      "text": "cool",
+      "voice": "af_bella",
+      "ipa": "kˈuːl."
+    },
+    "cool__2": {
+      "text": "cool",
+      "voice": "am_michael",
+      "ipa": "kˈuːl."
+    },
+    "cool__3": {
+      "text": "cool",
+      "voice": "af_sarah",
+      "ipa": "kˈuːl."
+    },
+    "cool__4": {
+      "text": "cool",
+      "voice": "am_adam",
+      "ipa": "kˈuːl."
+    },
+    "p_cool": {
+      "text": "cool, school, cool, school.",
+      "voice": "af_bella",
+      "spell": [
+        "kˈuːl.",
+        "skˈuːl.",
+        "kˈuːl.",
+        "skˈuːl."
+      ],
+      "gap": 0.45
+    },
+    "pill": {
+      "text": "pill",
+      "voice": "af_bella",
+      "ipa": "pˈɪl."
+    },
+    "pill__2": {
+      "text": "pill",
+      "voice": "am_michael",
+      "ipa": "pˈɪl."
+    },
+    "pill__3": {
+      "text": "pill",
+      "voice": "af_sarah",
+      "ipa": "pˈɪl."
+    },
+    "pill__4": {
+      "text": "pill",
+      "voice": "am_adam",
+      "ipa": "pˈɪl."
+    },
+    "spill": {
+      "text": "spill",
+      "voice": "af_bella",
+      "ipa": "spˈɪl."
+    },
+    "spill__2": {
+      "text": "spill",
+      "voice": "am_michael",
+      "ipa": "spˈɪl."
+    },
+    "spill__3": {
+      "text": "spill",
+      "voice": "af_sarah",
+      "ipa": "spˈɪl."
+    },
+    "spill__4": {
+      "text": "spill",
+      "voice": "am_adam",
+      "ipa": "spˈɪl."
+    },
+    "p_pill": {
+      "text": "pill, spill, pill, spill.",
+      "voice": "af_bella",
+      "spell": [
+        "pˈɪl.",
+        "spˈɪl.",
+        "pˈɪl.",
+        "spˈɪl."
+      ],
+      "gap": 0.45
+    },
+    "oak_street": {
+      "text": "Oak Street",
+      "voice": "af_heart"
+    },
+    "my_street": {
+      "text": "This is my street.",
+      "voice": "am_michael"
+    },
+    "state_street": {
+      "text": "State Street",
+      "voice": "af_heart"
+    },
+    "four": {
+      "text": "four",
+      "voice": "af_bella",
+      "ipa": "fˈɔːɹ."
+    },
+    "late": {
+      "text": "late",
+      "voice": "af_bella",
+      "ipa": "lˈeɪt."
+    },
+    "late__2": {
+      "text": "late",
+      "voice": "am_michael",
+      "ipa": "lˈeɪt."
+    },
+    "late__3": {
+      "text": "late",
+      "voice": "af_sarah",
+      "ipa": "lˈeɪt."
+    },
+    "late__4": {
+      "text": "late",
+      "voice": "am_adam",
+      "ipa": "lˈeɪt."
+    },
+    "thirty": {
+      "text": "thirty",
+      "voice": "af_bella",
+      "ipa": "θˈɜːɾi."
+    },
+    "thirty__2": {
+      "text": "thirty",
+      "voice": "am_michael",
+      "ipa": "θˈɜːɾi."
+    },
+    "thirty__3": {
+      "text": "thirty",
+      "voice": "af_sarah",
+      "ipa": "θˈɜːɾi."
+    },
+    "thirty__4": {
+      "text": "thirty",
+      "voice": "am_adam",
+      "ipa": "θˈɜːɾi."
+    },
+    "half": {
+      "text": "half",
+      "voice": "af_sarah",
+      "ipa": "hˈæf."
+    },
+    "half__2": {
+      "text": "half",
+      "voice": "am_adam",
+      "ipa": "hˈæf."
+    },
+    "half__3": {
+      "text": "half",
+      "voice": "am_fenrir",
+      "ipa": "hˈæf."
+    },
+    "m_st": {
+      "text": "stop, store, state, stay.",
+      "voice": "af_heart"
+    },
+    "m_sp": {
+      "text": "speak, spell, school.",
+      "voice": "af_heart"
+    },
+    "m_street": {
+      "text": "tree, street. Oak Street.",
+      "voice": "af_heart"
+    },
+    "m_sent": {
+      "text": "The store is on my street.",
+      "voice": "af_heart"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Minh chỉ đường",
+          "body": [
+            "Minh và Lan đi xe về nhà Minh. Bạn nghe đoạn hội thoại ba lượt, rồi nghe tám từ có cụm phụ âm đầu và bốn cặp từ. Khi nghe, bạn để ý tiếng xì của /s/ ở đầu mỗi từ.",
+            "Ở phần các cặp từ, bạn bấm Nghe cả đoạn để nghe từng cặp đọc theo thứ tự A, B, A, B."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Đường nhà tôi, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "d1",
+              "chunks": [
+                {
+                  "en": "Stop!",
+                  "vi": "dừng lại!"
+                },
+                {
+                  "en": "This is",
+                  "vi": "đây là"
+                },
+                {
+                  "en": "my street.",
+                  "vi": "đường nhà tôi."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "chunks": [
+                {
+                  "en": "Oak Street?",
+                  "vi": "đường Oak à?"
+                }
+              ]
+            },
+            {
+              "speaker": "minh",
+              "audio": "d3",
+              "chunks": [
+                {
+                  "en": "Yes.",
+                  "vi": "ừ."
+                },
+                {
+                  "en": "The store",
+                  "vi": "cửa hàng"
+                },
+                {
+                  "en": "is on my street.",
+                  "vi": "nằm trên đường nhà tôi."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "chunks": [
+                {
+                  "en": "And the school?",
+                  "vi": "còn trường học?"
+                }
+              ]
+            },
+            {
+              "speaker": "minh",
+              "audio": "d5",
+              "chunks": [
+                {
+                  "en": "The school",
+                  "vi": "trường học"
+                },
+                {
+                  "en": "is on State Street.",
+                  "vi": "nằm trên đường State."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Đường nhà tôi, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "d1",
+              "vi": "Dừng lại! Đây là đường nhà tôi."
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "vi": "Đường Oak à?"
+            },
+            {
+              "speaker": "minh",
+              "audio": "d3",
+              "vi": "Ừ. Cửa hàng nằm trên đường nhà tôi."
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "vi": "Còn trường học?"
+            },
+            {
+              "speaker": "minh",
+              "audio": "d5",
+              "vi": "Trường học nằm trên đường State."
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Đường nhà tôi, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "d1"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2"
+            },
+            {
+              "speaker": "minh",
+              "audio": "d3"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4"
+            },
+            {
+              "speaker": "minh",
+              "audio": "d5"
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Tám từ có cụm phụ âm đầu",
+          "layout": "list",
+          "lines": [
+            {
+              "speaker": "doc",
+              "audio": "street",
+              "chunks": [
+                {
+                  "en": "street",
+                  "vi": "/striːt/ · đường, phố",
+                  "audio": "street"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "state",
+              "chunks": [
+                {
+                  "en": "state",
+                  "vi": "/steɪt/ · bang",
+                  "audio": "state"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "stop",
+              "chunks": [
+                {
+                  "en": "stop",
+                  "vi": "/stɑːp/ · dừng lại",
+                  "audio": "stop"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "store",
+              "chunks": [
+                {
+                  "en": "store",
+                  "vi": "/stɔːr/ · cửa hàng",
+                  "audio": "store"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "speak",
+              "chunks": [
+                {
+                  "en": "speak",
+                  "vi": "/spiːk/ · nói",
+                  "audio": "speak"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "spell",
+              "chunks": [
+                {
+                  "en": "spell",
+                  "vi": "/spɛl/ · đánh vần",
+                  "audio": "spell"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "school",
+              "chunks": [
+                {
+                  "en": "school",
+                  "vi": "/skuːl/ · trường học",
+                  "audio": "school"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "stay",
+              "chunks": [
+                {
+                  "en": "stay",
+                  "vi": "/steɪ/ · ở lại",
+                  "audio": "stay"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Bốn cặp từ",
+          "layout": "pairs",
+          "lines": [
+            {
+              "speaker": "doc",
+              "audio": "p_top",
+              "chunks": [
+                {
+                  "en": "top",
+                  "vi": "không có /s/",
+                  "audio": "top"
+                },
+                {
+                  "en": "stop",
+                  "vi": "có /s/ ở đầu",
+                  "audio": "stop"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_tore",
+              "chunks": [
+                {
+                  "en": "tore",
+                  "vi": "không có /s/",
+                  "audio": "tore"
+                },
+                {
+                  "en": "store",
+                  "vi": "có /s/ ở đầu",
+                  "audio": "store"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_cool",
+              "chunks": [
+                {
+                  "en": "cool",
+                  "vi": "không có /s/",
+                  "audio": "cool"
+                },
+                {
+                  "en": "school",
+                  "vi": "có /s/ ở đầu",
+                  "audio": "school"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "p_pill",
+              "chunks": [
+                {
+                  "en": "pill",
+                  "vi": "không có /s/",
+                  "audio": "pill"
+                },
+                {
+                  "en": "spill",
+                  "vi": "có /s/ ở đầu",
+                  "audio": "spill"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoc",
+      "title": "Học",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Vì sao chỗ này khó",
+          "body": [
+            "Trong tiếng Việt, mỗi âm tiết chỉ mở đầu bằng một phụ âm. Tiếng Anh có nhiều từ mở đầu bằng hai, ba phụ âm đọc liền nhau: {{stop}}, {{school}}, {{street}}.",
+            "Người Việt hay xử lý theo hai cách, và cả hai đều làm người nghe khó hiểu. Cách thứ nhất là bỏ /s/, nên stop nghe thành top: {{p_top}} Cách thứ hai là chen một nguyên âm vào giữa, nên stop thành hai âm tiết."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "/s/ rồi đi thẳng vào âm sau",
+          "body": [
+            "Bạn kéo dài tiếng xì của /s/, như đang ra hiệu im lặng, rồi bật ngay âm tiếp theo mà không mở miệng ra thành nguyên âm ở giữa: {{stop}}, {{store}}, {{state}}, {{stay}}.",
+            "Cả cụm chỉ là phần mở đầu của một âm tiết. stop có một âm tiết, không phải hai."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "sp và sk",
+          "body": [
+            "Cách đọc ấy dùng cho cả /sp/ và /sk/: {{speak}}, {{spell}}, {{school}}.",
+            "Trong school, hai chữ ch đọc là /k/. Bạn đã gặp từ này ở tuần 2, với âm /l/ ở cuối."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Ba phụ âm: street",
+          "body": [
+            "{{street}} mở đầu bằng ba phụ âm, /s/, /t/, /r/. Bạn tập từng bước: đọc tree, rồi thêm tiếng xì ở trước thành street.",
+            "Đây là từ bạn cần mỗi lần nói địa chỉ: {{oak_street|đường Oak}}, {{state_street|đường State}}."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "state",
+          "body": [
+            "{{state|bang}} là đơn vị lớn nhất trong một địa chỉ ở Mỹ, như Texas hay California. Bài 3 sẽ dùng từ này."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luyen",
+      "title": "Luyện",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Ôn tai, rồi tới cụm phụ âm đầu",
+          "body": [
+            "Bốn câu đầu ôn lại các cặp của những tuần trước. Sau đó là các cặp của bài này.",
+            "Mỗi lần mở một câu, bạn nghe một giọng đọc khác nhau."
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "four",
+          "layout": "row",
+          "options": [
+            {
+              "text": "four",
+              "correct": true
+            },
+            {
+              "text": "fourth"
+            }
+          ],
+          "explain": "four không có /θ/ ở cuối.",
+          "review": [
+            "w5-l2/4th"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "late",
+          "layout": "row",
+          "options": [
+            {
+              "text": "late",
+              "correct": true
+            },
+            {
+              "text": "let"
+            }
+          ],
+          "explain": "late có âm /eɪ/ dài.",
+          "review": [
+            "w4-l2/late"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một số rồi chọn số bạn vừa nghe.",
+          "audio": "thirty",
+          "layout": "row",
+          "options": [
+            {
+              "text": "13"
+            },
+            {
+              "text": "30",
+              "correct": true
+            }
+          ],
+          "explain": "thirty là 30: đuôi ngắn, không có /n/.",
+          "review": [
+            "w3-l2/13-30"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "half",
+          "layout": "row",
+          "options": [
+            {
+              "text": "half",
+              "correct": true
+            },
+            {
+              "text": "have"
+            }
+          ],
+          "explain": "half kết thúc bằng /f/.",
+          "review": [
+            "w3-l4/half"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "stop",
+          "layout": "row",
+          "options": [
+            {
+              "text": "top"
+            },
+            {
+              "text": "stop",
+              "correct": true
+            }
+          ],
+          "explain": "stop có tiếng xì của /s/ ở đầu.",
+          "review": [
+            "w6-l2/stop"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "top",
+          "layout": "row",
+          "options": [
+            {
+              "text": "top",
+              "correct": true
+            },
+            {
+              "text": "stop"
+            }
+          ],
+          "explain": "top bắt đầu thẳng bằng /t/, không có /s/.",
+          "review": [
+            "w6-l2/stop"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "store",
+          "layout": "row",
+          "options": [
+            {
+              "text": "tore"
+            },
+            {
+              "text": "store",
+              "correct": true
+            }
+          ],
+          "explain": "store có tiếng xì của /s/ ở đầu.",
+          "review": [
+            "w6-l2/store"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "cool",
+          "layout": "row",
+          "options": [
+            {
+              "text": "cool",
+              "correct": true
+            },
+            {
+              "text": "school"
+            }
+          ],
+          "explain": "cool bắt đầu thẳng bằng /k/, không có /s/.",
+          "review": [
+            "w2-l2/school"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "school",
+          "layout": "row",
+          "options": [
+            {
+              "text": "cool"
+            },
+            {
+              "text": "school",
+              "correct": true
+            }
+          ],
+          "explain": "school có tiếng xì của /s/ ở đầu.",
+          "review": [
+            "w2-l2/school"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn từ bạn vừa nghe.",
+          "audio": "spill",
+          "layout": "row",
+          "options": [
+            {
+              "text": "pill"
+            },
+            {
+              "text": "spill",
+              "correct": true
+            }
+          ],
+          "explain": "spill có tiếng xì của /s/ ở đầu.",
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe hai từ. Hai từ giống nhau hay khác nhau?",
+          "audio": [
+            "tore",
+            "store"
+          ],
+          "layout": "row",
+          "options": [
+            {
+              "text": "Giống"
+            },
+            {
+              "text": "Khác",
+              "correct": true
+            }
+          ],
+          "explain": "Từ đầu là tore, từ sau là store.",
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe hai từ. Hai từ giống nhau hay khác nhau?",
+          "audio": [
+            "stop",
+            "stop"
+          ],
+          "layout": "row",
+          "options": [
+            {
+              "text": "Giống",
+              "correct": true
+            },
+            {
+              "text": "Khác"
+            }
+          ],
+          "explain": "Cả hai lần đều là stop.",
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Từ stop có mấy âm tiết?",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Một",
+              "correct": true
+            },
+            {
+              "text": "Hai"
+            },
+            {
+              "text": "Ba"
+            }
+          ],
+          "explain": "Cụm /st/ là phần mở đầu của cùng một âm tiết, nên stop chỉ có một âm tiết.",
+          "review": [
+            "w6-l2/stop"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Bạn đọc từng nhóm theo mẫu, thu âm lại, rồi nghe bản thu. Mỗi nhóm có một điểm cần chú ý khi nghe lại."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "st",
+          "prompt": "Đọc nhóm từ bắt đầu bằng /st/.",
+          "model": "m_st",
+          "say": "stop, store, state, stay",
+          "focus": "Nghe xem đầu mỗi từ có tiếng xì của /s/ không, và có nguyên âm nào chen vào giữa không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "sp",
+          "prompt": "Đọc nhóm từ bắt đầu bằng /sp/ và /sk/.",
+          "model": "m_sp",
+          "say": "speak, spell, school",
+          "focus": "Nghe xem mỗi từ có đúng một âm tiết không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "street",
+          "prompt": "Tập từ street theo hai bước, rồi đọc tên đường.",
+          "model": "m_street",
+          "say": "tree, street. Oak Street.",
+          "focus": "Nghe xem street của bạn có đủ /s/, /t/, /r/ ở đầu và /t/ ở cuối không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "sent",
+          "prompt": "Nói rằng cửa hàng nằm trên đường nhà bạn.",
+          "model": "m_sent",
+          "say": "The store is on my street.",
+          "focus": "Nghe xem store và street có đủ /s/ ở đầu không."
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe một từ rồi gõ lại.",
+          "audio": "street",
+          "answer": "street",
+          "review": [
+            "w6-l1/street"
+          ],
+          "vary": true
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe một từ rồi gõ lại.",
+          "audio": "stop",
+          "answer": "stop",
+          "review": [
+            "w6-l2/stop"
+          ],
+          "vary": true
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe một từ rồi gõ lại.",
+          "audio": "state",
+          "answer": "state",
+          "review": [
+            "w6-l2/state"
+          ],
+          "vary": true
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "m_sent",
+          "answer": "The store is on my street.",
+          "review": [
+            "w6-l2/on-my-street"
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "stop",
+      "en": "stop",
+      "vi": "dừng lại /stɑːp/",
+      "audio": "stop"
+    },
+    {
+      "id": "store",
+      "en": "store",
+      "vi": "cửa hàng /stɔːr/",
+      "audio": "store"
+    },
+    {
+      "id": "state",
+      "en": "state",
+      "vi": "bang /steɪt/",
+      "audio": "state"
+    },
+    {
+      "id": "stay",
+      "en": "stay",
+      "vi": "ở lại /steɪ/",
+      "audio": "stay"
+    },
+    {
+      "id": "speak",
+      "en": "speak",
+      "vi": "nói /spiːk/",
+      "audio": "speak"
+    },
+    {
+      "id": "on-my-street",
+      "en": "The store is on my street.",
+      "vi": "Cửa hàng nằm trên đường nhà tôi.",
+      "audio": "m_sent"
+    },
+    {
+      "id": "my-street",
+      "en": "This is my street.",
+      "vi": "Đây là đường nhà tôi.",
+      "audio": "my_street"
+    }
+  ],
+  "canDo": [
+    "Đọc street, state, stop, store, school với đủ cụm phụ âm đầu.",
+    "Nghe ra top với stop, cool với school.",
+    "Nói tên đường của mình với từ Street rõ ràng."
+  ],
+  "realTask": "Hôm nay, bạn tìm quanh mình năm từ tiếng Anh bắt đầu bằng st, sp hoặc sc, như STOP trên biển báo hay store, school, rồi đọc to từng từ. Bạn kéo dài tiếng xì của /s/ rồi đi thẳng vào âm sau."
+}

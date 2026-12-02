@@ -1,0 +1,740 @@
+{
+  "id": "w6-l1",
+  "title": "Địa chỉ của bạn",
+  "goal": "Hết bài này, bạn hiểu câu What's your address?, nói được số nhà, tên đường và số căn hộ của mình, và đọc được số nhà theo cách người Mỹ đọc.",
+  "speakers": {
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "staff": {
+      "name": "Nhân viên",
+      "voice": "af_jessica"
+    }
+  },
+  "audio": {
+    "d1": {
+      "text": "What's your address?",
+      "voice": "af_jessica",
+      "contour": "fall"
+    },
+    "d2": {
+      "text": "I live at twenty-five Oak Street, Apartment three.",
+      "voice": "af_heart"
+    },
+    "d3": {
+      "text": "Twenty-five Oak Street?",
+      "voice": "af_jessica",
+      "contour": "rise"
+    },
+    "d4": {
+      "text": "Yes. Apartment three.",
+      "voice": "af_heart"
+    },
+    "d5": {
+      "text": "Thank you.",
+      "voice": "af_jessica",
+      "ipa": "θˈæŋk juː"
+    },
+    "q_address": {
+      "text": "What's your address?",
+      "voice": "af_jessica",
+      "contour": "fall"
+    },
+    "q_address__2": {
+      "text": "What's your address?",
+      "voice": "am_adam",
+      "contour": "fall"
+    },
+    "q_address__3": {
+      "text": "What's your address?",
+      "voice": "am_michael",
+      "contour": "fall"
+    },
+    "i_live_at": {
+      "text": "I live at twenty-five Oak Street.",
+      "voice": "af_heart"
+    },
+    "oak_street": {
+      "text": "Oak Street",
+      "voice": "af_heart"
+    },
+    "apt3": {
+      "text": "Apartment three",
+      "voice": "af_heart"
+    },
+    "apt3b": {
+      "text": "Apartment three B",
+      "voice": "af_heart"
+    },
+    "my_address_is": {
+      "text": "My address is twenty-five Oak Street.",
+      "voice": "af_heart"
+    },
+    "address": {
+      "text": "address",
+      "voice": "af_heart"
+    },
+    "street": {
+      "text": "street",
+      "voice": "af_heart"
+    },
+    "n25": {
+      "text": "twenty-five",
+      "voice": "af_heart"
+    },
+    "n125": {
+      "text": "one twenty-five",
+      "voice": "af_heart"
+    },
+    "n1408": {
+      "text": "fourteen oh eight",
+      "voice": "af_heart"
+    },
+    "n4500": {
+      "text": "forty-five hundred",
+      "voice": "af_heart"
+    },
+    "n300": {
+      "text": "three hundred",
+      "voice": "af_heart"
+    },
+    "n105": {
+      "text": "one oh five",
+      "voice": "af_heart"
+    },
+    "n9": {
+      "text": "nine",
+      "voice": "af_heart"
+    },
+    "a1": {
+      "text": "I live at twelve fifty Oak Street.",
+      "voice": "af_heart"
+    },
+    "a2": {
+      "text": "I live at six fifteen Oak Street.",
+      "voice": "am_michael",
+      "ipa": "aɪ lˈɪv æt sˈɪks fˌɪftˈiːn ˈoʊk stɹˈiːt."
+    },
+    "a3": {
+      "text": "I live at thirty oh nine Oak Street.",
+      "voice": "af_heart"
+    },
+    "a4": {
+      "text": "I live at eight eighteen Oak Street.",
+      "voice": "am_michael",
+      "ipa": "aɪ lˈɪv æɾ ˈeɪt ˌeɪtˈiːn ˈoʊk stɹˈiːt."
+    },
+    "a5": {
+      "text": "I live at twenty-two hundred Oak Street.",
+      "voice": "af_heart"
+    },
+    "m_125": {
+      "text": "one twenty-five",
+      "voice": "af_heart"
+    },
+    "m_1408": {
+      "text": "fourteen oh eight",
+      "voice": "af_heart"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Lan nói địa chỉ",
+          "body": [
+            "Nhân viên hỏi địa chỉ của Lan để ghi vào hồ sơ. Bạn nghe đoạn hội thoại ba lượt."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Số nhà và tên đường, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "d1",
+              "chunks": [
+                {
+                  "en": "What's",
+                  "vi": "là gì"
+                },
+                {
+                  "en": "your address?",
+                  "vi": "địa chỉ của chị?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "chunks": [
+                {
+                  "en": "I live",
+                  "vi": "tôi sống"
+                },
+                {
+                  "en": "at twenty-five Oak Street,",
+                  "vi": "ở số 25 đường Oak,"
+                },
+                {
+                  "en": "Apartment three.",
+                  "vi": "căn hộ số 3."
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "d3",
+              "chunks": [
+                {
+                  "en": "Twenty-five Oak Street?",
+                  "vi": "số 25 đường Oak ạ?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "chunks": [
+                {
+                  "en": "Yes.",
+                  "vi": "vâng."
+                },
+                {
+                  "en": "Apartment three.",
+                  "vi": "căn hộ số 3."
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "d5",
+              "chunks": [
+                {
+                  "en": "Thank you.",
+                  "vi": "cảm ơn chị."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Số nhà và tên đường, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "d1",
+              "vi": "Địa chỉ của chị là gì?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "vi": "Tôi sống ở số 25 đường Oak, căn hộ số 3."
+            },
+            {
+              "speaker": "staff",
+              "audio": "d3",
+              "vi": "Số 25 đường Oak ạ?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "vi": "Vâng. Căn hộ số 3."
+            },
+            {
+              "speaker": "staff",
+              "audio": "d5",
+              "vi": "Cảm ơn chị."
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Số nhà và tên đường, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "d1"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d3"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoc",
+      "title": "Học",
+      "steps": [
+        {
+          "type": "text",
+          "title": "What's your address?",
+          "body": [
+            "{{address|địa chỉ}} là nơi bạn ở, viết ra để người khác tìm tới hoặc gửi thư tới. Câu hỏi là {{q_address|Địa chỉ của chị là gì?}}",
+            "Bài này học phần đầu của địa chỉ: số nhà, tên đường và số căn hộ. Bài 3 học tiếp thành phố, bang và ZIP code."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "I live at…",
+          "body": [
+            "Bạn trả lời bằng I live at rồi tới số nhà và tên đường: {{i_live_at|Tôi sống ở số 25 đường Oak.}}",
+            "Ở tuần 1 bạn đã học I live in… với tên thành phố. Với một địa chỉ có số nhà, bạn dùng at.",
+            "Bạn cũng có thể mở đầu bằng My address is: {{my_address_is|Địa chỉ của tôi là số 25 đường Oak.}}"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Số nhà đứng trước, không có chữ \"số\"",
+          "body": [
+            "Số nhà đứng ngay trước tên đường, và {{street|đường}} đứng sau tên: {{oak_street|đường Oak}}. Tiếng Anh không thêm từ nào nghĩa là \"số\" ở trước."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Cách đọc số nhà",
+          "body": [
+            "Số nhà có một hoặc hai chữ số đọc như số thường: {{n9}}, {{n25}}.",
+            "Số nhà có ba chữ số tách làm hai phần, chữ số đầu rồi hai chữ số sau: 125 là {{n125}}. Khi hai chữ số sau nhỏ hơn 10, số 0 đọc là oh: 105 là {{n105}}.",
+            "Số nhà có bốn chữ số chia đôi như khi đọc năm: 1408 là {{n1408}}. Số tròn trăm đọc với hundred: 300 là {{n300}}, 4500 là {{n4500}}."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Số căn hộ",
+          "body": [
+            "Nếu bạn ở chung cư, sau tên đường là apartment và số căn hộ: {{apt3|căn hộ số 3}}. Apartment bạn đã gặp ở tuần 1, nhấn ở âm tiết thứ hai.",
+            "Số căn hộ có khi kèm một chữ cái: {{apt3b|căn hộ 3B}}."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luyen",
+      "title": "Luyện",
+      "steps": [
+        {
+          "type": "choose",
+          "prompt": "Nghe câu hỏi của nhân viên rồi chọn câu đáp hợp với câu ấy.",
+          "audio": "q_address",
+          "options": [
+            {
+              "text": "I live at 25 Oak Street.",
+              "correct": true
+            },
+            {
+              "text": "I'm from Vietnam."
+            },
+            {
+              "text": "It's May third."
+            }
+          ],
+          "explain": "What's your address? hỏi địa chỉ nơi bạn ở.",
+          "review": [
+            "w6-l1/q-address",
+            "w6-l1/i-live-at"
+          ],
+          "vary": true
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một địa chỉ rồi chọn số nhà đúng.",
+          "tags": true,
+          "audio": "a1",
+          "layout": "row",
+          "options": [
+            {
+              "text": "1250",
+              "correct": true
+            },
+            {
+              "text": "1215"
+            },
+            {
+              "text": "2050"
+            }
+          ],
+          "explain": "twelve fifty: 1250.",
+          "review": [
+            "w6-l1/1408",
+            "w3-l2/13-30"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một địa chỉ rồi chọn số nhà đúng.",
+          "tags": true,
+          "audio": "a2",
+          "layout": "row",
+          "options": [
+            {
+              "text": "650"
+            },
+            {
+              "text": "615",
+              "correct": true
+            },
+            {
+              "text": "6015"
+            }
+          ],
+          "explain": "six fifteen: 615. fifteen có âm /n/ ở cuối.",
+          "review": [
+            "w6-l1/125",
+            "w3-l2/13-30"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một địa chỉ rồi chọn số nhà đúng.",
+          "tags": true,
+          "audio": "a3",
+          "layout": "row",
+          "options": [
+            {
+              "text": "3009",
+              "correct": true
+            },
+            {
+              "text": "309"
+            },
+            {
+              "text": "3900"
+            }
+          ],
+          "explain": "thirty oh nine: 30 rồi 09, tức là 3009.",
+          "review": [
+            "w6-l1/1408"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một địa chỉ rồi chọn số nhà đúng.",
+          "tags": true,
+          "audio": "a4",
+          "layout": "row",
+          "options": [
+            {
+              "text": "880"
+            },
+            {
+              "text": "818",
+              "correct": true
+            },
+            {
+              "text": "8018"
+            }
+          ],
+          "explain": "eight eighteen: 818. eighteen có âm /n/ ở cuối.",
+          "review": [
+            "w6-l1/125",
+            "w3-l2/13-30"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một địa chỉ rồi chọn số nhà đúng.",
+          "tags": true,
+          "audio": "a5",
+          "layout": "row",
+          "options": [
+            {
+              "text": "2020"
+            },
+            {
+              "text": "2200",
+              "correct": true
+            },
+            {
+              "text": "220"
+            }
+          ],
+          "explain": "twenty-two hundred: 2200.",
+          "review": [
+            "w6-l1/4500"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Số nhà này đọc thế nào?",
+          "tag": "742",
+          "options": [
+            {
+              "text": "seven forty-two",
+              "correct": true
+            },
+            {
+              "text": "seven four two"
+            },
+            {
+              "text": "seventy-four two"
+            }
+          ],
+          "explain": "Ba chữ số: chữ số đầu, rồi hai chữ số sau. seven forty-two.",
+          "review": [
+            "w6-l1/125"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Số nhà này đọc thế nào?",
+          "tag": "1605",
+          "options": [
+            {
+              "text": "one thousand six hundred five"
+            },
+            {
+              "text": "sixteen oh five",
+              "correct": true
+            },
+            {
+              "text": "sixteen five"
+            }
+          ],
+          "explain": "Bốn chữ số chia đôi: 16 rồi 05. sixteen oh five.",
+          "review": [
+            "w6-l1/1408"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Chọn in hay at: I live ___ 25 Oak Street.",
+          "layout": "row",
+          "options": [
+            {
+              "text": "in"
+            },
+            {
+              "text": "at",
+              "correct": true
+            }
+          ],
+          "explain": "Với một địa chỉ có số nhà thì dùng at.",
+          "review": [
+            "w6-l1/i-live-at"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Chọn in hay at: I live ___ Houston.",
+          "layout": "row",
+          "options": [
+            {
+              "text": "in",
+              "correct": true
+            },
+            {
+              "text": "at"
+            }
+          ],
+          "explain": "Với tên thành phố thì dùng in.",
+          "review": [
+            "w1-l4/i-live-in"
+          ]
+        },
+        {
+          "type": "order",
+          "prompt": "Bấm lần lượt các phần để xếp thành câu \"Tôi sống ở số 25 đường Oak, căn hộ số 3.\"",
+          "words": [
+            "Oak Street,",
+            "I live at",
+            "Apartment three",
+            "twenty-five"
+          ],
+          "answer": [
+            "I live at",
+            "twenty-five",
+            "Oak Street,",
+            "Apartment three"
+          ],
+          "audio": "d2",
+          "gloss": "Tôi sống ở số 25 đường Oak, căn hộ số 3.",
+          "review": [
+            "w6-l1/i-live-at",
+            "w6-l1/apartment"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Hai câu đầu luyện đọc số nhà. Ở hai câu sau, bạn nói địa chỉ thật của mình; câu mẫu là địa chỉ của Lan."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "n1",
+          "prompt": "Bạn nhìn số nhà rồi đọc thành tiếng.",
+          "tag": "125",
+          "model": "m_125",
+          "say": "one twenty-five",
+          "focus": "Nghe xem bạn có tách thành hai phần, one rồi twenty-five, không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "n2",
+          "prompt": "Bạn nhìn số nhà rồi đọc thành tiếng.",
+          "tag": "1408",
+          "model": "m_1408",
+          "say": "fourteen oh eight",
+          "focus": "Nghe xem fourteen của bạn có âm /n/ ở cuối không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "mine",
+          "prompt": "Nhân viên hỏi địa chỉ. Bạn nói số nhà và tên đường của mình.",
+          "ask": "q_address",
+          "model": "i_live_at",
+          "say": "I live at [số nhà] [tên đường].",
+          "focus": "Nghe xem bạn có đọc số nhà theo cách vừa học không, và cuối live có âm /v/ không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "apt",
+          "prompt": "Nếu bạn ở chung cư, nói thêm số căn hộ. Nếu không, bạn đọc theo mẫu.",
+          "model": "apt3",
+          "say": "Apartment [số căn hộ]",
+          "focus": "Nghe xem apartment có nhấn ở âm tiết thứ hai không.",
+          "check": false
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe một địa chỉ rồi gõ số nhà bằng chữ số.",
+          "audio": "a2",
+          "answer": "615",
+          "review": [
+            "w6-l1/125"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe một địa chỉ rồi gõ số nhà bằng chữ số.",
+          "audio": "a3",
+          "answer": "3009",
+          "review": [
+            "w6-l1/1408"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "q_address",
+          "answer": "What's your address?",
+          "review": [
+            "w6-l1/q-address"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "intro",
+          "prompt": "Gõ câu nói số nhà và tên đường của bạn, theo mẫu I live at…",
+          "example": "I live at 25 Oak Street.",
+          "pattern": "\\bi live at [0-9]+[a-z]? [a-z0-9]",
+          "patternOk": "Đúng rồi. Câu của bạn đúng mẫu. App không lưu địa chỉ của bạn.",
+          "patternHelp": "Câu này cần bắt đầu bằng I live at, rồi đến số nhà bằng chữ số và tên đường. Ví dụ:"
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "q-address",
+      "en": "What's your address?",
+      "vi": "Địa chỉ của bạn là gì?",
+      "audio": "q_address"
+    },
+    {
+      "id": "i-live-at",
+      "en": "I live at twenty-five Oak Street.",
+      "vi": "Tôi sống ở số 25 đường Oak.",
+      "audio": "i_live_at"
+    },
+    {
+      "id": "address",
+      "en": "address",
+      "vi": "địa chỉ",
+      "audio": "address"
+    },
+    {
+      "id": "street",
+      "en": "street",
+      "vi": "đường, phố",
+      "audio": "street"
+    },
+    {
+      "id": "apartment",
+      "en": "Apartment three",
+      "vi": "căn hộ số 3",
+      "audio": "apt3"
+    },
+    {
+      "id": "125",
+      "en": "one twenty-five",
+      "vi": "số nhà 125",
+      "audio": "n125"
+    },
+    {
+      "id": "1408",
+      "en": "fourteen oh eight",
+      "vi": "số nhà 1408",
+      "audio": "n1408"
+    },
+    {
+      "id": "4500",
+      "en": "forty-five hundred",
+      "vi": "số nhà 4500",
+      "audio": "n4500"
+    },
+    {
+      "id": "my-address-is",
+      "en": "My address is…",
+      "vi": "Địa chỉ của tôi là…",
+      "audio": "my_address_is"
+    }
+  ],
+  "canDo": [
+    "Hiểu câu What's your address?",
+    "Nói số nhà, tên đường và số căn hộ: I live at…",
+    "Đọc số nhà: twenty-five, one twenty-five, fourteen oh eight."
+  ],
+  "realTask": "Hôm nay, bạn viết số nhà, tên đường và số căn hộ của mình lên một mảnh giấy, rồi nói to câu I live at… năm lần. Bạn để ý cách đọc số nhà của chính mình."
+}

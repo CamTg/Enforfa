@@ -132,6 +132,402 @@
       "stage": 1,
       "number": 3,
       "goal": "Hết tuần 3, bạn đếm được tới 100, nghe ra giá tiền và tổng tiền ở quầy, trả tiền và nhận tiền thối bằng tiếng Anh, và đọc đủ âm /f/ cuối từ."
+    },
+    {
+      "id": "w4",
+      "title": "Tuần 4: Giờ và giờ mở cửa",
+      "lessons": [
+        {
+          "id": "w4-l1",
+          "title": "Mấy giờ rồi?",
+          "file": "content/w4/l1.json"
+        },
+        {
+          "id": "w4-l2",
+          "title": "Hai âm /eɪ/ và /ɛ/",
+          "file": "content/w4/l2.json"
+        },
+        {
+          "id": "w4-l3",
+          "title": "Mấy giờ mở cửa?",
+          "file": "content/w4/l3.json"
+        },
+        {
+          "id": "w4-l4",
+          "title": "Seven fifteen hay seven fifty?",
+          "file": "content/w4/l4.json"
+        },
+        {
+          "id": "w4-l5",
+          "title": "Đọc biển giờ mở cửa",
+          "file": "content/w4/l5.json"
+        },
+        {
+          "id": "w4-l6",
+          "title": "Ôn bốn tuần: nghe và đọc",
+          "file": "content/w4/l6.json"
+        },
+        {
+          "id": "w4-l7",
+          "title": "Ôn bốn tuần: nói và tự đánh giá",
+          "file": "content/w4/l7.json"
+        }
+      ],
+      "stage": 1,
+      "number": 4,
+      "goal": "Hết tuần 4, bạn hỏi giờ và nói giờ được, hỏi được một nơi mở cửa và đóng cửa lúc mấy giờ, đọc được biển giờ mở cửa, và đã ôn lại cả bốn tuần đầu."
+    },
+    {
+      "id": "w5",
+      "title": "Tuần 5: Ngày tháng và ngày sinh",
+      "lessons": [
+        {
+          "id": "w5-l1",
+          "title": "Mười hai tháng",
+          "file": "content/w5/l1.json"
+        },
+        {
+          "id": "w5-l2",
+          "title": "Số thứ tự và âm /θ/ cuối từ",
+          "file": "content/w5/l2.json"
+        },
+        {
+          "id": "w5-l3",
+          "title": "Ngày và tháng",
+          "file": "content/w5/l3.json"
+        },
+        {
+          "id": "w5-l4",
+          "title": "Cách đọc năm",
+          "file": "content/w5/l4.json"
+        },
+        {
+          "id": "w5-l5",
+          "title": "Ngày sinh của bạn",
+          "file": "content/w5/l5.json"
+        },
+        {
+          "id": "w5-l6",
+          "title": "Ô Date of birth trên mẫu đơn",
+          "file": "content/w5/l6.json"
+        },
+        {
+          "id": "w5-l7",
+          "title": "Ôn tuần và thử ngoài đời",
+          "file": "content/w5/l7.json"
+        }
+      ],
+      "stage": 1,
+      "number": 5,
+      "goal": "Hết tuần 5, bạn nói được tên mười hai tháng và một ngày bất kỳ trong năm, đọc được năm, trả lời được câu hỏi về ngày sinh, và điền được ô ngày sinh theo kiểu Mỹ."
+    },
+    {
+      "id": "w6",
+      "title": "Tuần 6: Địa chỉ và gọi cấp cứu",
+      "lessons": [
+        {
+          "id": "w6-l1",
+          "title": "Địa chỉ của bạn",
+          "file": "content/w6/l1.json"
+        },
+        {
+          "id": "w6-l2",
+          "title": "Hai, ba phụ âm đầu từ",
+          "file": "content/w6/l2.json"
+        },
+        {
+          "id": "w6-l3",
+          "title": "Thành phố, bang và ZIP code",
+          "file": "content/w6/l3.json"
+        },
+        {
+          "id": "w6-l4",
+          "title": "Ngắt đúng nhóm khi đọc số",
+          "file": "content/w6/l4.json"
+        },
+        {
+          "id": "w6-l5",
+          "title": "Gọi cấp cứu 911",
+          "file": "content/w6/l5.json"
+        },
+        {
+          "id": "w6-l6",
+          "title": "Địa chỉ trên phong bì và mẫu đơn",
+          "file": "content/w6/l6.json"
+        },
+        {
+          "id": "w6-l7",
+          "title": "Ôn tuần và thử ngoài đời",
+          "file": "content/w6/l7.json"
+        }
+      ],
+      "stage": 1,
+      "number": 6,
+      "goal": "Hết tuần 6, bạn nói và viết được trọn địa chỉ nhà mình, đọc số điện thoại và địa chỉ thành từng nhóm cho người khác ghi, và biết ba điều cần nói khi gọi 911."
+    },
+    {
+      "id": "w7",
+      "title": "Tuần 7: Gia đình",
+      "lessons": [
+        {
+          "id": "w7-l1",
+          "title": "Đây là gia đình tôi",
+          "file": "content/w7/l1.json"
+        },
+        {
+          "id": "w7-l2",
+          "title": "Âm /ð/ giữa từ: mother, father, brother",
+          "file": "content/w7/l2.json"
+        },
+        {
+          "id": "w7-l3",
+          "title": "He's six. She's ten.",
+          "file": "content/w7/l3.json"
+        },
+        {
+          "id": "w7-l4",
+          "title": "Âm /z/ cuối từ, và /l/ với /n/ đầu từ",
+          "file": "content/w7/l4.json"
+        },
+        {
+          "id": "w7-l5",
+          "title": "Do you have children?",
+          "file": "content/w7/l5.json"
+        },
+        {
+          "id": "w7-l6",
+          "title": "Ô Emergency contact trên mẫu đơn",
+          "file": "content/w7/l6.json"
+        },
+        {
+          "id": "w7-l7",
+          "title": "Ôn tuần và thử ngoài đời",
+          "file": "content/w7/l7.json"
+        }
+      ],
+      "stage": 1,
+      "number": 7,
+      "goal": "Hết tuần 7, bạn giới thiệu được người trong gia đình, nói được tên và tuổi của họ, và điền được phần Emergency contact của một mẫu đơn."
+    },
+    {
+      "id": "w8",
+      "title": "Tuần 8: Hỏi đường trong toà nhà",
+      "lessons": [
+        {
+          "id": "w8-l1",
+          "title": "Where is the restroom?",
+          "file": "content/w8/l1.json"
+        },
+        {
+          "id": "w8-l2",
+          "title": "Âm /ð/ trong the và there",
+          "file": "content/w8/l2.json"
+        },
+        {
+          "id": "w8-l3",
+          "title": "Next to, across from, on the second floor",
+          "file": "content/w8/l3.json"
+        },
+        {
+          "id": "w8-l4",
+          "title": "Nối âm: Where‿is‿it?",
+          "file": "content/w8/l4.json"
+        },
+        {
+          "id": "w8-l5",
+          "title": "Biển chỉ dẫn trong toà nhà",
+          "file": "content/w8/l5.json"
+        },
+        {
+          "id": "w8-l6",
+          "title": "Ôn tuần 5 đến 8: nghe và đọc",
+          "file": "content/w8/l6.json"
+        },
+        {
+          "id": "w8-l7",
+          "title": "Ôn tuần 5 đến 8: nói, và thử ngoài đời",
+          "file": "content/w8/l7.json"
+        }
+      ],
+      "stage": 1,
+      "number": 8,
+      "goal": "Hết tuần 8, bạn hỏi được đường tới nhà vệ sinh, thang máy, lối ra, hiểu được câu chỉ đường ngắn, và đọc được những tấm biển hay gặp trong một toà nhà."
+    },
+    {
+      "id": "w9",
+      "title": "Tuần 9: Thời tiết, cảm giác và các ngày trong tuần",
+      "lessons": [
+        {
+          "id": "w9-l1",
+          "title": "It's cold today.",
+          "file": "content/w9/l1.json"
+        },
+        {
+          "id": "w9-l2",
+          "title": "Hai âm /æ/ và /ɛ/: bad và bed",
+          "file": "content/w9/l2.json"
+        },
+        {
+          "id": "w9-l3",
+          "title": "I'm tired. I'm hungry.",
+          "file": "content/w9/l3.json"
+        },
+        {
+          "id": "w9-l4",
+          "title": "Giọng xuống ở cuối câu kể",
+          "file": "content/w9/l4.json"
+        },
+        {
+          "id": "w9-l5",
+          "title": "Bảy ngày trong tuần",
+          "file": "content/w9/l5.json"
+        },
+        {
+          "id": "w9-l6",
+          "title": "Đọc dự báo thời tiết trên điện thoại",
+          "file": "content/w9/l6.json"
+        },
+        {
+          "id": "w9-l7",
+          "title": "Ôn tuần và thử ngoài đời",
+          "file": "content/w9/l7.json"
+        }
+      ],
+      "stage": 1,
+      "number": 9,
+      "goal": "Hết tuần 9, bạn nói được trời thế nào và bao nhiêu độ, nói được mình thấy thế nào, hẹn được ngày trong tuần, và đọc được dự báo thời tiết trên điện thoại."
+    },
+    {
+      "id": "w10",
+      "title": "Tuần 10: Hỏi giá và hỏi mua",
+      "lessons": [
+        {
+          "id": "w10-l1",
+          "title": "How much is this?",
+          "file": "content/w10/l1.json"
+        },
+        {
+          "id": "w10-l2",
+          "title": "Ba cách đọc chữ s cuối từ",
+          "file": "content/w10/l2.json"
+        },
+        {
+          "id": "w10-l3",
+          "title": "How much are these?",
+          "file": "content/w10/l3.json"
+        },
+        {
+          "id": "w10-l4",
+          "title": "Âm cuối rung và không rung: bag và back",
+          "file": "content/w10/l4.json"
+        },
+        {
+          "id": "w10-l5",
+          "title": "Can I have a coffee, please?",
+          "file": "content/w10/l5.json"
+        },
+        {
+          "id": "w10-l6",
+          "title": "Đọc hoá đơn tính tiền",
+          "file": "content/w10/l6.json"
+        },
+        {
+          "id": "w10-l7",
+          "title": "Ôn tuần và thử ngoài đời",
+          "file": "content/w10/l7.json"
+        }
+      ],
+      "stage": 1,
+      "number": 10,
+      "goal": "Hết tuần 10, bạn hỏi được giá một món hay nhiều món, hỏi mua được ở quầy, và đọc được hoá đơn tính tiền."
+    },
+    {
+      "id": "w11",
+      "title": "Tuần 11: Nghề nghiệp và tự giới thiệu",
+      "lessons": [
+        {
+          "id": "w11-l1",
+          "title": "What do you do?",
+          "file": "content/w11/l1.json"
+        },
+        {
+          "id": "w11-l2",
+          "title": "Nhịp của câu: từ mạnh và từ nhẹ",
+          "file": "content/w11/l2.json"
+        },
+        {
+          "id": "w11-l3",
+          "title": "I work at a restaurant.",
+          "file": "content/w11/l3.json"
+        },
+        {
+          "id": "w11-l4",
+          "title": "Từ nhẹ: a, at, to, from, and",
+          "file": "content/w11/l4.json"
+        },
+        {
+          "id": "w11-l5",
+          "title": "Tự giới thiệu trọn vẹn",
+          "file": "content/w11/l5.json"
+        },
+        {
+          "id": "w11-l6",
+          "title": "Điền trọn một mẫu đăng ký",
+          "file": "content/w11/l6.json"
+        },
+        {
+          "id": "w11-l7",
+          "title": "Ôn tuần và thử ngoài đời",
+          "file": "content/w11/l7.json"
+        }
+      ],
+      "stage": 1,
+      "number": 11,
+      "goal": "Hết tuần 11, bạn nói được nghề và nơi làm việc của mình, tự giới thiệu được bằng sáu câu liền nhau, và điền được trọn một mẫu đăng ký."
+    },
+    {
+      "id": "w12",
+      "title": "Tuần 12: Ôn và kiểm tra chặng 1",
+      "lessons": [
+        {
+          "id": "w12-l1",
+          "title": "Ôn tuần 1 đến 4",
+          "file": "content/w12/l1.json"
+        },
+        {
+          "id": "w12-l2",
+          "title": "Ôn các âm của chặng 1, và cách đọc phiên âm",
+          "file": "content/w12/l2.json"
+        },
+        {
+          "id": "w12-l3",
+          "title": "Ôn tuần 5 đến 8",
+          "file": "content/w12/l3.json"
+        },
+        {
+          "id": "w12-l4",
+          "title": "Ôn tuần 9 đến 11",
+          "file": "content/w12/l4.json"
+        },
+        {
+          "id": "w12-l5",
+          "title": "Kiểm tra chặng 1: nghe",
+          "file": "content/w12/l5.json"
+        },
+        {
+          "id": "w12-l6",
+          "title": "Kiểm tra chặng 1: đọc và viết",
+          "file": "content/w12/l6.json"
+        },
+        {
+          "id": "w12-l7",
+          "title": "Kiểm tra chặng 1: nói, và tổng kết",
+          "file": "content/w12/l7.json"
+        }
+      ],
+      "stage": 1,
+      "number": 12,
+      "goal": "Hết tuần 12, bạn biết mình nghe, nói, đọc, viết được tới đâu sau chặng 1, và biết cần ôn gì trước khi sang chặng 2."
     }
   ],
   "totalWeeks": 50,

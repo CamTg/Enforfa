@@ -1,0 +1,795 @@
+{
+  "id": "w8-l3",
+  "title": "Next to, across from, on the second floor",
+  "goal": "Hết bài này, bạn hiểu và nói được một nơi nằm ở tầng mấy, cạnh cái gì, đối diện cái gì: on the second floor, next to the elevator, across from the office.",
+  "speakers": {
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "boss": {
+      "name": "Quản lý",
+      "voice": "am_adam"
+    }
+  },
+  "audio": {
+    "d1": {
+      "text": "Excuse me. Where is the pharmacy?",
+      "voice": "af_heart",
+      "contour": "fall",
+      "ipa": "ɛkskjˈuːz mˌiː. wˌɛɹ ɪz ðə fˈɑːɹməsi?"
+    },
+    "d2": {
+      "text": "It's on the second floor.",
+      "voice": "am_adam"
+    },
+    "d3": {
+      "text": "The second floor. Where is the elevator?",
+      "voice": "af_heart"
+    },
+    "d4": {
+      "text": "It's over there, next to the stairs.",
+      "voice": "am_adam"
+    },
+    "d5": {
+      "text": "And the pharmacy is next to the elevator?",
+      "voice": "af_heart",
+      "contour": "rise"
+    },
+    "d6": {
+      "text": "No. It's across from the elevator.",
+      "voice": "am_adam"
+    },
+    "d7": {
+      "text": "Across from the elevator. Thank you.",
+      "voice": "af_heart"
+    },
+    "pharmacy": {
+      "text": "pharmacy",
+      "voice": "af_bella",
+      "ipa": "fˈɑːɹməsi."
+    },
+    "office": {
+      "text": "office",
+      "voice": "af_bella",
+      "ipa": "ˈɑːfɪs."
+    },
+    "floor": {
+      "text": "floor",
+      "voice": "af_bella",
+      "ipa": "flˈɔːɹ."
+    },
+    "front_desk": {
+      "text": "front desk",
+      "voice": "af_heart"
+    },
+    "first_floor": {
+      "text": "on the first floor",
+      "voice": "am_adam"
+    },
+    "second_floor": {
+      "text": "on the second floor",
+      "voice": "am_adam"
+    },
+    "third_floor": {
+      "text": "on the third floor",
+      "voice": "am_adam"
+    },
+    "next_to": {
+      "text": "next to",
+      "voice": "af_heart"
+    },
+    "across_from": {
+      "text": "across from",
+      "voice": "af_heart"
+    },
+    "s_next": {
+      "text": "The restroom is next to the elevator.",
+      "voice": "af_heart"
+    },
+    "s_across": {
+      "text": "The pharmacy is across from the office.",
+      "voice": "af_heart"
+    },
+    "s_second": {
+      "text": "The office is on the second floor.",
+      "voice": "am_adam"
+    },
+    "what_floor": {
+      "text": "What floor?",
+      "voice": "af_heart",
+      "contour": "fall"
+    },
+    "w_pharmacy": {
+      "text": "Where is the pharmacy?",
+      "voice": "af_heart",
+      "contour": "fall"
+    },
+    "a1": {
+      "text": "It's on the third floor.",
+      "voice": "am_adam"
+    },
+    "a2": {
+      "text": "It's on the first floor, next to the front desk.",
+      "voice": "am_michael"
+    },
+    "a3": {
+      "text": "It's across from the restroom.",
+      "voice": "af_heart"
+    },
+    "d6x": {
+      "text": "It's across from the elevator.",
+      "voice": "am_adam"
+    },
+    "m_second": {
+      "text": "The second floor. Thank you.",
+      "voice": "af_heart"
+    },
+    "m_across": {
+      "text": "Across from the elevator. Thank you.",
+      "voice": "af_heart"
+    },
+    "m_next": {
+      "text": "Next to the front desk. Thank you.",
+      "voice": "af_heart"
+    },
+    "a_fd": {
+      "text": "It's next to the front desk.",
+      "voice": "am_adam"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Một toà nhà nhiều tầng",
+          "body": [
+            "Lan cần mua thuốc và hỏi người quản lý ở sảnh một toà nhà y tế. Bạn nghe đoạn hội thoại ba lượt."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Tìm nhà thuốc, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "lan",
+              "audio": "d1",
+              "chunks": [
+                {
+                  "en": "Excuse me.",
+                  "vi": "xin lỗi anh."
+                },
+                {
+                  "en": "Where is",
+                  "vi": "ở đâu"
+                },
+                {
+                  "en": "the pharmacy?",
+                  "vi": "nhà thuốc?"
+                }
+              ]
+            },
+            {
+              "speaker": "boss",
+              "audio": "d2",
+              "chunks": [
+                {
+                  "en": "It's",
+                  "vi": "nó ở"
+                },
+                {
+                  "en": "on the second floor.",
+                  "vi": "tầng hai."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d3",
+              "chunks": [
+                {
+                  "en": "The second floor.",
+                  "vi": "tầng hai."
+                },
+                {
+                  "en": "Where is",
+                  "vi": "ở đâu"
+                },
+                {
+                  "en": "the elevator?",
+                  "vi": "thang máy?"
+                }
+              ]
+            },
+            {
+              "speaker": "boss",
+              "audio": "d4",
+              "chunks": [
+                {
+                  "en": "It's",
+                  "vi": "nó ở"
+                },
+                {
+                  "en": "over there,",
+                  "vi": "đằng kia,"
+                },
+                {
+                  "en": "next to",
+                  "vi": "cạnh"
+                },
+                {
+                  "en": "the stairs.",
+                  "vi": "cầu thang bộ."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d5",
+              "chunks": [
+                {
+                  "en": "And the pharmacy",
+                  "vi": "còn nhà thuốc"
+                },
+                {
+                  "en": "is next to",
+                  "vi": "ở cạnh"
+                },
+                {
+                  "en": "the elevator?",
+                  "vi": "thang máy ạ?"
+                }
+              ]
+            },
+            {
+              "speaker": "boss",
+              "audio": "d6",
+              "chunks": [
+                {
+                  "en": "No.",
+                  "vi": "không."
+                },
+                {
+                  "en": "It's",
+                  "vi": "nó ở"
+                },
+                {
+                  "en": "across from",
+                  "vi": "đối diện"
+                },
+                {
+                  "en": "the elevator.",
+                  "vi": "thang máy."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d7",
+              "chunks": [
+                {
+                  "en": "Across from",
+                  "vi": "đối diện"
+                },
+                {
+                  "en": "the elevator.",
+                  "vi": "thang máy."
+                },
+                {
+                  "en": "Thank you.",
+                  "vi": "cảm ơn anh."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Tìm nhà thuốc, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "lan",
+              "audio": "d1",
+              "vi": "Xin lỗi anh. Nhà thuốc ở đâu ạ?"
+            },
+            {
+              "speaker": "boss",
+              "audio": "d2",
+              "vi": "Ở tầng hai."
+            },
+            {
+              "speaker": "lan",
+              "audio": "d3",
+              "vi": "Tầng hai. Thang máy ở đâu ạ?"
+            },
+            {
+              "speaker": "boss",
+              "audio": "d4",
+              "vi": "Ở đằng kia, cạnh cầu thang bộ."
+            },
+            {
+              "speaker": "lan",
+              "audio": "d5",
+              "vi": "Rồi nhà thuốc ở cạnh thang máy ạ?"
+            },
+            {
+              "speaker": "boss",
+              "audio": "d6",
+              "vi": "Không. Nó ở đối diện thang máy."
+            },
+            {
+              "speaker": "lan",
+              "audio": "d7",
+              "vi": "Đối diện thang máy. Cảm ơn anh."
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Tìm nhà thuốc, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "lan",
+              "audio": "d1"
+            },
+            {
+              "speaker": "boss",
+              "audio": "d2"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d3"
+            },
+            {
+              "speaker": "boss",
+              "audio": "d4"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d5"
+            },
+            {
+              "speaker": "boss",
+              "audio": "d6"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoc",
+      "title": "Học",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Tầng mấy",
+          "body": [
+            "Để nói tầng, bạn dùng số thứ tự đã học ở tuần 5: {{first_floor|ở tầng một}}, {{second_floor|ở tầng hai}}, {{third_floor|ở tầng ba}}.",
+            "Ở Mỹ, tầng sát mặt đất là first floor. Nếu bạn quen cách gọi miền Nam, \"lầu một\" là second floor.",
+            "Khi chưa nghe rõ, bạn hỏi lại: {{what_floor|Tầng mấy?}}"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "next to và across from",
+          "body": [
+            "{{next_to|cạnh, sát bên}} nói hai nơi nằm liền nhau: {{s_next|Nhà vệ sinh ở cạnh thang máy.}}",
+            "{{across_from|đối diện}} nói hai nơi nhìn sang nhau, cách một lối đi: {{s_across|Nhà thuốc ở đối diện văn phòng.}}",
+            "Sau hai cụm này là the cộng với tên nơi làm mốc."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Ba nơi nữa",
+          "body": [
+            "{{pharmacy|nhà thuốc}}, {{office|văn phòng}}, {{front_desk|quầy tiếp đón}}.",
+            "Front desk là nơi bạn tới đầu tiên ở phòng khám, khách sạn hay văn phòng. Đó cũng là nơi tốt nhất để hỏi đường."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Ghép hai ý trong một câu",
+          "body": [
+            "Người chỉ đường thường nói tầng trước, rồi tới mốc: It's on the second floor, next to the elevator.",
+            "Bạn không cần nhớ hết ngay. Bạn nhắc lại phần đầu, đi tới tầng đó, rồi hỏi tiếp."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Hỏi lại để chắc",
+          "body": [
+            "Lan đoán sai rằng nhà thuốc ở cạnh thang máy, và người quản lý sửa lại: across from. Nói ra điều mình hiểu, với giọng đi lên ở cuối, là một cách hỏi lại rất tự nhiên.",
+            "Sau khi được sửa, Lan nhắc lại câu đúng một lần nữa rồi mới cảm ơn."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luyen",
+      "title": "Luyện",
+      "steps": [
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn tầng đúng.",
+          "audio": "a1",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Tầng một"
+            },
+            {
+              "text": "Tầng hai"
+            },
+            {
+              "text": "Tầng ba",
+              "correct": true
+            }
+          ],
+          "explain": "on the third floor: tầng ba.",
+          "review": [
+            "w8-l3/second-floor",
+            "w5-l2/3rd"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn ý đúng.",
+          "audio": "a2",
+          "options": [
+            {
+              "text": "Tầng một, cạnh quầy tiếp đón",
+              "correct": true
+            },
+            {
+              "text": "Tầng một, đối diện quầy tiếp đón"
+            },
+            {
+              "text": "Tầng hai, cạnh quầy tiếp đón"
+            }
+          ],
+          "explain": "It's on the first floor, next to the front desk.",
+          "review": [
+            "w8-l3/next-to",
+            "w8-l3/front-desk"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn ý đúng.",
+          "audio": "a3",
+          "options": [
+            {
+              "text": "Cạnh nhà vệ sinh"
+            },
+            {
+              "text": "Đối diện nhà vệ sinh",
+              "correct": true
+            },
+            {
+              "text": "Trong nhà vệ sinh"
+            }
+          ],
+          "explain": "across from: đối diện.",
+          "review": [
+            "w8-l3/across-from"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Hai nơi nằm sát bên nhau. Bạn dùng cụm nào?",
+          "layout": "row",
+          "options": [
+            {
+              "text": "next to",
+              "correct": true
+            },
+            {
+              "text": "across from"
+            }
+          ],
+          "explain": "next to: cạnh, sát bên.",
+          "review": [
+            "w8-l3/next-to"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Người miền Nam nói \"lầu một\". Ở Mỹ, tầng ấy gọi là gì?",
+          "layout": "row",
+          "options": [
+            {
+              "text": "first floor"
+            },
+            {
+              "text": "second floor",
+              "correct": true
+            }
+          ],
+          "explain": "Ở Mỹ, tầng sát mặt đất là first floor, nên lầu một là second floor.",
+          "review": [
+            "w8-l3/second-floor"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn nhìn sơ đồ rồi trả lời. Nhà thuốc ở tầng mấy?",
+          "tag": "OAK MEDICAL BUILDING|2nd floor: Pharmacy · Elevator · Office|1st floor: Front desk · Elevator · Restroom",
+          "options": [
+            {
+              "text": "On the first floor"
+            },
+            {
+              "text": "On the second floor",
+              "correct": true
+            }
+          ],
+          "explain": "Pharmacy nằm ở dòng 2nd floor.",
+          "review": [
+            "w8-l3/pharmacy",
+            "w8-l3/second-floor"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn nhìn sơ đồ rồi trả lời. Ở tầng một, cái gì nằm cạnh thang máy?",
+          "tag": "OAK MEDICAL BUILDING|2nd floor: Pharmacy · Elevator · Office|1st floor: Front desk · Elevator · Restroom",
+          "options": [
+            {
+              "text": "The pharmacy"
+            },
+            {
+              "text": "The office"
+            },
+            {
+              "text": "The restroom",
+              "correct": true
+            }
+          ],
+          "explain": "Ở dòng 1st floor, Restroom nằm sát Elevator. Front desk cũng vậy.",
+          "review": [
+            "w8-l3/next-to"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu hỏi rồi chọn câu đáp hợp với câu ấy.",
+          "audio": "w_pharmacy",
+          "options": [
+            {
+              "text": "It's ten dollars."
+            },
+            {
+              "text": "It's on the second floor.",
+              "correct": true
+            },
+            {
+              "text": "It's ten o'clock."
+            }
+          ],
+          "explain": "Where is…? hỏi vị trí.",
+          "review": [
+            "w8-l1/where-is"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn nghe không rõ số tầng. Bạn hỏi lại thế nào?",
+          "layout": "row",
+          "options": [
+            {
+              "text": "What time?"
+            },
+            {
+              "text": "How much?"
+            },
+            {
+              "text": "What floor?",
+              "correct": true
+            }
+          ],
+          "explain": "What floor? hỏi tầng mấy.",
+          "review": [
+            "w8-l3/what-floor"
+          ]
+        },
+        {
+          "type": "order",
+          "prompt": "Bấm lần lượt các chữ để xếp thành câu \"Nó ở đối diện thang máy.\"",
+          "words": [
+            "the",
+            "from",
+            "It's",
+            "elevator",
+            "across"
+          ],
+          "answer": [
+            "It's",
+            "across",
+            "from",
+            "the",
+            "elevator"
+          ],
+          "audio": "d6x",
+          "gloss": "Nó ở đối diện thang máy.",
+          "review": [
+            "w8-l3/across-from"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Bạn nghe câu mẫu, thu âm câu của mình, rồi nghe lại và so với mẫu."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "ask",
+          "prompt": "Hỏi xem nhà thuốc ở đâu.",
+          "model": "d1",
+          "say": "Excuse me. Where is the pharmacy?",
+          "focus": "Nghe xem pharmacy có nhấn ở âm tiết đầu không."
+        },
+        {
+          "type": "speak",
+          "id": "say1",
+          "prompt": "Nói rằng văn phòng ở tầng hai.",
+          "model": "s_second",
+          "say": "The office is on the second floor.",
+          "focus": "Nghe xem cuối second có âm /d/ nhẹ, và floor có đủ /fl/ ở đầu không."
+        },
+        {
+          "type": "speak",
+          "id": "say2",
+          "prompt": "Nói rằng nhà vệ sinh ở cạnh thang máy.",
+          "model": "s_next",
+          "say": "The restroom is next to the elevator.",
+          "focus": "Nghe xem next to có đọc liền thành một cụm không."
+        },
+        {
+          "type": "quick",
+          "id": "repeat",
+          "prompt": "Đáp nhanh",
+          "context": [
+            "Bây giờ bạn tập nhắc lại câu chỉ đường rồi cảm ơn. Bạn nghe người quản lý chỉ, rồi nói lại phần chính và thêm Thank you."
+          ],
+          "seconds": 4,
+          "items": [
+            {
+              "ask": "d2",
+              "model": "m_second",
+              "say": "The second floor. Thank you.",
+              "review": [
+                "w8-l3/second-floor"
+              ]
+            },
+            {
+              "ask": "d6x",
+              "model": "m_across",
+              "say": "Across from the elevator. Thank you.",
+              "review": [
+                "w8-l3/across-from"
+              ]
+            },
+            {
+              "ask": "a_fd",
+              "model": "m_next",
+              "say": "Next to the front desk. Thank you.",
+              "review": [
+                "w8-l3/next-to",
+                "w8-l3/front-desk"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "d2",
+          "answer": "It's on the second floor.",
+          "review": [
+            "w8-l3/second-floor"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "d6x",
+          "answer": "It's across from the elevator.",
+          "review": [
+            "w8-l3/across-from"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "s_next",
+          "answer": "The restroom is next to the elevator.",
+          "review": [
+            "w8-l3/next-to"
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "second-floor",
+      "en": "It's on the second floor.",
+      "vi": "Nó ở tầng hai.",
+      "audio": "d2"
+    },
+    {
+      "id": "next-to",
+      "en": "next to",
+      "vi": "cạnh, sát bên",
+      "audio": "next_to"
+    },
+    {
+      "id": "across-from",
+      "en": "across from",
+      "vi": "đối diện",
+      "audio": "across_from"
+    },
+    {
+      "id": "pharmacy",
+      "en": "pharmacy",
+      "vi": "nhà thuốc",
+      "audio": "pharmacy"
+    },
+    {
+      "id": "front-desk",
+      "en": "front desk",
+      "vi": "quầy tiếp đón",
+      "audio": "front_desk"
+    },
+    {
+      "id": "floor",
+      "en": "floor",
+      "vi": "tầng; sàn nhà",
+      "audio": "floor"
+    },
+    {
+      "id": "what-floor",
+      "en": "What floor?",
+      "vi": "Tầng mấy?",
+      "audio": "what_floor"
+    },
+    {
+      "id": "s-next",
+      "en": "The restroom is next to the elevator.",
+      "vi": "Nhà vệ sinh ở cạnh thang máy.",
+      "audio": "s_next"
+    }
+  ],
+  "canDo": [
+    "Hiểu và nói on the first floor, on the second floor.",
+    "Hiểu và nói next to… và across from…",
+    "Hỏi và hiểu đường tới một nơi ở tầng khác."
+  ],
+  "realTask": "Hôm nay, bạn tả vị trí của ba nơi trong một toà nhà bạn hay tới, bằng tiếng Anh, thành tiếng. Ví dụ: The pharmacy is on the first floor. The restroom is next to the elevator."
+}

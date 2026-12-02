@@ -1,0 +1,573 @@
+{
+  "id": "w12-l6",
+  "title": "Kiểm tra chặng 1: đọc và viết",
+  "goal": "Bài kiểm tra này có mười tám câu, chia ba phần: đọc biển và giấy tờ, xếp câu, và nghe rồi viết. Cuối bài, app cho bạn biết bạn đúng bao nhiêu câu ngay lần đầu và phần nào cần ôn thêm.",
+  "speakers": {
+    "doc": {
+      "name": "",
+      "voice": "af_heart"
+    },
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "staff": {
+      "name": "Nhân viên",
+      "voice": "af_jessica"
+    },
+    "minh": {
+      "name": "Minh",
+      "voice": "am_michael"
+    },
+    "anna": {
+      "name": "Anna",
+      "voice": "af_sarah"
+    }
+  },
+  "listenNote": "Mười tám câu: chín câu đọc, bốn câu xếp chữ, năm câu nghe rồi viết",
+  "audio": {
+    "o1": {
+      "text": "Can you speak slowly, please?",
+      "voice": "af_heart",
+      "contour": "rise"
+    },
+    "o2": {
+      "text": "What time do you open?",
+      "voice": "am_michael",
+      "contour": "fall"
+    },
+    "o3": {
+      "text": "My daughter is ten years old.",
+      "voice": "af_heart"
+    },
+    "o4": {
+      "text": "I work at a hotel from Monday to Friday.",
+      "voice": "af_sarah"
+    },
+    "w1": {
+      "text": "Nice to meet you.",
+      "voice": "af_sarah"
+    },
+    "w2": {
+      "text": "Where is the exit?",
+      "voice": "am_michael",
+      "contour": "fall"
+    },
+    "w3": {
+      "text": "It's cold and windy today.",
+      "voice": "af_heart"
+    },
+    "w4": {
+      "text": "Can I have a receipt, please?",
+      "voice": "af_heart",
+      "contour": "rise"
+    },
+    "c1": {
+      "text": "What's your name?",
+      "voice": "af_jessica",
+      "contour": "fall"
+    },
+    "c2": {
+      "text": "My name is Lan Nguyen.",
+      "voice": "af_heart",
+      "ipa": "maɪ nˈeɪm ɪz lˈɑːn ŋwˈɪn."
+    },
+    "c3": {
+      "text": "What's your address?",
+      "voice": "af_jessica",
+      "contour": "fall"
+    },
+    "c4": {
+      "text": "I live at twenty-five Oak Street.",
+      "voice": "af_heart"
+    },
+    "c5": {
+      "text": "And your phone number?",
+      "voice": "af_jessica",
+      "contour": "rise"
+    },
+    "c6": {
+      "text": "It's seven one three, five five five, oh one four two.",
+      "voice": "af_heart"
+    }
+  },
+  "parts": [
+    {
+      "id": "mo",
+      "title": "Trước khi làm",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Cách làm bài kiểm tra này",
+          "body": [
+            "Bài này chấm như bài nghe hôm trước: app đếm những câu bạn làm đúng ngay lần đầu. Câu sai vẫn làm lại được.",
+            "Ở phần viết, chữ hoa chữ thường và dấu chấm câu không bị tính lỗi. Lỗi chính tả thì có."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "doc",
+      "title": "Đọc",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Phần này có chín câu. Mỗi câu có một tấm biển, một hoá đơn hay một ô của mẫu đơn. Bạn nhìn rồi trả lời."
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bây giờ là 6 giờ chiều thứ Sáu. Thư viện có mở cửa không?",
+          "tag": "CITY LIBRARY|Mon–Thu   9 AM – 8 PM|Fri–Sat   10 AM – 5 PM|Sun   CLOSED",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Có"
+            },
+            {
+              "text": "Không",
+              "correct": true
+            }
+          ],
+          "explain": "Fri–Sat mở tới 5 PM. Sáu giờ chiều thì đã đóng cửa.",
+          "review": [
+            "w4-l5/fri",
+            "w4-l5/is-open"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Thứ Ba, thư viện đóng cửa lúc mấy giờ?",
+          "tag": "CITY LIBRARY|Mon–Thu   9 AM – 8 PM|Fri–Sat   10 AM – 5 PM|Sun   CLOSED",
+          "options": [
+            {
+              "text": "5 giờ chiều"
+            },
+            {
+              "text": "8 giờ tối",
+              "correct": true
+            },
+            {
+              "text": "9 giờ sáng"
+            }
+          ],
+          "explain": "Thứ Ba nằm trong Mon–Thu: 9 AM – 8 PM.",
+          "review": [
+            "w4-l5/tue",
+            "w4-l5/mon-fri"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Một cái áo khoác giá $40 có thêm nhãn này. Chưa tính thuế, bạn trả bao nhiêu?",
+          "tag": "50% OFF",
+          "tags": true,
+          "layout": "row",
+          "options": [
+            {
+              "text": "$39.50"
+            },
+            {
+              "text": "$20",
+              "correct": true
+            },
+            {
+              "text": "$10"
+            }
+          ],
+          "explain": "50% OFF là giảm một nửa: 40 còn 20.",
+          "review": [
+            "w3-l6/fifty-percent-off"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn nhìn hoá đơn rồi trả lời. Một hộp sữa giá bao nhiêu?",
+          "tag": "FRESH MARKET|Rice   8.99|Milk  2 @ 3.50   7.00|Subtotal   15.99|Tax   0.00|TOTAL   15.99",
+          "tags": true,
+          "layout": "row",
+          "options": [
+            {
+              "text": "$7.00"
+            },
+            {
+              "text": "$3.50",
+              "correct": true
+            },
+            {
+              "text": "$2.00"
+            }
+          ],
+          "explain": "2 @ 3.50 nghĩa là hai hộp, mỗi hộp 3 đô 50.",
+          "review": [
+            "w10-l6/two-at"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Ngày sinh là mùng 2 tháng Mười năm 1988. Ô MM/DD/YYYY điền thế nào?",
+          "tag": "Date of birth|MM / DD / YYYY",
+          "tags": true,
+          "options": [
+            {
+              "text": "02/10/1988"
+            },
+            {
+              "text": "10/02/1988",
+              "correct": true
+            },
+            {
+              "text": "1988/10/02"
+            }
+          ],
+          "explain": "Tháng đứng trước: 10, rồi ngày 02, rồi năm.",
+          "review": [
+            "w5-l6/mmddyyyy",
+            "w5-l6/month-first"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn có hẹn với bác sĩ Lee. Bạn lên tầng mấy?",
+          "tag": "DIRECTORY|1  Front Desk · Pharmacy|2  Dr. Lee · Dr. Tran|3  Lab · Office",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Tầng một"
+            },
+            {
+              "text": "Tầng hai",
+              "correct": true
+            },
+            {
+              "text": "Tầng ba"
+            }
+          ],
+          "explain": "Dr. Lee nằm ở dòng số 2.",
+          "review": [
+            "w8-l5/directory"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Thang máy có biển này. Bạn làm gì?",
+          "tag": "OUT OF ORDER",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Đi thang máy"
+            },
+            {
+              "text": "Chờ ở đó"
+            },
+            {
+              "text": "Đi cầu thang bộ",
+              "correct": true
+            }
+          ],
+          "explain": "OUT OF ORDER: thang máy đang hỏng.",
+          "review": [
+            "w8-l5/out-of-order"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn nhìn dự báo rồi trả lời. Thứ Năm, lúc lạnh nhất là bao nhiêu độ?",
+          "tag": "Houston · 3 days|Thu · Rain · 52° / 41°|Fri · Cloudy · 60° / 45°|Sat · Sunny · 71° / 50°",
+          "tags": true,
+          "layout": "row",
+          "options": [
+            {
+              "text": "52°"
+            },
+            {
+              "text": "41°",
+              "correct": true
+            },
+            {
+              "text": "45°"
+            }
+          ],
+          "explain": "Số sau dấu gạch chéo là nhiệt độ thấp nhất trong ngày.",
+          "review": [
+            "w9-l6/low",
+            "w9-l5/thursday"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nam là chồng của Lan. Lan điền gì vào ô Relationship?",
+          "tag": "Emergency contact|Name: Nam Nguyen|Relationship: ________|Phone: 713-555-0142",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Husband",
+              "correct": true
+            },
+            {
+              "text": "Wife"
+            },
+            {
+              "text": "Nam"
+            }
+          ],
+          "explain": "Ô Relationship hỏi người ấy là gì của bạn: Husband.",
+          "review": [
+            "w7-l6/relationship",
+            "w7-l1/husband"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xep",
+      "title": "Xếp câu",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Phần này có bốn câu. Bạn bấm lần lượt các chữ để xếp thành câu có nghĩa đã cho."
+          ]
+        },
+        {
+          "type": "order",
+          "prompt": "Xếp thành câu \"Chị nói chậm giúp tôi được không?\"",
+          "words": [
+            "slowly",
+            "you",
+            "please",
+            "Can",
+            "speak"
+          ],
+          "answer": [
+            "Can",
+            "you",
+            "speak",
+            "slowly",
+            "please"
+          ],
+          "audio": "o1",
+          "gloss": "Chị nói chậm giúp tôi được không?",
+          "review": [
+            "w1-l1/speak-slowly"
+          ]
+        },
+        {
+          "type": "order",
+          "prompt": "Xếp thành câu \"Mấy giờ bên mình mở cửa?\"",
+          "words": [
+            "do",
+            "open",
+            "What",
+            "you",
+            "time"
+          ],
+          "answer": [
+            "What",
+            "time",
+            "do",
+            "you",
+            "open"
+          ],
+          "audio": "o2",
+          "gloss": "Mấy giờ bên mình mở cửa?",
+          "review": [
+            "w4-l3/q-open"
+          ]
+        },
+        {
+          "type": "order",
+          "prompt": "Xếp thành câu \"Con gái tôi mười tuổi.\"",
+          "words": [
+            "is",
+            "years",
+            "My",
+            "old",
+            "daughter",
+            "ten"
+          ],
+          "answer": [
+            "My",
+            "daughter",
+            "is",
+            "ten",
+            "years",
+            "old"
+          ],
+          "audio": "o3",
+          "gloss": "Con gái tôi mười tuổi.",
+          "review": [
+            "w7-l3/years-old",
+            "w7-l1/daughter"
+          ]
+        },
+        {
+          "type": "order",
+          "prompt": "Xếp thành câu \"Tôi làm ở một khách sạn từ thứ Hai tới thứ Sáu.\"",
+          "words": [
+            "at",
+            "from",
+            "I",
+            "a hotel",
+            "to Friday",
+            "work",
+            "Monday"
+          ],
+          "answer": [
+            "I",
+            "work",
+            "at",
+            "a hotel",
+            "from",
+            "Monday",
+            "to Friday"
+          ],
+          "audio": "o4",
+          "gloss": "Tôi làm ở một khách sạn từ thứ Hai tới thứ Sáu.",
+          "review": [
+            "w11-l3/i-work-at",
+            "w11-l3/mon-fri"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Nghe rồi viết",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Phần này có năm câu. Bốn câu đầu bạn nghe rồi gõ lại cả câu. Ở câu cuối, bạn nghe một cuộc trao đổi ở quầy và gõ những chữ còn trống."
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "w1",
+          "answer": "Nice to meet you.",
+          "review": [
+            "w1-l1/nice-to-meet-you"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "w2",
+          "answer": "Where is the exit?",
+          "review": [
+            "w8-l1/where-is",
+            "w8-l1/exit"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "w3",
+          "answer": "It's cold and windy today.",
+          "review": [
+            "w9-l1/its-cold",
+            "w9-l1/windy"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "w4",
+          "answer": "Can I have a receipt, please?",
+          "review": [
+            "w10-l6/can-receipt"
+          ]
+        },
+        {
+          "type": "cloze",
+          "id": "desk",
+          "prompt": "Nghe cuộc trao đổi rồi gõ những chữ còn trống.",
+          "review": [
+            "w6-l1/i-live-at",
+            "w1-l6/phone-number"
+          ],
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "c1",
+              "text": "What's your [[1:name]]?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "c2",
+              "text": "My name [[1:is]] Lan Nguyen."
+            },
+            {
+              "speaker": "staff",
+              "audio": "c3",
+              "text": "What's your [[2:address]]?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "c4",
+              "text": "I [[1:live]] at 25 Oak [[2:Street]]."
+            },
+            {
+              "speaker": "staff",
+              "audio": "c5",
+              "text": "And your [[1:phone]] [[2:number]]?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "c6",
+              "text": "It's 713-555-[[1:0142]]."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ketqua",
+      "title": "Kết quả",
+      "steps": [
+        {
+          "type": "result",
+          "prompt": "Kết quả phần đọc và viết",
+          "bands": [
+            {
+              "min": 0.85,
+              "body": [
+                "Bạn đọc và viết vững nội dung của chặng 1. Những câu còn sai đã nằm sẵn trong lịch ôn thẻ từ."
+              ]
+            },
+            {
+              "min": 0.6,
+              "body": [
+                "Bạn đọc và viết được phần lớn nội dung của chặng 1. Bạn xem phần nào có ít câu đúng nhất ở bảng trên, rồi ôn phần ấy trong vài ngày tới song song với việc học tiếp."
+              ]
+            },
+            {
+              "min": 0,
+              "body": [
+                "Nhiều chỗ của chặng 1 còn chưa chắc. Bạn nên dành một tuần ôn lại trước khi sang chặng 2, bắt đầu từ phần có ít câu đúng nhất."
+              ]
+            }
+          ],
+          "body": [
+            "Phần Đọc thấp: bạn làm lại các bài đọc biển, nhãn giá, hoá đơn và mẫu đơn: bài 6 của các tuần 3, 5, 6, 7, 9, 10 và 11, cùng bài 5 của tuần 4 và tuần 8.",
+            "Phần Xếp câu thấp: bạn làm lại phần Luyện ở bài 1 và bài 3 của mỗi tuần.",
+            "Phần Nghe rồi viết thấp: bạn làm lại phần Viết ở cuối mỗi bài. Mỗi ngày ba câu là đủ.",
+            "Bài cuối của chặng là bài nói và bảng tự đánh giá."
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [],
+  "canDo": [
+    "Biết mình đọc và viết được tới đâu sau mười hai tuần: biển, hoá đơn, mẫu đơn, câu ngắn.",
+    "Biết phần nào cần ôn trước khi sang chặng 2."
+  ],
+  "realTask": "Hôm nay, bạn tìm quanh mình một thứ có chữ tiếng Anh mà bạn đọc hiểu được: một hoá đơn, một biển giờ mở cửa, một nhãn giá. Bạn đọc to từng dòng và nói nghĩa bằng tiếng Việt."
+}

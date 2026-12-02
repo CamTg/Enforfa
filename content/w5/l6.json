@@ -1,0 +1,580 @@
+{
+  "id": "w5-l6",
+  "title": "Ô Date of birth trên mẫu đơn",
+  "goal": "Hết bài này, bạn điền được ô Date of birth theo kiểu MM/DD/YYYY, đọc được một ngày viết bằng số theo kiểu Mỹ, và có một cách để nói ngày sinh mà không phải nghĩ.",
+  "speakers": {
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "staff": {
+      "name": "Nhân viên",
+      "voice": "af_jessica"
+    }
+  },
+  "audio": {
+    "d1": {
+      "text": "Please write your date of birth here.",
+      "voice": "af_jessica",
+      "ipa": "plˈiːz ɹˈaɪt jʊɹ dˈeɪt ʌv bˈɜːθ hˈɪɹ"
+    },
+    "d2": {
+      "text": "Month first?",
+      "voice": "af_heart",
+      "contour": "rise"
+    },
+    "d3": {
+      "text": "Yes. Month, day, year.",
+      "voice": "af_jessica",
+      "ipa": "jˈɛs. mˈʌnθ, dˈeɪ, jˈɪɹ"
+    },
+    "d4": {
+      "text": "OK. Thank you.",
+      "voice": "af_heart"
+    },
+    "mdy": {
+      "text": "Month, day, year.",
+      "voice": "af_heart"
+    },
+    "month_first": {
+      "text": "Month first?",
+      "voice": "af_heart",
+      "contour": "rise"
+    },
+    "d53": {
+      "text": "May third, nineteen ninety",
+      "voice": "af_heart"
+    },
+    "todays_date": {
+      "text": "today's date",
+      "voice": "af_heart"
+    },
+    "exp": {
+      "text": "expiration date",
+      "voice": "af_heart"
+    },
+    "day": {
+      "text": "day",
+      "voice": "af_bella",
+      "ipa": "dˈeɪ."
+    },
+    "month": {
+      "text": "month",
+      "voice": "af_sarah",
+      "ipa": "mˈʌnθ."
+    },
+    "year": {
+      "text": "year",
+      "voice": "af_bella",
+      "ipa": "jˈɪɹ."
+    },
+    "h1": {
+      "text": "July fourth, twenty ten.",
+      "voice": "af_jessica",
+      "ipa": "dʒuːlˈaɪ fˈɔːɹθ, twˈɛnti tˈɛn"
+    },
+    "h2": {
+      "text": "November twelfth, nineteen eighty-two.",
+      "voice": "am_adam",
+      "ipa": "noʊvˈɛmbɚ twˈɛlfθ, nˌaɪntˈiːn ˈeɪɾitˈuː."
+    },
+    "h3": {
+      "text": "January thirty-first, nineteen seventy-five.",
+      "voice": "am_michael"
+    },
+    "h4": {
+      "text": "September ninth, nineteen ninety-nine.",
+      "voice": "am_adam"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Tháng trước hay ngày trước",
+          "body": [
+            "Lan điền một mẫu đơn và hỏi lại cách viết ngày sinh. Bạn nghe đoạn hội thoại ba lượt."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Điền mẫu đơn, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "d1",
+              "chunks": [
+                {
+                  "en": "Please write",
+                  "vi": "chị viết giúp"
+                },
+                {
+                  "en": "your date of birth",
+                  "vi": "ngày sinh của chị"
+                },
+                {
+                  "en": "here.",
+                  "vi": "vào đây."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "chunks": [
+                {
+                  "en": "Month first?",
+                  "vi": "tháng trước ạ?"
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "d3",
+              "chunks": [
+                {
+                  "en": "Yes.",
+                  "vi": "vâng."
+                },
+                {
+                  "en": "Month, day, year.",
+                  "vi": "tháng, ngày, năm."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "chunks": [
+                {
+                  "en": "OK.",
+                  "vi": "vâng."
+                },
+                {
+                  "en": "Thank you.",
+                  "vi": "cảm ơn chị."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Điền mẫu đơn, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "d1",
+              "vi": "Chị viết ngày sinh vào đây giúp tôi."
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "vi": "Tháng trước ạ?"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d3",
+              "vi": "Vâng. Tháng, ngày, năm."
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "vi": "Vâng. Cảm ơn chị."
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Điền mẫu đơn, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "d1"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d3"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoc",
+      "title": "Học",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Ô ngày sinh trên mẫu đơn",
+          "body": [
+            "Mẫu đơn ở Mỹ thường có ô này: [[Date of birth|MM / DD / YYYY]]",
+            "MM là hai chữ số của tháng, viết tắt từ {{month}}. DD là hai chữ số của ngày, từ {{day}}. YYYY là bốn chữ số của năm, từ {{year}}.",
+            "Tháng và ngày nhỏ hơn 10 thì thêm số 0 ở trước: tháng Năm là 05, mùng ba là 03."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Tháng đứng trước",
+          "body": [
+            "Ở Mỹ, [[05/03/1990]] là {{d53|mùng ba tháng Năm năm 1990}}. Ở Việt Nam, cũng dãy số ấy lại là ngày 5 tháng 3.",
+            "Đây là chỗ rất dễ nhầm, và nhầm thì hồ sơ ghi sai ngày sinh của bạn. Mỗi lần viết ngày bằng số ở Mỹ, bạn tự nhắc {{mdy|tháng, ngày, năm}}.",
+            "Khi chưa chắc mẫu đơn muốn thứ tự nào, bạn hỏi như Lan: {{month_first|Tháng trước ạ?}}"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Ba chữ hay gặp cạnh một ngày",
+          "body": [
+            "DOB là date of birth, ngày sinh. {{todays_date|ngày hôm nay}} hoặc chỉ Date là ô để ghi ngày bạn điền đơn.",
+            "EXP trên thẻ, hộp thuốc và đồ ăn viết tắt từ {{exp|ngày hết hạn}}. [[EXP 08/2027]] nghĩa là hết hạn vào tháng 8 năm 2027."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Cách học: thuộc lòng một câu mình cần",
+          "body": [
+            "Có vài câu bạn sẽ phải nói rất nhiều lần ở Mỹ, và ngày sinh đứng đầu danh sách ấy. Với những câu như vậy, cách tốt nhất là học thuộc lòng tới mức nói ra không cần nghĩ.",
+            "Bạn viết ngày sinh của mình bằng chữ lên một mảnh giấy, đọc to mười lần mỗi ngày trong tuần này, và thu âm một lần để nghe lại. Tới cuối tuần, bạn sẽ trả lời câu hỏi ấy nhanh như nói tên mình."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luyen",
+      "title": "Luyện",
+      "steps": [
+        {
+          "type": "choose",
+          "prompt": "Ngày sinh của Lan là mùng ba tháng Năm năm 1990. Lan điền ô này thế nào?",
+          "tag": "Date of birth|MM / DD / YYYY",
+          "tags": true,
+          "options": [
+            {
+              "text": "03/05/1990"
+            },
+            {
+              "text": "05/03/1990",
+              "correct": true
+            },
+            {
+              "text": "1990/05/03"
+            }
+          ],
+          "explain": "MM/DD/YYYY: tháng 05 trước, rồi ngày 03, rồi năm.",
+          "review": [
+            "w5-l6/mmddyyyy"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Một mẫu đơn ở Mỹ ghi ngày này. Đó là ngày nào?",
+          "tag": "12/01/2024",
+          "options": [
+            {
+              "text": "Ngày 12 tháng 1 năm 2024"
+            },
+            {
+              "text": "Ngày 1 tháng 12 năm 2024",
+              "correct": true
+            }
+          ],
+          "explain": "Tháng đứng trước: 12 là December, 01 là ngày mùng một.",
+          "review": [
+            "w5-l6/mmddyyyy",
+            "w5-l1/12"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Ngày này đọc thế nào?",
+          "tag": "08/02",
+          "options": [
+            {
+              "text": "August second",
+              "correct": true
+            },
+            {
+              "text": "February eighth"
+            },
+            {
+              "text": "August two"
+            }
+          ],
+          "explain": "Tháng đứng trước: 08 là August, 02 là second.",
+          "review": [
+            "w5-l6/mmddyyyy",
+            "w5-l1/8"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Trên mẫu đơn, MM nghĩa là gì?",
+          "options": [
+            {
+              "text": "hai chữ số của tháng",
+              "correct": true
+            },
+            {
+              "text": "hai chữ số của phút"
+            },
+            {
+              "text": "tên đệm"
+            }
+          ],
+          "explain": "MM viết tắt từ month. DD là ngày, YYYY là năm.",
+          "review": [
+            "w5-l6/mmddyyyy"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Hộp thuốc ghi dòng này. Dòng ấy nghĩa là gì?",
+          "tag": "EXP 08/2027",
+          "options": [
+            {
+              "text": "Sản xuất vào tháng 8 năm 2027."
+            },
+            {
+              "text": "Uống 8 viên mỗi ngày."
+            },
+            {
+              "text": "Hết hạn vào tháng 8 năm 2027.",
+              "correct": true
+            }
+          ],
+          "explain": "EXP là ngày hết hạn.",
+          "review": [
+            "w5-l6/exp"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một ngày rồi chọn cách viết đúng theo kiểu Mỹ.",
+          "tags": true,
+          "audio": "h1",
+          "options": [
+            {
+              "text": "07/04/2010",
+              "correct": true
+            },
+            {
+              "text": "04/07/2010"
+            },
+            {
+              "text": "07/04/2012"
+            }
+          ],
+          "explain": "July fourth, twenty ten: tháng 07, ngày 04, năm 2010.",
+          "review": [
+            "w5-l6/mmddyyyy",
+            "w5-l1/7"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một ngày rồi chọn cách viết đúng theo kiểu Mỹ.",
+          "tags": true,
+          "audio": "h2",
+          "options": [
+            {
+              "text": "12/11/1982"
+            },
+            {
+              "text": "11/12/1982",
+              "correct": true
+            },
+            {
+              "text": "11/20/1982"
+            }
+          ],
+          "explain": "November twelfth, nineteen eighty-two: tháng 11, ngày 12, năm 1982.",
+          "review": [
+            "w5-l3/12th",
+            "w5-l1/11"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một ngày rồi chọn cách viết đúng theo kiểu Mỹ.",
+          "tags": true,
+          "audio": "h3",
+          "options": [
+            {
+              "text": "01/13/1975"
+            },
+            {
+              "text": "07/31/1975"
+            },
+            {
+              "text": "01/31/1975",
+              "correct": true
+            }
+          ],
+          "explain": "January thirty-first, nineteen seventy-five: tháng 01, ngày 31, năm 1975.",
+          "review": [
+            "w5-l3/31st",
+            "w5-l1/1"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Bạn không chắc mẫu đơn muốn viết ngày trước hay tháng trước. Bạn hỏi câu nào?",
+          "options": [
+            {
+              "text": "Month first?",
+              "correct": true
+            },
+            {
+              "text": "What time is it?"
+            },
+            {
+              "text": "Cash or card?"
+            }
+          ],
+          "explain": "Month first? hỏi xem có phải viết tháng trước không.",
+          "review": [
+            "w5-l6/month-first"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Bạn nghe câu mẫu, thu âm câu của mình, rồi nghe lại và so với mẫu."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "ask",
+          "prompt": "Hỏi xem có phải viết tháng trước không.",
+          "model": "month_first",
+          "say": "Month first?",
+          "focus": "Nghe xem cuối month có /nθ/, và giọng bạn có lên ở cuối không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "mdy",
+          "prompt": "Tự nhắc thứ tự viết ngày ở Mỹ.",
+          "model": "mdy",
+          "say": "month, day, year",
+          "focus": "Nghe xem ba từ có tách bạch không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "read",
+          "prompt": "Đọc ngày này theo kiểu Mỹ.",
+          "tag": "05/03/1990",
+          "model": "d53",
+          "say": "May third, nineteen ninety",
+          "focus": "Nghe xem bạn đọc tháng trước hay ngày trước."
+        },
+        {
+          "type": "speak",
+          "id": "mine",
+          "prompt": "Nói ngày sinh của bạn, như bạn đã tập ở bài 5. Bạn thử nói nhanh hơn hôm qua một chút.",
+          "model": "d53",
+          "say": "[tháng] [ngày], [năm sinh của bạn]",
+          "focus": "Nghe xem bạn có nói liền một hơi, không dừng giữa chừng không.",
+          "check": false
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe một ngày rồi gõ vào theo kiểu MM/DD/YYYY.",
+          "audio": "h4",
+          "answer": "09/09/1999",
+          "note": "Tháng và ngày nhỏ hơn 10 thì bạn thêm số 0 ở trước, như 09.",
+          "review": [
+            "w5-l6/mmddyyyy"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe một ngày rồi gõ vào theo kiểu MM/DD/YYYY.",
+          "audio": "h2",
+          "answer": "11/12/1982",
+          "note": "Tháng đứng trước, rồi tới ngày, rồi tới năm.",
+          "review": [
+            "w5-l6/mmddyyyy"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "intro",
+          "prompt": "Gõ ngày sinh của bạn vào ô Date of birth, theo kiểu MM/DD/YYYY.",
+          "example": "05/03/1990",
+          "pattern": "^(0?[1-9]|1[0-2]) (0?[1-9]|[12][0-9]|3[01]) (19|20)[0-9]{2}$",
+          "patternOk": "Đúng mẫu rồi: tháng, ngày, rồi năm có bốn chữ số. App không lưu ngày sinh của bạn.",
+          "patternHelp": "Bạn gõ hai số của tháng, hai số của ngày, rồi bốn số của năm, cách nhau bằng dấu gạch chéo. Tháng phải từ 01 tới 12. Ví dụ:"
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "mmddyyyy",
+      "en": "month, day, year",
+      "vi": "tháng, ngày, năm (thứ tự viết ngày ở Mỹ: MM/DD/YYYY)",
+      "audio": "mdy"
+    },
+    {
+      "id": "month-first",
+      "en": "Month first?",
+      "vi": "Tháng trước ạ?",
+      "audio": "month_first"
+    },
+    {
+      "id": "exp",
+      "en": "expiration date",
+      "vi": "ngày hết hạn (viết tắt: EXP)",
+      "audio": "exp"
+    },
+    {
+      "id": "todays-date",
+      "en": "today's date",
+      "vi": "ngày hôm nay (ô ghi ngày điền đơn)",
+      "audio": "todays_date"
+    },
+    {
+      "id": "write-here",
+      "en": "Please write your date of birth here.",
+      "vi": "Bạn viết ngày sinh vào đây giúp tôi.",
+      "audio": "d1"
+    }
+  ],
+  "canDo": [
+    "Điền ô Date of birth theo kiểu MM/DD/YYYY.",
+    "Đọc 05/03/1990 là May third, không phải ngày 5 tháng 3.",
+    "Hiểu DOB, EXP và Today's date trên giấy tờ."
+  ],
+  "realTask": "Hôm nay, bạn tìm ba ngày viết bằng số trên những thứ quanh mình, như hạn dùng trên hộp sữa, hộp thuốc hay một lá thư, rồi đọc to từng ngày theo kiểu Mỹ."
+}

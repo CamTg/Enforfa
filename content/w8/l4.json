@@ -1,0 +1,621 @@
+{
+  "id": "w8-l4",
+  "title": "Nối âm: Where‿is‿it?",
+  "goal": "Hết bài này, bạn nghe ra các từ bị nối liền trong câu chỉ đường, và tự nối được phụ âm cuối sang nguyên âm đầu của từ sau: Where‿is, It's‿on, It's‿over there.",
+  "speakers": {
+    "doc": {
+      "name": "",
+      "voice": "af_heart"
+    },
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "minh": {
+      "name": "Minh",
+      "voice": "am_michael"
+    }
+  },
+  "listenNote": "Sáu câu, mỗi câu nghe hai kiểu: đọc rời từng từ, rồi đọc nối như ngoài đời",
+  "audio": {
+    "where_is_it": {
+      "text": "Where is it?",
+      "voice": "af_heart",
+      "contour": "fall"
+    },
+    "its_on": {
+      "text": "It's on the left.",
+      "voice": "af_heart"
+    },
+    "its_over": {
+      "text": "It's over there.",
+      "voice": "af_heart"
+    },
+    "next_to": {
+      "text": "It's next to the exit.",
+      "voice": "af_heart"
+    },
+    "across": {
+      "text": "It's across from the office.",
+      "voice": "af_heart"
+    },
+    "is_it": {
+      "text": "Is it on the second floor?",
+      "voice": "af_heart",
+      "contour": "rise"
+    },
+    "slow_where": {
+      "text": "Where. is. it?",
+      "voice": "af_heart",
+      "spell": [
+        "wˈɛɹ.",
+        "ˈɪz.",
+        "ˈɪt."
+      ],
+      "gap": 0.3
+    },
+    "slow_on": {
+      "text": "It's. on. the. left.",
+      "voice": "af_heart",
+      "spell": [
+        "ˈɪts.",
+        "ˈɔn.",
+        "ðˈə.",
+        "lˈɛft."
+      ],
+      "gap": 0.3
+    },
+    "slow_over": {
+      "text": "It's. over. there.",
+      "voice": "af_heart",
+      "spell": [
+        "ˈɪts.",
+        "ˈoʊvɚ.",
+        "ðˈɛɹ."
+      ],
+      "gap": 0.3
+    },
+    "an_exit": {
+      "text": "an exit",
+      "voice": "af_heart"
+    },
+    "next_to_p": {
+      "text": "next to",
+      "voice": "af_heart"
+    },
+    "across_from_p": {
+      "text": "across from",
+      "voice": "af_heart"
+    },
+    "second_floor_p": {
+      "text": "second floor",
+      "voice": "af_heart"
+    },
+    "c1": {
+      "text": "It's on the right.",
+      "voice": "am_michael"
+    },
+    "c2": {
+      "text": "It's over there.",
+      "voice": "am_michael"
+    },
+    "c3": {
+      "text": "Where is the office?",
+      "voice": "am_michael",
+      "contour": "fall"
+    },
+    "c4": {
+      "text": "Is it open?",
+      "voice": "af_heart",
+      "contour": "rise"
+    },
+    "c5": {
+      "text": "It's across from the exit.",
+      "voice": "am_michael"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Vì sao nghe không ra từng từ",
+          "body": [
+            "Khi đọc từng từ riêng, bạn nhận ra hết. Khi người ta nói cả câu, các từ dính vào nhau và nghe như một từ dài. Bài này tập đúng chỗ đó.",
+            "Ba câu đầu, bạn nghe bản đọc rời rồi bản đọc nối. Ba câu sau chỉ có bản đọc nối."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Đọc rời, rồi đọc nối",
+          "layout": "pairs",
+          "lines": [
+            {
+              "speaker": "doc",
+              "audio": "where_is_it",
+              "chunks": [
+                {
+                  "en": "Where is it?",
+                  "vi": "đọc rời",
+                  "audio": "slow_where"
+                },
+                {
+                  "en": "Where is it?",
+                  "vi": "đọc nối",
+                  "audio": "where_is_it"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "its_on",
+              "chunks": [
+                {
+                  "en": "It's on the left.",
+                  "vi": "đọc rời",
+                  "audio": "slow_on"
+                },
+                {
+                  "en": "It's on the left.",
+                  "vi": "đọc nối",
+                  "audio": "its_on"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "its_over",
+              "chunks": [
+                {
+                  "en": "It's over there.",
+                  "vi": "đọc rời",
+                  "audio": "slow_over"
+                },
+                {
+                  "en": "It's over there.",
+                  "vi": "đọc nối",
+                  "audio": "its_over"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Ba câu đọc nối",
+          "layout": "list",
+          "lines": [
+            {
+              "speaker": "doc",
+              "audio": "next_to",
+              "chunks": [
+                {
+                  "en": "It's next to the exit.",
+                  "vi": "Nó ở cạnh lối ra.",
+                  "audio": "next_to"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "across",
+              "chunks": [
+                {
+                  "en": "It's across from the office.",
+                  "vi": "Nó ở đối diện văn phòng.",
+                  "audio": "across"
+                }
+              ]
+            },
+            {
+              "speaker": "doc",
+              "audio": "is_it",
+              "chunks": [
+                {
+                  "en": "Is it on the second floor?",
+                  "vi": "Nó ở tầng hai phải không?",
+                  "audio": "is_it"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoc",
+      "title": "Học",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Phụ âm cuối nối sang nguyên âm đầu",
+          "body": [
+            "Khi một từ kết thúc bằng phụ âm và từ sau bắt đầu bằng nguyên âm, phụ âm ấy được đọc dính vào từ sau. Bạn đã gặp điều này ở tuần 2 với {{an_exit|an‿exit}}.",
+            "{{where_is_it}} có hai chỗ nối: /r/ của where nối sang is, và /z/ của is nối sang it. Câu nghe như whe-ri-zit.",
+            "Tiếng Việt đọc tách từng tiếng, nên người Việt hay ngắt sau mỗi từ. Nói như vậy vẫn hiểu được. Điều khó là nghe: người bản xứ luôn nối, nên tai bạn phải quen."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "It's + nguyên âm",
+          "body": [
+            "It's kết thúc bằng /ts/. Trước một nguyên âm, cụm /ts/ ấy chạy sang từ sau: {{its_on}} nghe như it-son, {{its_over}} nghe như it-so-ver.",
+            "Đây cũng là một cách giữ âm cuối. Nếu bạn thấy khó đọc /ts/ ở cuối it's, bạn cứ để nó dính sang từ sau thì lại dễ hơn."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Hai phụ âm giống nhau chỉ đọc một lần",
+          "body": [
+            "Trong {{next_to_p}}, âm /t/ cuối của next và âm /t/ đầu của to nhập làm một: nex-to. Bạn không cần bật hai lần.",
+            "Trong {{across_from_p}}, /s/ kéo dài rồi tới /f/, không có khoảng nghỉ ở giữa."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Âm cuối không bật ra",
+          "body": [
+            "Trong {{second_floor_p}}, âm /d/ cuối của second chỉ được chặn lại chứ không bật ra, rồi môi chuyển ngay sang /f/. Lưỡi vẫn chạm đúng chỗ của /d/.",
+            "Chặn mà không bật khác với bỏ hẳn. Nếu bỏ hẳn, second nghe thành \"secon\"; nếu chặn, người nghe vẫn nhận ra có một phụ âm ở đó."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Cách tập",
+          "body": [
+            "Bạn đọc từ cuối câu ngược lên: left. the left. on the left. It's on the left. Mỗi lần thêm một mảnh, bạn nối nó vào phần đã đọc trơn.",
+            "Cách này giữ cho đoạn cuối câu, là đoạn mang ý chính, luôn được tập nhiều nhất."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luyen",
+      "title": "Luyện",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Đếm từ, rồi chọn câu",
+          "body": [
+            "Ở bốn câu đầu, bạn nghe một câu và đếm xem câu ấy có mấy từ. It's tính là một từ. Sau đó bạn chọn câu mình nghe được."
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu đọc nối rồi chọn số từ của câu ấy.",
+          "audio": "where_is_it",
+          "layout": "row",
+          "options": [
+            {
+              "text": "2"
+            },
+            {
+              "text": "3",
+              "correct": true
+            },
+            {
+              "text": "4"
+            }
+          ],
+          "explain": "Where is it? có ba từ, nghe như whe-ri-zit.",
+          "review": [
+            "w8-l4/where-is-it"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu đọc nối rồi chọn số từ của câu ấy.",
+          "audio": "c1",
+          "layout": "row",
+          "options": [
+            {
+              "text": "2"
+            },
+            {
+              "text": "3"
+            },
+            {
+              "text": "4",
+              "correct": true
+            }
+          ],
+          "explain": "It's on the right. có bốn từ.",
+          "review": [
+            "w8-l4/its-on"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu đọc nối rồi chọn số từ của câu ấy.",
+          "audio": "c4",
+          "layout": "row",
+          "options": [
+            {
+              "text": "2"
+            },
+            {
+              "text": "3",
+              "correct": true
+            },
+            {
+              "text": "4"
+            }
+          ],
+          "explain": "Is it open? có ba từ, nghe như i-zi-topen.",
+          "review": [
+            "w8-l4/where-is-it"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu đọc nối rồi chọn số từ của câu ấy.",
+          "audio": "c5",
+          "layout": "row",
+          "options": [
+            {
+              "text": "3"
+            },
+            {
+              "text": "4"
+            },
+            {
+              "text": "5",
+              "correct": true
+            }
+          ],
+          "explain": "It's across from the exit. có năm từ.",
+          "review": [
+            "w8-l3/across-from"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn câu bạn vừa nghe.",
+          "audio": "c1",
+          "layout": "row",
+          "options": [
+            {
+              "text": "It's on the left."
+            },
+            {
+              "text": "It's on the right.",
+              "correct": true
+            }
+          ],
+          "explain": "It's on the right.",
+          "review": [
+            "w8-l1/on-right"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn câu bạn vừa nghe.",
+          "audio": "c2",
+          "layout": "row",
+          "options": [
+            {
+              "text": "It's over there.",
+              "correct": true
+            },
+            {
+              "text": "It's right here."
+            }
+          ],
+          "explain": "It's over there.",
+          "review": [
+            "w8-l1/over-there"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn câu bạn vừa nghe.",
+          "audio": "c3",
+          "options": [
+            {
+              "text": "Where is the exit?"
+            },
+            {
+              "text": "Where is the office?",
+              "correct": true
+            },
+            {
+              "text": "Where is the elevator?"
+            }
+          ],
+          "explain": "Where is the office?",
+          "review": [
+            "w8-l2/office"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Trong câu \"Where is it?\", âm /z/ của is nối sang từ nào?",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Where"
+            },
+            {
+              "text": "it",
+              "correct": true
+            }
+          ],
+          "explain": "/z/ là âm cuối của is, nối sang nguyên âm đầu của it.",
+          "review": [
+            "w8-l4/where-is-it"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Trong \"next to\", bạn bật âm /t/ mấy lần?",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Một lần",
+              "correct": true
+            },
+            {
+              "text": "Hai lần"
+            }
+          ],
+          "explain": "Hai âm /t/ nhập làm một: nex-to.",
+          "review": [
+            "w8-l3/next-to"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Chỗ nào trong câu này có nối phụ âm sang nguyên âm?",
+          "tag": "It's on the left.",
+          "layout": "row",
+          "options": [
+            {
+              "text": "It's‿on",
+              "correct": true
+            },
+            {
+              "text": "on‿the"
+            },
+            {
+              "text": "the‿left"
+            }
+          ],
+          "explain": "It's kết thúc bằng phụ âm, on bắt đầu bằng nguyên âm.",
+          "review": [
+            "w8-l4/its-on"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Mỗi câu bạn đọc theo mẫu đọc nối, thu âm lại, rồi nghe bản thu. Bạn có thể tập từ cuối câu ngược lên trước khi thu."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "a",
+          "prompt": "Đọc nối cả câu.",
+          "model": "where_is_it",
+          "say": "Where‿is‿it?",
+          "focus": "Nghe xem ba từ có liền thành một hơi không: whe-ri-zit.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "b",
+          "prompt": "Đọc nối cả câu.",
+          "model": "its_on",
+          "say": "It's‿on the left.",
+          "focus": "Nghe xem /ts/ có chạy sang on không: it-son.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "c",
+          "prompt": "Đọc nối cả câu.",
+          "model": "its_over",
+          "say": "It's‿over there.",
+          "focus": "Nghe xem bạn có ngắt sau It's không. Mẫu không ngắt.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "d",
+          "prompt": "Đọc nối cả câu.",
+          "model": "next_to",
+          "say": "It's next‿to the exit.",
+          "focus": "Nghe xem next to có chỉ một âm /t/ không.",
+          "check": false
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Bạn nghe câu đọc nối và gõ lại từng từ. Đây là bài tập tách từ bằng tai."
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "where_is_it",
+          "answer": "Where is it?",
+          "review": [
+            "w8-l4/where-is-it"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "c1",
+          "answer": "It's on the right.",
+          "review": [
+            "w8-l1/on-right"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "c4",
+          "answer": "Is it open?",
+          "review": [
+            "w4-l3/we-open"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "is_it",
+          "answer": "Is it on the second floor?",
+          "review": [
+            "w8-l3/second-floor"
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "where-is-it",
+      "en": "Where‿is‿it?",
+      "vi": "Nó ở đâu? Đọc nối: whe-ri-zit",
+      "audio": "where_is_it"
+    },
+    {
+      "id": "its-on",
+      "en": "It's‿on the left.",
+      "vi": "Nó ở bên trái. Đọc nối: it-son",
+      "audio": "its_on"
+    },
+    {
+      "id": "its-over",
+      "en": "It's‿over there.",
+      "vi": "Nó ở đằng kia. Đọc nối: it-so-ver",
+      "audio": "its_over"
+    }
+  ],
+  "canDo": [
+    "Nghe ra từng từ trong một câu đọc nối.",
+    "Nối phụ âm cuối sang nguyên âm đầu của từ sau.",
+    "Đọc next to và across from thành một cụm liền."
+  ],
+  "realTask": "Hôm nay, bạn đọc to ba câu Where is it? It's on the left. It's over there. Mỗi câu bạn đọc rời từng từ một lần, rồi đọc nối liền ba lần. Bạn thu âm lần cuối và nghe lại."
+}

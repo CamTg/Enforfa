@@ -1,0 +1,731 @@
+{
+  "id": "w11-l5",
+  "title": "Tự giới thiệu trọn vẹn",
+  "goal": "Hết bài này, bạn ghép những gì đã học trong mười một tuần thành một lời tự giới thiệu sáu câu: tên, quê, nơi ở, gia đình, nghề và nơi làm việc. Bạn nói được lời ấy liền mạch trong khoảng nửa phút.",
+  "speakers": {
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "staff": {
+      "name": "Nhân viên",
+      "voice": "af_jessica"
+    },
+    "anna": {
+      "name": "Anna",
+      "voice": "af_sarah"
+    }
+  },
+  "audio": {
+    "d1": {
+      "text": "Welcome to the class. Please tell me about yourself.",
+      "voice": "af_jessica",
+      "ipa": "wˈɛlkʌm tə ðə klˈæs. plˈiːz tˈɛl mˌiː ɐbˌaʊt jɔːɹsˈɛlf"
+    },
+    "d2": {
+      "text": "My name is Lan Nguyen. I'm from Vietnam.",
+      "voice": "af_heart",
+      "ipa": "maɪ nˈeɪm ɪz lˈɑːn ŋwˈɪn. aɪm fɹʌm vˌiːətnˈɑːm."
+    },
+    "d3": {
+      "text": "I live in Houston with my husband and two children.",
+      "voice": "af_heart"
+    },
+    "d4": {
+      "text": "I'm a cook. I work at a restaurant.",
+      "voice": "af_heart"
+    },
+    "d5": {
+      "text": "Thank you, Lan. Nice to meet you.",
+      "voice": "af_jessica",
+      "ipa": "θˈæŋk juː, lˈɑːn. nˈaɪs tə mˈiːt juː"
+    },
+    "tell_me": {
+      "text": "Tell me about yourself.",
+      "voice": "af_jessica",
+      "ipa": "tˈɛl mˌiː ɐbˌaʊt jɔːɹsˈɛlf"
+    },
+    "s1": {
+      "text": "My name is Lan Nguyen.",
+      "voice": "af_heart",
+      "ipa": "maɪ nˈeɪm ɪz lˈɑːn ŋwˈɪn."
+    },
+    "s2": {
+      "text": "I'm from Vietnam.",
+      "voice": "af_heart"
+    },
+    "s3": {
+      "text": "I live in Houston.",
+      "voice": "af_heart"
+    },
+    "s4": {
+      "text": "I have a husband and two children.",
+      "voice": "af_heart"
+    },
+    "s5": {
+      "text": "I'm a cook.",
+      "voice": "af_heart"
+    },
+    "s6": {
+      "text": "I work at a restaurant.",
+      "voice": "af_heart"
+    },
+    "full": {
+      "text": "My name is Lan Nguyen. I'm from Vietnam. I live in Houston. I have a husband and two children. I'm a cook. I work at a restaurant.",
+      "voice": "af_heart",
+      "ipa": "maɪ nˈeɪm ɪz lˈɑːn ŋwˈɪn. aɪm fɹʌm vˌiːətnˈɑːm. aɪ lˈɪv ɪn hjˈuːstən. aɪ hæv ɐ hˈʌsbənd ænd tˈuː tʃˈɪldɹən. aɪm ɐ kˈʊk. aɪ wˈɜːk æɾɚ ɹˈɛstɹɑːnt."
+    },
+    "with": {
+      "text": "I live with my husband and two children.",
+      "voice": "af_heart"
+    },
+    "single": {
+      "text": "I live with my parents.",
+      "voice": "af_sarah"
+    },
+    "alone": {
+      "text": "I live alone.",
+      "voice": "af_sarah"
+    },
+    "and_join": {
+      "text": "I'm a cook, and I work at a restaurant.",
+      "voice": "af_heart"
+    },
+    "anna_full": {
+      "text": "My name is Anna Lopez. I'm from Mexico. I live in Houston with my son. I'm a nurse. I work at the hospital.",
+      "voice": "af_sarah"
+    },
+    "q2": {
+      "text": "Where are you from?",
+      "voice": "af_jessica",
+      "contour": "fall"
+    },
+    "q3": {
+      "text": "Where do you live?",
+      "voice": "af_jessica",
+      "contour": "fall"
+    },
+    "q4": {
+      "text": "Do you have children?",
+      "voice": "af_jessica",
+      "contour": "rise"
+    },
+    "q5": {
+      "text": "What do you do?",
+      "voice": "af_jessica",
+      "contour": "fall"
+    },
+    "q6": {
+      "text": "Where do you work?",
+      "voice": "af_jessica",
+      "contour": "fall",
+      "ipa": "wˌɛɹ dʊ juː wˈɜːk?"
+    },
+    "full4": {
+      "text": "My name is Lan. I'm from Vietnam. I live in Houston. I'm a cook.",
+      "voice": "af_heart",
+      "ipa": "maɪ nˈeɪm ɪz lˈɑːn. aɪm fɹʌm vˌiːətnˈɑːm. aɪ lˈɪv ɪn hjˈuːstən. aɪm ɐ kˈʊk."
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Ngày đầu tới lớp",
+          "body": [
+            "Lan đăng ký một lớp tiếng Anh cho người lớn. Buổi đầu, giáo viên mời từng người tự giới thiệu. Bạn nghe đoạn hội thoại ba lượt.",
+            "Mọi câu Lan nói đều là câu bạn đã học. Điều mới là nói chúng liền một mạch."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Buổi đầu ở lớp tiếng Anh, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "d1",
+              "chunks": [
+                {
+                  "en": "Welcome",
+                  "vi": "chào mừng chị"
+                },
+                {
+                  "en": "to the class.",
+                  "vi": "tới lớp học."
+                },
+                {
+                  "en": "Please tell me",
+                  "vi": "chị kể cho tôi nghe"
+                },
+                {
+                  "en": "about yourself.",
+                  "vi": "về chị."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "chunks": [
+                {
+                  "en": "My name is",
+                  "vi": "tên tôi là"
+                },
+                {
+                  "en": "Lan Nguyen.",
+                  "vi": "Lan Nguyễn."
+                },
+                {
+                  "en": "I'm from",
+                  "vi": "tôi từ"
+                },
+                {
+                  "en": "Vietnam.",
+                  "vi": "Việt Nam tới."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d3",
+              "chunks": [
+                {
+                  "en": "I live",
+                  "vi": "tôi sống"
+                },
+                {
+                  "en": "in Houston",
+                  "vi": "ở Houston"
+                },
+                {
+                  "en": "with my husband",
+                  "vi": "với chồng tôi"
+                },
+                {
+                  "en": "and two children.",
+                  "vi": "và hai con."
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "chunks": [
+                {
+                  "en": "I'm a cook.",
+                  "vi": "tôi là đầu bếp."
+                },
+                {
+                  "en": "I work",
+                  "vi": "tôi làm"
+                },
+                {
+                  "en": "at a restaurant.",
+                  "vi": "ở một nhà hàng."
+                }
+              ]
+            },
+            {
+              "speaker": "staff",
+              "audio": "d5",
+              "chunks": [
+                {
+                  "en": "Thank you, Lan.",
+                  "vi": "cảm ơn chị Lan."
+                },
+                {
+                  "en": "Nice to meet you.",
+                  "vi": "rất vui được gặp chị."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Buổi đầu ở lớp tiếng Anh, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "d1",
+              "vi": "Chào mừng chị tới lớp. Chị giới thiệu về mình đi."
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "vi": "Tên tôi là Lan Nguyễn. Tôi từ Việt Nam tới."
+            },
+            {
+              "speaker": "lan",
+              "audio": "d3",
+              "vi": "Tôi sống ở Houston với chồng và hai con."
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "vi": "Tôi là đầu bếp. Tôi làm ở một nhà hàng."
+            },
+            {
+              "speaker": "staff",
+              "audio": "d5",
+              "vi": "Cảm ơn chị Lan. Rất vui được gặp chị."
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Buổi đầu ở lớp tiếng Anh, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "staff",
+              "audio": "d1"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d3"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4"
+            },
+            {
+              "speaker": "staff",
+              "audio": "d5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoc",
+      "title": "Học",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Tell me about yourself",
+          "body": [
+            "{{tell_me|Hãy kể cho tôi nghe về bạn.}} Bạn sẽ nghe câu này ở lớp học, khi xin việc, khi gặp nhân viên xã hội hay bác sĩ mới. Người hỏi muốn nghe vài câu, chứ không muốn nghe cả đời bạn.",
+            "Một câu trả lời tốt dài chừng nửa phút và đi theo một thứ tự quen thuộc."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Sáu câu, theo thứ tự",
+          "body": [
+            "Một: tên. {{s1}} Hai: quê. {{s2}} Ba: nơi ở. {{s3}}",
+            "Bốn: gia đình. {{s4}} Năm: nghề. {{s5}} Sáu: nơi làm. {{s6}}",
+            "Ba câu đầu là của tuần 1. Câu bốn là của tuần 7. Hai câu cuối là của tuần này. Bạn nghe cả sáu câu liền nhau: {{full}}"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Câu về gia đình",
+          "body": [
+            "Bạn chọn một trong hai khuôn. Với have: I have a husband and two children. Với live with: {{with|Tôi sống với chồng và hai con.}}",
+            "Nếu bạn sống với bố mẹ hoặc sống một mình: {{single|Tôi sống với bố mẹ.}} {{alone|Tôi sống một mình.}}",
+            "Bạn chỉ nói điều mình muốn nói. Nếu không muốn nhắc tới gia đình, bạn bỏ câu này và lời giới thiệu vẫn trọn vẹn."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Nối hai ý bằng and",
+          "body": [
+            "Sáu câu ngắn nói liền nhau nghe hơi rời. Bạn nối hai câu có liên quan bằng and: {{and_join|Tôi là đầu bếp, và tôi làm ở một nhà hàng.}}",
+            "And ở đây đọc nhẹ, như bạn đã tập ở bài 4."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Nghe một người khác",
+          "body": [
+            "Đây là lời tự giới thiệu của Anna, theo đúng thứ tự ấy: {{anna_full}}",
+            "Anna nói the hospital chứ không nói a hospital, vì người nghe ở cùng khu và biết đó là bệnh viện nào."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Cách tập",
+          "body": [
+            "Bạn viết sáu câu của mình ra giấy. Đọc to ba lần. Sau đó lật tờ giấy lại và nói mà không nhìn. Bạn không cần thuộc từng chữ; bạn chỉ cần nhớ thứ tự: tên, quê, nơi ở, gia đình, nghề, nơi làm.",
+            "Khi nói với người thật, bạn nhìn vào họ và nói chậm hơn bạn nghĩ là cần. Người mới học thường nói quá nhanh vì hồi hộp."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luyen",
+      "title": "Luyện",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Ghép câu hỏi với câu trả lời",
+          "body": [
+            "Mỗi câu trong lời tự giới thiệu là câu trả lời cho một câu hỏi bạn đã học. Bạn nghe câu hỏi và chọn câu của Lan."
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu hỏi rồi chọn câu đáp hợp với câu ấy.",
+          "audio": "q2",
+          "options": [
+            {
+              "text": "I'm from Vietnam.",
+              "correct": true
+            },
+            {
+              "text": "I live in Houston."
+            },
+            {
+              "text": "I work at a restaurant."
+            }
+          ],
+          "explain": "Where are you from? hỏi quê.",
+          "review": [
+            "w1-l5/im-from"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu hỏi rồi chọn câu đáp hợp với câu ấy.",
+          "audio": "q3",
+          "options": [
+            {
+              "text": "I'm from Vietnam."
+            },
+            {
+              "text": "I live in Houston.",
+              "correct": true
+            },
+            {
+              "text": "I work at a restaurant."
+            }
+          ],
+          "explain": "Where do you live? hỏi nơi ở.",
+          "review": [
+            "w6-l3/i-live-in"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu hỏi rồi chọn câu đáp hợp với câu ấy.",
+          "audio": "q6",
+          "options": [
+            {
+              "text": "I'm from Vietnam."
+            },
+            {
+              "text": "I live in Houston."
+            },
+            {
+              "text": "I work at a restaurant.",
+              "correct": true
+            }
+          ],
+          "explain": "Where do you work? hỏi nơi làm việc.",
+          "review": [
+            "w11-l3/i-work-at"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu hỏi rồi chọn câu đáp hợp với câu ấy.",
+          "audio": "q5",
+          "options": [
+            {
+              "text": "I work at a restaurant."
+            },
+            {
+              "text": "I'm a cook.",
+              "correct": true
+            },
+            {
+              "text": "I'm fine."
+            }
+          ],
+          "explain": "What do you do? hỏi nghề.",
+          "review": [
+            "w11-l1/im-a"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu hỏi rồi chọn câu đáp hợp với câu ấy.",
+          "audio": "q4",
+          "options": [
+            {
+              "text": "Yes, I am."
+            },
+            {
+              "text": "Yes, it is."
+            },
+            {
+              "text": "Yes, I do. I have two children.",
+              "correct": true
+            }
+          ],
+          "explain": "Do you have children? đáp bằng Yes, I do.",
+          "review": [
+            "w7-l5/i-have-two"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Trong lời tự giới thiệu, câu nào thường đứng đầu?",
+          "options": [
+            {
+              "text": "I'm a cook."
+            },
+            {
+              "text": "My name is Lan Nguyen.",
+              "correct": true
+            },
+            {
+              "text": "I live in Houston."
+            }
+          ],
+          "explain": "Bạn bắt đầu bằng tên.",
+          "review": [
+            "w11-l5/order"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Chọn từ đúng: I live ___ Houston.",
+          "layout": "row",
+          "options": [
+            {
+              "text": "at"
+            },
+            {
+              "text": "in",
+              "correct": true
+            },
+            {
+              "text": "on"
+            }
+          ],
+          "explain": "Trước tên thành phố dùng in.",
+          "review": [
+            "w6-l3/i-live-in"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Chọn từ đúng: I work ___ a restaurant.",
+          "layout": "row",
+          "options": [
+            {
+              "text": "at",
+              "correct": true
+            },
+            {
+              "text": "from"
+            },
+            {
+              "text": "on"
+            }
+          ],
+          "explain": "Trước nơi làm việc dùng at.",
+          "review": [
+            "w11-l3/i-work-at"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Chọn từ đúng: I'm ___ Vietnam.",
+          "layout": "row",
+          "options": [
+            {
+              "text": "in"
+            },
+            {
+              "text": "at"
+            },
+            {
+              "text": "from",
+              "correct": true
+            }
+          ],
+          "explain": "Nói quê thì dùng from.",
+          "review": [
+            "w1-l5/im-from"
+          ]
+        },
+        {
+          "type": "order",
+          "prompt": "Bấm lần lượt các phần để xếp lời tự giới thiệu theo thứ tự quen thuộc.",
+          "words": [
+            "I'm a cook.",
+            "I'm from Vietnam.",
+            "My name is Lan.",
+            "I live in Houston."
+          ],
+          "answer": [
+            "My name is Lan.",
+            "I'm from Vietnam.",
+            "I live in Houston.",
+            "I'm a cook."
+          ],
+          "audio": "full4",
+          "gloss": "Tên, quê, nơi ở, nghề.",
+          "review": [
+            "w11-l5/order"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Bạn nói về chính mình. Ba lần thu đầu, mỗi lần hai câu. Lần cuối, bạn nói cả sáu câu liền nhau."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "p1",
+          "prompt": "Nói tên và quê của bạn.",
+          "model": "d2",
+          "say": "My name is [họ tên]. I'm from [quê].",
+          "focus": "Nghe xem name có âm /m/ ở cuối, và from có đọc nhẹ không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "p2",
+          "prompt": "Nói nơi ở và gia đình của bạn.",
+          "model": "d3",
+          "say": "I live in [thành phố] with […]. hoặc I live in [thành phố]. I have […].",
+          "focus": "Nghe xem live có âm /v/ ở cuối không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "p3",
+          "prompt": "Nói nghề và nơi làm của bạn.",
+          "model": "d4",
+          "say": "I'm [a / an] [nghề]. I work at [nơi làm].",
+          "focus": "Nghe xem bạn có nói a trước tên nghề không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "full",
+          "prompt": "Giáo viên mời bạn tự giới thiệu. Bạn nói cả sáu câu liền nhau, không nhìn giấy.",
+          "ask": "tell_me",
+          "model": "full",
+          "say": "Tên. Quê. Nơi ở. Gia đình. Nghề. Nơi làm.",
+          "focus": "Nghe xem bạn có ngừng lâu ở chỗ nào không. Chỗ ấy là câu cần tập thêm.",
+          "check": false
+        },
+        {
+          "type": "compare",
+          "prompt": "So với tuần 1",
+          "first": "w1-l1/intro",
+          "latest": "w11-l5/full",
+          "firstLabel": "Bản thu ở bài đầu tiên: Hi. My name is…",
+          "latestLabel": "Bản thu hôm nay",
+          "body": [
+            "Bạn nghe bản thu lời tự giới thiệu ở bài đầu tiên của tuần 1, rồi nghe bản vừa thu. Mười một tuần trước bạn nói được một câu. Hôm nay bạn nói sáu câu."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "s3",
+          "answer": "I live in Houston.",
+          "review": [
+            "w6-l3/i-live-in"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "d4",
+          "answer": "I'm a cook. I work at a restaurant.",
+          "review": [
+            "w11-l1/im-a",
+            "w11-l3/i-work-at"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "intro",
+          "prompt": "Gõ câu đầu tiên trong lời tự giới thiệu của bạn.",
+          "example": "My name is Lan Nguyen.",
+          "pattern": "^my name is [a-z .'-]+$",
+          "patternOk": "Tốt. Bạn viết tiếp năm câu còn lại ra giấy, theo thứ tự trong bài.",
+          "patternHelp": "Bạn bắt đầu bằng My name is, rồi tới họ tên. Ví dụ:"
+        },
+        {
+          "type": "write",
+          "mode": "intro",
+          "prompt": "Gõ câu về nghề của bạn.",
+          "example": "I'm a cook.",
+          "pattern": "^(i'?m|i am) (an? [a-z ]+|retired|looking for a job)$",
+          "patternOk": "Đúng khuôn rồi.",
+          "patternHelp": "Bạn bắt đầu bằng I'm a hoặc I'm an, rồi tới tên nghề. Ví dụ:"
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "tell-me",
+      "en": "Tell me about yourself.",
+      "vi": "Hãy kể cho tôi nghe về bạn.",
+      "audio": "tell_me"
+    },
+    {
+      "id": "order",
+      "en": "name · from · live · family · job · work",
+      "vi": "Thứ tự lời tự giới thiệu: tên, quê, nơi ở, gia đình, nghề, nơi làm.",
+      "audio": "full"
+    },
+    {
+      "id": "live-with",
+      "en": "I live with my husband and two children.",
+      "vi": "Tôi sống với chồng và hai con.",
+      "audio": "with"
+    },
+    {
+      "id": "live-alone",
+      "en": "I live alone.",
+      "vi": "Tôi sống một mình.",
+      "audio": "alone"
+    },
+    {
+      "id": "and-join",
+      "en": "I'm a cook, and I work at a restaurant.",
+      "vi": "Tôi là đầu bếp, và tôi làm ở một nhà hàng.",
+      "audio": "and_join"
+    }
+  ],
+  "canDo": [
+    "Tự giới thiệu bằng sáu câu liền mạch.",
+    "Hiểu câu Tell me about yourself.",
+    "Nối hai ý bằng and."
+  ],
+  "realTask": "Hôm nay, bạn thu âm lời tự giới thiệu sáu câu của mình ba lần, mỗi lần cố nói liền hơn lần trước. Bạn giữ bản thu cuối. Trong tuần, bạn nói lời ấy với một người nói tiếng Anh: giáo viên, hàng xóm, đồng nghiệp, hoặc nhân viên ở một nơi bạn đăng ký."
+}

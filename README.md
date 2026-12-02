@@ -59,6 +59,18 @@ Trong `soan/` còn có `common.py` (khung soạn và các kiểu bước), `ipa.
 
 Từ tuần 3 có thêm `so.py` (số đếm và cách đọc giá tiền bằng chữ) và mấy kiểu trình bày cho bài về tiền. Trong chữ của bài, `[[$12.50]]` vẽ một nhãn giá (dấu `|` xuống dòng trong nhãn) và `[chữ](https://…)` tạo một liên kết mở trang ngoài. Bước `choose` nhận `tag` (một nhãn giá lớn dưới câu hỏi), `tags` (mỗi lựa chọn là một nhãn giá) và `at` (vị trí của đáp án đúng). Bước `speak` cũng nhận `tag`. Hàm `number` tạo bước nghe rồi gõ lại một số tiền bằng chữ số. Chạy `chon_giong.py` sau khi thêm từ đứng riêng mới, rồi chạy lại `soan.py`.
 
+Từ tuần 4, `common.py` có thêm mấy thứ sau.
+
+- Các kiểu câu gõ số: `number` (số, giá tiền, số điện thoại), `clock` (giờ, gõ 7:30 hay 730 đều được) và `datenum` (ngày kiểu Mỹ, tháng trước ngày sau).
+- `L.seq` đọc rời một dãy từ cho câu mẫu của bài phát âm, và `L.pair` nhận thêm `voice` để cả hai từ của một cặp do cùng một giọng đọc.
+- Ba quy tắc sửa lỗi của giọng máy, áp dụng khi lưu bài: số có đuôi teen được ghi phiên âm có trọng âm ở teen (`teen=True`, lưu trong `teen.json`); câu kể của giọng `af_jessica` đọc theo phiên âm không có dấu câu cuối để khỏi thừa âm /s/ (`staff.json`); và Excuse me luôn đọc với /z/.
+- Người nói `anna` (giọng `af_sarah`), dùng cho các đoạn làm quen ở tuần 11 và 12.
+- Kiểu bước `result`, dùng ở hai bài kiểm tra của tuần 12. Bước này đếm những câu `choose`, `order`, `cloze` và câu gõ đứng trước nó mà người học làm đúng ngay lần đầu, hiện tổng và số câu đúng của từng phần, rồi hiện lời khuyên theo `bands` (danh sách `{min, body}`, lấy mục đầu tiên có tỉ lệ đúng từ `min` trở lên).
+
+`ONLY_NEW=1 python soan/chon_giong.py --model …` chỉ chọn giọng cho những từ chưa có trong `giong.json`, để giọng của các bài đã phát hành không đổi.
+
+Một điều cần biết khi soạn bài phát âm: giọng `af_bella` đọc các từ có /ɛ/ như bed, men, pen gần với /æ/. Với những cặp từ như bad và bed, bài dùng `voice="af_sarah"`; riêng sad và said dùng `af_heart`.
+
 Các bước dưới đây áp dụng cho cả hai cách.
 
 1. Viết hoặc sửa tệp `content/<tuần>/<bài>.json`, theo mẫu `content/w1/l1.json`. Trong lời giảng, `{{mã}}` sẽ thành một cụm tiếng Anh bấm nghe được, với `mã` là một mục trong phần `audio` của bài.

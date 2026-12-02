@@ -1,0 +1,764 @@
+{
+  "id": "w11-l7",
+  "title": "Ôn tuần và thử ngoài đời",
+  "goal": "Bài này không thêm khuôn câu mới. Bạn ôn cả tuần qua một cuộc trò chuyện ở lớp học, làm một bài kiểm tra nhỏ, rồi tự đánh giá và chuẩn bị cho tuần ôn chặng.",
+  "speakers": {
+    "doc": {
+      "name": "",
+      "voice": "af_heart"
+    },
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "minh": {
+      "name": "Minh",
+      "voice": "am_michael"
+    },
+    "staff": {
+      "name": "Nhân viên",
+      "voice": "af_jessica"
+    },
+    "anna": {
+      "name": "Anna",
+      "voice": "af_sarah"
+    }
+  },
+  "listenNote": "Một đoạn hội thoại nghe ba lượt, và một bài kiểm tra nhỏ mười câu",
+  "audio": {
+    "r1": {
+      "text": "Hi. I'm Minh. What's your name?",
+      "voice": "am_michael",
+      "contour": "fall",
+      "ipa": "hˈaɪ. aɪm mˈɪn. wˌʌts jʊɹ nˈeɪm?"
+    },
+    "r2": {
+      "text": "I'm Anna. Nice to meet you. What do you do, Minh?",
+      "voice": "af_sarah",
+      "ipa": "aɪm ˈænə. nˈaɪs tə mˈiːt juː. wˌʌt dˈuː juː dˈuː, mˈɪn?"
+    },
+    "r3": {
+      "text": "I'm a driver. I work from six to two.",
+      "voice": "am_michael"
+    },
+    "r4": {
+      "text": "Where do you work?",
+      "voice": "af_sarah",
+      "contour": "fall"
+    },
+    "r5": {
+      "text": "I work at City Market. And you?",
+      "voice": "am_michael",
+      "contour": "rise"
+    },
+    "r6": {
+      "text": "I'm a nurse. I work at the hospital on Main Street.",
+      "voice": "af_sarah"
+    },
+    "h1": {
+      "text": "She's a cashier.",
+      "voice": "am_michael"
+    },
+    "h2": {
+      "text": "I work at a factory.",
+      "voice": "af_heart"
+    },
+    "h3": {
+      "text": "I work from ten to six.",
+      "voice": "af_sarah"
+    },
+    "h4": {
+      "text": "I have two jobs.",
+      "voice": "am_michael"
+    },
+    "h5": {
+      "text": "I'm a student.",
+      "voice": "af_heart"
+    },
+    "q_do": {
+      "text": "What do you do?",
+      "voice": "af_jessica",
+      "contour": "fall"
+    },
+    "q_where": {
+      "text": "Where do you work?",
+      "voice": "af_jessica",
+      "contour": "fall",
+      "ipa": "wˌɛɹ dʊ juː wˈɜːk?"
+    },
+    "tell_me": {
+      "text": "Tell me about yourself.",
+      "voice": "af_jessica",
+      "ipa": "tˈɛl mˌiː ɐbˌaʊt jɔːɹsˈɛlf"
+    },
+    "m_full": {
+      "text": "My name is Lan Nguyen. I'm from Vietnam. I live in Houston. I have a husband and two children. I'm a cook. I work at a restaurant.",
+      "voice": "af_heart",
+      "ipa": "maɪ nˈeɪm ɪz lˈɑːn ŋwˈɪn. aɪm fɹʌm vˌiːətnˈɑːm. aɪ lˈɪv ɪn hjˈuːstən. aɪ hæv ɐ hˈʌsbənd ænd tˈuː tʃˈɪldɹən. aɪm ɐ kˈʊk. aɪ wˈɜːk æɾɚ ɹˈɛstɹɑːnt."
+    },
+    "a_cook": {
+      "text": "I'm a cook.",
+      "voice": "af_heart"
+    },
+    "a_work": {
+      "text": "I work at a restaurant.",
+      "voice": "af_heart"
+    },
+    "q_days": {
+      "text": "Do you work on weekends?",
+      "voice": "af_jessica",
+      "contour": "rise"
+    },
+    "a_days": {
+      "text": "Yes, I do. I work from Tuesday to Saturday.",
+      "voice": "af_heart"
+    },
+    "q_long": {
+      "text": "How long have you worked there?",
+      "voice": "af_jessica",
+      "contour": "fall"
+    },
+    "m_again": {
+      "text": "Sorry? Can you say that again?",
+      "voice": "af_heart",
+      "contour": "rise"
+    },
+    "q_do_lan": {
+      "text": "What do you do?",
+      "voice": "af_heart",
+      "contour": "fall"
+    },
+    "r3x": {
+      "text": "I work from six to two.",
+      "voice": "am_michael"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Minh làm quen với Anna",
+          "body": [
+            "Bài này ôn lại cả tuần qua một cuộc trò chuyện. Minh cũng học lớp tiếng Anh ấy, và gặp Anna trong giờ giải lao. Bạn nghe ba lượt như mọi bài."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Giờ giải lao ở lớp tiếng Anh, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "r1",
+              "chunks": [
+                {
+                  "en": "Hi.",
+                  "vi": "chào chị."
+                },
+                {
+                  "en": "I'm Minh.",
+                  "vi": "tôi là Minh."
+                },
+                {
+                  "en": "What's",
+                  "vi": "là gì"
+                },
+                {
+                  "en": "your name?",
+                  "vi": "tên chị?"
+                }
+              ]
+            },
+            {
+              "speaker": "anna",
+              "audio": "r2",
+              "chunks": [
+                {
+                  "en": "I'm Anna.",
+                  "vi": "tôi là Anna."
+                },
+                {
+                  "en": "Nice to meet you.",
+                  "vi": "rất vui được gặp anh."
+                },
+                {
+                  "en": "What do you do,",
+                  "vi": "anh làm nghề gì,"
+                },
+                {
+                  "en": "Minh?",
+                  "vi": "Minh?"
+                }
+              ]
+            },
+            {
+              "speaker": "minh",
+              "audio": "r3",
+              "chunks": [
+                {
+                  "en": "I'm a driver.",
+                  "vi": "tôi là tài xế."
+                },
+                {
+                  "en": "I work",
+                  "vi": "tôi làm"
+                },
+                {
+                  "en": "from six",
+                  "vi": "từ sáu giờ"
+                },
+                {
+                  "en": "to two.",
+                  "vi": "tới hai giờ."
+                }
+              ]
+            },
+            {
+              "speaker": "anna",
+              "audio": "r4",
+              "chunks": [
+                {
+                  "en": "Where",
+                  "vi": "ở đâu"
+                },
+                {
+                  "en": "do you work?",
+                  "vi": "anh làm việc?"
+                }
+              ]
+            },
+            {
+              "speaker": "minh",
+              "audio": "r5",
+              "chunks": [
+                {
+                  "en": "I work",
+                  "vi": "tôi làm"
+                },
+                {
+                  "en": "at City Market.",
+                  "vi": "ở City Market."
+                },
+                {
+                  "en": "And you?",
+                  "vi": "còn chị?"
+                }
+              ]
+            },
+            {
+              "speaker": "anna",
+              "audio": "r6",
+              "chunks": [
+                {
+                  "en": "I'm a nurse.",
+                  "vi": "tôi là y tá."
+                },
+                {
+                  "en": "I work",
+                  "vi": "tôi làm"
+                },
+                {
+                  "en": "at the hospital",
+                  "vi": "ở bệnh viện"
+                },
+                {
+                  "en": "on Main Street.",
+                  "vi": "trên đường Main."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Giờ giải lao ở lớp tiếng Anh, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "r1",
+              "vi": "Chào chị. Tôi là Minh. Chị tên gì?"
+            },
+            {
+              "speaker": "anna",
+              "audio": "r2",
+              "vi": "Tôi là Anna. Rất vui được gặp anh. Anh làm nghề gì vậy, Minh?"
+            },
+            {
+              "speaker": "minh",
+              "audio": "r3",
+              "vi": "Tôi là tài xế. Tôi làm từ sáu giờ tới hai giờ."
+            },
+            {
+              "speaker": "anna",
+              "audio": "r4",
+              "vi": "Anh làm ở đâu?"
+            },
+            {
+              "speaker": "minh",
+              "audio": "r5",
+              "vi": "Tôi làm ở City Market. Còn chị?"
+            },
+            {
+              "speaker": "anna",
+              "audio": "r6",
+              "vi": "Tôi là y tá. Tôi làm ở bệnh viện trên đường Main."
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Giờ giải lao ở lớp tiếng Anh, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "r1"
+            },
+            {
+              "speaker": "anna",
+              "audio": "r2"
+            },
+            {
+              "speaker": "minh",
+              "audio": "r3"
+            },
+            {
+              "speaker": "anna",
+              "audio": "r4"
+            },
+            {
+              "speaker": "minh",
+              "audio": "r5"
+            },
+            {
+              "speaker": "anna",
+              "audio": "r6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "onlai",
+      "title": "Ôn lại",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Kiểm tra nhỏ",
+          "body": [
+            "Phần này có mười câu, ôn lại bài 1 đến bài 6. App không chấm điểm. Câu nào bạn chọn sai, thẻ từ liên quan được đưa lên đầu lịch ôn để bạn gặp lại sớm."
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn ý đúng.",
+          "audio": "h1",
+          "options": [
+            {
+              "text": "Cô ấy là thu ngân.",
+              "correct": true
+            },
+            {
+              "text": "Cô ấy là đầu bếp."
+            },
+            {
+              "text": "Anh ấy là thu ngân."
+            }
+          ],
+          "explain": "She's a cashier.",
+          "review": [
+            "w11-l1/cashier"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Câu nào đúng?",
+          "layout": "row",
+          "options": [
+            {
+              "text": "I'm nurse."
+            },
+            {
+              "text": "I'm a nurse.",
+              "correct": true
+            },
+            {
+              "text": "I a nurse."
+            }
+          ],
+          "explain": "Trước tên nghề cần có a.",
+          "review": [
+            "w11-l1/im-a"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu hỏi rồi chọn câu đáp hợp với câu ấy.",
+          "audio": "q_do",
+          "options": [
+            {
+              "text": "I'm a driver.",
+              "correct": true
+            },
+            {
+              "text": "I work at City Market."
+            },
+            {
+              "text": "I'm fine."
+            }
+          ],
+          "explain": "What do you do? hỏi nghề.",
+          "review": [
+            "w11-l1/what-do"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe câu hỏi rồi chọn câu đáp hợp với câu ấy.",
+          "audio": "q_where",
+          "options": [
+            {
+              "text": "I'm a driver."
+            },
+            {
+              "text": "I work at City Market.",
+              "correct": true
+            },
+            {
+              "text": "I'm from Vietnam."
+            }
+          ],
+          "explain": "Where do you work? hỏi nơi làm việc.",
+          "review": [
+            "w11-l3/where-work"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn ý đúng.",
+          "audio": "h2",
+          "options": [
+            {
+              "text": "Lan làm ở nhà hàng."
+            },
+            {
+              "text": "Lan làm ở khách sạn."
+            },
+            {
+              "text": "Lan làm ở nhà máy.",
+              "correct": true
+            }
+          ],
+          "explain": "I work at a factory.",
+          "review": [
+            "w11-l3/factory"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn giờ làm đúng.",
+          "tags": true,
+          "audio": "h3",
+          "layout": "row",
+          "options": [
+            {
+              "text": "10:00 – 6:00",
+              "correct": true
+            },
+            {
+              "text": "10:26"
+            },
+            {
+              "text": "2:00 – 6:00"
+            }
+          ],
+          "explain": "from ten to six: to là từ nối, đọc nhẹ.",
+          "review": [
+            "w11-l4/to-two"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu. Bạn nghe thấy to hay two?",
+          "audio": "h4",
+          "layout": "row",
+          "options": [
+            {
+              "text": "to"
+            },
+            {
+              "text": "two",
+              "correct": true
+            }
+          ],
+          "explain": "I have two jobs. Two là con số, đọc mạnh.",
+          "review": [
+            "w11-l4/to-two"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn từ được đọc mạnh nhất.",
+          "audio": "h5",
+          "layout": "row",
+          "options": [
+            {
+              "text": "I'm"
+            },
+            {
+              "text": "a"
+            },
+            {
+              "text": "student",
+              "correct": true
+            }
+          ],
+          "explain": "student là từ mang ý chính.",
+          "review": [
+            "w11-l2/rhythm"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Theo hai ô này, người điền đơn làm nghề gì?",
+          "tag": "Occupation: DRIVER|Employer: CITY MARKET",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Tài xế",
+              "correct": true
+            },
+            {
+              "text": "Thu ngân"
+            },
+            {
+              "text": "Chủ cửa hàng"
+            }
+          ],
+          "explain": "Occupation ghi DRIVER.",
+          "review": [
+            "w11-l6/occupation"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Trong lời tự giới thiệu, thứ tự nào quen thuộc nhất?",
+          "options": [
+            {
+              "text": "Nghề, tên, quê"
+            },
+            {
+              "text": "Tên, quê, nơi ở, nghề",
+              "correct": true
+            },
+            {
+              "text": "Nơi làm, tên, nơi ở"
+            }
+          ],
+          "explain": "Tên, quê, nơi ở, gia đình, nghề, nơi làm.",
+          "review": [
+            "w11-l5/order"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Ở câu đầu, bạn nói lời tự giới thiệu thật của mình. Sau đó bạn đáp nhanh trong vai Lan."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "full",
+          "prompt": "Tự giới thiệu bằng sáu câu, không nhìn giấy.",
+          "ask": "tell_me",
+          "model": "m_full",
+          "say": "Tên. Quê. Nơi ở. Gia đình. Nghề. Nơi làm.",
+          "focus": "Nghe xem lần này bạn nói có liền hơn bản thu ở bài 5 không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "ask",
+          "prompt": "Hỏi lại người kia xem họ làm nghề gì.",
+          "model": "q_do_lan",
+          "say": "What do you do?",
+          "focus": "Nghe xem giọng bạn có đi xuống ở cuối câu không."
+        },
+        {
+          "type": "quick",
+          "id": "class",
+          "prompt": "Đáp nhanh",
+          "context": [
+            "Bây giờ bạn tập đáp ngay, trong vai Lan: đầu bếp, làm ở một nhà hàng, từ thứ Ba tới thứ Bảy.",
+            "Có một câu bạn chưa học. Gặp câu không hiểu, bạn nói Sorry? Can you say that again?"
+          ],
+          "seconds": 4,
+          "items": [
+            {
+              "ask": "q_do",
+              "model": "a_cook",
+              "say": "I'm a cook.",
+              "review": [
+                "w11-l1/im-a"
+              ]
+            },
+            {
+              "ask": "q_where",
+              "model": "a_work",
+              "say": "I work at a restaurant.",
+              "review": [
+                "w11-l3/i-work-at"
+              ]
+            },
+            {
+              "ask": "q_days",
+              "model": "a_days",
+              "say": "Yes, I do. I work from Tuesday to Saturday.",
+              "review": [
+                "w11-l3/mon-fri"
+              ]
+            },
+            {
+              "ask": "q_long",
+              "model": "m_again",
+              "say": "Sorry? Can you say that again?",
+              "review": [
+                "w2-l6/say-again"
+              ],
+              "askVi": "Câu này nghĩa là \"Chị làm ở đó bao lâu rồi?\" Bạn chưa học câu này, nên hỏi lại là cách đáp đúng."
+            }
+          ]
+        },
+        {
+          "type": "compare",
+          "prompt": "So với giữa tuần",
+          "first": "w11-l5/full",
+          "latest": "w11-l7/full",
+          "firstLabel": "Bản thu ở bài 5: lời tự giới thiệu",
+          "latestLabel": "Bản thu hôm nay",
+          "body": [
+            "Bạn nghe bản thu lời tự giới thiệu ở bài 5, rồi nghe bản vừa thu. Để ý xem hôm nay bạn có ngừng ít hơn không, và các từ a, at, from có nhẹ hơn không."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "cloze",
+          "id": "class",
+          "prompt": "Nghe lại đoạn hội thoại rồi gõ những chữ còn trống.",
+          "review": [
+            "w11-l1/what-do",
+            "w11-l3/i-work-at"
+          ],
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "r1",
+              "text": "Hi. I'm Minh. What's your [[1:name]]?"
+            },
+            {
+              "speaker": "anna",
+              "audio": "r2",
+              "text": "I'm Anna. Nice to meet you. What [[2:do]] you [[1:do]], Minh?"
+            },
+            {
+              "speaker": "minh",
+              "audio": "r3",
+              "text": "I'm [[2:a]] [[1:driver]]. I work from six [[2:to]] two."
+            },
+            {
+              "speaker": "anna",
+              "audio": "r4",
+              "text": "[[1:Where]] do you [[2:work]]?"
+            },
+            {
+              "speaker": "minh",
+              "audio": "r5",
+              "text": "I work [[2:at]] City Market. [[1:And]] you?"
+            },
+            {
+              "speaker": "anna",
+              "audio": "r6",
+              "text": "I'm a [[1:nurse]]. I work at the [[2:hospital]] on Main Street."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tongket",
+      "title": "Tổng kết",
+      "steps": [
+        {
+          "type": "checklist",
+          "id": "week11",
+          "prompt": "Bạn đánh dấu những việc đã làm được",
+          "note": "Không ai chấm phần này. Việc nào chưa đánh dấu được, bạn ôn lại bài có việc ấy.",
+          "items": [
+            "Tôi nói được nghề của mình với I'm a…",
+            "Tôi nói được mình làm ở đâu, ngày nào, giờ nào.",
+            "Tôi hỏi được What do you do? và Where do you work?",
+            "Tôi tự giới thiệu được bằng sáu câu liền nhau.",
+            "Tôi điền được trọn một mẫu đăng ký.",
+            "Tôi đọc từ mang ý thì mạnh, từ nối thì nhẹ."
+          ]
+        },
+        {
+          "type": "goal",
+          "key": "w11",
+          "week": 11,
+          "showGoal": "w10",
+          "prompt": "Mục tiêu tuần sau",
+          "body": [
+            "Tuần sau là tuần ôn cả chặng 1 và có một bài kiểm tra cuối chặng. Bạn chọn một điều trong mười một tuần qua mà mình muốn nắm chắc hơn, rồi gõ vào ô dưới đây.",
+            "Bài kiểm tra không tính điểm đỗ hay trượt. Nó cho bạn biết phần nào đã vững và phần nào nên ôn thêm trước khi sang chặng 2."
+          ],
+          "label": "Điều bạn muốn ôn và giờ học của bạn cho tuần sau",
+          "placeholder": "Ví dụ: ôn lại cách nói ngày tháng; học lúc 8 giờ tối ở bàn ăn"
+        },
+        {
+          "type": "text",
+          "title": "Nghe thêm",
+          "body": [
+            "Nếu còn thời gian, bạn xem hai bài của VOA Learning English có cùng chủ đề: [Lesson 16: Where Are You From?](https://learningenglish.voanews.com/a/lets-learn-english-lesson-16-where-are-you-from/3355849.html), [Lesson 20: What Can You Do?](https://learningenglish.voanews.com/a/lets-learn-english-lesson-20-what-can-you-do/3384429.html)",
+            "Bài 16 nói về chuyện quê quán, bài 20 nói về những việc mình làm được. Liên kết mở trang của VOA và cần có mạng."
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "two-jobs",
+      "en": "I have two jobs.",
+      "vi": "Tôi làm hai việc.",
+      "audio": "h4"
+    },
+    {
+      "id": "from-six-to-two",
+      "en": "I work from six to two.",
+      "vi": "Tôi làm từ sáu giờ tới hai giờ.",
+      "audio": "r3x"
+    }
+  ],
+  "canDo": [
+    "Tự giới thiệu liền mạch bằng sáu câu.",
+    "Hỏi và đáp về nghề nghiệp, nơi làm, giờ làm.",
+    "Biết những phần nào của tuần 11 còn cần ôn."
+  ],
+  "realTask": "Tuần này, bạn tự giới thiệu bằng sáu câu với một người nói tiếng Anh, rồi hỏi lại họ: What do you do? Nếu chưa gặp được ai, bạn thu âm lời tự giới thiệu và gửi cho một người thân biết tiếng Anh nghe thử."
+}

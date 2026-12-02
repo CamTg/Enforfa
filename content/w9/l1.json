@@ -1,0 +1,838 @@
+{
+  "id": "w9-l1",
+  "title": "It's cold today.",
+  "goal": "Hết bài này, bạn nói được hôm nay trời thế nào với It's cold. It's sunny., nói được nhiệt độ với It's forty-five degrees., và hỏi đáp được Is it hot? Yes, it is. No, it isn't.",
+  "speakers": {
+    "lan": {
+      "name": "Lan",
+      "voice": "af_heart"
+    },
+    "minh": {
+      "name": "Minh",
+      "voice": "am_michael"
+    }
+  },
+  "audio": {
+    "d1": {
+      "text": "Hi, Lan. It's cold today!",
+      "voice": "am_michael",
+      "ipa": "hˈaɪ, lˈɑːn. ɪts kˈoʊld tədˈeɪ!"
+    },
+    "d2": {
+      "text": "Yes, it is. It's forty-five degrees.",
+      "voice": "af_heart"
+    },
+    "d3": {
+      "text": "Is it windy?",
+      "voice": "am_michael",
+      "contour": "rise"
+    },
+    "d4": {
+      "text": "No, it isn't. It's sunny.",
+      "voice": "af_heart"
+    },
+    "d5": {
+      "text": "Good. How's the weather in Vietnam?",
+      "voice": "am_michael",
+      "contour": "fall"
+    },
+    "d6": {
+      "text": "It's hot!",
+      "voice": "af_heart"
+    },
+    "hot": {
+      "text": "hot",
+      "voice": "af_bella",
+      "ipa": "hˈɑːt."
+    },
+    "cold": {
+      "text": "cold",
+      "voice": "af_bella",
+      "ipa": "kˈoʊld."
+    },
+    "warm": {
+      "text": "warm",
+      "voice": "af_bella",
+      "ipa": "wˈɔːɹm."
+    },
+    "cool": {
+      "text": "cool",
+      "voice": "af_bella",
+      "ipa": "kˈuːl."
+    },
+    "sunny": {
+      "text": "sunny",
+      "voice": "af_bella",
+      "ipa": "sˈʌni."
+    },
+    "rainy": {
+      "text": "rainy",
+      "voice": "af_bella",
+      "ipa": "ɹˈeɪni."
+    },
+    "windy": {
+      "text": "windy",
+      "voice": "af_bella",
+      "ipa": "wˈɪndi.",
+      "cut": "okay"
+    },
+    "cloudy": {
+      "text": "cloudy",
+      "voice": "af_bella",
+      "ipa": "klˈaʊdi."
+    },
+    "degrees": {
+      "text": "degrees",
+      "voice": "af_bella",
+      "ipa": "dᵻɡɹˈiːz."
+    },
+    "its_cold": {
+      "text": "It's cold today.",
+      "voice": "am_michael"
+    },
+    "its_hot": {
+      "text": "It's hot.",
+      "voice": "af_heart"
+    },
+    "its_sunny": {
+      "text": "It's sunny.",
+      "voice": "af_heart"
+    },
+    "its_rainy": {
+      "text": "It's rainy.",
+      "voice": "am_michael"
+    },
+    "its_45": {
+      "text": "It's forty-five degrees.",
+      "voice": "af_heart"
+    },
+    "hows_weather": {
+      "text": "How's the weather?",
+      "voice": "am_michael",
+      "contour": "fall"
+    },
+    "is_it_cold": {
+      "text": "Is it cold?",
+      "voice": "am_michael",
+      "contour": "rise"
+    },
+    "yes_it_is": {
+      "text": "Yes, it is.",
+      "voice": "af_heart"
+    },
+    "no_it_isnt": {
+      "text": "No, it isn't.",
+      "voice": "af_heart"
+    },
+    "a1": {
+      "text": "It's warm today.",
+      "voice": "af_heart"
+    },
+    "a2": {
+      "text": "It's cloudy and cool.",
+      "voice": "am_michael"
+    },
+    "a3": {
+      "text": "It's ninety degrees.",
+      "voice": "af_heart"
+    },
+    "a4": {
+      "text": "It's nineteen degrees.",
+      "voice": "am_michael",
+      "ipa": "ɪts nˌaɪntˈiːn dᵻɡɹˈiːz."
+    },
+    "q_sunny": {
+      "text": "Is it sunny?",
+      "voice": "af_heart",
+      "contour": "rise"
+    },
+    "m_today": {
+      "text": "It's sunny and warm today.",
+      "voice": "af_heart"
+    },
+    "m_cold_sunny": {
+      "text": "It's cold and sunny.",
+      "voice": "af_heart"
+    }
+  },
+  "parts": [
+    {
+      "id": "nghe",
+      "title": "Nghe",
+      "steps": [
+        {
+          "type": "text",
+          "title": "Chuyện thời tiết",
+          "body": [
+            "Lan và Minh gặp nhau ở bến xe buýt buổi sáng. Bạn nghe đoạn hội thoại ba lượt."
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 1,
+          "title": "Buổi sáng ở bến xe buýt, lượt 1: nghĩa từng cụm",
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "d1",
+              "chunks": [
+                {
+                  "en": "Hi, Lan.",
+                  "vi": "chào Lan."
+                },
+                {
+                  "en": "It's cold",
+                  "vi": "trời lạnh"
+                },
+                {
+                  "en": "today!",
+                  "vi": "hôm nay!"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "chunks": [
+                {
+                  "en": "Yes, it is.",
+                  "vi": "ừ, lạnh thật."
+                },
+                {
+                  "en": "It's",
+                  "vi": "trời"
+                },
+                {
+                  "en": "forty-five degrees.",
+                  "vi": "bốn mươi lăm độ."
+                }
+              ]
+            },
+            {
+              "speaker": "minh",
+              "audio": "d3",
+              "chunks": [
+                {
+                  "en": "Is it",
+                  "vi": "trời có"
+                },
+                {
+                  "en": "windy?",
+                  "vi": "gió không?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "chunks": [
+                {
+                  "en": "No, it isn't.",
+                  "vi": "không."
+                },
+                {
+                  "en": "It's sunny.",
+                  "vi": "trời nắng."
+                }
+              ]
+            },
+            {
+              "speaker": "minh",
+              "audio": "d5",
+              "chunks": [
+                {
+                  "en": "Good.",
+                  "vi": "tốt."
+                },
+                {
+                  "en": "How's",
+                  "vi": "thế nào"
+                },
+                {
+                  "en": "the weather",
+                  "vi": "thời tiết"
+                },
+                {
+                  "en": "in Vietnam?",
+                  "vi": "ở Việt Nam?"
+                }
+              ]
+            },
+            {
+              "speaker": "lan",
+              "audio": "d6",
+              "chunks": [
+                {
+                  "en": "It's hot!",
+                  "vi": "nóng lắm!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 2,
+          "title": "Buổi sáng ở bến xe buýt, lượt 2: cả câu",
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "d1",
+              "vi": "Chào Lan. Hôm nay trời lạnh quá!"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2",
+              "vi": "Ừ, lạnh thật. Bốn mươi lăm độ."
+            },
+            {
+              "speaker": "minh",
+              "audio": "d3",
+              "vi": "Trời có gió không?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4",
+              "vi": "Không. Trời nắng."
+            },
+            {
+              "speaker": "minh",
+              "audio": "d5",
+              "vi": "Tốt. Thời tiết ở Việt Nam thế nào?"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d6",
+              "vi": "Nóng lắm!"
+            }
+          ]
+        },
+        {
+          "type": "listen",
+          "pass": 3,
+          "title": "Buổi sáng ở bến xe buýt, lượt 3: chỉ nghe",
+          "lines": [
+            {
+              "speaker": "minh",
+              "audio": "d1"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d2"
+            },
+            {
+              "speaker": "minh",
+              "audio": "d3"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d4"
+            },
+            {
+              "speaker": "minh",
+              "audio": "d5"
+            },
+            {
+              "speaker": "lan",
+              "audio": "d6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoc",
+      "title": "Học",
+      "steps": [
+        {
+          "type": "text",
+          "title": "It's + một từ tả thời tiết",
+          "body": [
+            "Để nói trời thế nào, bạn dùng It's rồi tới một từ tả: {{its_hot|Trời nóng.}} {{its_cold|Hôm nay trời lạnh.}}",
+            "Tiếng Việt nói \"trời lạnh\". Tiếng Anh không dùng từ sky ở đây mà dùng it. Chữ it này không chỉ vật nào cả, nó chỉ giữ chỗ cho chủ ngữ.",
+            "Bạn đã dùng đúng khuôn này khi nói giờ ở tuần 4: It's ten o'clock."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Nóng và lạnh",
+          "body": [
+            "Bốn từ theo thứ tự từ nóng tới lạnh: {{hot|nóng}}, {{warm|ấm}}, {{cool|mát}}, {{cold|lạnh}}."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Nắng, mưa, gió, mây",
+          "body": [
+            "{{sunny|có nắng}}, {{rainy|có mưa}}, {{windy|có gió}}, {{cloudy|nhiều mây}}: {{its_sunny|Trời nắng.}} {{its_rainy|Trời mưa.}}",
+            "Cả bốn từ đều kết thúc bằng chữ y, đọc là /i/. Chúng được tạo từ sun, rain, wind, cloud."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Nhiệt độ",
+          "body": [
+            "{{its_45|Trời bốn mươi lăm độ.}} Từ {{degrees|độ}} có s ở cuối, đọc là /z/.",
+            "Ở Mỹ người ta đo bằng độ F. Bốn mươi lăm độ F là trời lạnh, vào khoảng bảy độ C. Bài 6 của tuần này nói kỹ hơn về độ F."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Hỏi về thời tiết",
+          "body": [
+            "Câu hỏi chung là {{hows_weather|Thời tiết thế nào?}} How's là dạng gọn của How is.",
+            "Câu hỏi có hoặc không đảo is lên đầu: {{is_it_cold|Trời có lạnh không?}} Bạn đáp {{yes_it_is|Có.}} hoặc {{no_it_isnt|Không.}}"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Vì sao người Mỹ hay nói chuyện thời tiết",
+          "body": [
+            "Ở Mỹ, một câu về thời tiết là cách mở lời an toàn với người chưa quen: ở thang máy, bến xe, quầy tính tiền. Người nói không cần thông tin, họ chỉ muốn tỏ ra thân thiện.",
+            "Bạn đáp lại bằng một câu ngắn là đủ: Yes, it is. Nếu muốn, bạn thêm một câu của mình."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luyen",
+      "title": "Luyện",
+      "steps": [
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn nghĩa của từ ấy.",
+          "audio": "cold",
+          "layout": "row",
+          "options": [
+            {
+              "text": "nóng"
+            },
+            {
+              "text": "lạnh",
+              "correct": true
+            },
+            {
+              "text": "mát"
+            }
+          ],
+          "explain": "cold là lạnh.",
+          "review": [
+            "w9-l1/cold"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn nghĩa của từ ấy.",
+          "audio": "windy",
+          "layout": "row",
+          "options": [
+            {
+              "text": "có mưa"
+            },
+            {
+              "text": "có gió",
+              "correct": true
+            },
+            {
+              "text": "có nắng"
+            }
+          ],
+          "explain": "windy là có gió.",
+          "review": [
+            "w9-l1/windy"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một từ rồi chọn nghĩa của từ ấy.",
+          "audio": "rainy",
+          "layout": "row",
+          "options": [
+            {
+              "text": "nhiều mây"
+            },
+            {
+              "text": "có nắng"
+            },
+            {
+              "text": "có mưa",
+              "correct": true
+            }
+          ],
+          "explain": "rainy là có mưa.",
+          "review": [
+            "w9-l1/rainy"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn ý đúng.",
+          "audio": "a1",
+          "options": [
+            {
+              "text": "Hôm nay trời ấm.",
+              "correct": true
+            },
+            {
+              "text": "Hôm nay trời có gió."
+            },
+            {
+              "text": "Hôm nay trời lạnh."
+            }
+          ],
+          "explain": "It's warm today.",
+          "review": [
+            "w9-l1/warm"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn ý đúng.",
+          "audio": "a2",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Nắng và nóng"
+            },
+            {
+              "text": "Nhiều mây và mát",
+              "correct": true
+            },
+            {
+              "text": "Mưa và lạnh"
+            }
+          ],
+          "explain": "It's cloudy and cool.",
+          "review": [
+            "w9-l1/cloudy",
+            "w9-l1/cool"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn nhiệt độ đúng.",
+          "tags": true,
+          "audio": "a3",
+          "layout": "row",
+          "options": [
+            {
+              "text": "19°"
+            },
+            {
+              "text": "90°",
+              "correct": true
+            }
+          ],
+          "explain": "ninety: 90. Đuôi ngắn, không có /n/ ở cuối.",
+          "review": [
+            "w9-l1/its-45",
+            "w3-l2/13-30"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Nghe một câu rồi chọn nhiệt độ đúng.",
+          "tags": true,
+          "audio": "a4",
+          "layout": "row",
+          "options": [
+            {
+              "text": "19°",
+              "correct": true
+            },
+            {
+              "text": "90°"
+            }
+          ],
+          "explain": "nineteen: 19. Có /n/ ở cuối và đuôi dài.",
+          "review": [
+            "w9-l1/its-45",
+            "w3-l2/13-30"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Chọn từ đúng: ___ cold today.",
+          "layout": "row",
+          "options": [
+            {
+              "text": "I'm"
+            },
+            {
+              "text": "It's",
+              "correct": true
+            },
+            {
+              "text": "Is"
+            }
+          ],
+          "explain": "Nói về trời thì dùng It's.",
+          "review": [
+            "w9-l1/its-cold"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Trời đang mưa. Nghe câu hỏi rồi chọn câu đáp đúng.",
+          "audio": "q_sunny",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Yes, it is."
+            },
+            {
+              "text": "No, it isn't.",
+              "correct": true
+            },
+            {
+              "text": "No, I'm not."
+            }
+          ],
+          "explain": "Is it sunny? Trời đang mưa, nên bạn đáp No, it isn't.",
+          "review": [
+            "w9-l1/is-it-cold"
+          ]
+        },
+        {
+          "type": "choose",
+          "prompt": "Một người hàng xóm nói với bạn: It's cold today! Bạn đáp thế nào cho tự nhiên?",
+          "layout": "row",
+          "options": [
+            {
+              "text": "Yes, I am."
+            },
+            {
+              "text": "Yes, it is.",
+              "correct": true
+            },
+            {
+              "text": "Thank you."
+            }
+          ],
+          "explain": "Bạn đồng ý về thời tiết: Yes, it is.",
+          "review": [
+            "w9-l1/is-it-cold"
+          ]
+        },
+        {
+          "type": "order",
+          "prompt": "Bấm lần lượt các chữ để xếp thành câu \"Thời tiết thế nào?\"",
+          "words": [
+            "weather",
+            "How's",
+            "the"
+          ],
+          "answer": [
+            "How's",
+            "the",
+            "weather"
+          ],
+          "audio": "hows_weather",
+          "gloss": "Thời tiết thế nào?",
+          "review": [
+            "w9-l1/hows-weather"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "title": "Nói",
+      "steps": [
+        {
+          "type": "text",
+          "body": [
+            "Bạn nói về thời tiết thật ở nơi bạn đang sống hôm nay. Câu mẫu là của Lan, để bạn nghe nhịp của câu."
+          ]
+        },
+        {
+          "type": "speak",
+          "id": "today",
+          "prompt": "Nói hôm nay trời ở chỗ bạn thế nào, bằng hai từ tả.",
+          "ask": "hows_weather",
+          "model": "m_today",
+          "say": "It's [sunny / rainy / cloudy / windy] and [hot / warm / cool / cold] today.",
+          "focus": "Nghe xem It's có đủ âm /ts/ ở cuối không.",
+          "check": false
+        },
+        {
+          "type": "speak",
+          "id": "deg",
+          "prompt": "Nói nhiệt độ theo mẫu.",
+          "model": "its_45",
+          "say": "It's forty-five degrees.",
+          "focus": "Nghe xem cuối five có âm /v/, và cuối degrees có âm /z/ không."
+        },
+        {
+          "type": "speak",
+          "id": "ask",
+          "prompt": "Hỏi một người ở thành phố khác xem thời tiết ở đó thế nào.",
+          "model": "hows_weather",
+          "say": "How's the weather?",
+          "focus": "Nghe xem giữa weather có âm /ð/, và giọng bạn có đi xuống ở cuối câu không."
+        },
+        {
+          "type": "quick",
+          "id": "smalltalk",
+          "prompt": "Đáp nhanh",
+          "context": [
+            "Bây giờ bạn tập đáp ngay. Hôm nay trời lạnh, 45 độ, có nắng, không có gió."
+          ],
+          "seconds": 4,
+          "items": [
+            {
+              "ask": "is_it_cold",
+              "model": "yes_it_is",
+              "say": "Yes, it is.",
+              "review": [
+                "w9-l1/is-it-cold"
+              ]
+            },
+            {
+              "ask": "d3",
+              "model": "no_it_isnt",
+              "say": "No, it isn't.",
+              "review": [
+                "w9-l1/is-it-cold"
+              ]
+            },
+            {
+              "ask": "hows_weather",
+              "model": "m_cold_sunny",
+              "say": "It's cold and sunny.",
+              "review": [
+                "w9-l1/hows-weather"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "viet",
+      "title": "Viết",
+      "steps": [
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "its_cold",
+          "answer": "It's cold today.",
+          "review": [
+            "w9-l1/its-cold"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "its_sunny",
+          "answer": "It's sunny.",
+          "review": [
+            "w9-l1/sunny"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "dictation",
+          "prompt": "Nghe câu dưới đây rồi gõ lại.",
+          "audio": "is_it_cold",
+          "answer": "Is it cold?",
+          "review": [
+            "w9-l1/is-it-cold"
+          ]
+        },
+        {
+          "type": "write",
+          "mode": "number",
+          "prompt": "Nghe một câu rồi gõ lại nhiệt độ bằng chữ số.",
+          "audio": "a3",
+          "answer": "90",
+          "review": [
+            "w9-l1/its-45"
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "hot",
+      "en": "hot",
+      "vi": "nóng",
+      "audio": "hot"
+    },
+    {
+      "id": "warm",
+      "en": "warm",
+      "vi": "ấm",
+      "audio": "warm"
+    },
+    {
+      "id": "cool",
+      "en": "cool",
+      "vi": "mát",
+      "audio": "cool"
+    },
+    {
+      "id": "cold",
+      "en": "cold",
+      "vi": "lạnh",
+      "audio": "cold"
+    },
+    {
+      "id": "sunny",
+      "en": "sunny",
+      "vi": "có nắng",
+      "audio": "sunny"
+    },
+    {
+      "id": "rainy",
+      "en": "rainy",
+      "vi": "có mưa",
+      "audio": "rainy"
+    },
+    {
+      "id": "windy",
+      "en": "windy",
+      "vi": "có gió",
+      "audio": "windy"
+    },
+    {
+      "id": "cloudy",
+      "en": "cloudy",
+      "vi": "nhiều mây",
+      "audio": "cloudy"
+    },
+    {
+      "id": "its-cold",
+      "en": "It's cold today.",
+      "vi": "Hôm nay trời lạnh.",
+      "audio": "its_cold"
+    },
+    {
+      "id": "its-45",
+      "en": "It's forty-five degrees.",
+      "vi": "Trời bốn mươi lăm độ (độ F).",
+      "audio": "its_45"
+    },
+    {
+      "id": "hows-weather",
+      "en": "How's the weather?",
+      "vi": "Thời tiết thế nào?",
+      "audio": "hows_weather"
+    },
+    {
+      "id": "is-it-cold",
+      "en": "Is it cold? · Yes, it is. · No, it isn't.",
+      "vi": "Trời có lạnh không? · Có. · Không.",
+      "audio": "is_it_cold"
+    }
+  ],
+  "canDo": [
+    "Nói It's hot. It's cold. It's sunny. It's windy.",
+    "Nói nhiệt độ: It's forty-five degrees.",
+    "Hỏi Is it cold? và đáp Yes, it is. hoặc No, it isn't."
+  ],
+  "realTask": "Hôm nay, bạn nhìn ra ngoài trời và nói hai câu tiếng Anh về thời tiết, thành tiếng. Nếu gặp một người hàng xóm hay đồng nghiệp nói tiếng Anh, bạn mở lời bằng một câu về thời tiết, như It's cold today!"
+}
