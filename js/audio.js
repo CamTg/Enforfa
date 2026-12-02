@@ -18,6 +18,11 @@ function clear(ended = false) {
   }
 }
 
+// Tăng lên mỗi khi play() hay stop() được gọi. Một chuỗi phát (playSequence)
+// so số này để biết đã có lệnh dừng hay một tiếng khác chen vào, kể cả trong
+// lúc nghỉ giữa hai câu, khi không có tệp nào đang phát.
+let generation = 0;
+
 // Khi chuyển sang tệp khác, sự kiện pause của tệp cũ đến muộn; bỏ qua nó.
 let switching = false;
 
@@ -40,6 +45,7 @@ export function audioUrl(lessonId, audioId) {
 
 /** Phát một tệp. Promise trả về true nếu phát hết, false nếu bị dừng giữa chừng. */
 export function play(url, button) {
+  generation += 1;
   if (current && current.url === url && !player.paused) {
     player.pause();
     return Promise.resolve(false);
@@ -65,6 +71,7 @@ export function play(url, button) {
 }
 
 export function stop() {
+  generation += 1;
   // Sự kiện pause đến muộn hơn lời gọi này; nếu ngay sau đó một tệp khác được
   // phát thì sự kiện ấy không được tính cho tệp mới.
   if (!player.paused) {
@@ -72,6 +79,37 @@ export function stop() {
     player.pause();
   }
   clear(false);
+}
+
+/**
+ * Phát lần lượt nhiều tệp, nghỉ gapMs giữa hai tệp. Cả chuỗi dừng khi một tệp
+ * bị dừng giữa chừng, khi stop() được gọi hay khi một tiếng khác được phát,
+ * kể cả lúc đang nghỉ giữa hai câu. Trước đây vòng lặp nằm ở từng kiểu bước và
+ * không biết có lệnh dừng trong lúc nghỉ, nên bấm Tiếp tục đúng lúc ấy thì câu
+ * sau vẫn phát sang bước mới. Promise trả về true nếu phát hết cả chuỗi.
+ */
+export async function playSequence(urls, button, gapMs = 450) {
+  let done = true;
+  for (let i = 0; i < urls.length; i++) {
+    const playing = play(urls[i], button);
+    const mine = generation;
+    const ended = await playing;
+    if (!ended || generation !== mine) {
+      done = false;
+      break;
+    }
+    if (i < urls.length - 1) {
+      button?.classList.add("is-playing");
+      await new Promise((r) => setTimeout(r, gapMs));
+      if (generation !== mine) {
+        done = false;
+        break;
+      }
+    }
+  }
+  // Nút có thể đã được một chuỗi mới dùng lại; khi ấy giữ nguyên trạng thái của nó.
+  if (current?.button !== button) button?.classList.remove("is-playing");
+  return done;
 }
 
 export function isSlow() {

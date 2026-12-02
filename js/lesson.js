@@ -1,7 +1,7 @@
 // Trình chạy một bài học: đi qua từng bước của các phần Nghe, Học, Luyện, Nói.
 
 import { h, icon, sayChip } from "./ui.js";
-import { play, stop, audioUrl, isSlow, setSlow } from "./audio.js";
+import { play, playSequence, stop, audioUrl, isSlow, setSlow } from "./audio.js";
 import { store } from "./store.js";
 import { addCards, bumpCards } from "./srs.js";
 import { canRecord, startRecording, cancelRecording, saveClip, getClip } from "./recorder.js";
@@ -38,18 +38,8 @@ export function renderLesson(root, lesson, { onExit: exitLesson, next: nextLesso
   const sound = (audioId) => (button) => play(audioUrl(lesson.id, audioId), button);
   const text = (audioId) => lesson.audio[audioId]?.text ?? audioId;
   // Phát một hay nhiều câu nối nhau, như hai từ cần so "giống hay khác".
-  const soundAll = (ids) => async (button) => {
-    const list = Array.isArray(ids) ? ids : [ids];
-    for (let i = 0; i < list.length; i++) {
-      const ended = await play(audioUrl(lesson.id, list[i]), button);
-      if (!ended) return;
-      if (i < list.length - 1) {
-        button.classList.add("is-playing");
-        await new Promise((r) => setTimeout(r, 600));
-      }
-    }
-    button.classList.remove("is-playing");
-  };
+  const soundAll = (ids) => (button) =>
+    playSequence([].concat(ids).map((id) => audioUrl(lesson.id, id)), button, 600);
   // Làm sai một câu có gắn thẻ từ thì thẻ ấy lên đầu lịch ôn.
   const wrong = (step) => {
     markWrong();
@@ -355,15 +345,9 @@ export function renderLesson(root, lesson, { onExit: exitLesson, next: nextLesso
           return;
         }
         playingAll = true;
-        for (const line of step.lines) {
-          const ended = await play(audioUrl(lesson.id, line.audio), button);
-          // Dừng cả đoạn khi người học bấm dừng hoặc bấm nghe một câu khác.
-          if (!ended || !playingAll) break;
-          button.classList.add("is-playing");
-          await new Promise((r) => setTimeout(r, 450));
-        }
+        // Dừng cả đoạn khi người học bấm dừng, bấm nghe một câu khác hay rời bước.
+        await playSequence(step.lines.map((line) => audioUrl(lesson.id, line.audio)), button, 450);
         playingAll = false;
-        button.classList.remove("is-playing");
       };
       const lines = step.lines.map((line, k) => {
         const who = lesson.speakers[line.speaker]?.name ?? line.speaker;
@@ -1021,15 +1005,7 @@ export function renderLesson(root, lesson, { onExit: exitLesson, next: nextLesso
         }
       });
       draw();
-      const playAll = async (button) => {
-        for (const line of step.lines) {
-          const ended = await play(audioUrl(lesson.id, line.audio), button);
-          if (!ended) break;
-          button.classList.add("is-playing");
-          await new Promise((r) => setTimeout(r, 450));
-        }
-        button.classList.remove("is-playing");
-      };
+      const playAll = (button) => playSequence(step.lines.map((line) => audioUrl(lesson.id, line.audio)), button, 450);
       return h(
         "section",
         { class: "step step-cloze" },
